@@ -1,0 +1,606 @@
+[
+ {
+  "demangled": "public: GAME::FusedBone::FusedBone(void)",
+  "name": "??0FusedBone@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::FusedBone *__hidden this)",
+  "rva": 49920
+ },
+ {
+  "demangled": "public: GAME::FusedBone::~FusedBone(void)",
+  "name": "??1FusedBone@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::FusedBone *__hidden this)",
+  "rva": 49952
+ },
+ {
+  "demangled": "public: GAME::FusedBone::FusedBone(struct GAME::FusedBone const &)",
+  "name": "??0FusedBone@GAME@@QEAA@AEBU01@@Z",
+  "proto": "__int64 __fastcall(GAME::FusedBone *__hidden this, const struct GAME::FusedBone *)",
+  "rva": 50048
+ },
+ {
+  "demangled": "public: GAME::FusedBone::FusedBone(struct GAME::FusedBone &&)",
+  "name": "??0FusedBone@GAME@@QEAA@$$QEAU01@@Z",
+  "rva": 50144
+ },
+ {
+  "demangled": "public: struct GAME::FusedBone & GAME::FusedBone::operator=(struct GAME::FusedBone const &)",
+  "name": "??4FusedBone@GAME@@QEAAAEAU01@AEBU01@@Z",
+  "rva": 50224
+ },
+ {
+  "demangled": "public: struct GAME::FusedBone & GAME::FusedBone::operator=(struct GAME::FusedBone &&)",
+  "name": "??4FusedBone@GAME@@QEAAAEAU01@$$QEAU01@@Z",
+  "rva": 50304
+ },
+ {
+  "demangled": "public: GAME::JointDescription::JointDescription(void)",
+  "name": "??0JointDescription@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::JointDescription *__hidden this)",
+  "rva": 51856
+ },
+ {
+  "demangled": "public: struct GAME::JointDescription & GAME::JointDescription::operator=(struct GAME::JointDescription const &)",
+  "name": "??4JointDescription@GAME@@QEAAAEAU01@AEBU01@@Z",
+  "rva": 51920
+ },
+ {
+  "demangled": "public: struct GAME::JointDescription & GAME::JointDescription::operator=(struct GAME::JointDescription &&)",
+  "name": "??4JointDescription@GAME@@QEAAAEAU01@$$QEAU01@@Z",
+  "rva": 51968
+ },
+ {
+  "demangled": "public: GAME::SkeletalPose::~SkeletalPose(void)",
+  "name": "??1SkeletalPose@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::SkeletalPose *__hidden this)",
+  "rva": 52784
+ },
+ {
+  "demangled": "public: GAME::SkeletalPose::SkeletalPose(class GAME::SkeletalPose const &)",
+  "name": "??0SkeletalPose@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::SkeletalPose *__hidden this, const struct GAME::SkeletalPose *)",
+  "rva": 52800
+ },
+ {
+  "demangled": "public: class GAME::SkeletalPose & GAME::SkeletalPose::operator=(class GAME::SkeletalPose const &)",
+  "name": "??4SkeletalPose@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 52832
+ },
+ {
+  "demangled": "public: GAME::AnimChannel::~AnimChannel(void)",
+  "name": "??1AnimChannel@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::AnimChannel *__hidden this)",
+  "rva": 52864
+ },
+ {
+  "demangled": "public: GAME::AnimChannel::AnimChannel(struct GAME::AnimChannel const &)",
+  "name": "??0AnimChannel@GAME@@QEAA@AEBU01@@Z",
+  "proto": "__int64 __fastcall(GAME::AnimChannel *__hidden this, const struct GAME::AnimChannel *)",
+  "rva": 52960
+ },
+ {
+  "demangled": "public: GAME::AnimChannel::AnimChannel(struct GAME::AnimChannel &&)",
+  "name": "??0AnimChannel@GAME@@QEAA@$$QEAU01@@Z",
+  "rva": 53104
+ },
+ {
+  "demangled": "public: struct GAME::AnimChannel & GAME::AnimChannel::operator=(struct GAME::AnimChannel const &)",
+  "name": "??4AnimChannel@GAME@@QEAAAEAU01@AEBU01@@Z",
+  "rva": 53296
+ },
+ {
+  "demangled": "public: struct GAME::AnimChannel & GAME::AnimChannel::operator=(struct GAME::AnimChannel &&)",
+  "name": "??4AnimChannel@GAME@@QEAAAEAU01@$$QEAU01@@Z",
+  "rva": 53424
+ },
+ {
+  "demangled": "public: int GAME::Actor::GetNumSkeletonEmitterBones(void)const",
+  "name": "?GetNumSkeletonEmitterBones@Actor@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::Actor *__hidden this)",
+  "rva": 161632
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::Actor::GetSkeletonEmitterBone(int)const",
+  "name": "?GetSkeletonEmitterBone@Actor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H@Z",
+  "rva": 161696
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::PlayAnimation(int, class GAME::GraphicsAnim const *, bool, float, int)",
+  "name": "?PlayAnimation@Actor@GAME@@UEAAXHPEBVGraphicsAnim@2@_NMH@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, int, const struct GAME::GraphicsAnim *, bool, float, int)",
+  "rva": 164880
+ },
+ {
+  "demangled": "public: void GAME::Actor::StopAnimation(int)",
+  "name": "?StopAnimation@Actor@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, int)",
+  "rva": 164976
+ },
+ {
+  "demangled": "public: float GAME::Actor::GetAnimationSpeedMultiplier(int)const",
+  "name": "?GetAnimationSpeedMultiplier@Actor@GAME@@QEBAMH@Z",
+  "proto": "float __fastcall(GAME::Actor *__hidden this, int)",
+  "rva": 165024
+ },
+ {
+  "demangled": "public: void GAME::Actor::SetAnimationSpeedMultiplier(int, float)",
+  "name": "?SetAnimationSpeedMultiplier@Actor@GAME@@QEAAXHM@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, int, float)",
+  "rva": 165072
+ },
+ {
+  "demangled": "public: void GAME::Actor::StopAnimations(void)",
+  "name": "?StopAnimations@Actor@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Actor *__hidden this)",
+  "rva": 165136
+ },
+ {
+  "demangled": "public: virtual class GAME::WorldCoords GAME::Actor::GetBoneCoordsInRegion(class GAME::Name const &, bool)const",
+  "name": "?GetBoneCoordsInRegion@Actor@GAME@@UEBA?AVWorldCoords@2@AEBVName@2@_N@Z",
+  "rva": 165728
+ },
+ {
+  "demangled": "public: class GAME::WorldCoords GAME::Actor::GetBoneCoords(class GAME::Name const &)const",
+  "name": "?GetBoneCoords@Actor@GAME@@QEBA?AVWorldCoords@2@AEBVName@2@@Z",
+  "rva": 167360
+ },
+ {
+  "demangled": "public: bool GAME::Actor::HasBone(class GAME::Name const &)const",
+  "name": "?HasBone@Actor@GAME@@QEBA_NAEBVName@2@@Z",
+  "proto": "bool __fastcall(GAME::Actor *__hidden this, const struct GAME::Name *)",
+  "rva": 167600
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::GetPose(class GAME::SkeletalPose &)",
+  "name": "?GetPose@Actor@GAME@@UEAAXAEAVSkeletalPose@2@@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, struct GAME::SkeletalPose *)",
+  "rva": 174688
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::SetPose(class GAME::SkeletalPose const &)",
+  "name": "?SetPose@Actor@GAME@@UEAAXAEBVSkeletalPose@2@@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, const struct GAME::SkeletalPose *)",
+  "rva": 174736
+ },
+ {
+  "demangled": "public: void GAME::Actor::SetObjectSpacePose(class GAME::SkeletalPose const &)",
+  "name": "?SetObjectSpacePose@Actor@GAME@@QEAAXAEBVSkeletalPose@2@@Z",
+  "proto": "void(GAME::Actor *__hidden this, const struct GAME::SkeletalPose *)",
+  "rva": 174912
+ },
+ {
+  "demangled": "private: void GAME::Actor::UpdatePose(class GAME::Actor const *)",
+  "name": "?UpdatePose@Actor@GAME@@AEAAXPEBV12@@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, const struct GAME::Actor *)",
+  "rva": 175168
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::RegisterAnimationCallback(class GAME::Name const &)",
+  "name": "?RegisterAnimationCallback@Actor@GAME@@UEAAXAEBVName@2@@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, const struct GAME::Name *)",
+  "rva": 184000
+ },
+ {
+  "demangled": "public: void GAME::Actor::ClearAnimationCallbacks(void)",
+  "name": "?ClearAnimationCallbacks@Actor@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Actor *__hidden this)",
+  "rva": 184016
+ },
+ {
+  "demangled": "protected: virtual bool GAME::Actor::AnimationCallback(class GAME::Name const &)",
+  "name": "?AnimationCallback@Actor@GAME@@MEAA_NAEBVName@2@@Z",
+  "proto": "bool __fastcall(GAME::Actor *__hidden this, const struct GAME::Name *)",
+  "rva": 184160
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::ForcePoseUpdate(void)",
+  "name": "?ForcePoseUpdate@Actor@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::Actor *__hidden this)",
+  "rva": 184704
+ },
+ {
+  "demangled": "private: void GAME::Actor::HandleAnimationCallbacks(void)",
+  "name": "?HandleAnimationCallbacks@Actor@GAME@@AEAAXXZ",
+  "proto": "void __fastcall(GAME::Actor *__hidden this)",
+  "rva": 185968
+ },
+ {
+  "demangled": "public: int GAME::AnimChannel::GetCurrentFrame(void)const",
+  "name": "?GetCurrentFrame@AnimChannel@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::AnimChannel *__hidden this)",
+  "rva": 230640
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::AnimChannel::GetCurrentAnimationName(void)const",
+  "name": "?GetCurrentAnimationName@AnimChannel@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 230736
+ },
+ {
+  "demangled": "public: void GAME::AnimChannel::GetPreviousAnimationNames(class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> &)const",
+  "name": "?GetPreviousAnimationNames@AnimChannel@GAME@@QEBAXAEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 230784
+ },
+ {
+  "demangled": "public: void GAME::AnimChannel::StorePose(class GAME::SkeletalPose const &)",
+  "name": "?StorePose@AnimChannel@GAME@@QEAAXAEBVSkeletalPose@2@@Z",
+  "proto": "void __fastcall(GAME::AnimChannel *__hidden this, const struct GAME::SkeletalPose *)",
+  "rva": 230976
+ },
+ {
+  "demangled": "public: int GAME::AnimChannel::GetRemainingAnimationTime(void)const",
+  "name": "?GetRemainingAnimationTime@AnimChannel@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::AnimChannel *__hidden this)",
+  "rva": 231024
+ },
+ {
+  "demangled": "public: GAME::AnimChannel::AnimChannel(void)",
+  "name": "??0AnimChannel@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::AnimChannel *__hidden this)",
+  "rva": 231088
+ },
+ {
+  "demangled": "public: void GAME::AnimChannel::SetEntity(int, class GAME::Entity *)",
+  "name": "?SetEntity@AnimChannel@GAME@@QEAAXHPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::AnimChannel *__hidden this, int, struct GAME::Entity *)",
+  "rva": 231248
+ },
+ {
+  "demangled": "public: void GAME::AnimChannel::PlayAnimation(class GAME::GraphicsAnim const *, bool, float, int)",
+  "name": "?PlayAnimation@AnimChannel@GAME@@QEAAXPEBVGraphicsAnim@2@_NMH@Z",
+  "proto": "void __fastcall(GAME::AnimChannel *__hidden this, const struct GAME::GraphicsAnim *, bool, float, int)",
+  "rva": 231264
+ },
+ {
+  "demangled": "public: void GAME::AnimChannel::StopAnimation(void)",
+  "name": "?StopAnimation@AnimChannel@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::AnimChannel *__hidden this)",
+  "rva": 231568
+ },
+ {
+  "demangled": "public: bool GAME::AnimChannel::Update(int, class GAME::Name const &, class GAME::SkeletalPose &, class GAME::Vec3 &, bool)",
+  "name": "?Update@AnimChannel@GAME@@QEAA_NHAEBVName@2@AEAVSkeletalPose@2@AEAVVec3@2@_N@Z",
+  "proto": "bool(GAME::AnimChannel *__hidden this, int, const struct GAME::Name *, struct GAME::SkeletalPose *, struct GAME::Vec3 *, bool)",
+  "rva": 231744
+ },
+ {
+  "demangled": "public: float GAME::AnimChannel::GetBlendAmount(void)const",
+  "name": "?GetBlendAmount@AnimChannel@GAME@@QEBAMXZ",
+  "proto": "float __fastcall(GAME::AnimChannel *__hidden this)",
+  "rva": 232592
+ },
+ {
+  "demangled": "public: bool GAME::AnimChannel::IsValid(void)const",
+  "name": "?IsValid@AnimChannel@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::AnimChannel *__hidden this)",
+  "rva": 232640
+ },
+ {
+  "demangled": "public: void GAME::Effect::SetBoneList(class mem::vector<struct GAME::EmitterBone> &)",
+  "name": "?SetBoneList@Effect@GAME@@QEAAXAEAV?$vector@UEmitterBone@GAME@@@mem@@@Z",
+  "rva": 403056
+ },
+ {
+  "demangled": "private: bool GAME::EffectEntity::PullParentBones(class mem::vector<struct GAME::EmitterBone> &)",
+  "name": "?PullParentBones@EffectEntity@GAME@@AEAA_NAEAV?$vector@UEmitterBone@GAME@@@mem@@@Z",
+  "rva": 409392
+ },
+ {
+  "demangled": "private: void GAME::Emitter::EmitBoneParticles(class GAME::EmitterData const *, struct GAME::EmitterBone &)",
+  "name": "?EmitBoneParticles@Emitter@GAME@@AEAAXPEBVEmitterData@2@AEAUEmitterBone@2@@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, const struct GAME::EmitterData *, struct GAME::EmitterBone *)",
+  "rva": 434880
+ },
+ {
+  "demangled": "private: void GAME::Emitter::EmitBoneParticles(int, class GAME::EmitterData const *, class mem::vector<struct GAME::EmitterBone> *)",
+  "name": "?EmitBoneParticles@Emitter@GAME@@AEAAXHPEBVEmitterData@2@PEAV?$vector@UEmitterBone@GAME@@@mem@@@Z",
+  "proto": "__int64 __fastcall(GAME::Emitter *this)",
+  "rva": 435952
+ },
+ {
+  "demangled": "private: void GAME::Emitter::UpdateBoneList(class mem::vector<struct GAME::EmitterBone> const *)",
+  "name": "?UpdateBoneList@Emitter@GAME@@AEAAXPEBV?$vector@UEmitterBone@GAME@@@mem@@@Z",
+  "rva": 437184
+ },
+ {
+  "demangled": "private: void GAME::Emitter::EmitParticles(class GAME::EmitterData const *, class mem::vector<struct GAME::EmitterBone> const *)",
+  "name": "?EmitParticles@Emitter@GAME@@AEAAXPEBVEmitterData@2@PEBV?$vector@UEmitterBone@GAME@@@mem@@@Z",
+  "proto": "__int64 __fastcall(GAME::Emitter *this, struct GAME::EmitterData *)",
+  "rva": 438048
+ },
+ {
+  "demangled": "public: virtual class GAME::WorldCoords GAME::Entity::GetBoneCoordsInRegion(class GAME::Name const &, bool)const",
+  "name": "?GetBoneCoordsInRegion@Entity@GAME@@UEBA?AVWorldCoords@2@AEBVName@2@_N@Z",
+  "rva": 514144
+ },
+ {
+  "demangled": "public: class GAME::GraphicsAnim const * GAME::GraphicsEngine::LoadAnimation(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadAnimation@GraphicsEngine@GAME@@QEAAPEBVGraphicsAnim@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 606944
+ },
+ {
+  "demangled": "public: void GAME::GraphicsEngine::UnloadAnimation(class GAME::GraphicsAnim const *)",
+  "name": "?UnloadAnimation@GraphicsEngine@GAME@@QEAAXPEBVGraphicsAnim@2@@Z",
+  "proto": "void __fastcall(GAME::GraphicsEngine *__hidden this, const struct GAME::GraphicsAnim *)",
+  "rva": 606976
+ },
+ {
+  "demangled": "public: int GAME::GraphicsEngine::GetMaxNumBones(void)const",
+  "name": "?GetMaxNumBones@GraphicsEngine@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::GraphicsEngine *__hidden this)",
+  "rva": 614112
+ },
+ {
+  "demangled": "public: virtual GAME::GraphicsAnim::~GraphicsAnim(void)",
+  "name": "??1GraphicsAnim@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::GraphicsAnim *__hidden this)",
+  "rva": 624704
+ },
+ {
+  "demangled": "public: bool GAME::GraphicsAnim::LoadANMData(void const *, int, int)",
+  "name": "?LoadANMData@GraphicsAnim@GAME@@QEAA_NPEBXHH@Z",
+  "proto": "bool __fastcall(GAME::GraphicsAnim *__hidden this, const void *, int, int)",
+  "rva": 625152
+ },
+ {
+  "demangled": "public: virtual enum GAME::Resource::InitResult GAME::GraphicsAnim::Initialize(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, void const *, int)",
+  "name": "?Initialize@GraphicsAnim@GAME@@UEAA?AW4InitResult@Resource@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBXH@Z",
+  "rva": 628816
+ },
+ {
+  "demangled": "public: virtual void GAME::GraphicsAnim::Destroy(void)",
+  "name": "?Destroy@GraphicsAnim@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::GraphicsAnim *__hidden this)",
+  "rva": 629040
+ },
+ {
+  "demangled": "public: unsigned int GAME::GraphicsAnim::GetNumBones(void)const",
+  "name": "?GetNumBones@GraphicsAnim@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::GraphicsAnim *__hidden this)",
+  "rva": 629344
+ },
+ {
+  "demangled": "public: char const * GAME::GraphicsAnim::GetBoneName(unsigned int)const",
+  "name": "?GetBoneName@GraphicsAnim@GAME@@QEBAPEBDI@Z",
+  "proto": "const char *__fastcall(GAME::GraphicsAnim *__hidden this, unsigned int)",
+  "rva": 629392
+ },
+ {
+  "demangled": "public: void GAME::GraphicsAnim::GetPose(class GAME::SkeletalPose &, float, bool, class GAME::Name const &)const",
+  "name": "?GetPose@GraphicsAnim@GAME@@QEBAXAEAVSkeletalPose@2@M_NAEBVName@2@@Z",
+  "proto": "void(GAME::GraphicsAnim *__hidden this, struct GAME::SkeletalPose *, float, bool, const struct GAME::Name *)",
+  "rva": 629456
+ },
+ {
+  "demangled": "public: void GAME::GraphicsAnim::GetPose(class GAME::SkeletalPose &, float, bool)const",
+  "name": "?GetPose@GraphicsAnim@GAME@@QEBAXAEAVSkeletalPose@2@M_N@Z",
+  "proto": "void __fastcall(GAME::GraphicsAnim *__hidden this, struct GAME::SkeletalPose *, float, bool)",
+  "rva": 629712
+ },
+ {
+  "demangled": "public: void GAME::GraphicsAnim::GetFramePose(class GAME::SkeletalPose &, float, bool)const",
+  "name": "?GetFramePose@GraphicsAnim@GAME@@QEBAXAEAVSkeletalPose@2@M_N@Z",
+  "proto": "void(GAME::GraphicsAnim *__hidden this, struct GAME::SkeletalPose *, float, bool)",
+  "rva": 629808
+ },
+ {
+  "demangled": "public: void GAME::GraphicsAnim::GetBoneCoords(class GAME::Name const &, class GAME::Vec3 &, bool)const",
+  "name": "?GetBoneCoords@GraphicsAnim@GAME@@QEBAXAEBVName@2@AEAVVec3@2@_N@Z",
+  "proto": "void __fastcall(GAME::GraphicsAnim *__hidden this, const struct GAME::Name *, struct GAME::Vec3 *, bool)",
+  "rva": 630032
+ },
+ {
+  "demangled": "public: unsigned int GAME::GraphicsAnim::GetLength(void)const",
+  "name": "?GetLength@GraphicsAnim@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::GraphicsAnim *__hidden this)",
+  "rva": 630224
+ },
+ {
+  "demangled": "public: int GAME::GraphicsAnim::GetFrameRate(void)const",
+  "name": "?GetFrameRate@GraphicsAnim@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::GraphicsAnim *__hidden this)",
+  "rva": 630256
+ },
+ {
+  "demangled": "public: float GAME::GraphicsAnim::GetAnimSpeed(void)const",
+  "name": "?GetAnimSpeed@GraphicsAnim@GAME@@QEBAMXZ",
+  "proto": "float __fastcall(GAME::GraphicsAnim *__hidden this)",
+  "rva": 630288
+ },
+ {
+  "demangled": "public: unsigned int GAME::GraphicsAnim::GetNumCreateEntity(void)const",
+  "name": "?GetNumCreateEntity@GraphicsAnim@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::GraphicsAnim *__hidden this)",
+  "rva": 630384
+ },
+ {
+  "demangled": "public: struct GAME::GraphicsAnim::CreateEntity const & GAME::GraphicsAnim::GetCreateEntity(unsigned int)const",
+  "name": "?GetCreateEntity@GraphicsAnim@GAME@@QEBAAEBUCreateEntity@12@I@Z",
+  "proto": "const struct GAME::GraphicsAnim::CreateEntity *__fastcall(GAME::GraphicsAnim *__hidden this, unsigned int)",
+  "rva": 630448
+ },
+ {
+  "demangled": "public: void GAME::GraphicsAnim::CacheCreateEntities(void)const",
+  "name": "?CacheCreateEntities@GraphicsAnim@GAME@@QEBAXXZ",
+  "proto": "void __fastcall(GAME::GraphicsAnim *__hidden this)",
+  "rva": 630496
+ },
+ {
+  "demangled": "public: void GAME::GraphicsAnim::ReleaseCreateEntities(void)const",
+  "name": "?ReleaseCreateEntities@GraphicsAnim@GAME@@QEBAXXZ",
+  "proto": "void __fastcall(GAME::GraphicsAnim *__hidden this)",
+  "rva": 630704
+ },
+ {
+  "demangled": "public: unsigned int GAME::GraphicsAnim::GetNumCallbackPoints(void)const",
+  "name": "?GetNumCallbackPoints@GraphicsAnim@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::GraphicsAnim *__hidden this)",
+  "rva": 630912
+ },
+ {
+  "demangled": "public: struct GAME::GraphicsAnim::CallbackPoint const & GAME::GraphicsAnim::GetCallbackPoint(unsigned int)const",
+  "name": "?GetCallbackPoint@GraphicsAnim@GAME@@QEBAAEBUCallbackPoint@12@I@Z",
+  "proto": "const struct GAME::GraphicsAnim::CallbackPoint *__fastcall(GAME::GraphicsAnim *__hidden this, unsigned int)",
+  "rva": 630976
+ },
+ {
+  "demangled": "public: static char const * GAME::GraphicsAnim::GetDefaultName(void)",
+  "name": "?GetDefaultName@GraphicsAnim@GAME@@SAPEBDXZ",
+  "proto": "const char *(void)",
+  "rva": 631024
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::GraphicsAnim::GetSystemMemoryUsage(void)const",
+  "name": "?GetSystemMemoryUsage@GraphicsAnim@GAME@@UEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::GraphicsAnim *__hidden this)",
+  "rva": 631072
+ },
+ {
+  "demangled": "public: static class GAME::Coords & GAME::PhysicsUtil::CalculateFusedBoneCoords(class GAME::Coords const &, struct GAME::RigidBodyDescription const &, unsigned int, class GAME::Coords &)",
+  "name": "?CalculateFusedBoneCoords@PhysicsUtil@GAME@@SAAEAVCoords@2@AEBV32@AEBURigidBodyDescription@2@IAEAV32@@Z",
+  "proto": "struct GAME::Coords *__fastcall(const struct GAME::Coords *, const struct GAME::RigidBodyDescription *, unsigned int, struct GAME::Coords *)",
+  "rva": 1061984
+ },
+ {
+  "demangled": "public: static void GAME::PhysicsUtil::CalculateJointCoords(struct GAME::JointDescription const &, struct GAME::RigidBodyDescription const &, class GAME::Coords const &, struct GAME::RigidBodyDescription const &, class GAME::Coords const &, class GAME::Coords &)",
+  "name": "?CalculateJointCoords@PhysicsUtil@GAME@@SAXAEBUJointDescription@2@AEBURigidBodyDescription@2@AEBVCoords@2@12AEAV52@@Z",
+  "proto": "static void(const struct GAME::JointDescription *, const struct GAME::RigidBodyDescription *, const struct GAME::Coords *, const struct GAME::RigidBodyDescription *, const struct GAME::Coords *, struct GAME::Coords *)",
+  "rva": 1062144
+ },
+ {
+  "demangled": "public: static void GAME::PhysicsUtil::ChangeConetwistBasis(enum GAME::JointAxis, class GAME::Coords const &, class GAME::Coords &)",
+  "name": "?ChangeConetwistBasis@PhysicsUtil@GAME@@SAXW4JointAxis@2@AEBVCoords@2@AEAV42@@Z",
+  "rva": 1063680
+ },
+ {
+  "demangled": "public: static enum GAME::JointType GAME::PhysicsUtil::ToJointType(char const *)",
+  "name": "?ToJointType@PhysicsUtil@GAME@@SA?AW4JointType@2@PEBD@Z",
+  "rva": 1064384
+ },
+ {
+  "demangled": "public: static enum GAME::JointAxis GAME::PhysicsUtil::ToJointAxis(char const *)",
+  "name": "?ToJointAxis@PhysicsUtil@GAME@@SA?AW4JointAxis@2@PEBD@Z",
+  "rva": 1064640
+ },
+ {
+  "demangled": "public: static char const * GAME::PhysicsUtil::ToText(enum GAME::JointType)",
+  "name": "?ToText@PhysicsUtil@GAME@@SAPEBDW4JointType@2@@Z",
+  "rva": 1065792
+ },
+ {
+  "demangled": "public: static char const * GAME::PhysicsUtil::ToText(enum GAME::JointAxis)",
+  "name": "?ToText@PhysicsUtil@GAME@@SAPEBDW4JointAxis@2@@Z",
+  "rva": 1065904
+ },
+ {
+  "demangled": "public: GAME::SkeletalPose::SkeletalPose(void)",
+  "name": "??0SkeletalPose@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::SkeletalPose *__hidden this)",
+  "rva": 1759856
+ },
+ {
+  "demangled": "public: void GAME::SkeletalPose::Add(class GAME::SkeletalPose const &)",
+  "name": "?Add@SkeletalPose@GAME@@QEAAXAEBV12@@Z",
+  "proto": "void __fastcall(GAME::SkeletalPose *__hidden this, const struct GAME::SkeletalPose *)",
+  "rva": 1759888
+ },
+ {
+  "demangled": "public: void GAME::SkeletalPose::Blend(class GAME::SkeletalPose const &, float)",
+  "name": "?Blend@SkeletalPose@GAME@@QEAAXAEBV12@M@Z",
+  "proto": "void __fastcall(GAME::SkeletalPose *__hidden this, const struct GAME::SkeletalPose *, float)",
+  "rva": 1760112
+ },
+ {
+  "demangled": "public: void GAME::SkeletalPose::Reset(void)",
+  "name": "?Reset@SkeletalPose@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SkeletalPose *__hidden this)",
+  "rva": 1760448
+ },
+ {
+  "demangled": "public: class GAME::Coords const & GAME::SkeletalPose::GetBoneCoords(class GAME::Name const &)const",
+  "name": "?GetBoneCoords@SkeletalPose@GAME@@QEBAAEBVCoords@2@AEBVName@2@@Z",
+  "proto": "const struct GAME::Coords *__fastcall(GAME::SkeletalPose *__hidden this, const struct GAME::Name *)",
+  "rva": 1760464
+ },
+ {
+  "demangled": "public: struct GAME::SkeletalPose::AffineParts const & GAME::SkeletalPose::GetBone(class GAME::Name const &)const",
+  "name": "?GetBone@SkeletalPose@GAME@@QEBAAEBUAffineParts@12@AEBVName@2@@Z",
+  "proto": "const struct GAME::SkeletalPose::AffineParts *__fastcall(GAME::SkeletalPose *__hidden this, const struct GAME::Name *)",
+  "rva": 1760528
+ },
+ {
+  "demangled": "public: void GAME::SkeletalPose::SetBone(class GAME::Name const &, struct GAME::SkeletalPose::AffineParts const &)",
+  "name": "?SetBone@SkeletalPose@GAME@@QEAAXAEBVName@2@AEBUAffineParts@12@@Z",
+  "proto": "void __fastcall(GAME::SkeletalPose *__hidden this, const struct GAME::Name *, const struct GAME::SkeletalPose::AffineParts *)",
+  "rva": 1760592
+ },
+ {
+  "demangled": "public: void GAME::SkeletalPose::SetBoneCoords(class GAME::Name const &, class GAME::Coords const &)",
+  "name": "?SetBoneCoords@SkeletalPose@GAME@@QEAAXAEBVName@2@AEBVCoords@2@@Z",
+  "proto": "void __fastcall(GAME::SkeletalPose *__hidden this, const struct GAME::Name *, const struct GAME::Coords *)",
+  "rva": 1760608
+ },
+ {
+  "demangled": "public: void GAME::SkeletalPose::RemoveBoneTranslation(class GAME::Name const &)",
+  "name": "?RemoveBoneTranslation@SkeletalPose@GAME@@QEAAXAEBVName@2@@Z",
+  "proto": "void __fastcall(GAME::SkeletalPose *__hidden this, const struct GAME::Name *)",
+  "rva": 1761008
+ },
+ {
+  "demangled": "public: bool GAME::SkeletalPose::ContainsBone(class GAME::Name const &)const",
+  "name": "?ContainsBone@SkeletalPose@GAME@@QEBA_NAEBVName@2@@Z",
+  "proto": "bool __fastcall(GAME::SkeletalPose *__hidden this, const struct GAME::Name *)",
+  "rva": 1761104
+ },
+ {
+  "demangled": "public: bool GAME::SkeletalPose::IsEmpty(void)",
+  "name": "?IsEmpty@SkeletalPose@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::SkeletalPose *__hidden this)",
+  "rva": 1761168
+ },
+ {
+  "demangled": "private: struct GAME::SkeletalPose::AffineParts GAME::SkeletalPose::Interpolate(struct GAME::SkeletalPose::AffineParts const &, struct GAME::SkeletalPose::AffineParts const &, float)const",
+  "name": "?Interpolate@SkeletalPose@GAME@@AEBA?AUAffineParts@12@AEBU312@0M@Z",
+  "rva": 1761184
+ },
+ {
+  "demangled": "private: void GAME::SkeletalPose::CacheCoords(struct GAME::SkeletalPose::AffineParts &)const",
+  "name": "?CacheCoords@SkeletalPose@GAME@@AEBAXAEAUAffineParts@12@@Z",
+  "proto": "void __fastcall(GAME::SkeletalPose *__hidden this, struct GAME::SkeletalPose::AffineParts *)",
+  "rva": 1761520
+ },
+ {
+  "demangled": "public: void GAME::SkeletalPose::WriteData(class GAME::BinaryWriter &, bool)const",
+  "name": "?WriteData@SkeletalPose@GAME@@QEBAXAEAVBinaryWriter@2@_N@Z",
+  "proto": "void __fastcall(GAME::SkeletalPose *__hidden this, struct GAME::BinaryWriter *, bool)",
+  "rva": 1761872
+ },
+ {
+  "demangled": "public: void GAME::SkeletalPose::ReadData(class GAME::BinaryReader &)",
+  "name": "?ReadData@SkeletalPose@GAME@@QEAAXAEAVBinaryReader@2@@Z",
+  "proto": "void __fastcall(GAME::SkeletalPose *__hidden this, struct GAME::BinaryReader *)",
+  "rva": 1763616
+ },
+ {
+  "demangled": "public: void GAME::SkeletalPose::WriteReplicationData(class GAME::NetPacketOutBuffer &)",
+  "name": "?WriteReplicationData@SkeletalPose@GAME@@QEAAXAEAVNetPacketOutBuffer@2@@Z",
+  "proto": "void __fastcall(GAME::SkeletalPose *__hidden this, struct GAME::NetPacketOutBuffer *)",
+  "rva": 1764384
+ },
+ {
+  "demangled": "public: void GAME::SkeletalPose::ReadReplicationData(class GAME::NetPacketInBuffer &)",
+  "name": "?ReadReplicationData@SkeletalPose@GAME@@QEAAXAEAVNetPacketInBuffer@2@@Z",
+  "proto": "void __fastcall(GAME::SkeletalPose *__hidden this, struct GAME::NetPacketInBuffer *)",
+  "rva": 1765968
+ },
+ {
+  "demangled": "public: void GAME::SkeletalPose::Reset(void)",
+  "name": "?Reset@SkeletalPose@GAME@@QEAAXXZ_0",
+  "proto": "void __fastcall(GAME::SkeletalPose *__hidden this)",
+  "rva": 1766448
+ },
+ {
+  "demangled": "public: void GAME::SkeletalPose::SetBone(class GAME::Name const &, struct GAME::SkeletalPose::AffineParts const &)",
+  "name": "?SetBone@SkeletalPose@GAME@@QEAAXAEBVName@2@AEBUAffineParts@12@@Z_0",
+  "proto": "void __fastcall(GAME::SkeletalPose *__hidden this, const struct GAME::Name *, const struct GAME::SkeletalPose::AffineParts *)",
+  "rva": 1766640
+ }
+]

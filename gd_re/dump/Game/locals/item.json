@@ -1,0 +1,489 @@
+[
+ {
+  "lvars": [],
+  "name": "?DropLoot@ControllerMonster@GAME@@QEAAXXZ",
+  "rva": 1049264,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@FixedItemDungeonTeleport@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1963552,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?RemoveItem@EquipManager@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2025504,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@FixedItem@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 2166704,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?NotifyAllies@FixedItem@GAME@@QEBAXI@Z",
+  "rva": 2167584,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CheckRadiusClear@FixedItemContainer@GAME@@AEAA_NXZ",
+  "rva": 2178576,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@FixedItemDoorBase@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 2189344,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@FixedItemGravestone@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 2195536,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?TakeItemFromTransfer@GameEngine@GAME@@QEAAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H_N11@Z",
+  "rva": 2336608,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddItemToTransmutes@GameEngine@GAME@@QEAAXIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEA_N_N@Z",
+  "rva": 2365968,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   },
+   {
+    "name": "String2",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?RunGenerator@GoldGenerator@GAME@@QEAAXAEAV?$vector@UItemReplicaInfo@GAME@@@mem@@I@Z",
+  "rva": 2556944,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddItem@InventorySack@GAME@@QEAA_NAEBVVec2@2@PEAVItem@2@_N@Z",
+  "rva": 2583824,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddItemAndReturnPoint@InventorySack@GAME@@QEAA?AVVec2@2@PEAVItem@2@@Z",
+  "rva": 2589680,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddItem@InventorySack@GAME@@QEAA_NPEAVItem@2@_N1@Z",
+  "rva": 2589984,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ReplaceItem@InventorySack@GAME@@QEAA_NII@Z",
+  "rva": 2591392,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ArrangeUnpositionedItems@InventorySack@GAME@@QEAA_NXZ",
+  "rva": 2593904,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@Item@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 2609472,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadReagentBase@ItemArtifactFormula@GAME@@AEBAXXZ",
+  "rva": 2651248,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadReagent1@ItemArtifactFormula@GAME@@AEBAXXZ",
+  "rva": 2652304,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadReagent2@ItemArtifactFormula@GAME@@AEBAXXZ",
+  "rva": 2652944,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadReagent3@ItemArtifactFormula@GAME@@AEBAXXZ",
+  "rva": 2653584,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadReagent4@ItemArtifactFormula@GAME@@AEBAXXZ",
+  "rva": 2654224,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadReagent5@ItemArtifactFormula@GAME@@AEBAXXZ",
+  "rva": 2654864,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadReagent6@ItemArtifactFormula@GAME@@AEBAXXZ",
+  "rva": 2655504,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetUIDisplayText_DPS@ItemEquipment@GAME@@IEBAXAEAV?$vector@UGameTextLine@GAME@@@mem@@_N@Z",
+  "rva": 2701680,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 72
+   },
+   {
+    "name": "Size",
+    "off": 88
+   },
+   {
+    "name": "Src",
+    "off": 104
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetUIDisplayText_OffhandDPS@ItemEquipment@GAME@@IEBAXAEAV?$vector@UGameTextLine@GAME@@@mem@@_N@Z",
+  "rva": 2702320,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 72
+   },
+   {
+    "name": "Size",
+    "off": 88
+   },
+   {
+    "name": "Src",
+    "off": 104
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddRelic@ItemEquipment@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0II@Z",
+  "rva": 2710880,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddRelic@ItemEquipment@GAME@@QEAAXPEAVItemRelic@2@@Z",
+  "rva": 2711744,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?RemoveRelic@ItemEquipment@GAME@@QEAAPEAVItemRelic@2@XZ",
+  "rva": 2712528,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddEnchantment@ItemEquipment@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@II@Z",
+  "rva": 2713072,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddEnchantment@ItemEquipment@GAME@@QEAAXPEAVItemEnchantment@2@@Z",
+  "rva": 2713936,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?RemoveEnchantment@ItemEquipment@GAME@@QEAAPEAVItemEnchantment@2@XZ",
+  "rva": 2714752,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ManualLoad@LootRandomizerTable@GAME@@UEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2831088,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ManualLoad@LootRandomizerTable_Dynamic@GAME@@UEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H@Z",
+  "rva": 2856272,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ManualLoad@LootTable@GAME@@UEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2859376,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?TakeItemFromPrivateStash@Player@GAME@@QEAAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H_N11@Z",
+  "rva": 3333168,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AttachItemAction@Player@GAME@@UEAAXIW4EquipLocations@2@@Z",
+  "rva": 3339696,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddItem@PlayerInventoryCtrl@GAME@@QEAA_NI_N0@Z",
+  "rva": 3376784,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddItemToSack@PlayerInventoryCtrl@GAME@@QEAA_NIH_N@Z",
+  "rva": 3378672,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WriteProperties@PlayerInventoryCtrl@GAME@@QEBAXAEAVCheckedWriter@2@@Z",
+  "rva": 3387536,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?UseItem@PlayerInventoryCtrl@GAME@@QEAAXIW4ItemSource@2@@Z",
+  "rva": 3396944,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 64
+   },
+   {
+    "name": "Size",
+    "off": 80
+   }
+  ]
+ }
+]

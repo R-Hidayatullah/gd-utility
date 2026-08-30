@@ -1,0 +1,998 @@
+[
+ {
+  "name": "?AreRegionsConnected@World@GAME@@QEBA_NPEBVRegion@2@0H@Z",
+  "rva": 2703480
+ },
+ {
+  "name": "?GetRegionContainingPoint@World@GAME@@QEBAPEAVRegion@2@AEBVIntVec3@2@@Z",
+  "rva": 2703488
+ },
+ {
+  "name": "?GetShrineRecord@Region@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2703496
+ },
+ {
+  "name": "?GetZoneData@ZoneManager@GAME@@QEBAPEBUZoneData@12@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2703504
+ },
+ {
+  "name": "?GetEntityData@InstanceGroupManager@GAME@@QEAAPEBUEntityData@InstanceGroup@2@AEAVUniqueId@2@@Z",
+  "rva": 2703528
+ },
+ {
+  "name": "?Get@ZoneManager@GAME@@SAPEAV12@XZ",
+  "rva": 2703536
+ },
+ {
+  "name": "?GetZoneList@ZoneManager@GAME@@QEBAAEBV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@W4ZonePage@2@@Z",
+  "rva": 2703544
+ },
+ {
+  "name": "?GetZoneRecord@Region@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2703552
+ },
+ {
+  "name": "?GetSectorData@SectorDataManager@GAME@@QEBAPEAVSectorData@2@IAEBVUniqueId@2@@Z",
+  "rva": 2703760
+ },
+ {
+  "name": "?GetTargetId@SectorLayers@GAME@@QEAA?AVUniqueId@2@HHH@Z",
+  "rva": 2703768
+ },
+ {
+  "name": "?GetSectorLayers@Level@GAME@@QEAAPEAVSectorLayers@2@XZ",
+  "rva": 2703776
+ },
+ {
+  "name": "?GetLevelPtr@Region@GAME@@QEBAPEAVLevel@2@XZ",
+  "rva": 2703784
+ },
+ {
+  "name": "?UnloadFOWForMapClose@World@GAME@@QEAAXXZ",
+  "rva": 2703864
+ },
+ {
+  "name": "?IsInFog@World@GAME@@QEBA_NAEBVWorldVec3@2@@Z",
+  "rva": 2703872
+ },
+ {
+  "name": "?TranslateInRegion@WorldVec3@GAME@@QEAAXAEBVVec3@2@@Z",
+  "rva": 2703904
+ },
+ {
+  "name": "?GetTypeString@InstanceGroup@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2703944
+ },
+ {
+  "name": "?GetRegion@WorldVec3@GAME@@QEBAPEAVRegion@2@XZ",
+  "rva": 2704216
+ },
+ {
+  "name": "??0WorldVec3@GAME@@QEAA@XZ",
+  "rva": 2704240
+ },
+ {
+  "name": "?Translate@WorldVec3@GAME@@QEAA_NAEBVVec3@2@_N@Z",
+  "rva": 2704304
+ },
+ {
+  "name": "?GetRegionPosition@WorldVec3@GAME@@QEBAAEBVVec3@2@XZ",
+  "rva": 2704320
+ },
+ {
+  "name": "?MakeRelative@WorldVec3@GAME@@QEAAAEAV12@PEAVRegion@2@@Z",
+  "rva": 2704328
+ },
+ {
+  "name": "?classInfo@GridRegion@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2704352
+ },
+ {
+  "name": "??0WorldCoords@GAME@@QEAA@XZ",
+  "rva": 2704416
+ },
+ {
+  "name": "?SetLevelName@GameInfo@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2704616
+ },
+ {
+  "name": "?GetRegion@Entity@GAME@@QEBAPEAVRegion@2@XZ",
+  "rva": 2704840
+ },
+ {
+  "name": "?GetUpdateTime@NavManager@GAME@@QEBAHXZ",
+  "rva": 2704912
+ },
+ {
+  "name": "?Get@?$Singleton@VNavManager@GAME@@@GAME@@SAPEAVNavManager@2@XZ",
+  "rva": 2704920
+ },
+ {
+  "name": "?UpdatePerfTracker@Engine@GAME@@QEAAXAEBVWorldVec3@2@H@Z",
+  "rva": 2704952
+ },
+ {
+  "name": "?Reset@WeatherManager@GAME@@QEAAXXZ",
+  "rva": 2705048
+ },
+ {
+  "name": "?RemoveEntity@World@GAME@@QEAAXPEAVEntity@2@_N@Z",
+  "rva": 2705152
+ },
+ {
+  "name": "?GetFOWManager@World@GAME@@QEAAAEAVFOWManager@2@XZ",
+  "rva": 2705160
+ },
+ {
+  "name": "?IsDirty@FOWManager@GAME@@QEBA_NXZ",
+  "rva": 2705168
+ },
+ {
+  "name": "?Write@FOWManager@GAME@@QEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2705176
+ },
+ {
+  "name": "?Reset@FOWManager@GAME@@QEAAXXZ",
+  "rva": 2705184
+ },
+ {
+  "name": "?TranslateToFloor@WorldVec3@GAME@@QEAA_NAEBVVec3@2@@Z",
+  "rva": 2705224
+ },
+ {
+  "name": "?Translation@WorldCoords@GAME@@SA?AV12@AEBVWorldVec3@2@@Z",
+  "rva": 2705232
+ },
+ {
+  "name": "?UnloadWorld@Engine@GAME@@QEAAXXZ",
+  "rva": 2705352
+ },
+ {
+  "name": "?GetLevel@Region@GAME@@QEBAPEAVLevel@2@_N@Z",
+  "rva": 2705400
+ },
+ {
+  "name": "?GetGrid@Level@GAME@@QEAAPEAVGridBase@2@XZ",
+  "rva": 2705408
+ },
+ {
+  "name": "?UpdateTransparency@GridRegion@GAME@@QEAAXAEBVWorldVec3@2@0M@Z",
+  "rva": 2705416
+ },
+ {
+  "name": "?SetHighestVisibleFloor@GridRegion@GAME@@QEAAXH@Z",
+  "rva": 2705424
+ },
+ {
+  "name": "??0WorldVec3@GAME@@QEAA@PEAVRegion@1@AEBVVec3@1@@Z",
+  "rva": 2705496
+ },
+ {
+  "name": "?GetRegion@World@GAME@@QEAAPEAVRegion@2@H@Z",
+  "rva": 2705520
+ },
+ {
+  "name": "?GetLevelName@GameInfo@GAME@@QEAAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2705584
+ },
+ {
+  "name": "?GetFileName@World@GAME@@QEBAPEBDXZ",
+  "rva": 2705592
+ },
+ {
+  "name": "?Load@World@GAME@@QEAA_NPEBD_N1@Z",
+  "rva": 2705744
+ },
+ {
+  "name": "?Read@FOWManager@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2705752
+ },
+ {
+  "name": "?GetPlayerSpawnPoint@World@GAME@@QEBA?AVWorldCoords@2@I@Z",
+  "rva": 2705760
+ },
+ {
+  "name": "?SetPlayerSpawnPoint@World@GAME@@QEAAXAEBVWorldCoords@2@@Z",
+  "rva": 2705776
+ },
+ {
+  "name": "??0WorldCoords@GAME@@QEAA@PEAVRegion@1@AEBVCoords@1@@Z",
+  "rva": 2705792
+ },
+ {
+  "name": "?PutOnFloor@WorldVec3@GAME@@QEAA_NXZ",
+  "rva": 2705808
+ },
+ {
+  "name": "?GuaranteedGetRegionLevel@World@GAME@@QEBAPEAVLevel@2@H@Z",
+  "rva": 2705816
+ },
+ {
+  "name": "?AddEntity@World@GAME@@QEAA_NPEAVEntity@2@AEBVWorldCoords@2@_N@Z",
+  "rva": 2705824
+ },
+ {
+  "name": "?LockGroupList@InstanceGroupManager@GAME@@QEAAXXZ",
+  "rva": 2705880
+ },
+ {
+  "name": "?Get@InstanceGroupManager@GAME@@SAPEAV12@XZ",
+  "rva": 2705888
+ },
+ {
+  "name": "?GetGroup@InstanceGroupManager@GAME@@QEAAPEAVInstanceGroup@2@H@Z",
+  "rva": 2705896
+ },
+ {
+  "name": "?FillIdList@InstanceGroup@GAME@@QEAAXAEAV?$vector@VUniqueId@GAME@@@mem@@@Z",
+  "rva": 2705904
+ },
+ {
+  "name": "?UnlockGroupList@InstanceGroupManager@GAME@@QEAAXXZ",
+  "rva": 2705912
+ },
+ {
+  "name": "?GetEntityData@InstanceGroup@GAME@@QEAAPEBUEntityData@12@AEBVUniqueId@2@@Z",
+  "rva": 2705920
+ },
+ {
+  "name": "?GetWorldPosition@WorldVec3@GAME@@QEBA?AVVec3@2@XZ",
+  "rva": 2705928
+ },
+ {
+  "name": "?GetRegionById@World@GAME@@QEAAPEAVRegion@2@AEBVRegionId@2@@Z",
+  "rva": 2705936
+ },
+ {
+  "name": "?GetNumRegions@World@GAME@@QEBAHXZ",
+  "rva": 2705944
+ },
+ {
+  "name": "?IsLevelLoaded@Region@GAME@@QEBA_NXZ",
+  "rva": 2705952
+ },
+ {
+  "name": "?PickEntity@World@GAME@@QEBAPEAVEntity@2@AEBVWorldRay@2@AEBV?$FilterFunction@VEntity@GAME@@@2@@Z",
+  "rva": 2706296
+ },
+ {
+  "name": "??GWorldVec3@GAME@@QEBA?AVVec3@1@AEBV01@@Z",
+  "rva": 2706368
+ },
+ {
+  "name": "?IsUnderground@Region@GAME@@QEBA_NXZ",
+  "rva": 2706600
+ },
+ {
+  "name": "?GetShadowSoftness@World@GAME@@QEBAMXZ",
+  "rva": 2706704
+ },
+ {
+  "name": "?GetRegionCoords@WorldCoords@GAME@@QEBA?AVCoords@2@XZ",
+  "rva": 2706856
+ },
+ {
+  "name": "?IsUpdating@Region@GAME@@QEBA_NXZ",
+  "rva": 2706880
+ },
+ {
+  "name": "?GetOffsetFromWorld@Region@GAME@@QEBAAEBVIntVec3@2@XZ",
+  "rva": 2706888
+ },
+ {
+  "name": "?IsNavDataLoaded@NavManager@GAME@@QEBA_NPEBVRegion@2@@Z",
+  "rva": 2706896
+ },
+ {
+  "name": "?GetFramesNotUpdated@Region@GAME@@QEBAIXZ",
+  "rva": 2706920
+ },
+ {
+  "name": "?GetRelativePosition@Region@GAME@@QEBA?AVVec3@2@AEBVWorldVec3@2@@Z",
+  "rva": 2706944
+ },
+ {
+  "name": "?GetLevelLoadInflation@Engine@GAME@@SAMXZ",
+  "rva": 2706992
+ },
+ {
+  "name": "?GetLevelUpdateInflation@Engine@GAME@@SAMXZ",
+  "rva": 2707000
+ },
+ {
+  "name": "?GetRelativeTransformation@Region@GAME@@QEBA?AVCoords@2@PEBV12@@Z",
+  "rva": 2707064
+ },
+ {
+  "name": "?GetNumPortals@Region@GAME@@QEBAHXZ",
+  "rva": 2707072
+ },
+ {
+  "name": "?GetPortal@Region@GAME@@QEBAPEAVPortal@2@H@Z",
+  "rva": 2707080
+ },
+ {
+  "name": "?GetIsOpen@Portal@GAME@@QEBA_NXZ",
+  "rva": 2707088
+ },
+ {
+  "name": "?IsFrontFacing@Portal@GAME@@QEBA_NAEBVVec3@2@@Z",
+  "rva": 2707096
+ },
+ {
+  "name": "?GetFrontToBackCoords@Portal@GAME@@QEBA_NAEAVCoords@2@AEAPEAVRegion@2@@Z",
+  "rva": 2707112
+ },
+ {
+  "name": "??DGAME@@YA?AVWorldCoords@0@AEBV10@AEBVCoords@0@@Z",
+  "rva": 2707256
+ },
+ {
+  "name": "?GetEntitiesInSphere@World@GAME@@QEBAXAEAV?$vector@PEAVEntity@GAME@@@mem@@PEAVRegion@2@AEBVSphere@2@_NW4EntityListType@2@@Z",
+  "rva": 2707272
+ },
+ {
+  "name": "?Update@RegionLoader@GAME@@QEAAXH@Z",
+  "rva": 2707328
+ },
+ {
+  "name": "?GetIsDone@RegionLoader@GAME@@QEBA_NXZ",
+  "rva": 2707336
+ },
+ {
+  "name": "?SetCoords@World@GAME@@QEAAXPEAVEntity@2@AEBVWorldCoords@2@@Z",
+  "rva": 2707400
+ },
+ {
+  "name": "?GetId@Region@GAME@@QEAAAEAVRegionId@2@XZ",
+  "rva": 2707440
+ },
+ {
+  "name": "?GetGroup@InstanceGroupManager@GAME@@QEAAPEAVInstanceGroup@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2707448
+ },
+ {
+  "name": "?GetGroupsThatContain@InstanceGroupManager@GAME@@QEBAXAEBVUniqueId@2@AEAV?$vector@H@mem@@@Z",
+  "rva": 2707456
+ },
+ {
+  "name": "?CreateNewGroup@InstanceGroupManager@GAME@@QEAAXXZ",
+  "rva": 2707464
+ },
+ {
+  "name": "?SetType@InstanceGroup@GAME@@QEAAXPEBD@Z",
+  "rva": 2707472
+ },
+ {
+  "name": "?SetName@InstanceGroup@GAME@@QEAAXPEBD@Z",
+  "rva": 2707480
+ },
+ {
+  "name": "?AddEntity@InstanceGroup@GAME@@QEAAXPEAVEntity@2@@Z",
+  "rva": 2707488
+ },
+ {
+  "name": "?GetNumChildren@InstanceGroup@GAME@@QEBAIXZ",
+  "rva": 2707496
+ },
+ {
+  "name": "?GetGroup@InstanceGroupManager@GAME@@QEAAPEAVInstanceGroup@2@AEBVUniqueId@2@@Z",
+  "rva": 2707504
+ },
+ {
+  "name": "?GetChildId@InstanceGroup@GAME@@QEBAAEBVUniqueId@2@I@Z",
+  "rva": 2707512
+ },
+ {
+  "name": "?RemoveChild@InstanceGroup@GAME@@QEAAXPEBV12@@Z",
+  "rva": 2707520
+ },
+ {
+  "name": "?AddChild@InstanceGroup@GAME@@QEAAXPEAV12@@Z",
+  "rva": 2707528
+ },
+ {
+  "name": "??0RegionId@GAME@@QEAA@XZ",
+  "rva": 2707560
+ },
+ {
+  "name": "??1RegionId@GAME@@QEAA@XZ",
+  "rva": 2707568
+ },
+ {
+  "name": "?SetName@Region@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2707984
+ },
+ {
+  "name": "?Update@Region@GAME@@QEAAXH@Z",
+  "rva": 2707992
+ },
+ {
+  "name": "?AddEntity@Region@GAME@@QEAA_NPEAVEntity@2@AEBVWorldCoords@2@_N_N@Z",
+  "rva": 2708040
+ },
+ {
+  "name": "?GetLevelRange@GameInfo@GAME@@QEBAIXZ",
+  "rva": 2708272
+ },
+ {
+  "name": "?SetLevelRange@GameInfo@GAME@@QEAAXI@Z",
+  "rva": 2708336
+ },
+ {
+  "name": "?RemoveEntity@Region@GAME@@QEAAXPEAVEntity@2@_N@Z",
+  "rva": 2708512
+ },
+ {
+  "name": "?Update@WeatherManager@GAME@@QEAAXAEBVWorldVec3@2@H@Z",
+  "rva": 2708688
+ },
+ {
+  "name": "?SetPlayerLevel@GameInfo@GAME@@QEAAXI@Z",
+  "rva": 2708808
+ },
+ {
+  "name": "?GetTQ1MapFileVersionNumber@World@GAME@@QEBA?BDXZ",
+  "rva": 2708912
+ },
+ {
+  "name": "?SetEnabled@WeatherManager@GAME@@QEAAX_N@Z",
+  "rva": 2708984
+ },
+ {
+  "name": "?IsEnabled@WeatherManager@GAME@@QEBA_NXZ",
+  "rva": 2709008
+ },
+ {
+  "name": "?Translate@WorldCoords@GAME@@QEAAXAEBVVec3@2@@Z",
+  "rva": 2709120
+ },
+ {
+  "name": "?GetPlayerLevel@NetworkServerBrowser@GAME@@QEAAXPEAUServerInfo@2@AEAH1@Z",
+  "rva": 2709352
+ },
+ {
+  "name": "?GetMinLevel@GameInfo@GAME@@QEBAIXZ",
+  "rva": 2709432
+ },
+ {
+  "name": "?GetMaxLevel@GameInfo@GAME@@QEBAIXZ",
+  "rva": 2709440
+ },
+ {
+  "name": "?GetPlayerLevel@GameInfo@GAME@@QEBAIXZ",
+  "rva": 2709448
+ },
+ {
+  "name": "?GetLevelName@GameInfo@GAME@@QEAAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 2709480
+ },
+ {
+  "name": "?SetLevelName@GameInfo@GAME@@QEAAXAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 2709488
+ },
+ {
+  "name": "??4RegionId@GAME@@QEAAAEBV01@AEBV01@@Z",
+  "rva": 2709696
+ },
+ {
+  "name": "??0RegionId@GAME@@QEAA@AEBV01@@Z",
+  "rva": 2709704
+ },
+ {
+  "name": "?Read@WorldVec3@GAME@@QEAAXAEAVBinaryReader@2@@Z",
+  "rva": 2710656
+ },
+ {
+  "name": "?GetDistance@World@GAME@@QEBAMAEBVWorldVec3@2@0@Z",
+  "rva": 2710848
+ },
+ {
+  "name": "?GetConnectedRegionSet@World@GAME@@QEAAXPEBVRegion@2@AEAV?$set@PEAVRegion@GAME@@U?$less@PEAVRegion@GAME@@@std@@@mem@@H@Z",
+  "rva": 2711000
+ },
+ {
+  "name": "?GetFogOfWar@Region@GAME@@QEAAPEAVFogOfWar@2@_N@Z",
+  "rva": 2711024
+ },
+ {
+  "name": "?GetCharLevel@Character@GAME@@QEBA?BIXZ",
+  "rva": 2712024
+ },
+ {
+  "name": "?UnloadWorld@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2712128
+ },
+ {
+  "name": "?GetPlayerCompletedLevel@GameEngine@GAME@@QEBA_NXZ",
+  "rva": 2712136
+ },
+ {
+  "name": "?CreateEntity@GameEngine@GAME@@QEAAXAEBVWorldCoords@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2712184
+ },
+ {
+  "name": "?IncrementCharLevel@Character@GAME@@QEAAXXZ",
+  "rva": 2712336
+ },
+ {
+  "name": "?CreateItemForCharacter@GameEngine@GAME@@QEAAXIAEBVWorldCoords@2@AEAUItemReplicaInfo@2@PEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 2712376
+ },
+ {
+  "name": "?SetPathPosition@Character@GAME@@QEAAXAEBVWorldVec3@2@@Z",
+  "rva": 2712432
+ },
+ {
+  "name": "?ShowAngerLevels@Character@GAME@@QEAAX_N@Z",
+  "rva": 2712576
+ },
+ {
+  "name": "?SetSpawnPoint@Character@GAME@@QEAAXAEBVWorldCoords@2@@Z",
+  "rva": 2712904
+ },
+ {
+  "name": "?SetMouseRepeatData@ControllerPlayer@GAME@@QEAAXIAEBVWorldVec3@2@@Z",
+  "rva": 2713312
+ },
+ {
+  "name": "?GetMoveToPoint@Character@GAME@@QEBA?AVWorldVec3@2@IIAEBV32@@Z",
+  "rva": 2713448
+ },
+ {
+  "name": "?GetAllowWorldEvents@ControllerPlayer@GAME@@QEBA_NXZ",
+  "rva": 2713456
+ },
+ {
+  "name": "?HandleActionFromMouse@ControllerPlayer@GAME@@QEAA_N_N000AEBVWorldVec3@2@AEAIPEA_N@Z",
+  "rva": 2713504
+ },
+ {
+  "name": "?HandleActionFromJoystick@ControllerPlayer@GAME@@QEAA_NAEBVWorldVec3@2@_N@Z",
+  "rva": 2713632
+ },
+ {
+  "name": "?RequestMove@Character@GAME@@QEAAXIAEBVWorldVec3@2@@Z",
+  "rva": 2714240
+ },
+ {
+  "name": "?RotateTowards@Character@GAME@@QEAA_NHAEBVVec3@2@AEBVWorldVec3@2@@Z",
+  "rva": 2714248
+ },
+ {
+  "name": "?GetLevelLimits@GameEngine@GAME@@QEBA_NAEBVWorldVec3@2@W4GameDifficulty@2@AEAI2AEAH@Z",
+  "rva": 2714304
+ },
+ {
+  "name": "?SetCharLevel@Character@GAME@@QEAAXI@Z",
+  "rva": 2714312
+ },
+ {
+  "name": "?SetLevelLimits@Character@GAME@@QEAAXII@Z",
+  "rva": 2714320
+ },
+ {
+  "name": "?FindSuperBossSpawnPoint@GameEngine@GAME@@QEAA?AVWorldCoords@2@AEBV32@@Z",
+  "rva": 2714328
+ },
+ {
+  "name": "?FastSpawnEntity@GameEngine@GAME@@QEAAXPEAVEntity@2@AEBVWorldCoords@2@@Z",
+  "rva": 2714344
+ },
+ {
+  "name": "?QuestCommandMove@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@IIVWorldVec3@2@_N@Z",
+  "rva": 2714376
+ },
+ {
+  "name": "?IsRegionInDungeon@EndlessDungeon_Generator@GAME@@QEBA_NAEBVRegionId@2@_N@Z",
+  "rva": 2714560
+ },
+ {
+  "name": "?IsBossRegion@EndlessDungeon_Generator@GAME@@QEBA_NAEBVRegionId@2@@Z",
+  "rva": 2714568
+ },
+ {
+  "name": "?SetLimitsLocation@Proxy@GAME@@QEAAXAEBVWorldVec3@2@@Z",
+  "rva": 2714616
+ },
+ {
+  "name": "?GetActiveFloorEntrance@EndlessDungeon_Generator@GAME@@QEBAXAEAVRegionId@2@AEAVVec3@2@@Z",
+  "rva": 2714864
+ },
+ {
+  "name": "?GetFactionLevelName@GameEngine@GAME@@QEBAXMAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 2715024
+ },
+ {
+  "name": "?GetPlayerUnlockedLevel@GameEngine@GAME@@QEBA_NXZ",
+  "rva": 2715032
+ },
+ {
+  "name": "?SetPlayerUnlockedLevel@GameEngine@GAME@@QEAAX_N@Z",
+  "rva": 2715040
+ },
+ {
+  "name": "?SetPlayerCompletedLevel@GameEngine@GAME@@QEAAX_N@Z",
+  "rva": 2715208
+ },
+ {
+  "name": "??0WalkAction@GAME@@QEAA@IAEBVWorldVec3@1@0I@Z",
+  "rva": 2715272
+ },
+ {
+  "name": "??0MoveAttackAction@GAME@@QEAA@IIAEBVWorldVec3@1@0IIAEBUTargetLeadingData@1@@Z",
+  "rva": 2715288
+ },
+ {
+  "name": "??0AttackAction@GAME@@QEAA@IIAEBVWorldVec3@1@IIAEBUTargetLeadingData@1@@Z",
+  "rva": 2715312
+ },
+ {
+  "name": "??0RespawnAction@GAME@@QEAA@IAEBVWorldCoords@1@@Z",
+  "rva": 2715424
+ },
+ {
+  "name": "??0RotateAction@GAME@@QEAA@IAEBVWorldVec3@1@@Z",
+  "rva": 2715432
+ },
+ {
+  "name": "??0CreateProjectileConfigCmd@GAME@@QEAA@IIIIAEBVWorldCoords@1@IAEBV?$vector@I@mem@@AEBVWorldVec3@1@IIHI@Z",
+  "rva": 2715840
+ },
+ {
+  "name": "??0SpawnObjectConfigCmd@GAME@@QEAA@IIIIAEBVWorldCoords@1@IAEBV?$vector@VWorldCoords@GAME@@@mem@@AEBV?$vector@I@4@I@Z",
+  "rva": 2715848
+ },
+ {
+  "name": "??0RequestAllyMoveConfigCmd@GAME@@QEAA@IIAEBVWorldVec3@1@@Z",
+  "rva": 2716008
+ },
+ {
+  "name": "??0ActivateSkillConfigCmd@GAME@@QEAA@IIIAEBVWorldVec3@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2716032
+ },
+ {
+  "name": "?CtoS_StartServerRespawnInbound@GameEngine@GAME@@QEAAXAEBHIAEBVWorldVec3@2@MM@Z",
+  "rva": 2716728
+ },
+ {
+  "name": "??0WorldInitPacket@GAME@@QEAA@XZ",
+  "rva": 2716816
+ },
+ {
+  "name": "??1WorldInitPacket@GAME@@UEAA@XZ",
+  "rva": 2716824
+ },
+ {
+  "name": "__imp_?SetPreMoveData@CharacterActionBase@GAME@@UEAAXAEBVWorldVec3@2@IIM@Z",
+  "rva": 2717112
+ },
+ {
+  "name": "??0QuestCommandOpenDynGridEntrancePacket@GAME@@QEAA@XZ",
+  "rva": 2719312
+ },
+ {
+  "name": "??1QuestCommandOpenDynGridEntrancePacket@GAME@@UEAA@XZ",
+  "rva": 2720864
+ },
+ {
+  "name": "__imp_?PrepareOutBuffer@WorldInitPacket@GAME@@UEAAIXZ",
+  "rva": 2723536
+ },
+ {
+  "name": "__imp_?CopyInbound@WorldInitPacket@GAME@@UEAAXPEAEH@Z",
+  "rva": 2723544
+ },
+ {
+  "name": "__imp_?GetPacketDescription@WorldInitPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2723552
+ },
+ {
+  "name": "__imp_?PrepareOutBuffer@QuestCommandOpenDynGridEntrancePacket@GAME@@UEAAIXZ",
+  "rva": 2726248
+ },
+ {
+  "name": "__imp_?CopyInbound@QuestCommandOpenDynGridEntrancePacket@GAME@@UEAAXPEAEH@Z",
+  "rva": 2726256
+ },
+ {
+  "name": "__imp_?GetPacketDescription@QuestCommandOpenDynGridEntrancePacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2726264
+ },
+ {
+  "name": "?GetCombatRegionChance@Character@GAME@@QEBAMW4CombatAttributeRegion@2@@Z",
+  "rva": 2727728
+ },
+ {
+  "name": "?GetTotalAllLevelAugment@Character@GAME@@QEAAIXZ",
+  "rva": 2728048
+ },
+ {
+  "name": "?GetTotalMasteryLevelAugment@Character@GAME@@QEAAIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2728056
+ },
+ {
+  "name": "?GetItemLevel@Player@GAME@@QEAAIXZ",
+  "rva": 2728232
+ },
+ {
+  "name": "?GetNextLevelExperience@Character@GAME@@QEBA?BIXZ",
+  "rva": 2728264
+ },
+ {
+  "name": "?GetSkillLevel@Skill@GAME@@QEBA?BIXZ",
+  "rva": 2728728
+ },
+ {
+  "name": "?GetDevotionLevel@Skill@GAME@@QEBA?BIXZ",
+  "rva": 2728736
+ },
+ {
+  "name": "?GetDevotionMaxLevel@Skill@GAME@@QEBA?BIXZ",
+  "rva": 2728744
+ },
+ {
+  "name": "?GetMaxLevel@Skill@GAME@@QEBA?BIXZ",
+  "rva": 2728784
+ },
+ {
+  "name": "?GetItemLevel@Item@GAME@@QEBAIXZ",
+  "rva": 2729584
+ },
+ {
+  "name": "?GetMaxFloorProgress@EndlessDungeon_Generator@GAME@@QEBA?BIAEBVRegionId@2@@Z",
+  "rva": 2729904
+ },
+ {
+  "name": "?GetFloorProgress@EndlessDungeon_Generator@GAME@@QEBA?BIAEBVRegionId@2@@Z",
+  "rva": 2729912
+ },
+ {
+  "name": "?GetFloorNumber@EndlessDungeon_Generator@GAME@@QEBAHAEBVRegionId@2@@Z",
+  "rva": 2729944
+ },
+ {
+  "name": "?GetFactionLevelBounds@GameEngine@GAME@@QEBAXMAEAH0@Z",
+  "rva": 2730072
+ },
+ {
+  "name": "?GetFactionLevelTag@GameEngine@GAME@@QEBAXMAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2730080
+ },
+ {
+  "name": "?GetFactionLevelValue@GameEngine@GAME@@QEAA?BMAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2730128
+ },
+ {
+  "name": "?FactionValueToLevel@GameEngine@GAME@@QEBAHM@Z",
+  "rva": 2730144
+ },
+ {
+  "name": "?FactionLevelToValue@GameEngine@GAME@@QEBAMH@Z",
+  "rva": 2730152
+ },
+ {
+  "name": "?GetPaperdollRegion@Paperdoll@GAME@@QEBAPEAVRegion@2@XZ",
+  "rva": 2730888
+ },
+ {
+  "name": "?GetMarketMatchesFactionLevel@GameEngine@GAME@@QEBA_NII@Z",
+  "rva": 2731344
+ },
+ {
+  "name": "?GetPlayerLevel@PlayerManagerClient@GAME@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@I@Z",
+  "rva": 2731384
+ },
+ {
+  "name": "?IsMaxLevel@Character@GAME@@QEBA_NXZ",
+  "rva": 2731536
+ },
+ {
+  "name": "?GetLastLevelExperience@Character@GAME@@QEBA?BIXZ",
+  "rva": 2731672
+ },
+ {
+  "name": "?GetAmount@ScriptableAction_GiveLevel@GAME@@QEAAIXZ",
+  "rva": 2731880
+ },
+ {
+  "name": "?GetSkillMasteryTierLevels@GameEngine@GAME@@QEBAAEBV?$vector@I@mem@@XZ",
+  "rva": 2732048
+ },
+ {
+  "name": "?GetMasteryLevel@Skill@GAME@@QEBA?BIXZ",
+  "rva": 2732056
+ },
+ {
+  "name": "?GetAugmentedLevel@Skill@GAME@@QEBA?BIXZ",
+  "rva": 2732080
+ },
+ {
+  "name": "?GetUltimateLevel@Skill@GAME@@QEBA?BIXZ",
+  "rva": 2732088
+ },
+ {
+  "name": "?GetMasteryLevelRequirement@Skill@GAME@@QEBA?BIXZ",
+  "rva": 2732128
+ },
+ {
+  "name": "aLevelsWorld001",
+  "rva": 2739384
+ },
+ {
+  "name": "aWorldContainsN",
+  "rva": 2739800
+ },
+ {
+  "name": "aRegionCoords2f",
+  "rva": 2742008,
+  "type": "const char[]"
+ },
+ {
+  "name": "aWorldCoords2f2",
+  "rva": 2742048,
+  "type": "const char[]"
+ },
+ {
+  "name": "aLevelI",
+  "rva": 2742176,
+  "type": "const char[]"
+ },
+ {
+  "name": "aURegionsLoaded",
+  "rva": 2742368
+ },
+ {
+  "name": "aWorldcoords",
+  "rva": 2746208
+ },
+ {
+  "name": "aWorldvec",
+  "rva": 2746336
+ },
+ {
+  "name": "aXYZRegionMemor",
+  "rva": 2783008,
+  "type": "const char[]"
+ },
+ {
+  "name": "aUnknownRegion",
+  "rva": 2783592
+ },
+ {
+  "name": "aLeveltextbox",
+  "rva": 2784848
+ },
+ {
+  "name": "aLeveldifftier1",
+  "rva": 2785008
+ },
+ {
+  "name": "aLeveldifftier1_0",
+  "rva": 2785032
+ },
+ {
+  "name": "aLeveldifftier2_0",
+  "rva": 2785080
+ },
+ {
+  "name": "aLeveldifftier2_1",
+  "rva": 2785104
+ },
+ {
+  "name": "aLeveldifftier1_1",
+  "rva": 2785128
+ },
+ {
+  "name": "aLeveldifftier2",
+  "rva": 2785152
+ },
+ {
+  "name": "aLeveldifftier3_1",
+  "rva": 2785176
+ },
+ {
+  "name": "aLeveldifftier4",
+  "rva": 2785200
+ },
+ {
+  "name": "aLeveldifftier3",
+  "rva": 2785224
+ },
+ {
+  "name": "aLeveldifftier3_0",
+  "rva": 2785248
+ },
+ {
+  "name": "aLeveldifftier5",
+  "rva": 2785272
+ },
+ {
+  "name": "aLeveldifftier5_0",
+  "rva": 2785296
+ },
+ {
+  "name": "aLeveldifftier4_0",
+  "rva": 2785320
+ },
+ {
+  "name": "aLeveldifftier4_1",
+  "rva": 2785344
+ },
+ {
+  "name": "aLeveldifftier6_0",
+  "rva": 2785368
+ },
+ {
+  "name": "aLeveldifftier6_1",
+  "rva": 2785392
+ },
+ {
+  "name": "aLeveldifftier5_1",
+  "rva": 2785416
+ },
+ {
+  "name": "aLeveldifftier6",
+  "rva": 2785440
+ },
+ {
+  "name": "aLeveltextstyle",
+  "rva": 2819888
+ },
+ {
+  "name": "aLeveltextstrin",
+  "rva": 2821984
+ },
+ {
+  "name": "aWorldmapwindow",
+  "rva": 2837064
+ },
+ {
+  "name": "aPortalstoneAct",
+  "rva": 2846640
+ },
+ {
+  "name": "aLevelxposition",
+  "rva": 2847240
+ },
+ {
+  "name": "aLevelxoffset",
+  "rva": 2849704
+ },
+ {
+  "name": "aLevelicon",
+  "rva": 2858536
+ },
+ {
+  "name": "aWorldlighting",
+  "rva": 2861880
+ },
+ {
+  "name": "aWorldbackgroun",
+  "rva": 2861896
+ },
+ {
+  "name": "aZonenametag",
+  "rva": 2882504
+ },
+ {
+  "name": "aZonenamestyle",
+  "rva": 2882816
+ },
+ {
+  "name": "aZonenamelocati",
+  "rva": 2882912
+ },
+ {
+  "name": "aRegion001shrin",
+  "rva": 2883480
+ },
+ {
+  "name": "aRegionS",
+  "rva": 2890664
+ },
+ {
+  "name": "??_R0?AVUIWorldMap@GAME@@@8",
+  "rva": 3639448
+ }
+]

@@ -1,0 +1,176 @@
+[
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'baseTexture'",
+  "name": "s_baseTexture",
+  "rva": 121408
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'screenTexture'",
+  "name": "s_screenTexture",
+  "rva": 123136
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?UnloadTexture@GraphicsEngine@GAME@@QEAAXPEBVGraphicsTexture@2@@Z",
+  "name": "w_GraphicsEngine_UnloadTexture",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 547520
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?GetRect@GraphicsTexture@GAME@@QEBA?AVRect@2@XZ",
+  "name": "w_GraphicsTexture_GetRect",
+  "rva": 610656
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'serverBrowserCharDetailsFactionBulletBitmap'",
+  "name": "s_serverBrowserCharDetailsFactionBulletBitmap",
+  "rva": 644448
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'System/Textures/Cloud.tex'",
+  "name": "s_System_Textures_Cloud_tex",
+  "rva": 662432
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'System/Textures/Cloud.tex'",
+  "name": "s_System_Textures_Cloud_tex_2",
+  "rva": 663040
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'System/Textures/cloud.tex'",
+  "name": "s_System_Textures_cloud_tex",
+  "rva": 826400
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?GetHeight@GraphicsTexture@GAME@@QEBAHXZ",
+  "name": "w_GraphicsTexture_GetHeight",
+  "rva": 852688
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'healthBarTier2Bitmap'",
+  "name": "s_healthBarTier2Bitmap",
+  "rva": 1032080
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'baseTexture'",
+  "name": "s_baseTexture_2",
+  "rva": 1049696
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'baseTexture'",
+  "name": "s_baseTexture_3",
+  "rva": 1370176
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'devotionBitmap'",
+  "name": "s_devotionBitmap",
+  "rva": 1419984
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'connectionInactiveTexture'",
+  "name": "s_connectionInactiveTexture",
+  "rva": 1435712
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'firstEndTexture'",
+  "name": "s_firstEndTexture",
+  "rva": 1495952
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'defaultIconBitmap'",
+  "name": "s_defaultIconBitmap",
+  "rva": 1688496
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'upperRightTexture'",
+  "name": "s_upperRightTexture",
+  "rva": 1705856
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'endlessYellowBitmap'",
+  "name": "s_endlessYellowBitmap",
+  "rva": 1717568
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'shrineCorruptedBitmap'",
+  "name": "s_shrineCorruptedBitmap",
+  "rva": 1724112
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'displayBitmap'",
+  "name": "s_displayBitmap",
+  "rva": 1789264
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'maskTexture'",
+  "name": "s_maskTexture",
+  "rva": 2121504
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'skillPaneBaseReallocationBitmap'",
+  "name": "s_skillPaneBaseReallocationBitmap",
+  "rva": 2157760
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'upperRightTexture'",
+  "name": "s_upperRightTexture_2",
+  "rva": 2237200
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'BottomBitmap'",
+  "name": "s_BottomBitmap",
+  "rva": 2276880
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'characterDisplayInspectBitmap'",
+  "name": "s_characterDisplayInspectBitmap",
+  "rva": 2335824
+ },
+ {
+  "demangled": "public: virtual char const * GAME::HotSlotOptionSkill::GetBitmapNameUp(void)",
+  "name": "?GetBitmapNameUp@HotSlotOptionSkill@GAME@@UEAAPEBDXZ",
+  "proto": "const char *(GAME::HotSlotOptionSkill *__hidden this)",
+  "rva": 2569566
+ },
+ {
+  "demangled": "public: virtual char const * GAME::HotSlotOptionSkill::GetBitmapNameDown(void)",
+  "name": "?GetBitmapNameDown@HotSlotOptionSkill@GAME@@UEAAPEBDXZ",
+  "proto": "const char *(GAME::HotSlotOptionSkill *__hidden this)",
+  "rva": 2569572
+ },
+ {
+  "demangled": "public: virtual char const * GAME::HotSlotOptionSkill::GetRoundBitmapNameUp(void)",
+  "name": "?GetRoundBitmapNameUp@HotSlotOptionSkill@GAME@@UEAAPEBDXZ",
+  "proto": "const char *(GAME::HotSlotOptionSkill *__hidden this)",
+  "rva": 2569578
+ },
+ {
+  "demangled": "public: virtual char const * GAME::HotSlotOptionSkill::GetRoundBitmapNameDown(void)",
+  "name": "?GetRoundBitmapNameDown@HotSlotOptionSkill@GAME@@UEAAPEBDXZ",
+  "proto": "const char *(GAME::HotSlotOptionSkill *__hidden this)",
+  "rva": 2569584
+ },
+ {
+  "demangled": "public: virtual char const * GAME::HotSlotOptionScroll::GetBitmapNameUp(void)",
+  "name": "?GetBitmapNameUp@HotSlotOptionScroll@GAME@@UEAAPEBDXZ",
+  "proto": "const char *(GAME::HotSlotOptionScroll *__hidden this)",
+  "rva": 2569680
+ },
+ {
+  "demangled": "public: virtual char const * GAME::HotSlotOptionScroll::GetBitmapNameDown(void)",
+  "name": "?GetBitmapNameDown@HotSlotOptionScroll@GAME@@UEAAPEBDXZ",
+  "proto": "const char *(GAME::HotSlotOptionScroll *__hidden this)",
+  "rva": 2569686
+ },
+ {
+  "demangled": "public: virtual char const * GAME::HotSlotOption::GetRoundBitmapNameDown(void)",
+  "name": "?GetRoundBitmapNameDown@HotSlotOption@GAME@@UEAAPEBDXZ",
+  "proto": "const char *(GAME::HotSlotOption *__hidden this)",
+  "rva": 2569746
+ },
+ {
+  "demangled": "public: virtual char const * GAME::HotSlotOption::GetRoundBitmapNameUp(void)",
+  "name": "?GetRoundBitmapNameUp@HotSlotOption@GAME@@UEAAPEBDXZ",
+  "proto": "const char *(GAME::HotSlotOption *__hidden this)",
+  "rva": 2569752
+ }
+]

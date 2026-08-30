@@ -1,0 +1,36 @@
+[
+ {
+  "demangled": "public: virtual GAME::ConversationResource::~ConversationResource(void)",
+  "name": "??1ConversationResource@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ConversationResource *__hidden this)",
+  "rva": 318736
+ },
+ {
+  "demangled": "public: virtual enum GAME::Resource::InitResult GAME::ConversationResource::Initialize(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, void const *, int)",
+  "name": "?Initialize@ConversationResource@GAME@@UEAA?AW4InitResult@Resource@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBXH@Z",
+  "rva": 318800
+ },
+ {
+  "demangled": "public: virtual void GAME::ConversationResource::Destroy(void)",
+  "name": "?Destroy@ConversationResource@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ConversationResource *__hidden this)",
+  "rva": 319408
+ },
+ {
+  "demangled": "public: class GAME::MD5Digest const & GAME::ConversationResource::GetHash(void)const",
+  "name": "?GetHash@ConversationResource@GAME@@QEBAAEBVMD5Digest@2@XZ",
+  "proto": "const struct GAME::MD5Digest *__fastcall(GAME::ConversationResource *__hidden this)",
+  "rva": 319536
+ },
+ {
+  "demangled": "public: bool GAME::LocalizationManager::HasDialogForLanguage(void)const",
+  "name": "?HasDialogForLanguage@LocalizationManager@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::LocalizationManager *__hidden this)",
+  "rva": 1336464
+ },
+ {
+  "name": "DialogFunc",
+  "proto": "INT_PTR __stdcall(HWND, UINT, WPARAM, LPARAM)",
+  "rva": 2517520
+ }
+]

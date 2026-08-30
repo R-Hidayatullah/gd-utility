@@ -1,0 +1,376 @@
+[
+ {
+  "name": "aActorradius",
+  "rva": 3171416
+ },
+ {
+  "name": "aActorheight",
+  "rva": 3171432
+ },
+ {
+  "name": "aActorradius_0",
+  "rva": 3171784
+ },
+ {
+  "name": "aActorheight_0",
+  "rva": 3171800
+ },
+ {
+  "name": "aEntity",
+  "rva": 3176780,
+  "type": "const char[]"
+ },
+ {
+  "name": "aSpawn",
+  "rva": 3176908
+ },
+ {
+  "name": "aEntityhooks",
+  "rva": 3189000
+ },
+ {
+  "name": "aNullEntityAtta",
+  "rva": 3189048
+ },
+ {
+  "name": "aEntity_0",
+  "rva": 3193172
+ },
+ {
+  "name": "aEntity_1",
+  "rva": 3196820
+ },
+ {
+  "name": "aEntitySIsPendi",
+  "rva": 3239776
+ },
+ {
+  "name": "aActorObjectId",
+  "rva": 3246416
+ },
+ {
+  "name": "aEntityIds",
+  "rva": 3246472
+ },
+ {
+  "name": "aSpawnplayerpac",
+  "rva": 3247984
+ },
+ {
+  "name": "aSpawnactorpack",
+  "rva": 3248112
+ },
+ {
+  "name": "aSpawnactionpac",
+  "rva": 3251088
+ },
+ {
+  "name": "aSpawnobjectcon",
+  "rva": 3252160
+ },
+ {
+  "name": "aUnableToSpawnO_1",
+  "rva": 3255384
+ },
+ {
+  "name": "aUnableToSpawnO_0",
+  "rva": 3255416
+ },
+ {
+  "name": "aSpawnedObjectD",
+  "rva": 3255552
+ },
+ {
+  "name": "aUnableToSpawnO",
+  "rva": 3255800
+ },
+ {
+  "name": "aEntitySIdDNotI",
+  "rva": 3261568
+ },
+ {
+  "name": "aEntitySIdDCoul",
+  "rva": 3261664
+ },
+ {
+  "name": "aCreatedEntityD",
+  "rva": 3268552
+ },
+ {
+  "name": "aExistingActorS",
+  "rva": 3268696
+ },
+ {
+  "name": "aEntityAttempti",
+  "rva": 3268808
+ },
+ {
+  "name": "aSpawnatcameray",
+  "rva": 3271768
+ },
+ {
+  "name": "aActorname",
+  "rva": 3278624
+ },
+ {
+  "name": "aSpawnheight",
+  "rva": 3293064
+ },
+ {
+  "name": "aSpawnradius",
+  "rva": 3293080
+ },
+ {
+  "name": "aEntitySTriedTo",
+  "rva": 3293544
+ },
+ {
+  "name": "??_7SmartObjectIdListNullable@GAME@@6B@",
+  "rva": 3364696
+ },
+ {
+  "name": "??_7SmartObjectIdList@GAME@@6B@",
+  "rva": 3364712
+ },
+ {
+  "name": "??_7SmartObjectIdNullable@GAME@@6B@",
+  "rva": 3364728
+ },
+ {
+  "name": "??_7SmartObjectId@GAME@@6B@",
+  "rva": 3364744
+ },
+ {
+  "name": "??_7CharacterAction@GAME@@6B@",
+  "rva": 3366872
+ },
+ {
+  "name": "??_7Actor@GAME@@6BObject@1@@",
+  "rva": 3367360
+ },
+ {
+  "name": "??_7ActorConfigCommand@GAME@@6B@",
+  "rva": 3368520
+ },
+ {
+  "name": "??_7Entity@GAME@@6BObject@1@@",
+  "rva": 3384360
+ },
+ {
+  "name": "aActivateEntity",
+  "rva": 3949143
+ },
+ {
+  "name": "aAttachActorGam",
+  "rva": 3960503
+ },
+ {
+  "name": "aAttachActorGam_0",
+  "rva": 3960572
+ },
+ {
+  "name": "aAttachEntityGa",
+  "rva": 3960634
+ },
+ {
+  "name": "aAttachEntityGa_0",
+  "rva": 3960698
+ },
+ {
+  "name": "aCharacteractio",
+  "rva": 3966378
+ },
+ {
+  "name": "aCharacteractio_0",
+  "rva": 3966458
+ },
+ {
+  "name": "aCharactercomma",
+  "rva": 3966526
+ },
+ {
+  "name": "aCharacterdatal",
+  "rva": 3966576
+ },
+ {
+  "name": "aChecklosActorG",
+  "rva": 3966623
+ },
+ {
+  "name": "aChecklosEntity",
+  "rva": 3966665
+ },
+ {
+  "name": "aDetachActorGam",
+  "rva": 3987858
+ },
+ {
+  "name": "aDetachEntityGa",
+  "rva": 3987899
+ },
+ {
+  "name": "aEnqueueActorGa",
+  "rva": 3997403
+ },
+ {
+  "name": "aExecuteActorco",
+  "rva": 3997906
+ },
+ {
+  "name": "aGetheightActor",
+  "rva": 4038903
+ },
+ {
+  "name": "aGethitboxActor",
+  "rva": 4039984
+ },
+ {
+  "name": "aGetnormalActor",
+  "rva": 4055778
+ },
+ {
+  "name": "aGetownerEntity",
+  "rva": 4062169
+ },
+ {
+  "name": "aGetposeActorGa",
+  "rva": 4068556
+ },
+ {
+  "name": "aGetradiusActor",
+  "rva": 4071489
+ },
+ {
+  "name": "aHasboneActorGa",
+  "rva": 4101282
+ },
+ {
+  "name": "aIscopyEntityGa",
+  "rva": 4111399
+ },
+ {
+  "name": "aIsstaticEntity",
+  "rva": 4116504
+ },
+ {
+  "name": "aLoadActorGameU",
+  "rva": 4118423
+ },
+ {
+  "name": "aLoadEntityGame",
+  "rva": 4118848
+ },
+ {
+  "name": "aLoadliteActorG",
+  "rva": 4122881
+ },
+ {
+  "name": "aLoginfoEntityG",
+  "rva": 4126080
+ },
+ {
+  "name": "aOndestroyActor",
+  "rva": 4131032
+ },
+ {
+  "name": "aOnmovedEntityG",
+  "rva": 4131406
+ },
+ {
+  "name": "aOnunloadEntity",
+  "rva": 4131881
+ },
+ {
+  "name": "aOwnsEntityGame",
+  "rva": 4132887
+ },
+ {
+  "name": "aPlaysoundActor",
+  "rva": 4137300
+ },
+ {
+  "name": "aPreloadActorGa",
+  "rva": 4139093
+ },
+ {
+  "name": "aPreloadEntityG",
+  "rva": 4139261
+ },
+ {
+  "name": "aRttiNewActorGa",
+  "rva": 4143707
+ },
+ {
+  "name": "aRttiNewEntityG",
+  "rva": 4143881
+ },
+ {
+  "name": "aReadActorGameU",
+  "rva": 4144897
+ },
+ {
+  "name": "aReadEntityGame",
+  "rva": 4145060
+ },
+ {
+  "name": "aSavestateActor",
+  "rva": 4171610
+ },
+ {
+  "name": "aSetmeshActorGa",
+  "rva": 4190961
+ },
+ {
+  "name": "aSetownerEntity",
+  "rva": 4194101
+ },
+ {
+  "name": "aSetposeActorGa",
+  "rva": 4195649
+ },
+ {
+  "name": "aSetscaleActorG",
+  "rva": 4197972
+ },
+ {
+  "name": "aSetscaleActorG_0",
+  "rva": 4198013
+ },
+ {
+  "name": "aTweakposeActor",
+  "rva": 4217949
+ },
+ {
+  "name": "aUpdateEntityGa",
+  "rva": 4221564
+ },
+ {
+  "name": "aWriteActorGame",
+  "rva": 4229788
+ },
+ {
+  "name": "aWriteEntityGam",
+  "rva": 4229952
+ },
+ {
+  "name": "aClassinfoActor",
+  "rva": 4232881
+ },
+ {
+  "name": "?classInfo@Entity@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 4279808
+ },
+ {
+  "name": "?classInfo@Actor@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 4279952
+ },
+ {
+  "name": "?s_instance@?$Singleton@VObjectManager@GAME@@@GAME@@0PEAVObjectManager@2@EA",
+  "rva": 4297344,
+  "type": "GAME::ObjectManager *"
+ },
+ {
+  "name": "?s_criticalSection@?$Singleton@VObjectManager@GAME@@@GAME@@0PEAVCriticalSection@2@EA",
+  "rva": 4297400
+ }
+]

@@ -1,0 +1,1222 @@
+[
+ {
+  "name": "?IsNetworkClient@Engine@GAME@@QEAA_NXZ",
+  "rva": 5284120
+ },
+ {
+  "name": "__imp_?CreateSpawnNetPacket@Entity@GAME@@UEAAPEAVNetPacket@2@XZ",
+  "rva": 5284424
+ },
+ {
+  "name": "__imp_?WriteReplicationData@Entity@GAME@@UEAAXAEAVNetPacketOutBuffer@2@@Z",
+  "rva": 5284432
+ },
+ {
+  "name": "__imp_?ReadReplicationData@Entity@GAME@@UEAAXAEAVNetPacketInBuffer@2@@Z",
+  "rva": 5284440
+ },
+ {
+  "name": "__imp_?ShouldServerSpawn@Entity@GAME@@UEBA_NH@Z",
+  "rva": 5285384
+ },
+ {
+  "name": "?IsDedicatedServer@Engine@GAME@@QEBA_NXZ",
+  "rva": 5286448
+ },
+ {
+  "name": "?IsNetworkEnabled@Engine@GAME@@QEAA_NXZ",
+  "rva": 5286648
+ },
+ {
+  "name": "?GetNetworkShim@Engine@GAME@@QEAAPEAVNetworkShim@2@XZ",
+  "rva": 5286664
+ },
+ {
+  "name": "?GetLocalHostID@ConnectionManager@GAME@@QEAAHXZ",
+  "rva": 5287928
+ },
+ {
+  "name": "?GetNetworkConnectionManager@Engine@GAME@@QEAAPEAVConnectionManager@2@XZ",
+  "rva": 5287936
+ },
+ {
+  "name": "?Add@NetPacketOutBuffer@GAME@@QEAAXPEB_N@Z",
+  "rva": 5288104
+ },
+ {
+  "name": "?Remove@NetPacketInBuffer@GAME@@QEAAXPEA_N@Z",
+  "rva": 5288112
+ },
+ {
+  "name": "??0NetPacket@GAME@@QEAA@AEBV01@@Z",
+  "rva": 5288896
+ },
+ {
+  "name": "??1NetPacket@GAME@@UEAA@XZ",
+  "rva": 5288904
+ },
+ {
+  "name": "??4NetPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 5288912
+ },
+ {
+  "name": "__imp_?FinishObjectProcessing@NetPacket@GAME@@UEAAXXZ",
+  "rva": 5288928
+ },
+ {
+  "name": "__imp_?CheckObjects@NetPacket@GAME@@UEAA_NH@Z",
+  "rva": 5288936
+ },
+ {
+  "name": "__imp_?GetOutBufferSize@NetPacket@GAME@@UEAAIXZ",
+  "rva": 5288944
+ },
+ {
+  "name": "__imp_?GetOutBuffer@NetPacket@GAME@@UEAAPEADXZ",
+  "rva": 5288952
+ },
+ {
+  "name": "??1ChatPacket@GAME@@UEAA@XZ",
+  "rva": 5288960
+ },
+ {
+  "name": "??4ChatPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 5288984
+ },
+ {
+  "name": "??0ChatPacket@GAME@@QEAA@AEBV01@@Z",
+  "rva": 5289000
+ },
+ {
+  "name": "?IsNetworkServer@Engine@GAME@@QEAA_NXZ",
+  "rva": 5289024
+ },
+ {
+  "name": "?GetNumClients@NetworkEntityList@GAME@@QEBAIXZ",
+  "rva": 5289696
+ },
+ {
+  "name": "?GetNetworkEntityList@Engine@GAME@@QEAAPEAVNetworkEntityList@2@XZ",
+  "rva": 5289704
+ },
+ {
+  "name": "?GetClientByIndex@NetworkEntityList@GAME@@QEBAPEAUFrustumEntry@2@I@Z",
+  "rva": 5289712
+ },
+ {
+  "name": "?GetNetworkController@Engine@GAME@@QEAAPEAVNetworkControllerBase@2@XZ",
+  "rva": 5289720
+ },
+ {
+  "name": "?Initialize@RouterServices@GAME@@QEAAX_N@Z",
+  "rva": 5290232
+ },
+ {
+  "name": "?Get@?$Singleton@VRouterServices@GAME@@@GAME@@SAPEAVRouterServices@2@XZ",
+  "rva": 5290240
+ },
+ {
+  "name": "?ServicesAvailable@RouterServices@GAME@@QEAA_NXZ",
+  "rva": 5290248
+ },
+ {
+  "name": "?ServicesEnabled@RouterServices@GAME@@QEAA_NXZ",
+  "rva": 5290256
+ },
+ {
+  "name": "?GetRouterStatus@RouterServices@GAME@@QEAA?AURouterStatus@UPnP@2@XZ",
+  "rva": 5290264
+ },
+ {
+  "name": "?GetRouterConnectionType@RouterServices@GAME@@QEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 5290272
+ },
+ {
+  "name": "?GetPublicIP@RouterServices@GAME@@QEBAAEBVIPVNetworkAddress@2@XZ",
+  "rva": 5290280
+ },
+ {
+  "name": "??0ChatPacket@GAME@@QEAA@XZ",
+  "rva": 5290288
+ },
+ {
+  "name": "?GetGlobalMaxPlayers@ConnectionManager@GAME@@QEAAIXZ",
+  "rva": 5290320
+ },
+ {
+  "name": "??0NetPacket@GAME@@QEAA@W4PACKET_TYPE@1@@Z",
+  "rva": 5290480
+ },
+ {
+  "name": "??0NetPacketOutBuffer@GAME@@QEAA@PEAVNetPacket@1@@Z",
+  "rva": 5290488
+ },
+ {
+  "name": "?Add@NetPacketOutBuffer@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5290496
+ },
+ {
+  "name": "?Done@NetPacketOutBuffer@GAME@@QEAAI_N@Z",
+  "rva": 5290504
+ },
+ {
+  "name": "??0NetPacketInBuffer@GAME@@QEAA@PEAVNetPacketHeader@1@PEAEH@Z",
+  "rva": 5290512
+ },
+ {
+  "name": "?Remove@NetPacketInBuffer@GAME@@QEAAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5290520
+ },
+ {
+  "name": "??0NetPacketDescriber@GAME@@QEAA@PEAVNetPacket@1@_N@Z",
+  "rva": 5290528
+ },
+ {
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@IH@Z",
+  "rva": 5290536
+ },
+ {
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV34@H@Z",
+  "rva": 5290544
+ },
+ {
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@MH@Z",
+  "rva": 5290552
+ },
+ {
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_NH@Z",
+  "rva": 5290560
+ },
+ {
+  "name": "?GetDescription@NetPacketDescriber@GAME@@QEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 5290568
+ },
+ {
+  "name": "??1NetPacketDescriber@GAME@@QEAA@XZ",
+  "rva": 5290576
+ },
+ {
+  "name": "??1NetPacketOutBuffer@GAME@@QEAA@XZ",
+  "rva": 5290584
+ },
+ {
+  "name": "?AddFileName@NetPacketOutBuffer@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5291296
+ },
+ {
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@HH@Z",
+  "rva": 5291312
+ },
+ {
+  "name": "??0ObjectInteractionPacket@GAME@@QEAA@W4PACKET_TYPE@1@@Z",
+  "rva": 5291320
+ },
+ {
+  "name": "??1ObjectInteractionPacket@GAME@@UEAA@XZ",
+  "rva": 5291328
+ },
+ {
+  "name": "__imp_?FinishObjectProcessing@ObjectInteractionPacket@GAME@@UEAAXXZ",
+  "rva": 5291336
+ },
+ {
+  "name": "__imp_?CheckObjects@ObjectInteractionPacket@GAME@@UEAA_NH@Z",
+  "rva": 5291344
+ },
+ {
+  "name": "??0SmartObjectId@GAME@@QEAA@PEAVObjectInteractionPacket@1@@Z",
+  "rva": 5291352
+ },
+ {
+  "name": "?Add@NetPacketOutBuffer@GAME@@QEAAXPEBVSmartObjectId@2@@Z",
+  "rva": 5291368
+ },
+ {
+  "name": "?Remove@NetPacketInBuffer@GAME@@QEAAXPEAVSmartObjectId@2@@Z",
+  "rva": 5291376
+ },
+ {
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBVSmartObjectId@2@H@Z",
+  "rva": 5291384
+ },
+ {
+  "name": "??0SmartObjectIdListNullable@GAME@@QEAA@PEAVObjectInteractionPacket@1@@Z",
+  "rva": 5291392
+ },
+ {
+  "name": "?Add@NetPacketOutBuffer@GAME@@QEAAXAEBVSmartObjectIdListNullable@2@@Z",
+  "rva": 5291432
+ },
+ {
+  "name": "?Remove@NetPacketInBuffer@GAME@@QEAAXAEAVSmartObjectIdListNullable@2@@Z",
+  "rva": 5291456
+ },
+ {
+  "name": "?Heading@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H@Z",
+  "rva": 5291480
+ },
+ {
+  "name": "??0SmartObjectIdNullable@GAME@@QEAA@PEAVObjectInteractionPacket@1@@Z",
+  "rva": 5291496
+ },
+ {
+  "name": "?Add@NetPacketOutBuffer@GAME@@QEAAXPEBVSmartObjectIdNullable@2@@Z",
+  "rva": 5291512
+ },
+ {
+  "name": "?Remove@NetPacketInBuffer@GAME@@QEAAXPEAVSmartObjectIdNullable@2@@Z",
+  "rva": 5291520
+ },
+ {
+  "name": "??0SmartObjectIdList@GAME@@QEAA@PEAVObjectInteractionPacket@1@@Z",
+  "rva": 5291536
+ },
+ {
+  "name": "?Add@NetPacketOutBuffer@GAME@@QEAAXAEBVSmartObjectIdList@2@@Z",
+  "rva": 5291544
+ },
+ {
+  "name": "?Remove@NetPacketInBuffer@GAME@@QEAAXAEAVSmartObjectIdList@2@@Z",
+  "rva": 5291552
+ },
+ {
+  "name": "?AddRaw@NetPacketOutBuffer@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5291568
+ },
+ {
+  "name": "?RemoveRaw@NetPacketInBuffer@GAME@@QEAAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5291576
+ },
+ {
+  "name": "??0ObjectContainerPacket@GAME@@QEAA@W4PACKET_TYPE@1@@Z",
+  "rva": 5291584
+ },
+ {
+  "name": "??1ObjectContainerPacket@GAME@@UEAA@XZ",
+  "rva": 5291592
+ },
+ {
+  "name": "__imp_?CheckObjects@ObjectContainerPacket@GAME@@UEAA_NH@Z",
+  "rva": 5291600
+ },
+ {
+  "name": "??0CharacterActionPacket@GAME@@QEAA@W4PACKET_TYPE@1@@Z",
+  "rva": 5291616
+ },
+ {
+  "name": "??1CharacterActionPacket@GAME@@UEAA@XZ",
+  "rva": 5291624
+ },
+ {
+  "name": "__imp_?CopyInbound@CharacterActionPacket@GAME@@UEAAXPEAEH@Z",
+  "rva": 5291632
+ },
+ {
+  "name": "__imp_?PrepareOutBuffer@CharacterActionPacket@GAME@@UEAAIXZ",
+  "rva": 5291640
+ },
+ {
+  "name": "?Add@NetPacketOutBuffer@GAME@@QEAAXPEBVName@2@@Z",
+  "rva": 5291648
+ },
+ {
+  "name": "?Remove@NetPacketInBuffer@GAME@@QEAAXPEAVName@2@@Z",
+  "rva": 5291656
+ },
+ {
+  "name": "?Add@NetPacketOutBuffer@GAME@@QEAAXAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 5291664
+ },
+ {
+  "name": "?Remove@NetPacketInBuffer@GAME@@QEAAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 5291672
+ },
+ {
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@4@H@Z",
+  "rva": 5291680
+ },
+ {
+  "name": "?GetPingForHost@ConnectionManager@GAME@@QEAAIH@Z",
+  "rva": 5292024
+ },
+ {
+  "name": "?IsHostConnected@ConnectionManager@GAME@@QEAA_NAEBH@Z",
+  "rva": 5292248
+ },
+ {
+  "name": "?SetShouldServerSpawn@Entity@GAME@@QEAAX_N@Z",
+  "rva": 5292304
+ },
+ {
+  "name": "??4CharacterActionPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 5292664
+ },
+ {
+  "name": "??0CharacterActionPacket@GAME@@QEAA@AEBV01@@Z",
+  "rva": 5292672
+ },
+ {
+  "name": "??4ObjectContainerPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 5292680
+ },
+ {
+  "name": "??0ObjectContainerPacket@GAME@@QEAA@AEBV01@@Z",
+  "rva": 5292688
+ },
+ {
+  "name": "??4ObjectInteractionPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 5292752
+ },
+ {
+  "name": "??0ObjectInteractionPacket@GAME@@QEAA@AEBV01@@Z",
+  "rva": 5292768
+ },
+ {
+  "name": "?UpdateClientEntities@Engine@GAME@@AEAAXH@Z",
+  "rva": 5292800
+ },
+ {
+  "name": "aRouterUpnpServ",
+  "rva": 5692224
+ },
+ {
+  "name": "aRouterStatusS",
+  "rva": 5692336
+ },
+ {
+  "name": "aRouterUpnpServ_0",
+  "rva": 5692360
+ },
+ {
+  "name": "aRouterPublicIp",
+  "rva": 5692416
+ },
+ {
+  "name": "aRouterConnecti",
+  "rva": 5692448
+ },
+ {
+  "name": "aRouterLastConn",
+  "rva": 5692480
+ },
+ {
+  "name": "aRouterUptimeD",
+  "rva": 5692520
+ },
+ {
+  "name": "aRouterStatusS_0",
+  "rva": 5692616
+ },
+ {
+  "name": "aServerspawncom",
+  "rva": 5758288
+ },
+ {
+  "name": "aServerhastoken_0",
+  "rva": 5821128
+ },
+ {
+  "name": "??_7GiveGoldPacket@GAME@@6B@",
+  "rva": 6417136
+ },
+ {
+  "name": "??_7ShowEntityPacket@GAME@@6B@",
+  "rva": 6417200
+ },
+ {
+  "name": "??_7JoinPartyConfigCmdPacket@GAME@@6B@",
+  "rva": 6417264
+ },
+ {
+  "name": "??_7FactionToClientPacket@GAME@@6B@",
+  "rva": 6417328
+ },
+ {
+  "name": "??_7BonusToServerPacket@GAME@@6B@",
+  "rva": 6417392
+ },
+ {
+  "name": "??_7BonusToClientPacket@GAME@@6B@",
+  "rva": 6417456
+ },
+ {
+  "name": "??_7InvitePartyConfigCmdPacket@GAME@@6B@",
+  "rva": 6417520
+ },
+ {
+  "name": "??_7AllPlayersBasicInfoPacket@GAME@@6B@",
+  "rva": 6417584
+ },
+ {
+  "name": "??_7SinglePlayerBasicInfoPacket@GAME@@6B@",
+  "rva": 6417648
+ },
+ {
+  "name": "??_7SinglePlayerHeartbeatPacket@GAME@@6B@",
+  "rva": 6417728
+ },
+ {
+  "name": "??_7AllPlayersHeartbeatPacket@GAME@@6B@",
+  "rva": 6417792
+ },
+ {
+  "name": "??_7QuestMessagePacket@GAME@@6B@",
+  "rva": 6417856
+ },
+ {
+  "name": "??_7GameEngineNetworkInterface@GAME@@6B@",
+  "rva": 6417920
+ },
+ {
+  "name": "??_7EventHookCommandPacket@GAME@@6B@",
+  "rva": 6418792
+ },
+ {
+  "name": "??_7MutatorRequestPacket@GAME@@6B@",
+  "rva": 6418856
+ },
+ {
+  "name": "??_7ControlPlayerRespawnPacket@GAME@@6B@",
+  "rva": 6418920
+ },
+ {
+  "name": "??_7ClearMutatorsPacket@GAME@@6B@",
+  "rva": 6418984
+ },
+ {
+  "name": "??_7SetMutatorPacket@GAME@@6B@",
+  "rva": 6419048
+ },
+ {
+  "name": "??_7AddPetBonusFxPakPacket@GAME@@6B@",
+  "rva": 6419112
+ },
+ {
+  "name": "??_7RemovePetBonusFxPakPacket@GAME@@6B@",
+  "rva": 6419176
+ },
+ {
+  "name": "??_7RemovePetBonusPacket@GAME@@6B@",
+  "rva": 6419240
+ },
+ {
+  "name": "??_7SetPetBonusPacket@GAME@@6B@",
+  "rva": 6419304
+ },
+ {
+  "name": "??_7NemesisSpawnPacket@GAME@@6B@",
+  "rva": 6419368
+ },
+ {
+  "name": "??_7NemesisNotificationPacket@GAME@@6B@",
+  "rva": 6419432
+ },
+ {
+  "name": "??_7PostPetSpawnPacket@GAME@@6B@",
+  "rva": 6419496
+ },
+ {
+  "name": "??_7MonsterUseControllerPacket@GAME@@6B@",
+  "rva": 6419560
+ },
+ {
+  "name": "??_7QuestCommandDestroyDestructiblePacket@GAME@@6B@",
+  "rva": 6419624
+ },
+ {
+  "name": "??_7QuestCommandTakeItemPacket@GAME@@6B@",
+  "rva": 6419688
+ },
+ {
+  "name": "??_7QuestCommandUiNotifyPacket@GAME@@6B@",
+  "rva": 6419752
+ },
+ {
+  "name": "??_7QuestCommandGlobalEventPacket@GAME@@6B@",
+  "rva": 6419816
+ },
+ {
+  "name": "??_7QuestCommandRemoveTokenPacket@GAME@@6B@",
+  "rva": 6419880
+ },
+ {
+  "name": "??_7QuestCommandEventPacket@GAME@@6B@",
+  "rva": 6419944
+ },
+ {
+  "name": "??_7QuestCommandGiveTokenPacket@GAME@@6B@",
+  "rva": 6420008
+ },
+ {
+  "name": "??_7QuestCommandCompleteQuestPacket@GAME@@6B@",
+  "rva": 6420072
+ },
+ {
+  "name": "??_7QuestCommandBeginQuestTaskPacket@GAME@@6B@",
+  "rva": 6420136
+ },
+ {
+  "name": "??_7QuestCommandCompleteQuestTaskPacket@GAME@@6B@",
+  "rva": 6420200
+ },
+ {
+  "name": "??_7QuestCommandEnableMonsterSkillsPacket@GAME@@6B@",
+  "rva": 6420264
+ },
+ {
+  "name": "??_7QuestCommandOpenDoorPacket@GAME@@6B@",
+  "rva": 6420392
+ },
+ {
+  "name": "??_7QuestCommandLockChestPacket@GAME@@6B@",
+  "rva": 6420456
+ },
+ {
+  "name": "??_7QuestCommandLockDoorPacket@GAME@@6B@",
+  "rva": 6420520
+ },
+ {
+  "name": "??_7QuestCommandUseSkillPacket@GAME@@6B@",
+  "rva": 6420584
+ },
+ {
+  "name": "??_7QuestCommandWalkPacket@GAME@@6B@",
+  "rva": 6420648
+ },
+ {
+  "name": "??_7QuestCommandMovePacket@GAME@@6B@",
+  "rva": 6420776
+ },
+ {
+  "name": "??_7DisengageContainerPacket@GAME@@6B@",
+  "rva": 6420840
+ },
+ {
+  "name": "??_7QuestCommandDeclareTokensPacket@GAME@@6B@",
+  "rva": 6420904
+ },
+ {
+  "name": "??_7EngageContainerResponsePacket@GAME@@6B@",
+  "rva": 6420968
+ },
+ {
+  "name": "??_7EngageContainerRequestPacket@GAME@@6B@",
+  "rva": 6421032
+ },
+ {
+  "name": "??_7EngageNpcResponsePacket@GAME@@6B@",
+  "rva": 6421096
+ },
+ {
+  "name": "??_7DisengageNpcPacket@GAME@@6B@",
+  "rva": 6421160
+ },
+ {
+  "name": "??_7EngageNpcRequestPacket@GAME@@6B@",
+  "rva": 6421224
+ },
+ {
+  "name": "??_7UnJoinLeaderPacket@GAME@@6B@",
+  "rva": 6421288
+ },
+ {
+  "name": "??_7DifficultyRampUpdatePacket@GAME@@6B@",
+  "rva": 6421352
+ },
+ {
+  "name": "??_7GameWonPacket@GAME@@6B@",
+  "rva": 6421416
+ },
+ {
+  "name": "??_7GameBalanceUpdatePacket@GAME@@6B@",
+  "rva": 6421480
+ },
+ {
+  "name": "??_7MarketS2CUpdatePacket@GAME@@6B@",
+  "rva": 6421544
+ },
+ {
+  "name": "??_7MarketS2CPurchaseDeniedPacket@GAME@@6B@",
+  "rva": 6421608
+ },
+ {
+  "name": "??_7MarketS2CPurchaseConfirmationPacket@GAME@@6B@",
+  "rva": 6421672
+ },
+ {
+  "name": "??_7MarketS2CStatusUpdatePacket@GAME@@6B@",
+  "rva": 6421736
+ },
+ {
+  "name": "??_7MarketC2SPurchaseRequestPacket@GAME@@6B@",
+  "rva": 6421800
+ },
+ {
+  "name": "??_7MarketC2SUpdateRequestPacket@GAME@@6B@",
+  "rva": 6421864
+ },
+ {
+  "name": "??_7MarketC2SSellBackPacket@GAME@@6B@",
+  "rva": 6421928
+ },
+ {
+  "name": "??_7DestroyItemTeleportPacket@GAME@@6B@",
+  "rva": 6421992
+ },
+ {
+  "name": "??_7DestroyGravestonePacket@GAME@@6B@",
+  "rva": 6422056
+ },
+ {
+  "name": "??_7CreateItemTeleportPacket@GAME@@6B@",
+  "rva": 6422120
+ },
+ {
+  "name": "??_7CreateGravestonePacket@GAME@@6B@",
+  "rva": 6422184
+ },
+ {
+  "name": "??_7TradeRemoveItemPacket@GAME@@6B@",
+  "rva": 6422248
+ },
+ {
+  "name": "??_7TradeAddItemPacket@GAME@@6B@",
+  "rva": 6422312
+ },
+ {
+  "name": "??_7TradeFinalizePacket@GAME@@6B@",
+  "rva": 6422376
+ },
+ {
+  "name": "??_7TradeSetGoldPacket@GAME@@6B@",
+  "rva": 6422440
+ },
+ {
+  "name": "??_7TradeCancelPacket@GAME@@6B@",
+  "rva": 6422504
+ },
+ {
+  "name": "??_7TradeInitiatePacket@GAME@@6B@",
+  "rva": 6422568
+ },
+ {
+  "name": "??_7ChatCommandUseSkillPacket@GAME@@6B@",
+  "rva": 6422632
+ },
+ {
+  "name": "??_7InspectRequestPacket@GAME@@6B@",
+  "rva": 6422696
+ },
+ {
+  "name": "??_7ShrineRewardPacket@GAME@@6B@",
+  "rva": 6422760
+ },
+ {
+  "name": "??_7StartShrineProxyPacket@GAME@@6B@",
+  "rva": 6422824
+ },
+ {
+  "name": "??_7DisengageShrinePacket@GAME@@6B@",
+  "rva": 6422888
+ },
+ {
+  "name": "??_7CleanseShrinePacket@GAME@@6B@",
+  "rva": 6422952
+ },
+ {
+  "name": "??_7EngageShrineResponsePacket@GAME@@6B@",
+  "rva": 6423016
+ },
+ {
+  "name": "??_7EngageShrineRequestPacket@GAME@@6B@",
+  "rva": 6423080
+ },
+ {
+  "name": "??_7CreateEntityPacket@GAME@@6B@",
+  "rva": 6423144
+ },
+ {
+  "name": "??_7ExperienceNotificationPacket@GAME@@6B@",
+  "rva": 6423208
+ },
+ {
+  "name": "??_7CreateItemPacket@GAME@@6B@",
+  "rva": 6423272
+ },
+ {
+  "name": "??_7DisengageEndlessShrinePacket@GAME@@6B@",
+  "rva": 6427744
+ },
+ {
+  "name": "??_7EngageEndlessShrineResponsePacket@GAME@@6B@",
+  "rva": 6427808
+ },
+ {
+  "name": "??_7EngageEndlessShrineRequestPacket@GAME@@6B@",
+  "rva": 6427872
+ },
+ {
+  "name": "??_7DungeonOpenExitPacket@GAME@@6B@",
+  "rva": 6427936
+ },
+ {
+  "name": "??_7SetDungeonTimerPacket@GAME@@6B@",
+  "rva": 6428000
+ },
+ {
+  "name": "??_7RequestDungeonDataPacket@GAME@@6B@",
+  "rva": 6428128
+ },
+ {
+  "name": "??_7FloorProgressToClientPacket@GAME@@6B@",
+  "rva": 6428192
+ },
+ {
+  "name": "??_7DungeonProgressToClientPacket@GAME@@6B@",
+  "rva": 6428256
+ },
+ {
+  "name": "??_7DungeonProgressToServerPacket@GAME@@6B@",
+  "rva": 6428320
+ },
+ {
+  "name": "??_7NpcTalkPacket@GAME@@6B@",
+  "rva": 6428576
+ },
+ {
+  "name": "??_7SyncObjectivesPacket@GAME@@6B@",
+  "rva": 6428640
+ },
+ {
+  "name": "??_7SetSurvivalRestartsPacket@GAME@@6B@",
+  "rva": 6428704
+ },
+ {
+  "name": "??_7SetSurvivalWaveTierPacket@GAME@@6B@",
+  "rva": 6428768
+ },
+ {
+  "name": "??_7SetSurvivalTimerPacket@GAME@@6B@",
+  "rva": 6428832
+ },
+ {
+  "name": "??_7SurvivalModeDataPacket@GAME@@6B@",
+  "rva": 6428896
+ },
+ {
+  "name": "??_7RequestSurvivalModeDataPacket@GAME@@6B@",
+  "rva": 6428960
+ },
+ {
+  "name": "??_7RemoteWMessagePacket@GAME@@6B@",
+  "rva": 6429024
+ },
+ {
+  "name": "??_7RemoteMessagePacket@GAME@@6B@",
+  "rva": 6429088
+ },
+ {
+  "name": "??_7InspectHelperPacket@GAME@@6B@",
+  "rva": 6450400
+ },
+ {
+  "name": "??_7AttachPetAutocastConfigCmdPacket@GAME@@6B@",
+  "rva": 6510376
+ },
+ {
+  "name": "??_7TakeBonusConfigCmdPacket@GAME@@6B@",
+  "rva": 6510440
+ },
+ {
+  "name": "??_7AdjustFactionConfigCmdPacket@GAME@@6B@",
+  "rva": 6510504
+ },
+ {
+  "name": "??_7SetFactionConfigCmdPacket@GAME@@6B@",
+  "rva": 6510568
+ },
+ {
+  "name": "??_7SetInvincibleConfigCmdPacket@GAME@@6B@",
+  "rva": 6510632
+ },
+ {
+  "name": "??_7SetCausesAngerConfigCmdPacket@GAME@@6B@",
+  "rva": 6510696
+ },
+ {
+  "name": "??_7QuestMoveCompletedConfigCmdPacket@GAME@@6B@",
+  "rva": 6510824
+ },
+ {
+  "name": "??_7StartStopDamageEffectConfigCmdPacket@GAME@@6B@",
+  "rva": 6510888
+ },
+ {
+  "name": "??_7ActivateSkillConfigCmdPacket@GAME@@6B@",
+  "rva": 6510952
+ },
+ {
+  "name": "??_7ShowCharacterConfigCmdPacket@GAME@@6B@",
+  "rva": 6511016
+ },
+ {
+  "name": "??_7RequestAllyMoveConfigCmdPacket@GAME@@6B@",
+  "rva": 6511080
+ },
+ {
+  "name": "??_7RequestAllyAttackConfigCmdPacket@GAME@@6B@",
+  "rva": 6511144
+ },
+ {
+  "name": "??_7FixedItemSkillTargetConfigCmdPacket@GAME@@6B@",
+  "rva": 6511272
+ },
+ {
+  "name": "??_7FixedItemTargetConfigCmdPacket@GAME@@6B@",
+  "rva": 6511336
+ },
+ {
+  "name": "??_7FixedItemStateChangeConfigCmdPacket@GAME@@6B@",
+  "rva": 6511400
+ },
+ {
+  "name": "??_7ReclaimDevotionPointConfigCmdPacket@GAME@@6B@",
+  "rva": 6511464
+ },
+ {
+  "name": "??_7StaticShrineStateChangeConfigCmdPacket@GAME@@6B@",
+  "rva": 6511528
+ },
+ {
+  "name": "??_7TransmuteItemsConfigCmdPacket@GAME@@6B@",
+  "rva": 6511592
+ },
+ {
+  "name": "??_7CleanseShrineConfigCmdPacket@GAME@@6B@",
+  "rva": 6511656
+ },
+ {
+  "name": "??_7EnchanterTinkerConfigCmdPacket@GAME@@6B@",
+  "rva": 6511720
+ },
+ {
+  "name": "??_7EnchanterDismantleConfigCmdPacket@GAME@@6B@",
+  "rva": 6511784
+ },
+ {
+  "name": "??_7EnchanterRecoveryConfigCmdPacket@GAME@@6B@",
+  "rva": 6511848
+ },
+ {
+  "name": "??_7CreateArtifactConfigCmdPacket@GAME@@6B@",
+  "rva": 6511912
+ },
+ {
+  "name": "??_7RemoveInventoryItemConfigCmdPacket@GAME@@6B@",
+  "rva": 6511976
+ },
+ {
+  "name": "??_7AddInventoryItemConfigCmdPacket@GAME@@6B@",
+  "rva": 6512040
+ },
+ {
+  "name": "??_7SkillAugmentUpdateConfigCmdPacket@GAME@@6B@",
+  "rva": 6512104
+ },
+ {
+  "name": "??_7SkillActiveStateUpdateConfigCmdPacket@GAME@@6B@",
+  "rva": 6512168
+ },
+ {
+  "name": "??_7SkillStateUpdateConfigCmdPacket@GAME@@6B@",
+  "rva": 6512232
+ },
+ {
+  "name": "??_7SpawnObjectConfigCmdPacket@GAME@@6B@",
+  "rva": 6512296
+ },
+ {
+  "name": "??_7CreateProjectileConfigCmdPacket@GAME@@6B@",
+  "rva": 6512360
+ },
+ {
+  "name": "??_7ReleaseImmobilizeConfigCmdPacket@GAME@@6B@",
+  "rva": 6512424
+ },
+ {
+  "name": "??_7ReleaseSleepConfigCmdPacket@GAME@@6B@",
+  "rva": 6512488
+ },
+ {
+  "name": "??_7ReleaseKnockdownConfigCmdPacket@GAME@@6B@",
+  "rva": 6512552
+ },
+ {
+  "name": "??_7ReleaseStunConfigCmdPacket@GAME@@6B@",
+  "rva": 6512616
+ },
+ {
+  "name": "??_7ReleaseTrapConfigCmdPacket@GAME@@6B@",
+  "rva": 6512680
+ },
+ {
+  "name": "??_7ResetAttributesConfigCmdPacket@GAME@@6B@",
+  "rva": 6512744
+ },
+ {
+  "name": "??_7IncBaseManaConfigCmdPacket@GAME@@6B@",
+  "rva": 6512808
+ },
+ {
+  "name": "??_7DecBaseManaConfigCmdPacket@GAME@@6B@",
+  "rva": 6512872
+ },
+ {
+  "name": "??_7DecBaseLifeConfigCmdPacket@GAME@@6B@",
+  "rva": 6512936
+ },
+ {
+  "name": "??_7IncBaseLifeConfigCmdPacket@GAME@@6B@",
+  "rva": 6513000
+ },
+ {
+  "name": "??_7DecBaseIntelligenceConfigCmdPacket@GAME@@6B@",
+  "rva": 6513064
+ },
+ {
+  "name": "??_7IncBaseIntelligenceConfigCmdPacket@GAME@@6B@",
+  "rva": 6513128
+ },
+ {
+  "name": "??_7DecBaseDexterityConfigCmdPacket@GAME@@6B@",
+  "rva": 6513192
+ },
+ {
+  "name": "??_7IncBaseDexterityConfigCmdPacket@GAME@@6B@",
+  "rva": 6513256
+ },
+ {
+  "name": "??_7IncBaseStrengthConfigCmdPacket@GAME@@6B@",
+  "rva": 6513320
+ },
+ {
+  "name": "??_7DecBaseStrengthConfigCmdPacket@GAME@@6B@",
+  "rva": 6513384
+ },
+ {
+  "name": "??_7SkillTargetResultConfigCmdPacket@GAME@@6B@",
+  "rva": 6513448
+ },
+ {
+  "name": "??_7PickupItemConfigCmdPacket@GAME@@6B@",
+  "rva": 6513512
+ },
+ {
+  "name": "??_7CreateRemoveSkillBuffConfigCmdPacket@GAME@@6B@",
+  "rva": 6513576
+ },
+ {
+  "name": "??_7CompleteRelicsConfigCmdPacket@GAME@@6B@",
+  "rva": 6513640
+ },
+ {
+  "name": "??_7UseItemOnConfigCmdPacket@GAME@@6B@",
+  "rva": 6513704
+ },
+ {
+  "name": "??_7UseItemConfigCmdPacket@GAME@@6B@",
+  "rva": 6513768
+ },
+ {
+  "name": "??_7ReleasePetConfigCmdPacket@GAME@@6B@",
+  "rva": 6513832
+ },
+ {
+  "name": "??_7DetachItemConfigCmdPacket@GAME@@6B@",
+  "rva": 6513896
+ },
+ {
+  "name": "??_7AttachItemConfigCmdPacket@GAME@@6B@",
+  "rva": 6513960
+ },
+ {
+  "name": "??_7RotateActionPacket@GAME@@6B@",
+  "rva": 6514024
+ },
+ {
+  "name": "??_7EvadeActionPacket@GAME@@6B@",
+  "rva": 6514104
+ },
+ {
+  "name": "??_7PartyRequestResponsePacket@GAME@@6B@",
+  "rva": 6514184
+ },
+ {
+  "name": "??_7NRLoaderStatePacket@GAME@@6B@",
+  "rva": 6514248
+ },
+ {
+  "name": "??_7StartTeleportPacket@GAME@@6B@",
+  "rva": 6514312
+ },
+ {
+  "name": "??_7StartServerRespawnPacket@GAME@@6B@",
+  "rva": 6514376
+ },
+ {
+  "name": "??_7RespawnPacket@GAME@@6B@",
+  "rva": 6514440
+ },
+ {
+  "name": "??_7SpawnActionPacket@GAME@@6B@",
+  "rva": 6514520
+ },
+ {
+  "name": "??_7EngageNpcPacket@GAME@@6B@",
+  "rva": 6514600
+ },
+ {
+  "name": "??_7WakeUpActionPacket@GAME@@6B@",
+  "rva": 6514760
+ },
+ {
+  "name": "??_7LookAtActionPacket@GAME@@6B@",
+  "rva": 6514840
+ },
+ {
+  "name": "??_7ChatActionPacket@GAME@@6B@",
+  "rva": 6514920
+ },
+ {
+  "name": "??_7DiePacket@GAME@@6B@",
+  "rva": 6515000
+ },
+ {
+  "name": "??_7TakeTrapPacket@GAME@@6B@",
+  "rva": 6515080
+ },
+ {
+  "name": "??_7ImmobilizePacket@GAME@@6B@",
+  "rva": 6515160
+ },
+ {
+  "name": "??_7TakeSleepPacket@GAME@@6B@",
+  "rva": 6515240
+ },
+ {
+  "name": "??_7TakeKnockdownPacket@GAME@@6B@",
+  "rva": 6515320
+ },
+ {
+  "name": "??_7TakeHitPacket@GAME@@6B@",
+  "rva": 6515400
+ },
+ {
+  "name": "??_7TakeStunPacket@GAME@@6B@",
+  "rva": 6515480
+ },
+ {
+  "name": "??_7MoveAttackPacket@GAME@@6B@",
+  "rva": 6515560
+ },
+ {
+  "name": "??_7AttackPacket@GAME@@6B@",
+  "rva": 6515640
+ },
+ {
+  "name": "??_7JumpToAttackPacket@GAME@@6B@",
+  "rva": 6515720
+ },
+ {
+  "name": "??_7UseItemPacket@GAME@@6B@",
+  "rva": 6515800
+ },
+ {
+  "name": "??_7PickUpItemPacket@GAME@@6B@",
+  "rva": 6515880
+ },
+ {
+  "name": "??_7WalkPacket@GAME@@6B@",
+  "rva": 6515960
+ },
+ {
+  "name": "??_7MoveToPacket@GAME@@6B@",
+  "rva": 6516040
+ },
+ {
+  "name": "??_7LongIdleActionPacket@GAME@@6B@",
+  "rva": 6516120
+ },
+ {
+  "name": "??_7IdleActionPacket@GAME@@6B@",
+  "rva": 6516200
+ },
+ {
+  "name": "??_7PlayerPositionUpdatePacket@GAME@@6B@",
+  "rva": 6516280
+ },
+ {
+  "name": "??_7UpdatePositionPacket@GAME@@6B@",
+  "rva": 6516344
+ },
+ {
+  "name": "??_7WarpEntityPacket@GAME@@6B@",
+  "rva": 6516472
+ },
+ {
+  "name": "??_7NackEntityPacket@GAME@@6B@",
+  "rva": 6516536
+ },
+ {
+  "name": "??_7AckEntityPacket@GAME@@6B@",
+  "rva": 6516600
+ },
+ {
+  "name": "??_7ServerSpawnCompletePacket@GAME@@6B@",
+  "rva": 6516664
+ },
+ {
+  "name": "??_7SpawnPlayerPacket@GAME@@6B@",
+  "rva": 6516728
+ },
+ {
+  "name": "??_7PlayerManagerServer@GAME@@6B@",
+  "rva": 6565984
+ },
+ {
+  "name": "??_7PlayerManagerClient@GAME@@6B@",
+  "rva": 6566000
+ },
+ {
+  "name": "?Flag_MultipleTargets@SkillTargetResultConfigCmdPacket@GAME@@2EB",
+  "rva": 6646728
+ },
+ {
+  "name": "?Flag_UseWeapon@SkillTargetResultConfigCmdPacket@GAME@@2EB",
+  "rva": 6646729
+ },
+ {
+  "name": "?Flag_HitIteration@SkillTargetResultConfigCmdPacket@GAME@@2EB",
+  "rva": 6646730
+ },
+ {
+  "name": "?Flag_ChainAttack@SkillTargetResultConfigCmdPacket@GAME@@2EB",
+  "rva": 6646740
+ },
+ {
+  "name": "?Flag_SingleTarget@SkillTargetResultConfigCmdPacket@GAME@@2EB",
+  "rva": 6646748
+ },
+ {
+  "name": "?Flag_FumbledOrMissed@SkillTargetResultConfigCmdPacket@GAME@@2EB",
+  "rva": 6646768
+ },
+ {
+  "name": "aServerhastoken",
+  "rva": 9094230
+ },
+ {
+  "name": "aServerpropegat",
+  "rva": 9094343
+ }
+]

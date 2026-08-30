@@ -1,0 +1,649 @@
+[
+ {
+  "lvars": [],
+  "name": "?Load@AmbientCharacter@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 108704,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@Armor@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 166208,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@Character@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 290624,
+  "stkvars": [
+   {
+    "name": "String1",
+    "off": 56
+   },
+   {
+    "name": "Buf1",
+    "off": 272
+   },
+   {
+    "name": "Size",
+    "off": 288
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@ControllerMonster@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 1032288,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 64
+   },
+   {
+    "name": "Size",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadFromTable@DamageAttributeAbs@GAME@@UEAA_NAEAVDamageAttributeStore@2@AEBVLoadTable@2@@Z",
+  "rva": 1376224,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadFromTable@DamageAttributeDur@GAME@@UEAA_NAEAVDamageAttributeStore@2@AEBVLoadTable@2@@Z",
+  "rva": 1384128,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadFromTable@DamageAttribute_Physical@GAME@@UEAA_NAEAVDamageAttributeStore@2@AEBVLoadTable@2@@Z",
+  "rva": 1453456,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@Destructible@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 1896000,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 64
+   },
+   {
+    "name": "Buf1",
+    "off": 200
+   },
+   {
+    "name": "Size",
+    "off": 216
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadFromDatabase@EndlessDungeon_Generator@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1926400,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@FactionPack@GAME@@QEAAXAEBVLoadTable@2@@Z",
+  "rva": 2138128,
+  "stkvars": [
+   {
+    "name": "String1",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@FixedItemContainer@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 2176688,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 64
+   },
+   {
+    "name": "Size",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@FixedItemGravestone@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 2194192,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@FixedItemQuestObject@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 2198384,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 56
+   },
+   {
+    "name": "Size",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@FxPak@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 2239920,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadFromDatabase@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2281888,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadSkillResource@GameEngine@GAME@@QEAAPEBVSkillProfile@2@AEBVName@2@AEBVLoadTable@2@I@Z",
+  "rva": 2341200,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SetItemClassification@Item@GAME@@IEAAXAEBVLoadTable@2@@Z",
+  "rva": 2599808,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SetPrefixClassification@Item@GAME@@IEAAXAEBVLoadTable@2@@Z",
+  "rva": 2599984,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SetSuffixClassification@Item@GAME@@IEAAXAEBVLoadTable@2@@Z",
+  "rva": 2600128,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@ItemArtifact@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 2622096,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@ItemAttributeReset@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 2662400,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@ItemDevotionReset@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 2664960,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@ItemDifficultyUnlock@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 2669440,
+  "stkvars": [
+   {
+    "name": "String1",
+    "off": 40
+   },
+   {
+    "name": "Buf1",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@ItemEnchantment@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 2677232,
+  "stkvars": [
+   {
+    "name": "String1",
+    "off": 80
+   },
+   {
+    "name": "Buf1",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@ItemFactionBooster@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 2720656,
+  "stkvars": [
+   {
+    "name": "String1",
+    "off": 40
+   },
+   {
+    "name": "Buf1",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@ItemRelic@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 2730096,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@LootLoader@GAME@@UEAAXAEBVLoadTable@2@PEBD1II@Z",
+  "rva": 2826368,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 128
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@LootTable@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 2856880,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@Monster@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 2894608,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 200
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?InitSkillsInController@Monster@GAME@@AEAAXAEBVLoadTable@2@PEAVControllerMonster@2@I@Z",
+  "rva": 2921760,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@NpcMerchant@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 3183840,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@Prop@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 3519216,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@Proxy@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 3521776,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 56
+   },
+   {
+    "name": "Size",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?InitializePools@Proxy@GAME@@MEAAXAEBVLoadTable@2@@Z",
+  "rva": 3523184,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 104
+   },
+   {
+    "name": "Size",
+    "off": 120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadPoolSelection@Proxy@GAME@@MEBAXAEBVLoadTable@2@PEBD11AEAV?$vector@UProxySelection@Proxy@GAME@@@mem@@@Z",
+  "rva": 3526496,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?InitializePools@ProxyEndless@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 3541632,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 48
+   },
+   {
+    "name": "Buf1",
+    "off": 104
+   },
+   {
+    "name": "Size",
+    "off": 120
+   },
+   {
+    "name": "Buffer",
+    "off": 192
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadPoolSelection@ProxyEndless@GAME@@UEBAXAEBVLoadTable@2@PEBD11AEAV?$vector@UProxySelection@Proxy@GAME@@@mem@@@Z",
+  "rva": 3544624,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadAccessorySelection@ProxyEndless@GAME@@UEBAXAEBVLoadTable@2@PEBD1AEAV?$vector@UAccessorySelection@ProxyEndless@GAME@@@mem@@@Z",
+  "rva": 3545280,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@ScriptEntity@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 3825776,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 64
+   },
+   {
+    "name": "Size",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@SetPiece@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 3852240,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 64
+   },
+   {
+    "name": "Size",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadResources@Skill@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 3917936,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 64
+   },
+   {
+    "name": "Buf1",
+    "off": 120
+   },
+   {
+    "name": "Size",
+    "off": 136
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@SkillSecondary_AttackProjectileOrbiting@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 3990448,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@Skill_AttackProjectileBurst@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 4046208,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 96
+   },
+   {
+    "name": "Block",
+    "off": 128
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@Skill_AttackProjectileOrbiting@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 4059792,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@Skill_AttackProjectileRing@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 4062384,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 96
+   },
+   {
+    "name": "Block",
+    "off": 128
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@Skill_AttackTelekinesis@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 4169920,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@Skill_Mastery@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 4259088,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 32
+   },
+   {
+    "name": "Size",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadSkills@SkillManager@GAME@@QEAAXAEBVLoadTable@2@I_N@Z",
+  "rva": 4448016,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 104
+   },
+   {
+    "name": "Size",
+    "off": 120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadProfile@SkillProfile@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 4524800,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 72
+   }
+  ]
+ }
+]

@@ -1,0 +1,2289 @@
+[
+ {
+  "demangled": "public: virtual void GAME::Achievement::LoadFromDatabase(class GAME::LoadTable const &)",
+  "name": "?LoadFromDatabase@Achievement@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Achievement *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 83904
+ },
+ {
+  "demangled": "public: virtual void GAME::AmbientCharacter::Load(class GAME::LoadTable const &)",
+  "name": "?Load@AmbientCharacter@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void(GAME::AmbientCharacter *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 108704
+ },
+ {
+  "demangled": "public: virtual void GAME::Apparatus::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Apparatus@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Apparatus *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 149376
+ },
+ {
+  "demangled": "public: virtual void GAME::AreaOfInterest::Load(class GAME::LoadTable const &)",
+  "name": "?Load@AreaOfInterest@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::AreaOfInterest *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 150048
+ },
+ {
+  "demangled": "public: virtual void GAME::AreaTrigger::Load(class GAME::LoadTable const &)",
+  "name": "?Load@AreaTrigger@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::AreaTrigger *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 156576
+ },
+ {
+  "demangled": "protected: virtual bool GAME::AreaTriggerHookPack::LoadHooks(unsigned int, class GAME::LoadTable const &)",
+  "name": "?LoadHooks@AreaTriggerHookPack@GAME@@MEAA_NIAEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::AreaTriggerHookPack *__hidden this, unsigned int, const struct GAME::LoadTable *)",
+  "rva": 163568
+ },
+ {
+  "demangled": "public: virtual void GAME::Armor::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Armor@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Armor *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 166208
+ },
+ {
+  "demangled": "public: virtual void GAME::ArmorJewelry_Medal::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ArmorJewelry_Medal@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ArmorJewelry_Medal *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 179568
+ },
+ {
+  "demangled": "public: virtual void GAME::ArmorMisc_Vestment::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ArmorMisc_Vestment@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ArmorMisc_Vestment *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 181424
+ },
+ {
+  "demangled": "public: virtual void GAME::ArmorMisc_Clothing::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ArmorMisc_Clothing@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ArmorMisc_Clothing *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 183536
+ },
+ {
+  "demangled": "public: virtual void GAME::ArmorProtective_Head::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ArmorProtective_Head@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ArmorProtective_Head *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 186144
+ },
+ {
+  "demangled": "public: class GAME::AttributePak & GAME::AttributePak::operator=(class GAME::AttributePak const &)",
+  "name": "??4AttributePak@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 209936
+ },
+ {
+  "demangled": "public: GAME::AttributePak::AttributePak(class GAME::AttributePak const &)",
+  "name": "??0AttributePak@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::AttributePak *__hidden this, const struct GAME::AttributePak *)",
+  "rva": 212656
+ },
+ {
+  "demangled": "public: GAME::AttributePak::AttributePak(void)",
+  "name": "??0AttributePak@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::AttributePak *__hidden this)",
+  "rva": 214704
+ },
+ {
+  "demangled": "public: virtual GAME::AttributePak::~AttributePak(void)",
+  "name": "??1AttributePak@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::AttributePak *__hidden this)",
+  "rva": 215152
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::LoadFromDatabase(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int, bool, unsigned int)",
+  "name": "?LoadFromDatabase@AttributePak@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I_NI@Z",
+  "rva": 215328
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::LoadFromTable(class GAME::LoadTable const &, float, unsigned int)",
+  "name": "?LoadFromTable@AttributePak@GAME@@UEAAXAEBVLoadTable@2@MI@Z",
+  "proto": "void __fastcall(GAME::AttributePak *__hidden this, const struct GAME::LoadTable *, float, unsigned int)",
+  "rva": 215632
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::SetRandomGen(class GAME::RandomUniform *)",
+  "name": "?SetRandomGen@AttributePak@GAME@@UEAAXPEAVRandomUniform@2@@Z",
+  "proto": "void __fastcall(GAME::AttributePak *__hidden this, struct GAME::RandomUniform *)",
+  "rva": 215824
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::GetCharAttributes(class GAME::CharAttributeAccumulator &, unsigned int)const",
+  "name": "?GetCharAttributes@AttributePak@GAME@@UEBAXAEAVCharAttributeAccumulator@2@I@Z",
+  "proto": "void __fastcall(GAME::AttributePak *__hidden this, struct GAME::CharAttributeAccumulator *, unsigned int)",
+  "rva": 215872
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::GetSkillAttributes(class GAME::SkillAttributeAccumulator &, unsigned int)const",
+  "name": "?GetSkillAttributes@AttributePak@GAME@@UEBAXAEAVSkillAttributeAccumulator@2@I@Z",
+  "proto": "void __fastcall(GAME::AttributePak *__hidden this, struct GAME::SkillAttributeAccumulator *, unsigned int)",
+  "rva": 215952
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::GetOffensiveDamageAttributes(unsigned int, class GAME::CombatAttributeAccumulator &, unsigned int, float)const",
+  "name": "?GetOffensiveDamageAttributes@AttributePak@GAME@@UEBAXIAEAVCombatAttributeAccumulator@2@IM@Z",
+  "proto": "void __fastcall(GAME::AttributePak *__hidden this, unsigned int, struct GAME::CombatAttributeAccumulator *, unsigned int, float)",
+  "rva": 215984
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::GetOffensiveModifierAttributes(class GAME::CombatAttributeAccumulator &, unsigned int)const",
+  "name": "?GetOffensiveModifierAttributes@AttributePak@GAME@@UEBAXAEAVCombatAttributeAccumulator@2@I@Z",
+  "proto": "void __fastcall(GAME::AttributePak *__hidden this, struct GAME::CombatAttributeAccumulator *, unsigned int)",
+  "rva": 216032
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::GetRetaliationAttributes(unsigned int, class GAME::CombatAttributeAccumulator &, unsigned int, float)const",
+  "name": "?GetRetaliationAttributes@AttributePak@GAME@@UEBAXIAEAVCombatAttributeAccumulator@2@IM@Z",
+  "proto": "void __fastcall(GAME::AttributePak *__hidden this, unsigned int, struct GAME::CombatAttributeAccumulator *, unsigned int, float)",
+  "rva": 216064
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::GetRetaliationModifierAttributes(class GAME::CombatAttributeAccumulator &, unsigned int)const",
+  "name": "?GetRetaliationModifierAttributes@AttributePak@GAME@@UEBAXAEAVCombatAttributeAccumulator@2@I@Z",
+  "proto": "void __fastcall(GAME::AttributePak *__hidden this, struct GAME::CombatAttributeAccumulator *, unsigned int)",
+  "rva": 216112
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::GetDefenseAttributes(class GAME::CombatAttributeAccumulator &, unsigned int)const",
+  "name": "?GetDefenseAttributes@AttributePak@GAME@@UEBAXAEAVCombatAttributeAccumulator@2@I@Z",
+  "proto": "void __fastcall(GAME::AttributePak *__hidden this, struct GAME::CombatAttributeAccumulator *, unsigned int)",
+  "rva": 216144
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::GetConversionAttributes(class GAME::ConversionAttributeAccumulator &, unsigned int)const",
+  "name": "?GetConversionAttributes@AttributePak@GAME@@UEBAXAEAVConversionAttributeAccumulator@2@I@Z",
+  "proto": "void __fastcall(GAME::AttributePak *__hidden this, struct GAME::ConversionAttributeAccumulator *, unsigned int)",
+  "rva": 216160
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::SetDefensiveCombatRegion(enum GAME::CombatAttributeRegion)const",
+  "name": "?SetDefensiveCombatRegion@AttributePak@GAME@@UEBAXW4CombatAttributeRegion@2@@Z",
+  "rva": 216192
+ },
+ {
+  "demangled": "public: virtual bool GAME::AttributePak::IsDamageTypePresent(enum GAME::CombatAttributeType)const",
+  "name": "?IsDamageTypePresent@AttributePak@GAME@@UEBA_NW4CombatAttributeType@2@@Z",
+  "rva": 216288
+ },
+ {
+  "demangled": "public: virtual bool GAME::AttributePak::IsRetaliationTypePresent(enum GAME::CombatAttributeType)const",
+  "name": "?IsRetaliationTypePresent@AttributePak@GAME@@UEBA_NW4CombatAttributeType@2@@Z",
+  "rva": 216304
+ },
+ {
+  "demangled": "public: virtual bool GAME::AttributePak::IsRetaliationPresent(void)const",
+  "name": "?IsRetaliationPresent@AttributePak@GAME@@UEBA_NXZ",
+  "proto": "bool __fastcall(GAME::AttributePak *__hidden this)",
+  "rva": 216320
+ },
+ {
+  "demangled": "public: virtual bool GAME::AttributePak::IsDefenseTypePresent(enum GAME::CombatAttributeType)const",
+  "name": "?IsDefenseTypePresent@AttributePak@GAME@@UEBA_NW4CombatAttributeType@2@@Z",
+  "rva": 216352
+ },
+ {
+  "demangled": "public: virtual bool GAME::AttributePak::IsCharacterAttributePresent(enum GAME::CharAttributeType)const",
+  "name": "?IsCharacterAttributePresent@AttributePak@GAME@@UEBA_NW4CharAttributeType@2@@Z",
+  "rva": 216464
+ },
+ {
+  "demangled": "public: virtual bool GAME::AttributePak::IsSkillAttributePresent(enum GAME::SkillAttributeType)const",
+  "name": "?IsSkillAttributePresent@AttributePak@GAME@@UEBA_NW4SkillAttributeType@2@@Z",
+  "rva": 216512
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::GetUIDisplayText(unsigned int, enum GAME::GameTextClass, class mem::vector<struct GAME::GameTextLine> &, bool, bool)const",
+  "name": "?GetUIDisplayText@AttributePak@GAME@@UEBAXIW4GameTextClass@2@AEAV?$vector@UGameTextLine@GAME@@@mem@@_N2@Z",
+  "rva": 216624
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::GetUIDisplayNextText(unsigned int, unsigned int, enum GAME::GameTextClass, class mem::vector<struct GAME::GameTextLine> &)const",
+  "name": "?GetUIDisplayNextText@AttributePak@GAME@@UEBAXIIW4GameTextClass@2@AEAV?$vector@UGameTextLine@GAME@@@mem@@@Z",
+  "rva": 218336
+ },
+ {
+  "demangled": "public: void GAME::AttributePak::Merge(class GAME::AttributePak &)",
+  "name": "?Merge@AttributePak@GAME@@QEAAXAEAV12@@Z",
+  "proto": "void __fastcall(GAME::AttributePak *__hidden this, struct GAME::AttributePak *)",
+  "rva": 219856
+ },
+ {
+  "demangled": "public: class GAME::RetaliationAttributeStore & GAME::AttributePak::GetRetaliationStore(void)",
+  "name": "?GetRetaliationStore@AttributePak@GAME@@QEAAAEAVRetaliationAttributeStore@2@XZ",
+  "proto": "struct GAME::RetaliationAttributeStore *__fastcall(GAME::AttributePak *__hidden this)",
+  "rva": 219984
+ },
+ {
+  "demangled": "public: class GAME::DamageAttributeStore & GAME::AttributePak::GetDamageStore(void)",
+  "name": "?GetDamageStore@AttributePak@GAME@@QEAAAEAVDamageAttributeStore@2@XZ",
+  "proto": "struct GAME::DamageAttributeStore *__fastcall(GAME::AttributePak *__hidden this)",
+  "rva": 220000
+ },
+ {
+  "demangled": "public: class GAME::SkillAttributeStore & GAME::AttributePak::GetSkillStore(void)",
+  "name": "?GetSkillStore@AttributePak@GAME@@QEAAAEAVSkillAttributeStore@2@XZ",
+  "proto": "struct GAME::SkillAttributeStore *__fastcall(GAME::AttributePak *__hidden this)",
+  "rva": 220016
+ },
+ {
+  "demangled": "public: virtual void GAME::BindingInteractable::Load(class GAME::LoadTable const &)",
+  "name": "?Load@BindingInteractable@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::BindingInteractable *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 229104
+ },
+ {
+  "demangled": "public: virtual void GAME::Character::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Character@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Character *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 290624
+ },
+ {
+  "demangled": "public: bool GAME::Character::IsInvincibleInDbr(void)const",
+  "name": "?IsInvincibleInDbr@Character@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Character *__hidden this)",
+  "rva": 390608
+ },
+ {
+  "demangled": "protected: void GAME::Character::LoadSoundPak(class GAME::LoadTable const &, class GAME::SoundPak * &, char const *, char const *)",
+  "name": "?LoadSoundPak@Character@GAME@@IEAAXAEBVLoadTable@2@AEAPEAVSoundPak@2@PEBD2@Z",
+  "proto": "void __fastcall(GAME::Character *__hidden this, const struct GAME::LoadTable *, struct GAME::SoundPak **, const char *, const char *)",
+  "rva": 391744
+ },
+ {
+  "demangled": "protected: void GAME::Character::LoadAnimationSound(class GAME::LoadTable const &, char const *, float)",
+  "name": "?LoadAnimationSound@Character@GAME@@IEAAXAEBVLoadTable@2@PEBDM@Z",
+  "proto": "void __fastcall(GAME::Character *__hidden this, const struct GAME::LoadTable *, const char *, float)",
+  "rva": 391776
+ },
+ {
+  "demangled": "protected: void GAME::Character::LoadAnimationSound(class GAME::LoadTable const &, char const *, char const *)",
+  "name": "?LoadAnimationSound@Character@GAME@@IEAAXAEBVLoadTable@2@PEBD1@Z",
+  "proto": "void __fastcall(GAME::Character *__hidden this, const struct GAME::LoadTable *, const char *, const char *)",
+  "rva": 391904
+ },
+ {
+  "demangled": "protected: class GAME::Item * GAME::Character::CreateItemFromLootTable(class GAME::LoadTable const &, char const *, enum GAME::LootLoader::Location, unsigned int &, class GAME::RandomUniform &)",
+  "name": "?CreateItemFromLootTable@Character@GAME@@IEAAPEAVItem@2@AEBVLoadTable@2@PEBDW4Location@LootLoader@2@AEAIAEAVRandomUniform@2@@Z",
+  "rva": 399872
+ },
+ {
+  "demangled": "public: void GAME::CharacterBio::Load(class GAME::LoadTable const &)",
+  "name": "?Load@CharacterBio@GAME@@QEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::CharacterBio *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 510352
+ },
+ {
+  "demangled": "protected: virtual bool GAME::CharacterHookPack::LoadHooks(unsigned int, class GAME::LoadTable const &)",
+  "name": "?LoadHooks@CharacterHookPack@GAME@@MEAA_NIAEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::CharacterHookPack *__hidden this, unsigned int, const struct GAME::LoadTable *)",
+  "rva": 516896
+ },
+ {
+  "demangled": "public: virtual void GAME::CharAttributeVal_BaseAttackSpeed::LoadBaseTable(class GAME::LoadTable const &)",
+  "name": "?LoadBaseTable@CharAttributeVal_BaseAttackSpeed@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::CharAttributeVal_BaseAttackSpeed *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 639776
+ },
+ {
+  "demangled": "public: virtual void GAME::CharAttribute::LoadPrefixTable(class GAME::LoadTable const &, float, class GAME::RandomUniform *)",
+  "name": "?LoadPrefixTable@CharAttribute@GAME@@UEAAXAEBVLoadTable@2@MPEAVRandomUniform@2@@Z",
+  "proto": "void __fastcall(GAME::CharAttribute *__hidden this, const struct GAME::LoadTable *, float, struct GAME::RandomUniform *)",
+  "rva": 639856
+ },
+ {
+  "demangled": "public: virtual void GAME::CharAttribute::LoadSuffixTable(class GAME::LoadTable const &, float, class GAME::RandomUniform *)",
+  "name": "?LoadSuffixTable@CharAttribute@GAME@@UEAAXAEBVLoadTable@2@MPEAVRandomUniform@2@@Z",
+  "proto": "void __fastcall(GAME::CharAttribute *__hidden this, const struct GAME::LoadTable *, float, struct GAME::RandomUniform *)",
+  "rva": 640000
+ },
+ {
+  "demangled": "public: virtual void GAME::CharAttribute::LoadModifierTable(class GAME::LoadTable const &, float, class GAME::RandomUniform *)",
+  "name": "?LoadModifierTable@CharAttribute@GAME@@UEAAXAEBVLoadTable@2@MPEAVRandomUniform@2@@Z",
+  "proto": "void __fastcall(GAME::CharAttribute *__hidden this, const struct GAME::LoadTable *, float, struct GAME::RandomUniform *)",
+  "rva": 640144
+ },
+ {
+  "demangled": "public: virtual void GAME::CharAttribute::LoadPrefixTableMin(class GAME::LoadTable const &, float)",
+  "name": "?LoadPrefixTableMin@CharAttribute@GAME@@UEAAXAEBVLoadTable@2@M@Z",
+  "proto": "void __fastcall(GAME::CharAttribute *__hidden this, const struct GAME::LoadTable *, float)",
+  "rva": 640288
+ },
+ {
+  "demangled": "public: virtual void GAME::CharAttribute::LoadSuffixTableMin(class GAME::LoadTable const &, float)",
+  "name": "?LoadSuffixTableMin@CharAttribute@GAME@@UEAAXAEBVLoadTable@2@M@Z",
+  "proto": "void __fastcall(GAME::CharAttribute *__hidden this, const struct GAME::LoadTable *, float)",
+  "rva": 640480
+ },
+ {
+  "demangled": "public: virtual void GAME::CharAttribute::LoadModifierTableMin(class GAME::LoadTable const &, float)",
+  "name": "?LoadModifierTableMin@CharAttribute@GAME@@UEAAXAEBVLoadTable@2@M@Z",
+  "proto": "void __fastcall(GAME::CharAttribute *__hidden this, const struct GAME::LoadTable *, float)",
+  "rva": 640672
+ },
+ {
+  "demangled": "public: virtual void GAME::CharAttribute::LoadPrefixTableMax(class GAME::LoadTable const &, float)",
+  "name": "?LoadPrefixTableMax@CharAttribute@GAME@@UEAAXAEBVLoadTable@2@M@Z",
+  "proto": "void __fastcall(GAME::CharAttribute *__hidden this, const struct GAME::LoadTable *, float)",
+  "rva": 640864
+ },
+ {
+  "demangled": "public: virtual void GAME::CharAttribute::LoadSuffixTableMax(class GAME::LoadTable const &, float)",
+  "name": "?LoadSuffixTableMax@CharAttribute@GAME@@UEAAXAEBVLoadTable@2@M@Z",
+  "proto": "void __fastcall(GAME::CharAttribute *__hidden this, const struct GAME::LoadTable *, float)",
+  "rva": 641056
+ },
+ {
+  "demangled": "public: virtual void GAME::CharAttribute::LoadModifierTableMax(class GAME::LoadTable const &, float)",
+  "name": "?LoadModifierTableMax@CharAttribute@GAME@@UEAAXAEBVLoadTable@2@M@Z",
+  "proto": "void __fastcall(GAME::CharAttribute *__hidden this, const struct GAME::LoadTable *, float)",
+  "rva": 641248
+ },
+ {
+  "demangled": "public: virtual void GAME::CharAttributeStore_Bio::Load(class GAME::LoadTable const &)",
+  "name": "?Load@CharAttributeStore_Bio@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void(GAME::CharAttributeStore_Bio *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 660368
+ },
+ {
+  "demangled": "public: virtual void GAME::CharAttributeStore_Equipment::Load(class GAME::LoadTable const &, class GAME::LoadTable const *, class GAME::LoadTable const *, class GAME::LoadTable const *, bool)",
+  "name": "?Load@CharAttributeStore_Equipment@GAME@@UEAAXAEBVLoadTable@2@PEBV32@11_N@Z",
+  "proto": "void __fastcall(GAME::CharAttributeStore_Equipment *__hidden this, const struct GAME::LoadTable *, const struct GAME::LoadTable *, const struct GAME::LoadTable *, const struct GAME::LoadTable *, bool)",
+  "rva": 662112
+ },
+ {
+  "demangled": "public: virtual void GAME::CharAttributeStore_EquipmentPenaltyReduction::Load(class GAME::LoadTable const &, class GAME::LoadTable const *, class GAME::LoadTable const *, class GAME::LoadTable const *, bool)",
+  "name": "?Load@CharAttributeStore_EquipmentPenaltyReduction@GAME@@UEAAXAEBVLoadTable@2@PEBV32@11_N@Z",
+  "proto": "void __fastcall(GAME::CharAttributeStore_EquipmentPenaltyReduction *__hidden this, const struct GAME::LoadTable *, const struct GAME::LoadTable *, const struct GAME::LoadTable *, const struct GAME::LoadTable *, bool)",
+  "rva": 663984
+ },
+ {
+  "demangled": "public: virtual void GAME::CharAttributeStore_Skill::Load(class GAME::LoadTable const &, float)",
+  "name": "?Load@CharAttributeStore_Skill@GAME@@UEAAXAEBVLoadTable@2@M@Z",
+  "proto": "void(GAME::CharAttributeStore_Skill *__hidden this, const struct GAME::LoadTable *, float)",
+  "rva": 664192
+ },
+ {
+  "demangled": "public: virtual void GAME::CharAttributeStore_SkillPenalty::Load(class GAME::LoadTable const &)",
+  "name": "?Load@CharAttributeStore_SkillPenalty@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void(GAME::CharAttributeStore_SkillPenalty *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 668384
+ },
+ {
+  "demangled": "public: virtual void GAME::CharAttributeStore_SkillPenaltyReduction::Load(class GAME::LoadTable const &)",
+  "name": "?Load@CharAttributeStore_SkillPenaltyReduction@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void(GAME::CharAttributeStore_SkillPenaltyReduction *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 668800
+ },
+ {
+  "demangled": "public: virtual void GAME::CharAttributeStore_Min::Load(class GAME::LoadTable const &)",
+  "name": "?Load@CharAttributeStore_Min@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::CharAttributeStore_Min *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 669216
+ },
+ {
+  "demangled": "public: virtual void GAME::CharAttributeStore_Max::Load(class GAME::LoadTable const &)",
+  "name": "?Load@CharAttributeStore_Max@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::CharAttributeStore_Max *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 670336
+ },
+ {
+  "demangled": "public: bool const GAME::Item::IsUntradeableInDBR(void)const",
+  "name": "?IsUntradeableInDBR@Item@GAME@@QEBA?B_NXZ",
+  "proto": "bool __fastcall(GAME::Item *__hidden this)",
+  "rva": 746912
+ },
+ {
+  "demangled": "public: bool const GAME::Item::IsSoulboundInDBR(void)const",
+  "name": "?IsSoulboundInDBR@Item@GAME@@QEBA?B_NXZ",
+  "proto": "bool __fastcall(GAME::Item *__hidden this)",
+  "rva": 746944
+ },
+ {
+  "demangled": "public: virtual void GAME::CharFxPak::LoadFromDatabase(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadFromDatabase@CharFxPak@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 750240
+ },
+ {
+  "demangled": "protected: virtual bool GAME::ChestHookPack::LoadHooks(unsigned int, class GAME::LoadTable const &)",
+  "name": "?LoadHooks@ChestHookPack@GAME@@MEAA_NIAEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::ChestHookPack *__hidden this, unsigned int, const struct GAME::LoadTable *)",
+  "rva": 764688
+ },
+ {
+  "demangled": "public: void GAME::CombatManager::Load(class GAME::LoadTable const &)",
+  "name": "?Load@CombatManager@GAME@@QEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::CombatManager *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 928032
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerAI::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ControllerAI@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ControllerAI *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 959072
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerCerberus::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ControllerCerberus@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ControllerCerberus *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 970224
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerGraeae::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ControllerGraeae@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ControllerGraeae *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 998128
+ },
+ {
+  "demangled": "public: virtual void GAME::Monster::Load(class GAME::LoadTable const &)",
+  "name": "j_?Load@Monster@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Monster *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1000752
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerHades::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ControllerHades@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ControllerHades *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1001632
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerMonster::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ControllerMonster@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ControllerMonster *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1032288
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerMonsterSynergy::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ControllerMonsterSynergy@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ControllerMonsterSynergy *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1136240
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerNpc2::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ControllerNpc2@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ControllerNpc2 *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1152560
+ },
+ {
+  "demangled": "public: virtual void GAME::OrmenosDropZone::Load(class GAME::LoadTable const &)",
+  "name": "?Load@OrmenosDropZone@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::OrmenosDropZone *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1189136
+ },
+ {
+  "demangled": "public: virtual void GAME::Ormenos::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Ormenos@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Ormenos *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1189712
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerPlayer::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ControllerPlayer@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ControllerPlayer *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1193696
+ },
+ {
+  "demangled": "protected: void GAME::DamageAttribute::LoadChance(class GAME::LoadTable const &)",
+  "name": "?LoadChance@DamageAttribute@GAME@@IEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::DamageAttribute *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1365776
+ },
+ {
+  "demangled": "public: virtual bool GAME::DamageAttributeAbsMod::LoadFromTable(class GAME::DamageAttributeStore &, class GAME::LoadTable const &)",
+  "name": "?LoadFromTable@DamageAttributeAbsMod@GAME@@UEAA_NAEAVDamageAttributeStore@2@AEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::DamageAttributeAbsMod *__hidden this, struct GAME::DamageAttributeStore *, const struct GAME::LoadTable *)",
+  "rva": 1365952
+ },
+ {
+  "demangled": "public: virtual bool GAME::DamageAttribute_Physical::AddToStore(class GAME::DamageAttributeStore &, class GAME::LoadTable const &)",
+  "name": "?AddToStore@DamageAttribute_Physical@GAME@@UEAA_NAEAVDamageAttributeStore@2@AEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::DamageAttribute_Physical *__hidden this, struct GAME::DamageAttributeStore *, const struct GAME::LoadTable *)",
+  "rva": 1366160
+ },
+ {
+  "demangled": "public: virtual bool GAME::DamageAttributeDurMod::LoadFromTable(class GAME::DamageAttributeStore &, class GAME::LoadTable const &)",
+  "name": "?LoadFromTable@DamageAttributeDurMod@GAME@@UEAA_NAEAVDamageAttributeStore@2@AEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::DamageAttributeDurMod *__hidden this, struct GAME::DamageAttributeStore *, const struct GAME::LoadTable *)",
+  "rva": 1370176
+ },
+ {
+  "demangled": "public: virtual bool GAME::DamageAttributeDurMod::AddToStore(class GAME::DamageAttributeStore &, class GAME::LoadTable const &)",
+  "name": "?AddToStore@DamageAttributeDurMod@GAME@@UEAA_NAEAVDamageAttributeStore@2@AEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::DamageAttributeDurMod *__hidden this, struct GAME::DamageAttributeStore *, const struct GAME::LoadTable *)",
+  "rva": 1370480
+ },
+ {
+  "demangled": "public: virtual bool GAME::DamageAttributeAbs::LoadFromTable(class GAME::DamageAttributeStore &, class GAME::LoadTable const &)",
+  "name": "?LoadFromTable@DamageAttributeAbs@GAME@@UEAA_NAEAVDamageAttributeStore@2@AEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::DamageAttributeAbs *__hidden this, struct GAME::DamageAttributeStore *, const struct GAME::LoadTable *)",
+  "rva": 1376224
+ },
+ {
+  "demangled": "public: virtual bool GAME::DamageAttributeDur::LoadFromTable(class GAME::DamageAttributeStore &, class GAME::LoadTable const &)",
+  "name": "?LoadFromTable@DamageAttributeDur@GAME@@UEAA_NAEAVDamageAttributeStore@2@AEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::DamageAttributeDur *__hidden this, struct GAME::DamageAttributeStore *, const struct GAME::LoadTable *)",
+  "rva": 1384128
+ },
+ {
+  "demangled": "public: virtual bool GAME::DamageAttributeDur::AddToStore(class GAME::DamageAttributeStore &, class GAME::LoadTable const &)",
+  "name": "?AddToStore@DamageAttributeDur@GAME@@UEAA_NAEAVDamageAttributeStore@2@AEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::DamageAttributeDur *__hidden this, struct GAME::DamageAttributeStore *, const struct GAME::LoadTable *)",
+  "rva": 1385392
+ },
+ {
+  "demangled": "public: static void GAME::DamageAttribute_BasePhysical::Create_BasePhysical(class GAME::DamageAttributeStore &, class GAME::LoadTable const &)",
+  "name": "?Create_BasePhysical@DamageAttribute_BasePhysical@GAME@@SAXAEAVDamageAttributeStore@2@AEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(struct GAME::DamageAttributeStore *, const struct GAME::LoadTable *)",
+  "rva": 1450160
+ },
+ {
+  "demangled": "public: virtual bool GAME::DamageAttribute_BasePhysical::LoadFromTable(class GAME::DamageAttributeStore &, class GAME::LoadTable const &)",
+  "name": "?LoadFromTable@DamageAttribute_BasePhysical@GAME@@UEAA_NAEAVDamageAttributeStore@2@AEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::DamageAttribute_BasePhysical *__hidden this, struct GAME::DamageAttributeStore *, const struct GAME::LoadTable *)",
+  "rva": 1450400
+ },
+ {
+  "demangled": "public: virtual bool GAME::DamageAttribute_BasePhysical::AddToStore(class GAME::DamageAttributeStore &, class GAME::LoadTable const &)",
+  "name": "?AddToStore@DamageAttribute_BasePhysical@GAME@@UEAA_NAEAVDamageAttributeStore@2@AEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::DamageAttribute_BasePhysical *__hidden this, struct GAME::DamageAttributeStore *, const struct GAME::LoadTable *)",
+  "rva": 1450544
+ },
+ {
+  "demangled": "public: virtual bool GAME::DamageAttribute_Physical::LoadFromTable(class GAME::DamageAttributeStore &, class GAME::LoadTable const &)",
+  "name": "?LoadFromTable@DamageAttribute_Physical@GAME@@UEAA_NAEAVDamageAttributeStore@2@AEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::DamageAttribute_Physical *__hidden this, struct GAME::DamageAttributeStore *, const struct GAME::LoadTable *)",
+  "rva": 1453456
+ },
+ {
+  "demangled": "public: virtual bool GAME::DamageAttributeAbs_ManaBurn::LoadFromTable(class GAME::DamageAttributeStore &, class GAME::LoadTable const &)",
+  "name": "?LoadFromTable@DamageAttributeAbs_ManaBurn@GAME@@UEAA_NAEAVDamageAttributeStore@2@AEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::DamageAttributeAbs_ManaBurn *__hidden this, struct GAME::DamageAttributeStore *, const struct GAME::LoadTable *)",
+  "rva": 1461584
+ },
+ {
+  "demangled": "protected: void GAME::DamageAttributeStore::SetGlobalChance(class GAME::LoadTable const &, class GAME::LoadTable const *, class GAME::LoadTable const *, class GAME::LoadTable const *)",
+  "name": "?SetGlobalChance@DamageAttributeStore@GAME@@IEAAXAEBVLoadTable@2@PEBV32@11@Z",
+  "proto": "void __fastcall(GAME::DamageAttributeStore *__hidden this, const struct GAME::LoadTable *, const struct GAME::LoadTable *, const struct GAME::LoadTable *, const struct GAME::LoadTable *)",
+  "rva": 1469968
+ },
+ {
+  "demangled": "public: virtual void GAME::DamageAttributeStore_Equipment::Load(class GAME::LoadTable const &, class GAME::LoadTable const *, class GAME::LoadTable const *, class GAME::LoadTable const *, bool)",
+  "name": "?Load@DamageAttributeStore_Equipment@GAME@@UEAAXAEBVLoadTable@2@PEBV32@11_N@Z",
+  "proto": "void __fastcall(GAME::DamageAttributeStore_Equipment *__hidden this, const struct GAME::LoadTable *, const struct GAME::LoadTable *, const struct GAME::LoadTable *, const struct GAME::LoadTable *, bool)",
+  "rva": 1476592
+ },
+ {
+  "demangled": "public: virtual void GAME::DamageAttributeStore_Skill::Load(class GAME::LoadTable const &, float)",
+  "name": "?Load@DamageAttributeStore_Skill@GAME@@UEAAXAEBVLoadTable@2@M@Z",
+  "proto": "void __fastcall(GAME::DamageAttributeStore_Skill *__hidden this, const struct GAME::LoadTable *, float)",
+  "rva": 1479520
+ },
+ {
+  "demangled": "public: virtual void GAME::DamageAttributeStore_Min::Load(class GAME::LoadTable const &)",
+  "name": "?Load@DamageAttributeStore_Min@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::DamageAttributeStore_Min *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1482336
+ },
+ {
+  "demangled": "public: virtual void GAME::DamageAttributeStore_Max::Load(class GAME::LoadTable const &)",
+  "name": "?Load@DamageAttributeStore_Max@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::DamageAttributeStore_Max *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1484144
+ },
+ {
+  "demangled": "public: virtual void GAME::Decoration::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Decoration@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void(GAME::Decoration *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1680560
+ },
+ {
+  "demangled": "public: virtual bool GAME::DefenseAttribute::LoadFromTable(class GAME::DefenseAttributeStore &, class GAME::LoadTable const &, bool)",
+  "name": "?LoadFromTable@DefenseAttribute@GAME@@UEAA_NAEAVDefenseAttributeStore@2@AEBVLoadTable@2@_N@Z",
+  "proto": "bool __fastcall(GAME::DefenseAttribute *__hidden this, struct GAME::DefenseAttributeStore *, const struct GAME::LoadTable *, bool)",
+  "rva": 1684432
+ },
+ {
+  "demangled": "public: virtual bool GAME::DefenseAttribute_Typical::LoadFromTable(class GAME::DefenseAttributeStore &, class GAME::LoadTable const &, bool)",
+  "name": "?LoadFromTable@DefenseAttribute_Typical@GAME@@UEAA_NAEAVDefenseAttributeStore@2@AEBVLoadTable@2@_N@Z",
+  "proto": "bool __fastcall(GAME::DefenseAttribute_Typical *__hidden this, struct GAME::DefenseAttributeStore *, const struct GAME::LoadTable *, bool)",
+  "rva": 1684624
+ },
+ {
+  "demangled": "public: virtual bool GAME::DefenseAttribute_Typical::AddToStore(class GAME::DefenseAttributeStore &, class GAME::LoadTable const &)",
+  "name": "?AddToStore@DefenseAttribute_Typical@GAME@@UEAA_NAEAVDefenseAttributeStore@2@AEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::DefenseAttribute_Typical *__hidden this, struct GAME::DefenseAttributeStore *, const struct GAME::LoadTable *)",
+  "rva": 1684800
+ },
+ {
+  "demangled": "public: static void GAME::DefenseAttribute_BaseProtectionAbsorption::Create_BaseAbsorptionProtection(class GAME::DefenseAttributeStore &, class GAME::LoadTable const &, class GAME::LoadTable const *, class GAME::LoadTable const *, class GAME::LoadTable const *, float, enum GAME::CombatAttributeRegion)",
+  "name": "?Create_BaseAbsorptionProtection@DefenseAttribute_BaseProtectionAbsorption@GAME@@SAXAEAVDefenseAttributeStore@2@AEBVLoadTable@2@PEBV42@22MW4CombatAttributeRegion@2@@Z",
+  "rva": 1717392
+ },
+ {
+  "demangled": "public: virtual bool GAME::DefenseAttribute_BaseProtectionAbsorption::LoadFromTable(class GAME::DefenseAttributeStore &, class GAME::LoadTable const &, class GAME::LoadTable const *, class GAME::LoadTable const *, class GAME::LoadTable const *, bool)",
+  "name": "?LoadFromTable@DefenseAttribute_BaseProtectionAbsorption@GAME@@UEAA_NAEAVDefenseAttributeStore@2@AEBVLoadTable@2@PEBV42@22_N@Z",
+  "proto": "bool __fastcall(GAME::DefenseAttribute_BaseProtectionAbsorption *__hidden this, struct GAME::DefenseAttributeStore *, const struct GAME::LoadTable *, const struct GAME::LoadTable *, const struct GAME::LoadTable *, const struct GAME::LoadTable *, bool)",
+  "rva": 1717808
+ },
+ {
+  "demangled": "public: virtual bool GAME::DefenseAttribute_BaseProtectionAbsorption::LoadFromTable(class GAME::DefenseAttributeStore &, class GAME::LoadTable const &, bool)",
+  "name": "?LoadFromTable@DefenseAttribute_BaseProtectionAbsorption@GAME@@UEAA_NAEAVDefenseAttributeStore@2@AEBVLoadTable@2@_N@Z",
+  "proto": "bool __fastcall(GAME::DefenseAttribute_BaseProtectionAbsorption *__hidden this, struct GAME::DefenseAttributeStore *, const struct GAME::LoadTable *, bool)",
+  "rva": 1718080
+ },
+ {
+  "demangled": "public: virtual bool GAME::DefenseAttribute_BaseProtectionAbsorption::AddToStore(class GAME::DefenseAttributeStore &, class GAME::LoadTable const &)",
+  "name": "?AddToStore@DefenseAttribute_BaseProtectionAbsorption@GAME@@UEAA_NAEAVDefenseAttributeStore@2@AEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::DefenseAttribute_BaseProtectionAbsorption *__hidden this, struct GAME::DefenseAttributeStore *, const struct GAME::LoadTable *)",
+  "rva": 1718176
+ },
+ {
+  "demangled": "public: virtual void GAME::DefenseAttributeStore_Equipment::Load(class GAME::LoadTable const &, class GAME::LoadTable const *, class GAME::LoadTable const *, class GAME::LoadTable const *, bool, enum GAME::CombatAttributeRegion)",
+  "name": "?Load@DefenseAttributeStore_Equipment@GAME@@UEAAXAEBVLoadTable@2@PEBV32@11_NW4CombatAttributeRegion@2@@Z",
+  "rva": 1724832
+ },
+ {
+  "demangled": "public: virtual void GAME::DefenseAttributeStore_Skill::Load(class GAME::LoadTable const &, float)",
+  "name": "?Load@DefenseAttributeStore_Skill@GAME@@UEAAXAEBVLoadTable@2@M@Z",
+  "proto": "void __fastcall(GAME::DefenseAttributeStore_Skill *__hidden this, const struct GAME::LoadTable *, float)",
+  "rva": 1727424
+ },
+ {
+  "demangled": "public: virtual void GAME::DefenseAttributeStore_Character::Load(class GAME::LoadTable const &)",
+  "name": "?Load@DefenseAttributeStore_Character@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::DefenseAttributeStore_Character *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1730016
+ },
+ {
+  "demangled": "public: virtual void GAME::DefenseAttributeStore_Min::Load(class GAME::LoadTable const &)",
+  "name": "?Load@DefenseAttributeStore_Min@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::DefenseAttributeStore_Min *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1730304
+ },
+ {
+  "demangled": "public: virtual void GAME::DefenseAttributeStore_Max::Load(class GAME::LoadTable const &)",
+  "name": "?Load@DefenseAttributeStore_Max@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::DefenseAttributeStore_Max *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1731888
+ },
+ {
+  "demangled": "public: virtual void GAME::Destructible::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Destructible@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Destructible *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1896000
+ },
+ {
+  "demangled": "protected: virtual bool GAME::DestructibleHookPack::LoadHooks(unsigned int, class GAME::LoadTable const &)",
+  "name": "?LoadHooks@DestructibleHookPack@GAME@@MEAA_NIAEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::DestructibleHookPack *__hidden this, unsigned int, const struct GAME::LoadTable *)",
+  "rva": 1910880
+ },
+ {
+  "demangled": "private: virtual void GAME::EndlessBuffShrine::Load(class GAME::LoadTable const &)",
+  "name": "?Load@EndlessBuffShrine@GAME@@EEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::EndlessBuffShrine *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1920096
+ },
+ {
+  "demangled": "public: void GAME::EndlessDungeon_Generator::LoadFromDatabase(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadFromDatabase@EndlessDungeon_Generator@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1926400
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const GAME::EndlessDungeon_Generator::GetDbrName(void)const",
+  "name": "?GetDbrName@EndlessDungeon_Generator@GAME@@QEBA?BV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 1940544
+ },
+ {
+  "demangled": "protected: virtual bool GAME::InteractableHookPack::LoadHooks(unsigned int, class GAME::LoadTable const &)",
+  "name": "?LoadHooks@InteractableHookPack@GAME@@MEAA_NIAEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::InteractableHookPack *__hidden this, unsigned int, const struct GAME::LoadTable *)",
+  "rva": 1966880
+ },
+ {
+  "demangled": "public: virtual void GAME::DynamicTeleporter::Load(class GAME::LoadTable const &)",
+  "name": "?Load@DynamicTeleporter@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::DynamicTeleporter *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2013792
+ },
+ {
+  "demangled": "public: void GAME::EquipManager::Load(class GAME::LoadTable const &)",
+  "name": "?Load@EquipManager@GAME@@QEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::EquipManager *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2017776
+ },
+ {
+  "demangled": "public: void GAME::FactionPack::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FactionPack@GAME@@QEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FactionPack *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2138128
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedActor::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FixedActor@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FixedActor *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2153264
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedDoor::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FixedDoor@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FixedDoor *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2156656
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedItem::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FixedItem@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void(GAME::FixedItem *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2163248
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedItemBlastContainer::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FixedItemBlastContainer@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FixedItemBlastContainer *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2171600
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedItemContainer::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FixedItemContainer@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FixedItemContainer *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2176688
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedItemController::LoadFromDatabase(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadFromDatabase@FixedItemController@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2182336
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedItemDoorBase::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FixedItemDoorBase@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FixedItemDoorBase *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2185824
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedItemDoor::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FixedItemDoor@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FixedItemDoor *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2189920
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedItemDoorSwapping::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FixedItemDoorSwapping@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FixedItemDoorSwapping *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2191712
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedItemDoorController::LoadFromDatabase(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadFromDatabase@FixedItemDoorController@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2192976
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedItemGravestone::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FixedItemGravestone@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FixedItemGravestone *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2194192
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedItemQuestObject::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FixedItemQuestObject@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FixedItemQuestObject *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2198384
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedItemShrine::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FixedItemShrine@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FixedItemShrine *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2202816
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedItemShrineController::LoadFromDatabase(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadFromDatabase@FixedItemShrineController@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2208784
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedItemSkill::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FixedItemSkill@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FixedItemSkill *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2210368
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedItemSkill_Buff::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FixedItemSkill_Buff@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FixedItemSkill_Buff *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2211248
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedItemSkill_SpawnMonster::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FixedItemSkill_SpawnMonster@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FixedItemSkill_SpawnMonster *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2212752
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedItemTeleport::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FixedItemTeleport@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FixedItemTeleport *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2216016
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedItemTyphonPortal::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FixedItemTyphonPortal@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FixedItemTyphonPortal *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2219584
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedLever::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FixedLever@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FixedLever *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2223232
+ },
+ {
+  "demangled": "public: virtual void GAME::Fx::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Fx@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Fx *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2232064
+ },
+ {
+  "demangled": "public: virtual void GAME::FxMesh::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FxMesh@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FxMesh *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2233728
+ },
+ {
+  "demangled": "public: virtual void GAME::FxPak::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FxPak@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FxPak *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2239920
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::ReloadDatabase(void)",
+  "name": "?ReloadDatabase@GameEngine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2281744
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::LoadFromDatabase(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadFromDatabase@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2281888
+ },
+ {
+  "demangled": "public: class GAME::LoadTable const & GAME::GameEngine::GetDatabase(void)const",
+  "name": "?GetDatabase@GameEngine@GAME@@QEBAAEBVLoadTable@2@XZ",
+  "proto": "const struct GAME::LoadTable *__fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2332240
+ },
+ {
+  "demangled": "public: class GAME::SkillProfile const * GAME::GameEngine::LoadSkillResource(class GAME::Name const &, class GAME::LoadTable const &, unsigned int)",
+  "name": "?LoadSkillResource@GameEngine@GAME@@QEAAPEBVSkillProfile@2@AEBVName@2@AEBVLoadTable@2@I@Z",
+  "proto": "const struct GAME::SkillProfile *__fastcall(GAME::GameEngine *__hidden this, const struct GAME::Name *, const struct GAME::LoadTable *, unsigned int)",
+  "rva": 2341200
+ },
+ {
+  "demangled": "public: class GAME::AttributePak const & GAME::GameEngine::GetMonsterAttributePak(void)const",
+  "name": "?GetMonsterAttributePak@GameEngine@GAME@@QEBAAEBVAttributePak@2@XZ",
+  "proto": "const struct GAME::AttributePak *__fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2414912
+ },
+ {
+  "demangled": "public: class GAME::AttributePak const & GAME::GameEngine::GetPlayerAttributePak(void)const",
+  "name": "?GetPlayerAttributePak@GameEngine@GAME@@QEBAAEBVAttributePak@2@XZ",
+  "proto": "const struct GAME::AttributePak *__fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2414928
+ },
+ {
+  "demangled": "public: class GAME::AttributePak const & GAME::GameEngine::GetPetAttributePak(void)const",
+  "name": "?GetPetAttributePak@GameEngine@GAME@@QEBAAEBVAttributePak@2@XZ",
+  "proto": "const struct GAME::AttributePak *__fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2414944
+ },
+ {
+  "demangled": "public: virtual void GAME::GMIActor::Load(class GAME::LoadTable const &)",
+  "name": "?Load@GMIActor@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::GMIActor *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2553040
+ },
+ {
+  "demangled": "public: virtual void GAME::GMIActor_Icy::Load(class GAME::LoadTable const &)",
+  "name": "?Load@GMIActor_Icy@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::GMIActor_Icy *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2554144
+ },
+ {
+  "demangled": "public: void GAME::GoldGenerator::LoadFromDatabase(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadFromDatabase@GoldGenerator@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2556048
+ },
+ {
+  "demangled": "public: virtual void GAME::Guard::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Guard@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Guard *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2559152
+ },
+ {
+  "demangled": "public: virtual void GAME::HallOfFameStand::Load(class GAME::LoadTable const &)",
+  "name": "?Load@HallOfFameStand@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::HallOfFameStand *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2559472
+ },
+ {
+  "demangled": "protected: void GAME::Item::SetItemClassification(class GAME::LoadTable const &)",
+  "name": "?SetItemClassification@Item@GAME@@IEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Item *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2599808
+ },
+ {
+  "demangled": "protected: void GAME::Item::SetPrefixClassification(class GAME::LoadTable const &)",
+  "name": "?SetPrefixClassification@Item@GAME@@IEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Item *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2599984
+ },
+ {
+  "demangled": "protected: void GAME::Item::SetSuffixClassification(class GAME::LoadTable const &)",
+  "name": "?SetSuffixClassification@Item@GAME@@IEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Item *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2600128
+ },
+ {
+  "demangled": "public: virtual void GAME::Item::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Item@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Item *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2602384
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemArtifact::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ItemArtifact@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ItemArtifact *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2622096
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemArtifactFormula::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ItemArtifactFormula@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ItemArtifactFormula *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2635440
+ },
+ {
+  "demangled": "public: void GAME::ItemArtifactFormula::GetArtifactDatabase(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &)",
+  "name": "?GetArtifactDatabase@ItemArtifactFormula@GAME@@QEAAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2656688
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemSetFormula::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ItemSetFormula@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ItemSetFormula *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2659248
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemRandomSetFormula::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ItemRandomSetFormula@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ItemRandomSetFormula *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2660464
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemAttributeReset::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ItemAttributeReset@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ItemAttributeReset *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2662400
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemDevotionReset::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ItemDevotionReset@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ItemDevotionReset *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2664960
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemDifficultyUnlock::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ItemDifficultyUnlock@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ItemDifficultyUnlock *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2669440
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemEnchantment::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ItemEnchantment@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ItemEnchantment *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2677232
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemEquipment::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ItemEquipment@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ItemEquipment *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2691520
+ },
+ {
+  "demangled": "private: void GAME::ItemEquipment::CreateItemRacialBonus(class GAME::LoadTable const &)",
+  "name": "?CreateItemRacialBonus@ItemEquipment@GAME@@AEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ItemEquipment *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2699968
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemFactionBooster::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ItemFactionBooster@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ItemFactionBooster *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2720656
+ },
+ {
+  "demangled": "protected: virtual bool GAME::ItemHookPack::LoadHooks(unsigned int, class GAME::LoadTable const &)",
+  "name": "?LoadHooks@ItemHookPack@GAME@@MEAA_NIAEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::ItemHookPack *__hidden this, unsigned int, const struct GAME::LoadTable *)",
+  "rva": 2723840
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemNote::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ItemNote@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ItemNote *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2725056
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemRelic::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ItemRelic@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ItemRelic *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2730096
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemSet::LoadFromDatabase(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadFromDatabase@ItemSet@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "proto": "__int64 __fastcall(GAME::AttributePak *this)",
+  "rva": 2744704
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemTransmuter::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ItemTransmuter@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ItemTransmuter *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2771536
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemTransmuterSet::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ItemTransmuterSet@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ItemTransmuterSet *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2774656
+ },
+ {
+  "demangled": "public: virtual void GAME::Lightning::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Lightning@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Lightning *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2781232
+ },
+ {
+  "demangled": "public: virtual void GAME::LootItemTable_DynWeight::Load(class GAME::LoadTable const &)",
+  "name": "?Load@LootItemTable_DynWeight@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::LootItemTable_DynWeight *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2795104
+ },
+ {
+  "demangled": "public: virtual void GAME::LootItemTable_FixedWeight::Load(class GAME::LoadTable const &)",
+  "name": "?Load@LootItemTable_FixedWeight@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::LootItemTable_FixedWeight *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2800224
+ },
+ {
+  "demangled": "public: virtual void GAME::LootItemTableRandomizer::LoadFromDatabase(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadFromDatabase@LootItemTableRandomizer@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2803072
+ },
+ {
+  "demangled": "public: virtual void GAME::LootItemTableRandomizer_Dyn::LoadFromDatabase(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, int)",
+  "name": "?LoadFromDatabase@LootItemTableRandomizer_Dyn@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H@Z",
+  "rva": 2807120
+ },
+ {
+  "demangled": "public: virtual void GAME::LootLoader::Load(class GAME::LoadTable const &, char const *, char const *, unsigned int, unsigned int)",
+  "name": "?Load@LootLoader@GAME@@UEAAXAEBVLoadTable@2@PEBD1II@Z",
+  "proto": "void __fastcall(GAME::LootLoader *__hidden this, const struct GAME::LoadTable *, const char *, const char *, unsigned int, unsigned int)",
+  "rva": 2826368
+ },
+ {
+  "demangled": "public: virtual void GAME::LootLoader::Load(class GAME::LoadTable const &, enum GAME::LootLoader::Location, unsigned int, unsigned int)",
+  "name": "?Load@LootLoader@GAME@@UEAAXAEBVLoadTable@2@W4Location@12@II@Z",
+  "rva": 2826848
+ },
+ {
+  "demangled": "public: virtual void GAME::LootMasterTable::Load(class GAME::LoadTable const &)",
+  "name": "?Load@LootMasterTable@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::LootMasterTable *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2828688
+ },
+ {
+  "demangled": "public: virtual void GAME::LootRandomizerTable::Load(class GAME::LoadTable const &)",
+  "name": "?Load@LootRandomizerTable@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::LootRandomizerTable *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2830480
+ },
+ {
+  "demangled": "public: virtual void GAME::LootRandomizerTable_Dynamic::Load(class GAME::LoadTable const &, int)",
+  "name": "?Load@LootRandomizerTable_Dynamic@GAME@@UEAAXAEBVLoadTable@2@H@Z",
+  "proto": "void __fastcall(GAME::LootRandomizerTable_Dynamic *__hidden this, const struct GAME::LoadTable *, int)",
+  "rva": 2831536
+ },
+ {
+  "demangled": "public: virtual void GAME::LootTable::Load(class GAME::LoadTable const &)",
+  "name": "?Load@LootTable@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::LootTable *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2856880
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketArmor::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketArmor@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketArmor *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2860640
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketArmor::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketArmor@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketArmor *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2860672
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketArmor_Hands::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketArmor_Hands@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketArmor_Hands *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2860800
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketArmor_Hands::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketArmor_Hands@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketArmor_Hands *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2860832
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketArmor_Chest::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketArmor_Chest@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketArmor_Chest *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2860960
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketArmor_Chest::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketArmor_Chest@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketArmor_Chest *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2860992
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketArmor_Feet::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketArmor_Feet@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketArmor_Feet *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2861120
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketArmor_Feet::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketArmor_Feet@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketArmor_Feet *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2861152
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketArmor_Head::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketArmor_Head@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketArmor_Head *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2861280
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketArmor_Head::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketArmor_Head@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketArmor_Head *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2861312
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketArmor_Legs::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketArmor_Legs@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketArmor_Legs *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2861440
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketArmor_Legs::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketArmor_Legs@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketArmor_Legs *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2861472
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketArmor_Waist::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketArmor_Waist@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketArmor_Waist *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2861600
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketArmor_Waist::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketArmor_Waist@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketArmor_Waist *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2861632
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketArmor_Shoulders::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketArmor_Shoulders@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketArmor_Shoulders *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2861760
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketArmor_Shoulders::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketArmor_Shoulders@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketArmor_Shoulders *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2861792
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketArmor_Shield::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketArmor_Shield@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketArmor_Shield *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2861920
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketArmor_Shield::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketArmor_Shield@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketArmor_Shield *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2861952
+ },
+ {
+  "demangled": "public: virtual void GAME::MarketMiniMart::Refresh(class GAME::LoadTable const &, unsigned int, class GAME::RandomUniform &, enum GAME::FactionMarket_Type)",
+  "name": "?Refresh@MarketMiniMart@GAME@@UEAAXAEBVLoadTable@2@IAEAVRandomUniform@2@W4FactionMarket_Type@2@@Z",
+  "rva": 2879792
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketMisc_Potion::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketMisc_Potion@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketMisc_Potion *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2882160
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketMisc_Potion::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketMisc_Potion@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketMisc_Potion *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2882192
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketMisc_Ring::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketMisc_Ring@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketMisc_Ring *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2882560
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketMisc_Ring::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketMisc_Ring@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketMisc_Ring *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2882592
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketMisc_Amulet::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketMisc_Amulet@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketMisc_Amulet *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2882720
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketMisc_Amulet::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketMisc_Amulet@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketMisc_Amulet *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2882752
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketMisc_Medal::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketMisc_Medal@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketMisc_Medal *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2882880
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketMisc_Medal::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketMisc_Medal@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketMisc_Medal *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2882912
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketMisc_Static::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketMisc_Static@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketMisc_Static *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2883072
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketMisc_Static::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketMisc_Static@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketMisc_Static *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2883104
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketMisc_Scroll::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketMisc_Scroll@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketMisc_Scroll *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2883632
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketMisc_Scroll::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketMisc_Scroll@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketMisc_Scroll *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2883664
+ },
+ {
+  "demangled": "protected: virtual int GAME::MarketMisc_Scroll::GetDuplicatesAllowed(class GAME::LoadTable const &)const",
+  "name": "?GetDuplicatesAllowed@MarketMisc_Scroll@GAME@@MEBAHAEBVLoadTable@2@@Z",
+  "proto": "__int64 __fastcall(GAME::MarketMisc_Scroll *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2883760
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketWeapon::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketWeapon@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketWeapon *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2886160
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketWeapon::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketWeapon@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketWeapon *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2886192
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketWeapon_Axe::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketWeapon_Axe@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketWeapon_Axe *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2886320
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketWeapon_Axe::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketWeapon_Axe@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketWeapon_Axe *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2886352
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketWeapon_Ranged1h::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketWeapon_Ranged1h@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketWeapon_Ranged1h *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2886480
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketWeapon_Ranged1h::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketWeapon_Ranged1h@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketWeapon_Ranged1h *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2886512
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketWeapon_Ranged2h::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketWeapon_Ranged2h@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketWeapon_Ranged2h *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2886640
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketWeapon_Ranged2h::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketWeapon_Ranged2h@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketWeapon_Ranged2h *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2886672
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketWeapon_Mace::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketWeapon_Mace@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketWeapon_Mace *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2886800
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketWeapon_Mace::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketWeapon_Mace@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketWeapon_Mace *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2886832
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketWeapon_Spear::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketWeapon_Spear@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketWeapon_Spear *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2886960
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketWeapon_Spear::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketWeapon_Spear@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketWeapon_Spear *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2886992
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketWeapon_Staff::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketWeapon_Staff@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketWeapon_Staff *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2887120
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketWeapon_Staff::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketWeapon_Staff@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketWeapon_Staff *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2887152
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketWeapon_Sword::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketWeapon_Sword@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketWeapon_Sword *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2887280
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketWeapon_Sword::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketWeapon_Sword@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketWeapon_Sword *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2887312
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketWeapon_Dagger::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketWeapon_Dagger@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketWeapon_Dagger *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2887440
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketWeapon_Dagger::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketWeapon_Dagger@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketWeapon_Dagger *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2887472
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketWeapon_Scepter::GetNumItemsMin(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMin@MarketWeapon_Scepter@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketWeapon_Scepter *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2887600
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::MarketWeapon_Scepter::GetNumItemsMax(class GAME::LoadTable const &)const",
+  "name": "?GetNumItemsMax@MarketWeapon_Scepter@GAME@@MEBAIAEBVLoadTable@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::MarketWeapon_Scepter *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2887632
+ },
+ {
+  "demangled": "public: virtual void GAME::GibEffectEntity::Load(class GAME::LoadTable const &)",
+  "name": "?Load@GibEffectEntity@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::GibEffectEntity *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2888560
+ },
+ {
+  "demangled": "public: virtual void GAME::Monster::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Monster@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Monster *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2894608
+ },
+ {
+  "demangled": "private: void GAME::Monster::InitSkillsInController(class GAME::LoadTable const &, class GAME::ControllerMonster *, unsigned int)",
+  "name": "?InitSkillsInController@Monster@GAME@@AEAAXAEBVLoadTable@2@PEAVControllerMonster@2@I@Z",
+  "proto": "void __fastcall(GAME::Monster *__hidden this, const struct GAME::LoadTable *, struct GAME::ControllerMonster *, unsigned int)",
+  "rva": 2921760
+ },
+ {
+  "demangled": "public: virtual void GAME::Mutator::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Mutator@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Mutator *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2955760
+ },
+ {
+  "demangled": "public: class GAME::AttributePak const & GAME::Mutator::GetAttributePak(void)const",
+  "name": "?GetAttributePak@Mutator@GAME@@QEBAAEBVAttributePak@2@XZ",
+  "proto": "const struct GAME::AttributePak *__fastcall(GAME::Mutator *__hidden this)",
+  "rva": 2956592
+ },
+ {
+  "demangled": "public: virtual void GAME::NavBlocker::Load(class GAME::LoadTable const &)",
+  "name": "?Load@NavBlocker@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::NavBlocker *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 2957120
+ },
+ {
+  "demangled": "public: virtual void GAME::Npc::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Npc@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void(GAME::Npc *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3169616
+ },
+ {
+  "demangled": "public: virtual void GAME::NpcSkillReallocator::Load(class GAME::LoadTable const &)",
+  "name": "?Load@NpcSkillReallocator@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::NpcSkillReallocator *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3178784
+ },
+ {
+  "demangled": "public: virtual void GAME::NpcCrafter::Load(class GAME::LoadTable const &)",
+  "name": "?Load@NpcCrafter@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::NpcCrafter *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3180016
+ },
+ {
+  "demangled": "public: virtual void GAME::NpcMerchant::Load(class GAME::LoadTable const &)",
+  "name": "?Load@NpcMerchant@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::NpcMerchant *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3183840
+ },
+ {
+  "demangled": "public: virtual void GAME::NpcTransmuter::Load(class GAME::LoadTable const &)",
+  "name": "?Load@NpcTransmuter@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::NpcTransmuter *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3186096
+ },
+ {
+  "demangled": "public: virtual void GAME::NpcWanderPoint::Load(class GAME::LoadTable const &)",
+  "name": "?Load@NpcWanderPoint@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::NpcWanderPoint *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3186960
+ },
+ {
+  "demangled": "public: virtual void GAME::OneShot::Load(class GAME::LoadTable const &)",
+  "name": "?Load@OneShot@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::OneShot *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3188096
+ },
+ {
+  "demangled": "public: virtual void GAME::OneShot_Scroll::Load(class GAME::LoadTable const &)",
+  "name": "?Load@OneShot_Scroll@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::OneShot_Scroll *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3195120
+ },
+ {
+  "demangled": "public: virtual void GAME::OneShot_Dye::Load(class GAME::LoadTable const &)",
+  "name": "?Load@OneShot_Dye@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::OneShot_Dye *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3200112
+ },
+ {
+  "demangled": "public: virtual void GAME::OneShot_Skill::Load(class GAME::LoadTable const &)",
+  "name": "?Load@OneShot_Skill@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::OneShot_Skill *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3201280
+ },
+ {
+  "demangled": "public: virtual void GAME::OneShot_EndlessDungeon::Load(class GAME::LoadTable const &)",
+  "name": "?Load@OneShot_EndlessDungeon@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::OneShot_EndlessDungeon *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3202160
+ },
+ {
+  "demangled": "public: virtual void GAME::PatrolPoint::Load(class GAME::LoadTable const &)",
+  "name": "?Load@PatrolPoint@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::PatrolPoint *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3221664
+ },
+ {
+  "demangled": "public: virtual void GAME::Pet::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Pet@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Pet *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3222480
+ },
+ {
+  "demangled": "public: virtual void GAME::Player::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Player@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Player *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3253824
+ },
+ {
+  "demangled": "public: void GAME::PlayStats::Load(class GAME::LoadTable const &)",
+  "name": "?Load@PlayStats@GAME@@QEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::PlayStats *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3434880
+ },
+ {
+  "demangled": "public: virtual void GAME::ProjectileAreaEffect::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ProjectileAreaEffect@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ProjectileAreaEffect *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3462672
+ },
+ {
+  "demangled": "public: virtual void GAME::ProjectileBase::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ProjectileBase@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ProjectileBase *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3468464
+ },
+ {
+  "demangled": "public: virtual void GAME::ProjectileExploding::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ProjectileExploding@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ProjectileExploding *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3494816
+ },
+ {
+  "demangled": "public: virtual void GAME::ProjectileFireballLike::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ProjectileFireballLike@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ProjectileFireballLike *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3495504
+ },
+ {
+  "demangled": "public: virtual void GAME::ProjectileGrenade::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ProjectileGrenade@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ProjectileGrenade *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3498256
+ },
+ {
+  "demangled": "public: virtual void GAME::ProjectileTelekinesis::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ProjectileTelekinesis@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ProjectileTelekinesis *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3513312
+ },
+ {
+  "demangled": "public: virtual void GAME::Prop::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Prop@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Prop *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3519216
+ },
+ {
+  "demangled": "public: virtual void GAME::Proxy::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Proxy@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Proxy *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3521776
+ },
+ {
+  "demangled": "protected: virtual void GAME::Proxy::InitializePools(class GAME::LoadTable const &)",
+  "name": "?InitializePools@Proxy@GAME@@MEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Proxy *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3523184
+ },
+ {
+  "demangled": "protected: virtual void GAME::Proxy::LoadPoolSelection(class GAME::LoadTable const &, char const *, char const *, char const *, class mem::vector<struct GAME::Proxy::ProxySelection> &)const",
+  "name": "?LoadPoolSelection@Proxy@GAME@@MEBAXAEBVLoadTable@2@PEBD11AEAV?$vector@UProxySelection@Proxy@GAME@@@mem@@@Z",
+  "rva": 3526496
+ },
+ {
+  "demangled": "protected: void GAME::ProxyAccessoryPool::LoadFixedItemSelections(class GAME::LoadTable const &)",
+  "name": "?LoadFixedItemSelections@ProxyAccessoryPool@GAME@@IEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ProxyAccessoryPool *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3533952
+ },
+ {
+  "demangled": "public: virtual void GAME::ProxyAmbush::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ProxyAmbush@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ProxyAmbush *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3536240
+ },
+ {
+  "demangled": "public: virtual void GAME::ProxyEndless::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ProxyEndless@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ProxyEndless *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3541600
+ },
+ {
+  "demangled": "public: virtual void GAME::ProxyEndless::InitializePools(class GAME::LoadTable const &)",
+  "name": "?InitializePools@ProxyEndless@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ProxyEndless *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3541632
+ },
+ {
+  "demangled": "public: virtual void GAME::ProxyEndless::LoadPoolSelection(class GAME::LoadTable const &, char const *, char const *, char const *, class mem::vector<struct GAME::Proxy::ProxySelection> &)const",
+  "name": "?LoadPoolSelection@ProxyEndless@GAME@@UEBAXAEBVLoadTable@2@PEBD11AEAV?$vector@UProxySelection@Proxy@GAME@@@mem@@@Z",
+  "rva": 3544624
+ },
+ {
+  "demangled": "public: virtual void GAME::ProxyEndless::LoadAccessorySelection(class GAME::LoadTable const &, char const *, char const *, class mem::vector<struct GAME::ProxyEndless::AccessorySelection> &)const",
+  "name": "?LoadAccessorySelection@ProxyEndless@GAME@@UEBAXAEBVLoadTable@2@PEBD1AEAV?$vector@UAccessorySelection@ProxyEndless@GAME@@@mem@@@Z",
+  "rva": 3545280
+ },
+ {
+  "demangled": "public: virtual void GAME::ProxyMenu::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ProxyMenu@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ProxyMenu *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3548320
+ },
+ {
+  "demangled": "public: virtual void GAME::Puppet::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Puppet@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Puppet *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3568336
+ },
+ {
+  "demangled": "public: virtual void GAME::QuestItem::Load(class GAME::LoadTable const &)",
+  "name": "?Load@QuestItem@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::QuestItem *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3601552
+ },
+ {
+  "demangled": "public: void GAME::RetaliationAttributeStore::SetGlobalChance(class GAME::LoadTable const &, class GAME::LoadTable const *, class GAME::LoadTable const *, class GAME::LoadTable const *)",
+  "name": "?SetGlobalChance@RetaliationAttributeStore@GAME@@QEAAXAEBVLoadTable@2@PEBV32@11@Z",
+  "proto": "void __fastcall(GAME::RetaliationAttributeStore *__hidden this, const struct GAME::LoadTable *, const struct GAME::LoadTable *, const struct GAME::LoadTable *, const struct GAME::LoadTable *)",
+  "rva": 3645168
+ },
+ {
+  "demangled": "public: virtual void GAME::RetaliationAttributeStore_Equipment::Load(class GAME::LoadTable const &, class GAME::LoadTable const *, class GAME::LoadTable const *, class GAME::LoadTable const *, bool)",
+  "name": "?Load@RetaliationAttributeStore_Equipment@GAME@@UEAAXAEBVLoadTable@2@PEBV32@11_N@Z",
+  "proto": "void __fastcall(GAME::RetaliationAttributeStore_Equipment *__hidden this, const struct GAME::LoadTable *, const struct GAME::LoadTable *, const struct GAME::LoadTable *, const struct GAME::LoadTable *, bool)",
+  "rva": 3649808
+ },
+ {
+  "demangled": "public: virtual void GAME::RetaliationAttributeStore_Skill::Load(class GAME::LoadTable const &, float)",
+  "name": "?Load@RetaliationAttributeStore_Skill@GAME@@UEAAXAEBVLoadTable@2@M@Z",
+  "proto": "void __fastcall(GAME::RetaliationAttributeStore_Skill *__hidden this, const struct GAME::LoadTable *, float)",
+  "rva": 3651888
+ },
+ {
+  "demangled": "public: virtual void GAME::RetaliationAttributeStore_Min::Load(class GAME::LoadTable const &)",
+  "name": "?Load@RetaliationAttributeStore_Min@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::RetaliationAttributeStore_Min *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3653968
+ },
+ {
+  "demangled": "public: virtual void GAME::RetaliationAttributeStore_Max::Load(class GAME::LoadTable const &)",
+  "name": "?Load@RetaliationAttributeStore_Max@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::RetaliationAttributeStore_Max *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3655248
+ },
+ {
+  "demangled": "public: virtual void GAME::Rubble::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Rubble@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Rubble *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3776000
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptEntity::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ScriptEntity@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptEntity *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3825776
+ },
+ {
+  "demangled": "public: virtual void GAME::SetPiece::Load(class GAME::LoadTable const &)",
+  "name": "?Load@SetPiece@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SetPiece *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3852240
+ },
+ {
+  "demangled": "protected: virtual bool GAME::ShrineHookPack::LoadHooks(unsigned int, class GAME::LoadTable const &)",
+  "name": "?LoadHooks@ShrineHookPack@GAME@@MEAA_NIAEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::ShrineHookPack *__hidden this, unsigned int, const struct GAME::LoadTable *)",
+  "rva": 3859456
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_ChargePotion::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_ChargePotion@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_ChargePotion *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3917760
+ },
+ {
+  "demangled": "public: void GAME::Skill::LoadOriginalSkillResource(class GAME::LoadTable const &)",
+  "name": "?LoadOriginalSkillResource@Skill@GAME@@QEAAXAEBVLoadTable@2@@Z",
+  "proto": "void(GAME::Skill *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3917840
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill::LoadResources(class GAME::LoadTable const &)",
+  "name": "?LoadResources@Skill@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3917936
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillBuff_DispelMagic::Load(class GAME::LoadTable const &)",
+  "name": "?Load@SkillBuff_DispelMagic@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillBuff_DispelMagic *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3986032
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillSecondary_AttackProjectileOrbiting::Load(class GAME::LoadTable const &)",
+  "name": "?Load@SkillSecondary_AttackProjectileOrbiting@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillSecondary_AttackProjectileOrbiting *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3990448
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillSecondary_BuffSelfDuration::Load(class GAME::LoadTable const &)",
+  "name": "?Load@SkillSecondary_BuffSelfDuration@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillSecondary_BuffSelfDuration *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 3997168
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillSecondary_OnHitBuffRadius::Load(class GAME::LoadTable const &)",
+  "name": "?Load@SkillSecondary_OnHitBuffRadius@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillSecondary_OnHitBuffRadius *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4000720
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillSecondary_Tether::Load(class GAME::LoadTable const &)",
+  "name": "?Load@SkillSecondary_Tether@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillSecondary_Tether *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4009872
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_AktaiosMirage::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AktaiosMirage@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AktaiosMirage *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4017472
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_AttackBuff::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AttackBuff@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AttackBuff *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4019264
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_AttackBuffRadius::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AttackBuffRadius@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AttackBuffRadius *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4022800
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_AttackPathCharge::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AttackPathCharge@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AttackPathCharge *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4036256
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_AttackProjectileBurst::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AttackProjectileBurst@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AttackProjectileBurst *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4046208
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_AttackProjectileDebuf::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AttackProjectileDebuf@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AttackProjectileDebuf *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4055968
+ },
+ {
+  "demangled": "private: virtual void GAME::Skill_AttackProjectileMultiHit::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AttackProjectileMultiHit@GAME@@EEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AttackProjectileMultiHit *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4057376
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_AttackProjectileOrbiting::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AttackProjectileOrbiting@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AttackProjectileOrbiting *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4059792
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_AttackProjectileRing::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AttackProjectileRing@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AttackProjectileRing *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4062384
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_AttackRadius::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AttackRadius@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AttackRadius *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4074160
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_AttackRadiusSpin::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AttackRadiusSpin@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AttackRadiusSpin *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4086672
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_AttackSpellCone::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AttackSpellCone@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AttackSpellCone *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4100704
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_AttackSpellDrain::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AttackSpellDrain@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AttackSpellDrain *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4110032
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_AttackSpellReflectLink::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AttackSpellReflectLink@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AttackSpellReflectLink *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4125744
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_AttackSpellBeam::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AttackSpellBeam@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AttackSpellBeam *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4151184
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_AttackSpellChaos::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AttackSpellChaos@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AttackSpellChaos *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4163296
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_AttackTelekinesis::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AttackTelekinesis@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AttackTelekinesis *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4169920
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_AttackWave::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AttackWave@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AttackWave *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4180432
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_AttackWeaponCharge::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AttackWeaponCharge@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AttackWeaponCharge *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4195392
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_AttackWeaponRangedSpread::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AttackWeaponRangedSpread@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AttackWeaponRangedSpread *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4197968
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_BuffOther::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_BuffOther@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_BuffOther *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4206448
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_BuffRadius::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_BuffRadius@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_BuffRadius *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4210128
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_BuffSelfSick::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_BuffSelfSick@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_BuffSelfSick *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4220256
+ },
+ {
+  "demangled": "public: virtual void GAME::CerberusGeyserMarker::Load(class GAME::LoadTable const &)",
+  "name": "?Load@CerberusGeyserMarker@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::CerberusGeyserMarker *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4224960
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_CerberusGeysers::LoadResources(class GAME::LoadTable const &)",
+  "name": "?LoadResources@Skill_CerberusGeysers@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_CerberusGeysers *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4226528
+ },
+ {
+  "demangled": "public: virtual void GAME::CharonGeyserMarker::Load(class GAME::LoadTable const &)",
+  "name": "?Load@CharonGeyserMarker@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::CharonGeyserMarker *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4235808
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_CharonGeysers::LoadResources(class GAME::LoadTable const &)",
+  "name": "?LoadResources@Skill_CharonGeysers@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_CharonGeysers *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4236144
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_DefensiveLine::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_DefensiveLine@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_DefensiveLine *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4238704
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_DispelMagic::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_DispelMagic@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_DispelMagic *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4245664
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_AttackProjectileDrop::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_AttackProjectileDrop@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_AttackProjectileDrop *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4249744
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_DropProjectileTelekinesis::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_DropProjectileTelekinesis@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_DropProjectileTelekinesis *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4252352
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_Mastery::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_Mastery@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_Mastery *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4259088
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_Modifier::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_Modifier@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_Modifier *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4265696
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_OrmenosChainLaser::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_OrmenosChainLaser@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_OrmenosChainLaser *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4288992
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_PassiveOnLifeBuffSelf::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_PassiveOnLifeBuffSelf@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_PassiveOnLifeBuffSelf *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4296816
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_RefreshCooldown::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_RefreshCooldown@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_RefreshCooldown *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4303280
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_RefreshCooldownModifier::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_RefreshCooldownModifier@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_RefreshCooldownModifier *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4305680
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_SpawnMegalesiosSpirit::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_SpawnMegalesiosSpirit@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_SpawnMegalesiosSpirit *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4311184
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_SpawnPet::LoadResources(class GAME::LoadTable const &)",
+  "name": "?LoadResources@Skill_SpawnPet@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_SpawnPet *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4311664
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_SpawnPetTransmuter::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_SpawnPetTransmuter@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_SpawnPetTransmuter *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4316608
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_TargetedSpawnPet::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_TargetedSpawnPet@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_TargetedSpawnPet *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4319472
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_TurretFireControl::LoadResources(class GAME::LoadTable const &)",
+  "name": "?LoadResources@Skill_TurretFireControl@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_TurretFireControl *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4325536
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_TyphonSkillTransfer::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_TyphonSkillTransfer@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_TyphonSkillTransfer *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4330112
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill_WPAttack_AttackWave::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Skill_WPAttack_AttackWave@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Skill_WPAttack_AttackWave *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4351120
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillActivated::Load(class GAME::LoadTable const &)",
+  "name": "?Load@SkillActivated@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillActivated *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4371664
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillActivatedBuffSelf::LoadResources(class GAME::LoadTable const &)",
+  "name": "?LoadResources@SkillActivatedBuffSelf@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillActivatedBuffSelf *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4386096
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillAttribute::LoadBaseTable(class GAME::LoadTable const &)",
+  "name": "?LoadBaseTable@SkillAttribute@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillAttribute *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4390464
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillAttribute::LoadPrefixTable(class GAME::LoadTable const &, class GAME::RandomUniform *)",
+  "name": "?LoadPrefixTable@SkillAttribute@GAME@@UEAAXAEBVLoadTable@2@PEAVRandomUniform@2@@Z",
+  "proto": "void __fastcall(GAME::SkillAttribute *__hidden this, const struct GAME::LoadTable *, struct GAME::RandomUniform *)",
+  "rva": 4390576
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillAttribute::LoadSuffixTable(class GAME::LoadTable const &, class GAME::RandomUniform *)",
+  "name": "?LoadSuffixTable@SkillAttribute@GAME@@UEAAXAEBVLoadTable@2@PEAVRandomUniform@2@@Z",
+  "proto": "void __fastcall(GAME::SkillAttribute *__hidden this, const struct GAME::LoadTable *, struct GAME::RandomUniform *)",
+  "rva": 4390720
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillAttribute::LoadModifierTable(class GAME::LoadTable const &, class GAME::RandomUniform *)",
+  "name": "?LoadModifierTable@SkillAttribute@GAME@@UEAAXAEBVLoadTable@2@PEAVRandomUniform@2@@Z",
+  "proto": "void __fastcall(GAME::SkillAttribute *__hidden this, const struct GAME::LoadTable *, struct GAME::RandomUniform *)",
+  "rva": 4390864
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillAttribute::LoadPrefixTableMin(class GAME::LoadTable const &)",
+  "name": "?LoadPrefixTableMin@SkillAttribute@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillAttribute *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4391008
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillAttribute::LoadSuffixTableMin(class GAME::LoadTable const &)",
+  "name": "?LoadSuffixTableMin@SkillAttribute@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillAttribute *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4391200
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillAttribute::LoadModifierTableMin(class GAME::LoadTable const &)",
+  "name": "?LoadModifierTableMin@SkillAttribute@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillAttribute *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4391392
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillAttribute::LoadPrefixTableMax(class GAME::LoadTable const &)",
+  "name": "?LoadPrefixTableMax@SkillAttribute@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillAttribute *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4391584
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillAttribute::LoadSuffixTableMax(class GAME::LoadTable const &)",
+  "name": "?LoadSuffixTableMax@SkillAttribute@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillAttribute *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4391776
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillAttribute::LoadModifierTableMax(class GAME::LoadTable const &)",
+  "name": "?LoadModifierTableMax@SkillAttribute@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillAttribute *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4391968
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillAttributeStore_Equipment::Load(class GAME::LoadTable const &, class GAME::LoadTable const *, class GAME::LoadTable const *, class GAME::LoadTable const *, bool)",
+  "name": "?Load@SkillAttributeStore_Equipment@GAME@@UEAAXAEBVLoadTable@2@PEBV32@11_N@Z",
+  "proto": "void __fastcall(GAME::SkillAttributeStore_Equipment *__hidden this, const struct GAME::LoadTable *, const struct GAME::LoadTable *, const struct GAME::LoadTable *, const struct GAME::LoadTable *, bool)",
+  "rva": 4402064
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillAttributeStore_Skill::Load(class GAME::LoadTable const &, float)",
+  "name": "?Load@SkillAttributeStore_Skill@GAME@@UEAAXAEBVLoadTable@2@M@Z",
+  "proto": "void(GAME::SkillAttributeStore_Skill *__hidden this, const struct GAME::LoadTable *, float)",
+  "rva": 4402288
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillAttributeStore_Min::Load(class GAME::LoadTable const &)",
+  "name": "?Load@SkillAttributeStore_Min@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillAttributeStore_Min *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4403328
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillBuff::LoadResources(class GAME::LoadTable const &)",
+  "name": "?LoadResources@SkillBuff@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillBuff *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4416544
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillChanneled::Load(class GAME::LoadTable const &)",
+  "name": "?Load@SkillChanneled@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillChanneled *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4426560
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillLocation::Load(class GAME::LoadTable const &)",
+  "name": "?Load@SkillLocation@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillLocation *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4427376
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillManager::Load(class GAME::LoadTable const &)",
+  "name": "?Load@SkillManager@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillManager *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4432880
+ },
+ {
+  "demangled": "public: void GAME::SkillManager::LoadSkills(class GAME::LoadTable const &, unsigned int, bool)",
+  "name": "?LoadSkills@SkillManager@GAME@@QEAAXAEBVLoadTable@2@I_N@Z",
+  "proto": "void __fastcall(GAME::SkillManager *__hidden this, const struct GAME::LoadTable *, unsigned int, bool)",
+  "rva": 4448016
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillProfile::LoadProfile(class GAME::LoadTable const &)",
+  "name": "?LoadProfile@SkillProfile@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillProfile *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4524800
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillSecondary::Load(class GAME::LoadTable const &)",
+  "name": "?Load@SkillSecondary@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillSecondary *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4562336
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillSecondary_BuffRadius::Load(class GAME::LoadTable const &)",
+  "name": "?Load@SkillSecondary_BuffRadius@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillSecondary_BuffRadius *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4568528
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillSecondary_ChainLightning::Load(class GAME::LoadTable const &)",
+  "name": "?Load@SkillSecondary_ChainLightning@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillSecondary_ChainLightning *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4577584
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillSecondary_PetModifier::Load(class GAME::LoadTable const &)",
+  "name": "?Load@SkillSecondary_PetModifier@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SkillSecondary_PetModifier *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4588336
+ },
+ {
+  "demangled": "public: void GAME::SoundAmbient::Load(class GAME::LoadTable const &)",
+  "name": "?Load@SoundAmbient@GAME@@QEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SoundAmbient *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4618256
+ },
+ {
+  "demangled": "public: virtual void GAME::SoundObject::Load(class GAME::LoadTable const &)",
+  "name": "?Load@SoundObject@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void(GAME::SoundObject *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4619264
+ },
+ {
+  "demangled": "public: void GAME::SoundPeriodic::Load(class GAME::LoadTable const &)",
+  "name": "?Load@SoundPeriodic@GAME@@QEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SoundPeriodic *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4620032
+ },
+ {
+  "demangled": "public: virtual void GAME::SpecialCharHandler_IcyCharacter::LoadFromTable(class GAME::LoadTable const &)",
+  "name": "?LoadFromTable@SpecialCharHandler_IcyCharacter@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SpecialCharHandler_IcyCharacter *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4638320
+ },
+ {
+  "demangled": "public: virtual void GAME::SpecialCharHandler_FadeAwayFromPlayer::LoadFromTable(class GAME::LoadTable const &)",
+  "name": "?LoadFromTable@SpecialCharHandler_FadeAwayFromPlayer@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SpecialCharHandler_FadeAwayFromPlayer *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4640256
+ },
+ {
+  "demangled": "public: virtual void GAME::StaticShrine::Load(class GAME::LoadTable const &)",
+  "name": "?Load@StaticShrine@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::StaticShrine *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4647616
+ },
+ {
+  "demangled": "public: virtual void GAME::StaticTeleporter::Load(class GAME::LoadTable const &)",
+  "name": "?Load@StaticTeleporter@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::StaticTeleporter *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4667040
+ },
+ {
+  "demangled": "public: virtual void GAME::TerrainDecoration::Load(class GAME::LoadTable const &)",
+  "name": "?Load@TerrainDecoration@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::TerrainDecoration *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4763872
+ },
+ {
+  "demangled": "public: virtual void GAME::Weapon::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Weapon@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Weapon *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4785008
+ },
+ {
+  "demangled": "public: virtual void GAME::WeaponArmor_Shield::Load(class GAME::LoadTable const &)",
+  "name": "?Load@WeaponArmor_Shield@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::WeaponArmor_Shield *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 4798784
+ },
+ {
+  "demangled": "public: virtual void GAME::Object::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Object@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void(GAME::Object *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 5114334
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::LoadWithoutScripts(class GAME::LoadTable const &)",
+  "name": "?LoadWithoutScripts@Entity@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void(GAME::Entity *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 5114364
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::LoadLite(class GAME::LoadTable const &, bool)",
+  "name": "?LoadLite@Actor@GAME@@UEAAXAEBVLoadTable@2@_N@Z",
+  "proto": "void(GAME::Actor *__hidden this, const struct GAME::LoadTable *, bool)",
+  "rva": 5114736
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Actor@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void(GAME::Actor *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 5115078
+ },
+ {
+  "demangled": "public: virtual void GAME::HookPack::LoadFromTable(unsigned int, class GAME::LoadTable const &)",
+  "name": "?LoadFromTable@HookPack@GAME@@UEAAXIAEBVLoadTable@2@@Z",
+  "proto": "void(GAME::HookPack *__hidden this, unsigned int, const struct GAME::LoadTable *)",
+  "rva": 5115108
+ },
+ {
+  "demangled": "public: virtual void GAME::Light::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Light@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void(GAME::Light *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 5115408
+ },
+ {
+  "demangled": "public: virtual void GAME::LineEffect2::Load(class GAME::LoadTable const &)",
+  "name": "?Load@LineEffect2@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void(GAME::LineEffect2 *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 5115486
+ },
+ {
+  "demangled": "public: virtual void GAME::ChaosBeam::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ChaosBeam@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void(GAME::ChaosBeam *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 5115786
+ }
+]

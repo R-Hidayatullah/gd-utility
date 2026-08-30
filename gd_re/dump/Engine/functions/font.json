@@ -1,0 +1,221 @@
+[
+ {
+  "demangled": "public: GAME::FontStyle::FontStyle(void)",
+  "name": "??0FontStyle@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::FontStyle *__hidden this)",
+  "rva": 460912
+ },
+ {
+  "demangled": "public: unsigned int GAME::FontStyle::GetLineHeight(void)const",
+  "name": "?GetLineHeight@FontStyle@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::FontStyle *__hidden this)",
+  "rva": 460992
+ },
+ {
+  "demangled": "public: GAME::FontStyle::~FontStyle(void)",
+  "name": "??1FontStyle@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::FontStyle *__hidden this)",
+  "rva": 461120
+ },
+ {
+  "demangled": "public: GAME::FontStyle::FontStyle(struct GAME::FontStyle const &)",
+  "name": "??0FontStyle@GAME@@QEAA@AEBU01@@Z",
+  "proto": "__int64 __fastcall(GAME::FontStyle *__hidden this, const struct GAME::FontStyle *)",
+  "rva": 461280
+ },
+ {
+  "demangled": "public: GAME::FontStyle::FontStyle(struct GAME::FontStyle &&)",
+  "name": "??0FontStyle@GAME@@QEAA@$$QEAU01@@Z",
+  "rva": 461520
+ },
+ {
+  "demangled": "public: struct GAME::FontStyle & GAME::FontStyle::operator=(struct GAME::FontStyle const &)",
+  "name": "??4FontStyle@GAME@@QEAAAEAU01@AEBU01@@Z",
+  "rva": 461696
+ },
+ {
+  "demangled": "public: struct GAME::FontStyle & GAME::FontStyle::operator=(struct GAME::FontStyle &&)",
+  "name": "??4FontStyle@GAME@@QEAAAEAU01@$$QEAU01@@Z",
+  "rva": 461824
+ },
+ {
+  "demangled": "public: void GAME::Engine::SetFontDebugging(bool)",
+  "name": "?SetFontDebugging@Engine@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Engine *__hidden this, bool)",
+  "rva": 491872
+ },
+ {
+  "demangled": "public: bool GAME::Engine::GetFontDebugging(void)const",
+  "name": "?GetFontDebugging@Engine@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Engine *__hidden this)",
+  "rva": 491888
+ },
+ {
+  "demangled": "public: class GAME::GraphicsFont2 const * GAME::GraphicsEngine::LoadFont(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadFont@GraphicsEngine@GAME@@QEAAPEBVGraphicsFont2@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 606752
+ },
+ {
+  "demangled": "public: void GAME::GraphicsEngine::UnloadFont(class GAME::GraphicsFont2 const *)",
+  "name": "?UnloadFont@GraphicsEngine@GAME@@QEAAXPEBVGraphicsFont2@2@@Z",
+  "proto": "void __fastcall(GAME::GraphicsEngine *__hidden this, const struct GAME::GraphicsFont2 *)",
+  "rva": 606784
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::RenderText2dBox(int, int, class GAME::Color const &, unsigned short const *, class GAME::GraphicsFont2 const *, int, bool, class GAME::Color const *, enum GAME::FontStyleFlag, enum GAME::FontLayout)",
+  "name": "?RenderText2dBox@GraphicsCanvas@GAME@@QEAAXHHAEBVColor@2@PEBGPEBVGraphicsFont2@2@H_NPEBV32@W4FontStyleFlag@2@W4FontLayout@2@@Z",
+  "rva": 657712
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::RenderText2dBox(int, int, class GAME::Color const &, char const *, class GAME::GraphicsFont2 const *, int, bool, class GAME::Color const *, enum GAME::FontStyleFlag, enum GAME::FontLayout)",
+  "name": "?RenderText2dBox@GraphicsCanvas@GAME@@QEAAXHHAEBVColor@2@PEBDPEBVGraphicsFont2@2@H_NPEBV32@W4FontStyleFlag@2@W4FontLayout@2@@Z",
+  "rva": 658432
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::RenderColoredText2d(int, int, class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class GAME::Color const &, enum GAME::FontLayout)",
+  "name": "?RenderColoredText2d@GraphicsCanvas@GAME@@QEAAXHHAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@4@AEBVColor@2@W4FontLayout@2@@Z",
+  "rva": 659376
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::RenderColoredText2d(int, int, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class GAME::Color const &, enum GAME::FontLayout)",
+  "name": "?RenderColoredText2d@GraphicsCanvas@GAME@@QEAAXHHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0AEBVColor@2@W4FontLayout@2@@Z",
+  "rva": 659552
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::RenderColoredText2d(int, int, char const *, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class GAME::Color const &, enum GAME::FontLayout)",
+  "name": "?RenderColoredText2d@GraphicsCanvas@GAME@@QEAAXHHPEBDAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBVColor@2@W4FontLayout@2@@Z",
+  "rva": 659728
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::RenderText2d(class GAME::Rect, class GAME::Color const &, class GAME::Color const &, char const *, class GAME::GraphicsFont2 const *, int, enum GAME::GraphicsXAlign, enum GAME::GraphicsYAlign, enum GAME::FontStyleFlag, enum GAME::FontLayout)",
+  "name": "?RenderText2d@GraphicsCanvas@GAME@@QEAAXVRect@2@AEBVColor@2@1PEBDPEBVGraphicsFont2@2@HW4GraphicsXAlign@2@W4GraphicsYAlign@2@W4FontStyleFlag@2@W4FontLayout@2@@Z",
+  "rva": 660832
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::RenderText2d(class GAME::Rect, class GAME::Color const &, char const *, class GAME::GraphicsFont2 const *, int, enum GAME::GraphicsXAlign, enum GAME::GraphicsYAlign, enum GAME::FontStyleFlag, enum GAME::FontLayout)",
+  "name": "?RenderText2d@GraphicsCanvas@GAME@@QEAAXVRect@2@AEBVColor@2@PEBDPEBVGraphicsFont2@2@HW4GraphicsXAlign@2@W4GraphicsYAlign@2@W4FontStyleFlag@2@W4FontLayout@2@@Z",
+  "rva": 661344
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::RenderText2d(class GAME::Rect, class GAME::Color const &, class GAME::Color const &, unsigned short const *, class GAME::GraphicsFont2 const *, int, enum GAME::GraphicsXAlign, enum GAME::GraphicsYAlign, enum GAME::FontStyleFlag, enum GAME::FontLayout)",
+  "name": "?RenderText2d@GraphicsCanvas@GAME@@QEAAXVRect@2@AEBVColor@2@1PEBGPEBVGraphicsFont2@2@HW4GraphicsXAlign@2@W4GraphicsYAlign@2@W4FontStyleFlag@2@W4FontLayout@2@@Z",
+  "rva": 661456
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::RenderText2d(class GAME::Rect, class GAME::Color const &, unsigned short const *, class GAME::GraphicsFont2 const *, int, enum GAME::GraphicsXAlign, enum GAME::GraphicsYAlign, enum GAME::FontStyleFlag, enum GAME::FontLayout)",
+  "name": "?RenderText2d@GraphicsCanvas@GAME@@QEAAXVRect@2@AEBVColor@2@PEBGPEBVGraphicsFont2@2@HW4GraphicsXAlign@2@W4GraphicsYAlign@2@W4FontStyleFlag@2@W4FontLayout@2@@Z",
+  "rva": 661968
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::RenderText2d(class GAME::Rect, unsigned short const *, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, float, enum GAME::GraphicsXAlign, enum GAME::GraphicsYAlign, enum GAME::FontLayout)",
+  "name": "?RenderText2d@GraphicsCanvas@GAME@@QEAAXVRect@2@PEBGAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@MW4GraphicsXAlign@2@W4GraphicsYAlign@2@W4FontLayout@2@@Z",
+  "rva": 662080
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::RenderText2d(int, int, unsigned short const *, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, float, enum GAME::GraphicsXAlign, enum GAME::GraphicsYAlign, enum GAME::FontLayout)",
+  "name": "?RenderText2d@GraphicsCanvas@GAME@@QEAAXHHPEBGAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@MW4GraphicsXAlign@2@W4GraphicsYAlign@2@W4FontLayout@2@@Z",
+  "rva": 662624
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::RenderText2d(int, int, unsigned short const *, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, float, float, enum GAME::GraphicsXAlign, enum GAME::GraphicsYAlign, enum GAME::FontLayout)",
+  "name": "?RenderText2d@GraphicsCanvas@GAME@@QEAAXHHPEBGAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@MMW4GraphicsXAlign@2@W4GraphicsYAlign@2@W4FontLayout@2@@Z",
+  "rva": 662752
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::RenderText2d(int, int, char const *, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, float, enum GAME::GraphicsXAlign, enum GAME::GraphicsYAlign, enum GAME::FontLayout)",
+  "name": "?RenderText2d@GraphicsCanvas@GAME@@QEAAXHHPEBDAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@MW4GraphicsXAlign@2@W4GraphicsYAlign@2@W4FontLayout@2@@Z",
+  "rva": 663072
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::RenderText2d(int, int, class GAME::Color const &, char const *, class GAME::GraphicsFont2 const *, int, enum GAME::GraphicsXAlign, enum GAME::GraphicsYAlign, enum GAME::FontStyleFlag, enum GAME::FontLayout)",
+  "name": "?RenderText2d@GraphicsCanvas@GAME@@QEAAXHHAEBVColor@2@PEBDPEBVGraphicsFont2@2@HW4GraphicsXAlign@2@W4GraphicsYAlign@2@W4FontStyleFlag@2@W4FontLayout@2@@Z",
+  "rva": 663200
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::RenderText2d(int, int, class GAME::Color const &, class GAME::Color const &, char const *, class GAME::GraphicsFont2 const *, int, enum GAME::GraphicsXAlign, enum GAME::GraphicsYAlign, enum GAME::FontStyleFlag, enum GAME::FontLayout)",
+  "name": "?RenderText2d@GraphicsCanvas@GAME@@QEAAXHHAEBVColor@2@0PEBDPEBVGraphicsFont2@2@HW4GraphicsXAlign@2@W4GraphicsYAlign@2@W4FontStyleFlag@2@W4FontLayout@2@@Z",
+  "rva": 663344
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::RenderText2d(int, int, class GAME::Color const &, unsigned short const *, class GAME::GraphicsFont2 const *, int, enum GAME::GraphicsXAlign, enum GAME::GraphicsYAlign, enum GAME::FontStyleFlag, enum GAME::FontLayout)",
+  "name": "?RenderText2d@GraphicsCanvas@GAME@@QEAAXHHAEBVColor@2@PEBGPEBVGraphicsFont2@2@HW4GraphicsXAlign@2@W4GraphicsYAlign@2@W4FontStyleFlag@2@W4FontLayout@2@@Z",
+  "rva": 663504
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::RenderText2d(int, int, class GAME::Color const &, class GAME::Color const &, unsigned short const *, class GAME::GraphicsFont2 const *, int, enum GAME::GraphicsXAlign, enum GAME::GraphicsYAlign, enum GAME::FontStyleFlag, enum GAME::FontLayout)",
+  "name": "?RenderText2d@GraphicsCanvas@GAME@@QEAAXHHAEBVColor@2@0PEBGPEBVGraphicsFont2@2@HW4GraphicsXAlign@2@W4GraphicsYAlign@2@W4FontStyleFlag@2@W4FontLayout@2@@Z",
+  "rva": 663648
+ },
+ {
+  "demangled": "public: virtual GAME::GraphicsFont2::~GraphicsFont2(void)",
+  "name": "??1GraphicsFont2@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::GraphicsFont2 *__hidden this)",
+  "rva": 726272
+ },
+ {
+  "demangled": "public: virtual enum GAME::Resource::InitResult GAME::GraphicsFont2::Initialize(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, void const *, int)",
+  "name": "?Initialize@GraphicsFont2@GAME@@UEAA?AW4InitResult@Resource@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBXH@Z",
+  "rva": 726704
+ },
+ {
+  "demangled": "public: virtual void GAME::GraphicsFont2::Destroy(void)",
+  "name": "?Destroy@GraphicsFont2@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::GraphicsFont2 *__hidden this)",
+  "rva": 728704
+ },
+ {
+  "demangled": "public: struct GAME::GraphicsFont2::Style const * GAME::GraphicsFont2::GetStyle(unsigned int, enum GAME::FontStyleFlag)const",
+  "name": "?GetStyle@GraphicsFont2@GAME@@QEBAPEBUStyle@12@IW4FontStyleFlag@2@@Z",
+  "rva": 729632
+ },
+ {
+  "demangled": "public: struct GAME::GraphicsFont2::FNTMetric const * GAME::GraphicsFont2::GetMetric(struct GAME::GraphicsFont2::Style const *, unsigned short)const",
+  "name": "?GetMetric@GraphicsFont2@GAME@@QEBAPEBUFNTMetric@12@PEBUStyle@12@G@Z",
+  "proto": "const struct GAME::GraphicsFont2::FNTMetric *__fastcall(GAME::GraphicsFont2 *__hidden this, const struct GAME::GraphicsFont2::Style *, unsigned __int16)",
+  "rva": 730272
+ },
+ {
+  "demangled": "public: int GAME::GraphicsFont2::GetKerningAmount(struct GAME::GraphicsFont2::Style const *, unsigned short, unsigned short)const",
+  "name": "?GetKerningAmount@GraphicsFont2@GAME@@QEBAHPEBUStyle@12@GG@Z",
+  "proto": "__int64 __fastcall(GAME::GraphicsFont2 *__hidden this, const struct GAME::GraphicsFont2::Style *, unsigned __int16, unsigned __int16)",
+  "rva": 730592
+ },
+ {
+  "demangled": "private: unsigned int GAME::GraphicsFont2::ProcessCharacter(unsigned short, unsigned short, enum GAME::FontStyleFlag &, class GAME::Color &, class GAME::Color &)const",
+  "name": "?ProcessCharacter@GraphicsFont2@GAME@@AEBAIGGAEAW4FontStyleFlag@2@AEAVColor@2@1@Z",
+  "proto": "unsigned int __fastcall(GAME::GraphicsFont2 *__hidden this, unsigned __int16, unsigned __int16, enum GAME::FontStyleFlag *, struct GAME::Color *, struct GAME::Color *)",
+  "rva": 730800
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::GraphicsFont2::GetSystemMemoryUsage(void)const",
+  "name": "?GetSystemMemoryUsage@GraphicsFont2@GAME@@UEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::GraphicsFont2 *__hidden this)",
+  "rva": 731216
+ },
+ {
+  "demangled": "public: unsigned int GAME::GraphicsFont2::GetLineHeight(unsigned int, enum GAME::FontStyleFlag)const",
+  "name": "?GetLineHeight@GraphicsFont2@GAME@@QEBAIIW4FontStyleFlag@2@@Z",
+  "rva": 731296
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::LocalizationManager::GetSpecialFontFolder(void)const",
+  "name": "?GetSpecialFontFolder@LocalizationManager@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 1336336
+ },
+ {
+  "demangled": "private: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::StyleManager::GetLocalizationFontFile(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?GetLocalizationFontFile@StyleManager@GAME@@AEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV34@@Z",
+  "rva": 1811408
+ },
+ {
+  "demangled": "public: class GAME::GraphicsFont2 const * GAME::StyleManager::LoadFontDirect(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadFontDirect@StyleManager@GAME@@QEAAPEBVGraphicsFont2@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1811904
+ },
+ {
+  "demangled": "private: void GAME::StyleManager::ReloadStyle(struct GAME::FontStyle *)",
+  "name": "?ReloadStyle@StyleManager@GAME@@AEAAXPEAUFontStyle@2@@Z",
+  "proto": "void __fastcall(GAME::StyleManager *__hidden this, struct GAME::FontStyle *)",
+  "rva": 1812288
+ }
+]

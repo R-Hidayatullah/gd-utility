@@ -1,0 +1,3193 @@
+[
+ {
+  "lvars": [],
+  "name": "sub_180018260",
+  "rva": 98912,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1800185F0",
+  "rva": 99824,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddAngerGraph@AngerManager@GAME@@AEBAXIM_N@Z",
+  "rva": 123312,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18001F230",
+  "rva": 127536,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18001F720",
+  "rva": 128800,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18001F9D0",
+  "rva": 129488,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18001FCB0",
+  "rva": 130224,
+  "stkvars": [
+   {
+    "name": "Locale",
+    "off": 32
+   },
+   {
+    "name": "ArgList",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1800219B0",
+  "rva": 137648,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   },
+   {
+    "name": "Src",
+    "off": 344
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180022290",
+  "rva": 139920,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1800223D0",
+  "rva": 140240,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180023DE0",
+  "rva": 146912,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1800241D0",
+  "rva": 147920,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180024360",
+  "rva": 148320,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1800279B0",
+  "rva": 162224,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18002F650",
+  "rva": 194128,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180030C80",
+  "rva": 199808,
+  "stkvars": [
+   {
+    "name": "String",
+    "off": 96
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GenerateMutators@ChallengeArea@GAME@@AEAAXHHAEBV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 234832,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@ChallengeArea@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 235472,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18003BEA0",
+  "rva": 245408,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18003C090",
+  "rva": 245904,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18003C1D0",
+  "rva": 246224,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18006AE50",
+  "rva": 437840,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18006B450",
+  "rva": 439376,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 144
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18006BAD0",
+  "rva": 441040,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18006C2E0",
+  "rva": 443104,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18006DC80",
+  "rva": 449664,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ToString@AttackAction@GAME@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 480048,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ToString@JumpAttackAction@GAME@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 483488,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ToString@EvadeAction@GAME@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 485648,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ToString@MoveAttackAction@GAME@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 487232,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1800B8720",
+  "rva": 755488,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1800F5700",
+  "rva": 1005312,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Update@ControllerMonster@GAME@@UEAAXH@Z",
+  "rva": 1028288,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 32
+   },
+   {
+    "name": "Size",
+    "off": 48
+   },
+   {
+    "name": "Buf1",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WriteSimulationInformation@ControllerMonster@GAME@@QEAAXXZ",
+  "rva": 1046528,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindEnemyUpdate@ControllerMonster@GAME@@IEAAXH@Z",
+  "rva": 1056240,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DieIfEnemyInRange@ControllerMonster@GAME@@IEAAXXZ",
+  "rva": 1057408,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?OnUpdate@ControllerMonsterStateHidden@GAME@@UEAAXH@Z",
+  "rva": 1064720,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AttackEnemyOrReturn@ControllerMonsterStateAttack@GAME@@AEAAXXZ",
+  "rva": 1081696,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 168
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DefaultEnemyFoundResponse@?$ControllerMonsterState@VControllerMonster@GAME@@VMonster@2@@GAME@@IEAAXI@Z",
+  "rva": 1124080,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 32
+   },
+   {
+    "name": "Size",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CallForFollowers@?$ControllerMonsterState@VControllerMonster@GAME@@VMonster@2@@GAME@@IEAAXXZ",
+  "rva": 1130400,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180117B80",
+  "rva": 1145728,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801182B0",
+  "rva": 1147568,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180118560",
+  "rva": 1148256,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetPlayersInRadius@ControllerNpc2@GAME@@AEBAXMAEAV?$vector@I@mem@@@Z",
+  "rva": 1155664,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindAttraction@ControllerNpcStateWander@GAME@@AEAAIXZ",
+  "rva": 1182032,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801323A0",
+  "rva": 1254304,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801411B0",
+  "rva": 1315248,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   },
+   {
+    "name": "Buffer",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180142FB0",
+  "rva": 1322928,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180195000",
+  "rva": 1658880,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801951D0",
+  "rva": 1659344,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180199180",
+  "rva": 1675648,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 304
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ReplicateBreakApart@Destructible@GAME@@QEAAXXZ",
+  "rva": 1886720,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801D3D30",
+  "rva": 1916208,
+  "stkvars": [
+   {
+    "name": "String1",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801D5400",
+  "rva": 1922048,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801D5A90",
+  "rva": 1923728,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadProxies@EndlessDungeon_Generator@GAME@@AEAAIAEAUEndlessDungeonFloor@12@W4ProxyGroupType@2@AEBV?$vector@H@mem@@I@Z",
+  "rva": 1934528,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801DB2F0",
+  "rva": 1946352,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801DB840",
+  "rva": 1947712,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801DBC60",
+  "rva": 1948768,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801DC190",
+  "rva": 1950096,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801DC440",
+  "rva": 1950784,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 144
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801DD4F0",
+  "rva": 1955056,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801DD7A0",
+  "rva": 1955744,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801DDBC0",
+  "rva": 1956800,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801E0600",
+  "rva": 1967616,
+  "stkvars": [
+   {
+    "name": "String1",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801E09E0",
+  "rva": 1968608,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 72
+   },
+   {
+    "name": "Buf1",
+    "off": 136
+   },
+   {
+    "name": "Size",
+    "off": 152
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801E0E70",
+  "rva": 1969776,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 208
+   },
+   {
+    "name": "Size",
+    "off": 216
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801E19C0",
+  "rva": 1972672,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801E1E90",
+  "rva": 1973904,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801E2150",
+  "rva": 1974608,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801E7C70",
+  "rva": 1997936,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801E82E0",
+  "rva": 1999584,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801E86F0",
+  "rva": 2000624,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1801E9700",
+  "rva": 2004736,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SetFactionValue@FactionManager@GAME@@QEAAXPEBDH@Z",
+  "rva": 2066736,
+  "stkvars": [
+   {
+    "name": "String1",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GiveFactionValue@FactionManager@GAME@@QEAAXPEBDH@Z",
+  "rva": 2066992,
+  "stkvars": [
+   {
+    "name": "String1",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?UnlockFaction@FactionManager@GAME@@QEAAXPEBD@Z",
+  "rva": 2067264,
+  "stkvars": [
+   {
+    "name": "String1",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1802018B0",
+  "rva": 2103472,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 128
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180201E40",
+  "rva": 2104896,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1802020F0",
+  "rva": 2105584,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1802031D0",
+  "rva": 2109904,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180203640",
+  "rva": 2111040,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SetValue@FactionPack@GAME@@QEAAXW4FactionType@2@M@Z",
+  "rva": 2143472,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 48
+   },
+   {
+    "name": "Size",
+    "off": 64
+   },
+   {
+    "name": "Buf2",
+    "off": 144
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DeserializeFromString@FactionPack@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2145424,
+  "stkvars": [
+   {
+    "name": "String",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18020FA40",
+  "rva": 2161216,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18020FAD0",
+  "rva": 2161360,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18021F610",
+  "rva": 2225680,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180223810",
+  "rva": 2242576,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 104
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetMapName@GameEngine@GAME@@QEAA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ",
+  "rva": 2262192,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?BroadcastMessageRemote@GameEngine@GAME@@QEAAXI_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2265872,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FillClassArray@GameEngine@GAME@@IEAAXXZ",
+  "rva": 2270256,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?BanPlayer@GameEngine@GAME@@QEAAXI_N@Z",
+  "rva": 2273056,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 184
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?BackupFormulas@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2345632,
+  "stkvars": [
+   {
+    "name": "lpFileName",
+    "off": 72
+   },
+   {
+    "name": "FileInformation",
+    "off": 144
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadPlayerFormulas@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2346224,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 400
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadPlayerTransfer@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2349712,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 1232
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ReadPlayerTransfer@GameEngine@GAME@@QEAA_NAEAVCheckedReader@2@@Z",
+  "rva": 2351696,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 112
+   },
+   {
+    "name": "Buf1",
+    "off": 160
+   },
+   {
+    "name": "Size",
+    "off": 176
+   },
+   {
+    "name": "Src",
+    "off": 192
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WritePlayerTransfer@GameEngine@GAME@@QEBAXAEAVCheckedWriter@2@@Z",
+  "rva": 2354960,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 96
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?BackupTransfer@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2357584,
+  "stkvars": [
+   {
+    "name": "lpFileName",
+    "off": 72
+   },
+   {
+    "name": "FileInformation",
+    "off": 144
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadPlayerTransmutes@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2360128,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 1200
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ReadPlayerTransmutes@GameEngine@GAME@@QEAA_NAEAVCheckedReader@2@@Z",
+  "rva": 2361856,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 56
+   },
+   {
+    "name": "Src",
+    "off": 120
+   },
+   {
+    "name": "Buf1",
+    "off": 152
+   },
+   {
+    "name": "Size",
+    "off": 168
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WritePlayerTransmutes@GameEngine@GAME@@QEBAXAEAVCheckedWriter@2@@Z",
+  "rva": 2363456,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 104
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?BackupPlayerTransmutes@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2365344,
+  "stkvars": [
+   {
+    "name": "lpFileName",
+    "off": 72
+   },
+   {
+    "name": "FileInformation",
+    "off": 144
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?RenamePlayer@GameEngine@GAME@@QEAAXPEBD@Z",
+  "rva": 2404416,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetBonusGainEndMonsterTypes@GameEngine@GAME@@QEAAXW4FactionType@2@AEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 2425280,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetKillPenaltyEndMonsterTypes@GameEngine@GAME@@QEAAXW4FactionType@2@AEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 2426224,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateUIPlayerTransferText@GameEngine@GAME@@QEAAXIAEAV?$vector@UGameTextLine@GAME@@@mem@@@Z",
+  "rva": 2428768,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?InitializeMonsterRaceMap@GameEngine@GAME@@IEAAXXZ",
+  "rva": 2430240,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 56
+   },
+   {
+    "name": "Buffer",
+    "off": 120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadSurvivalScore@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2439360,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 280
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180256C40",
+  "rva": 2452544,
+  "stkvars": [
+   {
+    "name": "Position",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180256D30",
+  "rva": 2452784,
+  "stkvars": [
+   {
+    "name": "Position",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180256E10",
+  "rva": 2453008,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180257250",
+  "rva": 2454096,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180258620",
+  "rva": 2459168,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180258840",
+  "rva": 2459712,
+  "stkvars": [
+   {
+    "name": "Base",
+    "off": 64
+   },
+   {
+    "name": "Pointer",
+    "off": 72
+   },
+   {
+    "name": "Count",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18025B0C0",
+  "rva": 2470080,
+  "stkvars": [
+   {
+    "name": "pExceptionObject",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18025B880",
+  "rva": 2472064,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18025C880",
+  "rva": 2476160,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18025CA40",
+  "rva": 2476608,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18025CB80",
+  "rva": 2476928,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18025CCC0",
+  "rva": 2477248,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18025DA90",
+  "rva": 2480784,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18025DD40",
+  "rva": 2481472,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18025E1A0",
+  "rva": 2482592,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18025E910",
+  "rva": 2484496,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18025FA10",
+  "rva": 2488848,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180260AC0",
+  "rva": 2493120,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180262BB0",
+  "rva": 2501552,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180269F90",
+  "rva": 2531216,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180279F10",
+  "rva": 2596624,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18028C7D0",
+  "rva": 2672592,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18029F750",
+  "rva": 2750288,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 144
+   },
+   {
+    "name": "Buffer",
+    "off": 168
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18029FF20",
+  "rva": 2752288,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1802A2120",
+  "rva": 2760992,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 152
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1802A9270",
+  "rva": 2790000,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1802BBDE0",
+  "rva": 2866656,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1802BC110",
+  "rva": 2867472,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1802BD570",
+  "rva": 2872688,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1802BD850",
+  "rva": 2873424,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1802BE110",
+  "rva": 2875664,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1802BE390",
+  "rva": 2876304,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1802BE870",
+  "rva": 2877552,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1802D00B0",
+  "rva": 2949296,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 32
+   },
+   {
+    "name": "Size",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1802D0A50",
+  "rva": 2951760,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1802D0C70",
+  "rva": 2952304,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1802D0ED0",
+  "rva": 2952912,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 48
+   },
+   {
+    "name": "Size",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180301450",
+  "rva": 3150928,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1803016A0",
+  "rva": 3151520,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180301A30",
+  "rva": 3152432,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 104
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180301CE0",
+  "rva": 3153120,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180301E40",
+  "rva": 3153472,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180302120",
+  "rva": 3154208,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?InitialUpdate@Npc@GAME@@UEAAXXZ",
+  "rva": 3167808,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?IsBoatMaster@Npc@GAME@@AEBA_NXZ",
+  "rva": 3173904,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetBoatMaster@Npc@GAME@@AEBAXAEAUBoatMasterData@2@@Z",
+  "rva": 3174240,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180309010",
+  "rva": 3182608,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 40
+   },
+   {
+    "name": "Buf1",
+    "off": 72
+   },
+   {
+    "name": "Size",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18030DDE0",
+  "rva": 3202528,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetPartyExperienceMultiplier@PartyManager@GAME@@QEAAMII@Z",
+  "rva": 3216784,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?MessagePlayerJoin@PartyManager@GAME@@QEAAXII@Z",
+  "rva": 3219280,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?MessagePlayerInvited@PartyManager@GAME@@QEAAXII@Z",
+  "rva": 3219664,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?MessagePlayerLeaving@PartyManager@GAME@@QEAAXII@Z",
+  "rva": 3220048,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetGameDescription@Player@GAME@@UEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N0@Z",
+  "rva": 3252032,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 72
+   },
+   {
+    "name": "Src",
+    "off": 320
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateDisplayPlayer@Player@GAME@@QEAAXXZ",
+  "rva": 3311600,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180333650",
+  "rva": 3356240,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180333BA0",
+  "rva": 3357600,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1803446A0",
+  "rva": 3425952,
+  "stkvars": [
+   {
+    "name": "Locale",
+    "off": 32
+   },
+   {
+    "name": "ArgList",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180345080",
+  "rva": 3428480,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 1120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1803452B0",
+  "rva": 3429040,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 1120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1803454C0",
+  "rva": 3429568,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 1136
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180345900",
+  "rva": 3430656,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 1128
+   },
+   {
+    "name": "Block",
+    "off": 1160
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180345EE0",
+  "rva": 3432160,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1072
+   },
+   {
+    "name": "Block",
+    "off": 1104
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180345FB0",
+  "rva": 3432368,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 1112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180346310",
+  "rva": 3433232,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ReadProperties@PlayStats@GAME@@QEAAXAEAVCheckedReader@2@I@Z",
+  "rva": 3441872,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 64
+   },
+   {
+    "name": "Size",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetBonusFormattedTime@PlayStats@GAME@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ",
+  "rva": 3452848,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddRealTimeString@PlayStats@GAME@@QEAAXPEBDZZ",
+  "rva": 3454512,
+  "stkvars": [
+   {
+    "name": "Locale",
+    "off": 32
+   },
+   {
+    "name": "ArgList",
+    "off": 40
+   },
+   {
+    "name": "Buffer",
+    "off": 96
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddLogString@PlayStats@GAME@@QEAAXPEBDZZ",
+  "rva": 3454896,
+  "stkvars": [
+   {
+    "name": "Locale",
+    "off": 32
+   },
+   {
+    "name": "ArgList",
+    "off": 40
+   },
+   {
+    "name": "Buffer",
+    "off": 96
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18034CAB0",
+  "rva": 3459760,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18034CD50",
+  "rva": 3460432,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ProcessFriendsInArea@ProjectileAreaEffect@GAME@@IEAAXXZ",
+  "rva": 3464048,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?NotifyMonsters@ProjectileBase@GAME@@EEAAXXZ",
+  "rva": 3483920,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180354860",
+  "rva": 3491936,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180365F70",
+  "rva": 3563376,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 104
+   },
+   {
+    "name": "Buf1",
+    "off": 176
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180370040",
+  "rva": 3604544,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 224
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180370E00",
+  "rva": 3608064,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 144
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18039F360",
+  "rva": 3797856,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18039FB90",
+  "rva": 3799952,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1803A2770",
+  "rva": 3811184,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1803A42C0",
+  "rva": 3818176,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1803A45B0",
+  "rva": 3818928,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 88
+   },
+   {
+    "name": "Size",
+    "off": 104
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1803A5B20",
+  "rva": 3824416,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 96
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateParts@SetPiece@GAME@@AEAAXAEAV?$vector@PEAVSetPiecePart@GAME@@@mem@@@Z",
+  "rva": 3830000,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 224
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ExportInformation@SimulationInformation@GAME@@QEAAXXZ",
+  "rva": 3862208,
+  "stkvars": [
+   {
+    "name": "Stream",
+    "off": 256
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1803B02F0",
+  "rva": 3867376,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1803B05E0",
+  "rva": 3868128,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1803B08F0",
+  "rva": 3868912,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1803B0BA0",
+  "rva": 3869600,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 144
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1803B0DB0",
+  "rva": 3870128,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1803B1060",
+  "rva": 3870816,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 144
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1803CEF20",
+  "rva": 3993376,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1803DFAD0",
+  "rva": 4061904,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1803F1DB0",
+  "rva": 4136368,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1803FFAF0",
+  "rva": 4193008,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180408A90",
+  "rva": 4229776,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180408D10",
+  "rva": 4230416,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180408F60",
+  "rva": 4231008,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18040AA10",
+  "rva": 4237840,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18040B660",
+  "rva": 4240992,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18044D530",
+  "rva": 4511024,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180454D20",
+  "rva": 4541728,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180455D30",
+  "rva": 4545840,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804579A0",
+  "rva": 4553120,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804646C0",
+  "rva": 4605632,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180468230",
+  "rva": 4620848,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   },
+   {
+    "name": "Buf1",
+    "off": 184
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetDistanceToClosestPlayer@SpecialCharHandler_FadeAwayFromPlayer@GAME@@IEAAMXZ",
+  "rva": 4641264,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CleanseShrine@StaticShrine@GAME@@UEAAXI@Z",
+  "rva": 4659296,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180474330",
+  "rva": 4670256,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Tick@TickManager@GAME@@QEAAXXZ",
+  "rva": 4765632,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18048D980",
+  "rva": 4774272,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18048EBF0",
+  "rva": 4778992,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 152
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180495DF0",
+  "rva": 4808176,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   },
+   {
+    "name": "Size",
+    "off": 128
+   },
+   {
+    "name": "Buffer",
+    "off": 336
+   },
+   {
+    "name": "Src",
+    "off": 1448
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180496980",
+  "rva": 4811136,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 104
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180496D70",
+  "rva": 4812144,
+  "stkvars": [
+   {
+    "name": "Locale",
+    "off": 32
+   },
+   {
+    "name": "ArgList",
+    "off": 40
+   },
+   {
+    "name": "Buffer",
+    "off": 48
+   },
+   {
+    "name": "Format",
+    "off": 2136
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804986D0",
+  "rva": 4818640,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 104
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180498B80",
+  "rva": 4819840,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180498E80",
+  "rva": 4820608,
+  "stkvars": [
+   {
+    "name": "pguid",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804997A0",
+  "rva": 4822944,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180499800",
+  "rva": 4823040,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180499880",
+  "rva": 4823168,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804998E0",
+  "rva": 4823264,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180499A00",
+  "rva": 4823552,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1088
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_180499B60",
+  "rva": 4823904,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18049A030",
+  "rva": 4825136,
+  "stkvars": [
+   {
+    "name": "pszPath",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18049A290",
+  "rva": 4825744,
+  "stkvars": [
+   {
+    "name": "lpSearchFilter",
+    "off": 40
+   },
+   {
+    "name": "dwAdditionalFlags",
+    "off": 48
+   },
+   {
+    "name": "Src",
+    "off": 56
+   },
+   {
+    "name": "lpFileName",
+    "off": 88
+   },
+   {
+    "name": "lpPathName",
+    "off": 152
+   },
+   {
+    "name": "FindFileData",
+    "off": 200
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18049B980",
+  "rva": 4831616,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18049E130",
+  "rva": 4841776,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_18049FF60",
+  "rva": 4849504,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804A3890",
+  "rva": 4864144,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 168
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804A71B0",
+  "rva": 4878768,
+  "stkvars": [
+   {
+    "name": "Size",
+    "off": 4336
+   },
+   {
+    "name": "Src",
+    "off": 4360
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804A8320",
+  "rva": 4883232,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 208
+   },
+   {
+    "name": "Size",
+    "off": 408
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804A98F0",
+  "rva": 4888816,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 80
+   },
+   {
+    "name": "Size",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804ABD50",
+  "rva": 4898128,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804ACE50",
+  "rva": 4902480,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 376
+   },
+   {
+    "name": "Size",
+    "off": 456
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804B0A20",
+  "rva": 4917792,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804B3460",
+  "rva": 4928608,
+  "stkvars": [
+   {
+    "name": "Size",
+    "off": 144
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804B3DC0",
+  "rva": 4931008,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804B54A0",
+  "rva": 4936864,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 144
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804B7120",
+  "rva": 4944160,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 64
+   },
+   {
+    "name": "Size",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804B7950",
+  "rva": 4946256,
+  "stkvars": [
+   {
+    "name": "X",
+    "off": 9720
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804BF950",
+  "rva": 4979024,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   },
+   {
+    "name": "Size",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804C0330",
+  "rva": 4981552,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   },
+   {
+    "name": "Size",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804C07B0",
+  "rva": 4982704,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 128
+   },
+   {
+    "name": "Size",
+    "off": 464
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804C1800",
+  "rva": 4986880,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 216
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804C37B0",
+  "rva": 4994992,
+  "stkvars": [
+   {
+    "name": "Size",
+    "off": 160
+   },
+   {
+    "name": "Src",
+    "off": 440
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804C91B0",
+  "rva": 5018032,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 4416
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804C94C0",
+  "rva": 5018816,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 12416
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804CA9B0",
+  "rva": 5024176,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 304
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804CC150",
+  "rva": 5030224,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 216
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804CF600",
+  "rva": 5043712,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804CF8E0",
+  "rva": 5044448,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 144
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804D2B10",
+  "rva": 5057296,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "sub_1804D9850",
+  "rva": 5085264,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 128
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "capture_current_context",
+  "rva": 5120692,
+  "stkvars": [
+   {
+    "name": "ContextRecord",
+    "off": 32
+   },
+   {
+    "name": "HandlerData",
+    "off": 40
+   },
+   {
+    "name": "EstablisherFrame",
+    "off": 48
+   },
+   {
+    "name": "ImageBase",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "capture_previous_context",
+  "rva": 5120804,
+  "stkvars": [
+   {
+    "name": "ContextRecord",
+    "off": 32
+   },
+   {
+    "name": "HandlerData",
+    "off": 40
+   },
+   {
+    "name": "EstablisherFrame",
+    "off": 48
+   },
+   {
+    "name": "ImageBase",
+    "off": 96
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?cancel_current_task@Concurrency@@YAXXZ",
+  "rva": 5121208,
+  "stkvars": [
+   {
+    "name": "pExceptionObject",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?cancel_current_task@Concurrency@@YAXXZ_0",
+  "rva": 5121240,
+  "stkvars": [
+   {
+    "name": "pExceptionObject",
+    "off": 32
+   }
+  ]
+ }
+]

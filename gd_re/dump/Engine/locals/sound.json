@@ -1,0 +1,47 @@
+[
+ {
+  "lvars": [],
+  "name": "?Initialize@SoundManager@GAME@@QEAA_NPEAVEWindow@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1775104,
+  "stkvars": [
+   {
+    "name": "LibFileName",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Dump@SoundManager@GAME@@QEAAXXZ",
+  "rva": 1777536,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   },
+   {
+    "name": "Src",
+    "off": 192
+   },
+   {
+    "name": "Buffer",
+    "off": 808
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DisplayStats@SoundManager@GAME@@AEBAXXZ",
+  "rva": 1779280,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 104
+   },
+   {
+    "name": "Buffer",
+    "off": 376
+   }
+  ]
+ }
+]

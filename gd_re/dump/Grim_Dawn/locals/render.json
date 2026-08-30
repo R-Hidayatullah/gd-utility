@@ -1,0 +1,32 @@
+[
+ {
+  "lvars": [],
+  "name": "s_mmCameraNearPlane",
+  "rva": 728464,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 56
+   },
+   {
+    "name": "Size",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "s_WidgetConsole_Render",
+  "rva": 2495216,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 216
+   },
+   {
+    "name": "Buffer",
+    "off": 280
+   }
+  ]
+ }
+]

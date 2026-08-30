@@ -1,0 +1,57 @@
+[
+ {
+  "lvars": [],
+  "name": "?SetDirectoryTextureReduction@GraphicsEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H@Z",
+  "rva": 606096,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveRenderSurface@GraphicsEngine@GAME@@QEBA_NPEBDW4FileFormat@Image@2@PEAVRenderSurface@2@@Z",
+  "rva": 609552,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Create@Image@GAME@@QEAAXIIW4Format@12@PEBX@Z",
+  "rva": 1169440,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@Image@GAME@@QEAA?AW4Error@12@PEBDW4Format@12@@Z",
+  "rva": 1169648,
+  "stkvars": [
+   {
+    "name": "Stream",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WriteTGA@Image@GAME@@QEBA_NAEAVBinaryWriter@2@@Z",
+  "rva": 1170816,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1104
+   }
+  ]
+ }
+]

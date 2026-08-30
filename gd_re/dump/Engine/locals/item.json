@@ -1,0 +1,13 @@
+[
+ {
+  "lvars": [],
+  "name": "?SetPlayerInfo@GameInfo@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0AEBV?$vector@VGameInfoAttachedInventoryItem@GAME@@@mem@@H0_NH0@Z",
+  "rva": 575120,
+  "stkvars": [
+   {
+    "name": "MultiByteStr",
+    "off": 40
+   }
+  ]
+ }
+]

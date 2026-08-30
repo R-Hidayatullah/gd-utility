@@ -1,0 +1,108 @@
+[
+ {
+  "name": "GetFileAttributesExA",
+  "rva": 3133960,
+  "type": "BOOL (__stdcall *)(LPCSTR lpFileName, GET_FILEEX_INFO_LEVELS fInfoLevelId, LPVOID lpFileInformation)"
+ },
+ {
+  "name": "SetFileAttributesA",
+  "rva": 3134616,
+  "type": "BOOL (__stdcall *)(LPCSTR lpFileName, DWORD dwFileAttributes)"
+ },
+ {
+  "name": "aSkyModifier2f2",
+  "rva": 3173264,
+  "type": "const char[]"
+ },
+ {
+  "name": "aGroundModifier",
+  "rva": 3173344,
+  "type": "const char[]"
+ },
+ {
+  "name": "Buffer",
+  "rva": 3177292,
+  "type": "const char[2]"
+ },
+ {
+  "name": "aSkilltargetres",
+  "rva": 3251496
+ },
+ {
+  "name": "aSkillactivesta",
+  "rva": 3252512
+ },
+ {
+  "name": "aSkillstateupda",
+  "rva": 3252552
+ },
+ {
+  "name": "aSkillcombochar",
+  "rva": 3252584
+ },
+ {
+  "name": "aSkillaugmentup",
+  "rva": 3252624
+ },
+ {
+  "name": "a12MonsterSkill",
+  "rva": 3280624
+ },
+ {
+  "name": "a13MonsterSkill",
+  "rva": 3280648
+ },
+ {
+  "name": "a06PlayerSkills",
+  "rva": 3280792
+ },
+ {
+  "name": "a07PlayerSkills",
+  "rva": 3280816
+ },
+ {
+  "name": "a16SkillUsed",
+  "rva": 3280936
+ },
+ {
+  "name": "a15SkillStats",
+  "rva": 3280992
+ },
+ {
+  "name": "aBufferloadEffe",
+  "rva": 3963063
+ },
+ {
+  "name": "lpBuffer",
+  "rva": 4267968,
+  "type": "LPSTR"
+ },
+ {
+  "name": "?kHeadingMonsterSkillUsedByType@GAME@@3PEBDEB",
+  "rva": 4278256
+ },
+ {
+  "name": "?kHeadingMonsterSkill@GAME@@3PEBDEB",
+  "rva": 4278264
+ },
+ {
+  "name": "?kHeadingSkills@GAME@@3PEBDEB",
+  "rva": 4278272
+ },
+ {
+  "name": "?kHeadingSkillsUsedByType@GAME@@3PEBDEB",
+  "rva": 4278296
+ },
+ {
+  "name": "?kHeadingPlayerSkillUsedByType@GAME@@3PEBDEB",
+  "rva": 4278336
+ },
+ {
+  "name": "?kHeadingPlayerSkill@GAME@@3PEBDEB",
+  "rva": 4278344
+ },
+ {
+  "name": "aAurayresultcal",
+  "rva": 4288496
+ }
+]

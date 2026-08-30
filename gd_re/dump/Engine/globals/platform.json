@@ -1,0 +1,357 @@
+[
+ {
+  "name": "SetThreadPriority",
+  "rva": 3133896,
+  "type": "BOOL (__stdcall *)(HANDLE hThread, int nPriority)"
+ },
+ {
+  "name": "SetThreadAffinityMask",
+  "rva": 3134016,
+  "type": "DWORD_PTR (__stdcall *)(HANDLE hThread, DWORD_PTR dwThreadAffinityMask)"
+ },
+ {
+  "name": "GetCurrentThread",
+  "rva": 3134024,
+  "type": "HANDLE (__stdcall *)()"
+ },
+ {
+  "name": "InitializeCriticalSection",
+  "rva": 3134200,
+  "type": "void (__stdcall *)(LPCRITICAL_SECTION lpCriticalSection)"
+ },
+ {
+  "name": "DeleteCriticalSection",
+  "rva": 3134208,
+  "type": "void (__stdcall *)(LPCRITICAL_SECTION lpCriticalSection)"
+ },
+ {
+  "name": "EnterCriticalSection",
+  "rva": 3134216,
+  "type": "void (__stdcall *)(LPCRITICAL_SECTION lpCriticalSection)"
+ },
+ {
+  "name": "LeaveCriticalSection",
+  "rva": 3134224,
+  "type": "void (__stdcall *)(LPCRITICAL_SECTION lpCriticalSection)"
+ },
+ {
+  "name": "Thread32First",
+  "rva": 3134272,
+  "type": "BOOL (__stdcall *)(HANDLE hSnapshot, LPTHREADENTRY32 lpte)"
+ },
+ {
+  "name": "OpenThread",
+  "rva": 3134280,
+  "type": "HANDLE (__stdcall *)(DWORD dwDesiredAccess, BOOL bInheritHandle, DWORD dwThreadId)"
+ },
+ {
+  "name": "GetThreadTimes",
+  "rva": 3134288,
+  "type": "BOOL (__stdcall *)(HANDLE hThread, LPFILETIME lpCreationTime, LPFILETIME lpExitTime, LPFILETIME lpKernelTime, LPFILETIME lpUserTime)"
+ },
+ {
+  "name": "GetThreadPriority",
+  "rva": 3134296,
+  "type": "int (__stdcall *)(HANDLE hThread)"
+ },
+ {
+  "name": "Thread32Next",
+  "rva": 3134304,
+  "type": "BOOL (__stdcall *)(HANDLE hSnapshot, LPTHREADENTRY32 lpte)"
+ },
+ {
+  "name": "GetCurrentThreadId",
+  "rva": 3134312,
+  "type": "DWORD (__stdcall *)()"
+ },
+ {
+  "name": "CreateMutexW",
+  "rva": 3134328,
+  "type": "HANDLE (__stdcall *)(LPSECURITY_ATTRIBUTES lpMutexAttributes, BOOL bInitialOwner, LPCWSTR lpName)"
+ },
+ {
+  "name": "ReleaseMutex",
+  "rva": 3134336,
+  "type": "BOOL (__stdcall *)(HANDLE hMutex)"
+ },
+ {
+  "name": "CreateThread",
+  "rva": 3134352,
+  "type": "HANDLE (__stdcall *)(LPSECURITY_ATTRIBUTES lpThreadAttributes, SIZE_T dwStackSize, LPTHREAD_START_ROUTINE lpStartAddress, LPVOID lpParameter, DWORD dwCreationFlags, LPDWORD lpThreadId)"
+ },
+ {
+  "name": "SwitchToThread",
+  "rva": 3134360,
+  "type": "BOOL (__stdcall *)()"
+ },
+ {
+  "name": "TryEnterCriticalSection",
+  "rva": 3134448,
+  "type": "BOOL (__stdcall *)(LPCRITICAL_SECTION lpCriticalSection)"
+ },
+ {
+  "name": "DisableThreadLibraryCalls",
+  "rva": 3134512,
+  "type": "BOOL (__stdcall *)(HMODULE hLibModule)"
+ },
+ {
+  "name": "__imp___vcrt_InitializeCriticalSectionEx",
+  "rva": 3135544
+ },
+ {
+  "name": "aMainThread",
+  "rva": 3186176
+ },
+ {
+  "name": "aGogFriendListR_1",
+  "rva": 3194624
+ },
+ {
+  "name": "aGogAuthenticat",
+  "rva": 3194664
+ },
+ {
+  "name": "aGogFriendListR",
+  "rva": 3194696
+ },
+ {
+  "name": "aGogFriendListR_0",
+  "rva": 3194736
+ },
+ {
+  "name": "aGogAuthenticat_0",
+  "rva": 3194824
+ },
+ {
+  "name": "aGogAuthenticat_1",
+  "rva": 3194856
+ },
+ {
+  "name": "aGogStatsAndAch",
+  "rva": 3194928
+ },
+ {
+  "name": "aGogErrorEnteri",
+  "rva": 3195000
+ },
+ {
+  "name": "aGogStatsAndAch_0",
+  "rva": 3195144
+ },
+ {
+  "name": "aGogLluI",
+  "rva": 3195384,
+  "type": "const char[]"
+ },
+ {
+  "name": "aGogLlu",
+  "rva": 3195400,
+  "type": "const char[]"
+ },
+ {
+  "name": "aGogsocketCompr",
+  "rva": 3195432
+ },
+ {
+  "name": "aGogsocketPacke",
+  "rva": 3195464
+ },
+ {
+  "name": "aGogsocketAttem",
+  "rva": 3195520
+ },
+ {
+  "name": "aSteamsocketDro",
+  "rva": 3195648
+ },
+ {
+  "name": "aGogsocketAttem_0",
+  "rva": 3195744
+ },
+ {
+  "name": "aConnectedToGog",
+  "rva": 3212128
+ },
+ {
+  "name": "aSteamauthrespo",
+  "rva": 3248064
+ },
+ {
+  "name": "aSteamauthreque",
+  "rva": 3248088
+ },
+ {
+  "name": "aThreadS0x04x01",
+  "rva": 3260728,
+  "type": "const char[]"
+ },
+ {
+  "name": "aMainThreadS0x0",
+  "rva": 3260760
+ },
+ {
+  "name": "aMainThreadSlee",
+  "rva": 3262240
+ },
+ {
+  "name": "aILoadThreads",
+  "rva": 3265928,
+  "type": "const char[]"
+ },
+ {
+  "name": "aThread0x04xDS",
+  "rva": 3279768,
+  "type": "const char[]"
+ },
+ {
+  "name": "aSTimerLogBegin",
+  "rva": 3280312
+ },
+ {
+  "name": "aSTimerLogIsDMi",
+  "rva": 3280408
+ },
+ {
+  "name": "aSTimerLogExcee",
+  "rva": 3280480
+ },
+ {
+  "name": "aUdpThreadRecvE",
+  "rva": 3284088
+ },
+ {
+  "name": "??_7SystemTimer@GAME@@6B@",
+  "rva": 3366592
+ },
+ {
+  "name": "??_7GameTimer@GAME@@6B@",
+  "rva": 3366600
+ },
+ {
+  "name": "??_7Timer@GAME@@6B@",
+  "rva": 3366608
+ },
+ {
+  "name": "aAMutexHasBeenS",
+  "rva": 3410672
+ },
+ {
+  "name": "aThread",
+  "rva": 3411140
+ },
+ {
+  "name": "aThreadeventCpp",
+  "rva": 3422112
+ },
+ {
+  "name": "aAchievementisu",
+  "rva": 3948898
+ },
+ {
+  "name": "aAchievementres",
+  "rva": 3949005
+ },
+ {
+  "name": "aAchievementunl",
+  "rva": 3949041
+ },
+ {
+  "name": "aDestroyGogGame",
+  "rva": 3984729
+ },
+ {
+  "name": "aDisplayThreadm",
+  "rva": 3989590
+ },
+ {
+  "name": "aGetGogGameSape",
+  "rva": 4006554
+ },
+ {
+  "name": "aGettimeTimerGa",
+  "rva": 4092289
+ },
+ {
+  "name": "aOwnsdlcGogGame",
+  "rva": 4132922
+ },
+ {
+  "name": "aRefreshGogfrie",
+  "rva": 4147855
+ },
+ {
+  "name": "aResetTimerGame",
+  "rva": 4168237
+ },
+ {
+  "name": "aSigninGogGameQ",
+  "rva": 4208653
+ },
+ {
+  "name": "aUpdateThreadmo",
+  "rva": 4222763
+ },
+ {
+  "name": "aUpdateTimerGam",
+  "rva": 4222800
+ },
+ {
+  "name": "__IMPORT_DESCRIPTOR_Galaxy64",
+  "rva": 4240320
+ },
+ {
+  "name": "aGalaxy64Dll",
+  "rva": 4245142
+ },
+ {
+  "name": "aThread_0",
+  "rva": 4257048
+ },
+ {
+  "name": "aIttThreadSetNa",
+  "rva": 4257680
+ },
+ {
+  "name": "aIttThreadSetNa_0",
+  "rva": 4257704
+ },
+ {
+  "name": "aIttThreadIgnor",
+  "rva": 4257728
+ },
+ {
+  "name": "CriticalSection",
+  "rva": 4267856,
+  "type": "struct _RTL_CRITICAL_SECTION"
+ },
+ {
+  "name": "?criticalSection@LocalizationManager@GAME@@0VCriticalSection@2@A",
+  "rva": 4280528
+ },
+ {
+  "name": "lpCriticalSection",
+  "rva": 4280544,
+  "type": "LPCRITICAL_SECTION"
+ },
+ {
+  "name": "?s_criticalSection@?$Singleton@VEventManager@GAME@@@GAME@@0PEAVCriticalSection@2@EA",
+  "rva": 4297392
+ },
+ {
+  "name": "?s_criticalSection@?$Singleton@VAsyncWorker@GAME@@@GAME@@0PEAVCriticalSection@2@EA",
+  "rva": 4297432
+ },
+ {
+  "name": "?s_criticalSection@?$Singleton@VCPUCoreDetector@GAME@@@GAME@@0PEAVCriticalSection@2@EA",
+  "rva": 4297456
+ },
+ {
+  "name": "?s_instance@?$Singleton@VCPUCoreDetector@GAME@@@GAME@@0PEAVCPUCoreDetector@2@EA",
+  "rva": 4297464,
+  "type": "GAME::CPUCoreDetector *"
+ },
+ {
+  "name": "?s_criticalSection@?$Singleton@VTracker@GAME@@@GAME@@0PEAVCriticalSection@2@EA",
+  "rva": 4303024
+ }
+]

@@ -1,0 +1,1202 @@
+[
+ {
+  "name": "?GetEntity@UniqueIdMap@GAME@@QEBAPEAVEntity@2@AEBVUniqueId@2@@Z",
+  "rva": 2703520
+ },
+ {
+  "name": "?Get@?$Singleton@VObjectManager@GAME@@@GAME@@SAPEAVObjectManager@2@XZ",
+  "rva": 2704072
+ },
+ {
+  "name": "?DestroyObjectEx@ObjectManager@GAME@@QEAAXPEAVObject@2@PEBDH@Z",
+  "rva": 2704176
+ },
+ {
+  "name": "?CreateObjectFromFile@ObjectManager@GAME@@QEAAPEAVObject@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I_N@Z",
+  "rva": 2704184
+ },
+ {
+  "name": "?classInfo@Entity@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2704344
+ },
+ {
+  "name": "?GetCoords@Entity@GAME@@QEBA?AVWorldCoords@2@XZ",
+  "rva": 2704960
+ },
+ {
+  "name": "?CharacterDataLogEnable@Engine@GAME@@QEAAX_N@Z",
+  "rva": 2705080
+ },
+ {
+  "name": "?CharacterCommandLogEnable@Engine@GAME@@QEAAX_N@Z",
+  "rva": 2705088
+ },
+ {
+  "name": "?CreateObjectID@ObjectManager@GAME@@QEAAIXZ",
+  "rva": 2705360
+ },
+ {
+  "name": "?Update@Entity@GAME@@QEAAXH@Z",
+  "rva": 2705848
+ },
+ {
+  "name": "?classInfo@Actor@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2706376
+ },
+ {
+  "name": "?IsVisible@Entity@GAME@@QEBA_NXZ",
+  "rva": 2706384
+ },
+ {
+  "name": "?GetUniqueID@Entity@GAME@@QEAAAEBVUniqueId@2@XZ",
+  "rva": 2706392
+ },
+ {
+  "name": "?GetOwner@Entity@GAME@@QEBAIXZ",
+  "rva": 2707184
+ },
+ {
+  "name": "?IsRestored@Entity@GAME@@QEBA_NXZ",
+  "rva": 2707408
+ },
+ {
+  "name": "?CacheObjectEx@ObjectManager@GAME@@QEAAPEAVObject@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBDH@Z",
+  "rva": 2707416
+ },
+ {
+  "name": "?Release@ObjectManager@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2707424
+ },
+ {
+  "name": "?LoadObjectData@ObjectManager@GAME@@QEAA_NPEAVObject@2@@Z",
+  "rva": 2707432
+ },
+ {
+  "name": "?GetNumAttachedEntities@Entity@GAME@@QEAAHXZ",
+  "rva": 2708520
+ },
+ {
+  "name": "?GetAttachedEntity@Entity@GAME@@QEAAPEAV12@H@Z",
+  "rva": 2708528
+ },
+ {
+  "name": "?DestroyPendingObjects@ObjectManager@GAME@@QEAAXI@Z",
+  "rva": 2708704
+ },
+ {
+  "name": "?SetCastsShadows@Actor@GAME@@QEAAX_N@Z",
+  "rva": 2709112
+ },
+ {
+  "name": "?GetId@SmartObjectId@GAME@@QEBAIXZ",
+  "rva": 2709568
+ },
+ {
+  "name": "?Activate@Entity@GAME@@QEAAX_N@Z",
+  "rva": 2709576
+ },
+ {
+  "name": "?GetIdList@SmartObjectIdList@GAME@@QEAA?AV?$vector@I@mem@@XZ",
+  "rva": 2709584
+ },
+ {
+  "name": "?GetParentId@ActorConfigCommand@GAME@@QEBA?BIXZ",
+  "rva": 2709616
+ },
+ {
+  "name": "?GetReplicationResult@SmartObjectId@GAME@@QEAA_NXZ",
+  "rva": 2709656
+ },
+ {
+  "name": "__imp_?QueryActionPermission@CharacterAction@GAME@@UEBA?AW4CharacterActionPermission@2@PEAV12@0@Z",
+  "rva": 2709712
+ },
+ {
+  "name": "?SetOutlineColor@Actor@GAME@@QEAAXAEBVColor@2@@Z",
+  "rva": 2710704
+ },
+ {
+  "name": "?GetIconPosition@Actor@GAME@@QEBAHXZ",
+  "rva": 2710712
+ },
+ {
+  "name": "?DoCharacterProcessing@Engine@GAME@@QEBA_NXZ",
+  "rva": 2710872
+ },
+ {
+  "name": "?EnableCharacterProcessing@Engine@GAME@@QEAAXXZ",
+  "rva": 2710880
+ },
+ {
+  "name": "?DisableCharacterProcessing@Engine@GAME@@QEAAXXZ",
+  "rva": 2710888
+ },
+ {
+  "name": "?GetDescriptionTag@Actor@GAME@@QEBAPEBDXZ",
+  "rva": 2710968
+ },
+ {
+  "name": "?SendTransmuteItemsCmd@ControllerCharacter@GAME@@QEAAXAEBV?$map@IV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@I@Z",
+  "rva": 2711576
+ },
+ {
+  "name": "?AllowDualWieldWeapons@Character@GAME@@QEAAXW4EquipmentHandTypes@2@@Z",
+  "rva": 2711704
+ },
+ {
+  "name": "?GetPlayStats@Character@GAME@@QEAAAEAVPlayStats@2@XZ",
+  "rva": 2711728
+ },
+ {
+  "name": "?GetPathPosition@Character@GAME@@QEBA?AVWorldVec3@2@XZ",
+  "rva": 2711864
+ },
+ {
+  "name": "?GetCurrentMoney@Character@GAME@@QEBA?BIXZ",
+  "rva": 2712040
+ },
+ {
+  "name": "?GetLifeLimit@Character@GAME@@QEBA?BMXZ",
+  "rva": 2712048
+ },
+ {
+  "name": "?GetManaLimit@Character@GAME@@QEBA?BMXZ",
+  "rva": 2712056
+ },
+ {
+  "name": "?SetGod@Character@GAME@@QEAAX_N@Z",
+  "rva": 2712192
+ },
+ {
+  "name": "?SetInvincible@Character@GAME@@QEAAX_N@Z",
+  "rva": 2712200
+ },
+ {
+  "name": "?SetOmnipotent@Character@GAME@@QEAAX_N@Z",
+  "rva": 2712216
+ },
+ {
+  "name": "?GetControllerId@Character@GAME@@QEBA?BIXZ",
+  "rva": 2712224
+ },
+ {
+  "name": "?GetDurationDamageMgr@Character@GAME@@QEAAAEAVDurationDamageManager@2@XZ",
+  "rva": 2712232
+ },
+ {
+  "name": "?AddSkillPoints@Character@GAME@@QEAAXI@Z",
+  "rva": 2712248
+ },
+ {
+  "name": "?FindSkillId@Character@GAME@@QEBA?BIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2712256
+ },
+ {
+  "name": "?AddDevotionPoints@Character@GAME@@QEAAXI@Z",
+  "rva": 2712264
+ },
+ {
+  "name": "?AddTotalDevotionPoints@Character@GAME@@QEAAXI@Z",
+  "rva": 2712272
+ },
+ {
+  "name": "?RemoveDevotionPoints@Character@GAME@@QEAAXI@Z",
+  "rva": 2712280
+ },
+ {
+  "name": "?RemoveTotalDevotionPoints@Character@GAME@@QEAAXI@Z",
+  "rva": 2712288
+ },
+ {
+  "name": "?AddModifierPoints@Character@GAME@@QEAAXI@Z",
+  "rva": 2712312
+ },
+ {
+  "name": "?HasModifierPointsInUse@Character@GAME@@QEBA_NXZ",
+  "rva": 2712320
+ },
+ {
+  "name": "?ResetModifierPoints@Character@GAME@@QEAAXXZ",
+  "rva": 2712328
+ },
+ {
+  "name": "?SetIgnoreEquipmentRequirements@ControllerCharacter@GAME@@QEAAX_N@Z",
+  "rva": 2712416
+ },
+ {
+  "name": "?SetInvisible@Character@GAME@@QEAAX_N@Z",
+  "rva": 2712424
+ },
+ {
+  "name": "?GetSkillManager@Character@GAME@@QEAAAEAVSkillManager@2@XZ",
+  "rva": 2712488
+ },
+ {
+  "name": "?IncrementCharacterStrength@ControllerCharacter@GAME@@QEAAXXZ",
+  "rva": 2712496
+ },
+ {
+  "name": "?IncrementCharacterLife@ControllerCharacter@GAME@@QEAAXH@Z",
+  "rva": 2712504
+ },
+ {
+  "name": "?GetStrengthLifeIncrement@Character@GAME@@QEBAMXZ",
+  "rva": 2712512
+ },
+ {
+  "name": "?IncrementCharacterIntelligence@ControllerCharacter@GAME@@QEAAXXZ",
+  "rva": 2712520
+ },
+ {
+  "name": "?GetIntelligenceLifeIncrement@Character@GAME@@QEBAMXZ",
+  "rva": 2712528
+ },
+ {
+  "name": "?IncrementCharacterDexterity@ControllerCharacter@GAME@@QEAAXXZ",
+  "rva": 2712536
+ },
+ {
+  "name": "?GetDexterityLifeIncrement@Character@GAME@@QEBAMXZ",
+  "rva": 2712544
+ },
+ {
+  "name": "?IncrementCharacterMana@ControllerCharacter@GAME@@QEAAXXZ",
+  "rva": 2712552
+ },
+ {
+  "name": "?GetInventoryReplica@Character@GAME@@QEBAXAEAV?$vector@UInventoryReplica@GAME@@@mem@@@Z",
+  "rva": 2712568
+ },
+ {
+  "name": "?SetPlayerCharacterClass@Player@GAME@@QEAAXW4PlayerCharacterClassType@2@@Z",
+  "rva": 2712712
+ },
+ {
+  "name": "?GetSpawnPoint@Character@GAME@@QEBAAEBVWorldCoords@2@XZ",
+  "rva": 2712912
+ },
+ {
+  "name": "?GetNewCharacterTimeOfDay@GameEngine@GAME@@QEBAMXZ",
+  "rva": 2712968
+ },
+ {
+  "name": "?SetPlayerCharacterClass@Player@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2713016
+ },
+ {
+  "name": "?AddMoney@Character@GAME@@QEAAXI@Z",
+  "rva": 2713048
+ },
+ {
+  "name": "?SubtractMoney@Character@GAME@@QEAA?BII@Z",
+  "rva": 2713056
+ },
+ {
+  "name": "?AddTribute@Character@GAME@@QEAAXI@Z",
+  "rva": 2713064
+ },
+ {
+  "name": "?SubtractTribute@Character@GAME@@QEAA?BII@Z",
+  "rva": 2713072
+ },
+ {
+  "name": "?GetCurrentTribute@Character@GAME@@QEBA?BIXZ",
+  "rva": 2713080
+ },
+ {
+  "name": "?ShowErrorMessages@Character@GAME@@QEAAX_N@Z",
+  "rva": 2713096
+ },
+ {
+  "name": "?classInfo@Character@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2713152
+ },
+ {
+  "name": "?classInfo@AmbientCharacter@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2713224
+ },
+ {
+  "name": "?IsPathing@Character@GAME@@QEBA_NXZ",
+  "rva": 2713352
+ },
+ {
+  "name": "?GetFactionPack@Character@GAME@@QEAAAEAVFactionPack@2@XZ",
+  "rva": 2713360
+ },
+ {
+  "name": "?classInfo@FixedActor@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2713400
+ },
+ {
+  "name": "?GetFaction@Character@GAME@@QEBA?AW4FactionType@2@XZ",
+  "rva": 2713440
+ },
+ {
+  "name": "?IsMoving@Character@GAME@@QEBA_NXZ",
+  "rva": 2713512
+ },
+ {
+  "name": "?IsAttackMoving@Character@GAME@@QEBA_NXZ",
+  "rva": 2713520
+ },
+ {
+  "name": "?CanInterruptMovement@Character@GAME@@QEBA_NXZ",
+  "rva": 2713528
+ },
+ {
+  "name": "?SetRotationSpeedMultiplier@Character@GAME@@QEAAXM@Z",
+  "rva": 2713576
+ },
+ {
+  "name": "?GetSkillMasteriesAllowed@Character@GAME@@QEBA?BIXZ",
+  "rva": 2713592
+ },
+ {
+  "name": "?StopMoving@Character@GAME@@QEAAX_N0@Z",
+  "rva": 2713608
+ },
+ {
+  "name": "?IsTeleporting@Character@GAME@@QEBA_NXZ",
+  "rva": 2713672
+ },
+ {
+  "name": "?AreMessagesVisible@Character@GAME@@QEBA_NXZ",
+  "rva": 2713728
+ },
+ {
+  "name": "?GetCurrentMana@Character@GAME@@QEBA?BMXZ",
+  "rva": 2713736
+ },
+ {
+  "name": "?GetCurrentLife@Character@GAME@@QEBA?BNXZ",
+  "rva": 2713744
+ },
+ {
+  "name": "?GetActionStateAsText@Character@GAME@@QEBA?BV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2713752
+ },
+ {
+  "name": "?GetLastHitFrame@Character@GAME@@QEBAIXZ",
+  "rva": 2713832
+ },
+ {
+  "name": "?GetDamageMultiplier@Character@GAME@@QEBAMXZ",
+  "rva": 2713840
+ },
+ {
+  "name": "?IsCharacterInNonPvpArea@GameEngine@GAME@@QEBA_NPEAVCharacter@2@@Z",
+  "rva": 2713960
+ },
+ {
+  "name": "?IsFoe@FactionManager@GAME@@QEAA_NPEAVCharacter@2@0_N@Z",
+  "rva": 2713976
+ },
+ {
+  "name": "?PassLootFilter@Item@GAME@@QEBA_NW4ItemIgnore@InGameUIActorCapture@2@@Z",
+  "rva": 2713984
+ },
+ {
+  "name": "?IsControllingCharacter@Character@GAME@@QEBA_NXZ",
+  "rva": 2714000
+ },
+ {
+  "name": "?GetUsableRange@Character@GAME@@QEBAMM@Z",
+  "rva": 2714008
+ },
+ {
+  "name": "?GetUsableRange@FixedActor@GAME@@QEBAMM@Z",
+  "rva": 2714016
+ },
+ {
+  "name": "?CharacterExperienceOutbound@GameEngine@GAME@@QEAAXII@Z",
+  "rva": 2714160
+ },
+ {
+  "name": "?GetItemCount@Character@GAME@@QEBAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@1AEAV?$vector@I@6@_N33@Z",
+  "rva": 2714224
+ },
+ {
+  "name": "?RequestAttack@Character@GAME@@QEAAXII@Z",
+  "rva": 2714232
+ },
+ {
+  "name": "?TakeItemFromCharacter@Character@GAME@@QEAAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H_N111@Z",
+  "rva": 2714536
+ },
+ {
+  "name": "?GetSkillMasteries@Character@GAME@@QEBAXAEAV?$vector@I@mem@@@Z",
+  "rva": 2714576
+ },
+ {
+  "name": "?GetCombatManager@Character@GAME@@QEAAAEAVCombatManager@2@XZ",
+  "rva": 2714984
+ },
+ {
+  "name": "?DisableMovement@Character@GAME@@QEAAXXZ",
+  "rva": 2715176
+ },
+ {
+  "name": "?GetAttachedItems@Character@GAME@@QEBAAEBV?$vector@VEquipManagerContainer@GAME@@@mem@@XZ",
+  "rva": 2715192
+ },
+ {
+  "name": "?SetInventoryReplica@Character@GAME@@QEAAXAEBV?$vector@UInventoryReplica@GAME@@@mem@@@Z",
+  "rva": 2715200
+ },
+ {
+  "name": "?SetFaction@Character@GAME@@QEAAXW4FactionType@2@@Z",
+  "rva": 2715216
+ },
+ {
+  "name": "?SetMenuCharacter@Character@GAME@@QEAAXXZ",
+  "rva": 2715224
+ },
+ {
+  "name": "??0SpawnAction@GAME@@QEAA@I@Z",
+  "rva": 2715416
+ },
+ {
+  "name": "??1SpawnAction@GAME@@UEAA@XZ",
+  "rva": 2715616
+ },
+ {
+  "name": "?LocalHandleAction@ControllerBaseCharacter@GAME@@QEAAXPEAVCharacterAction@2@@Z",
+  "rva": 2715648
+ },
+ {
+  "name": "??0ShowCharacterConfigCmd@GAME@@QEAA@I_N@Z",
+  "rva": 2716016
+ },
+ {
+  "name": "??1SpawnObjectConfigCmd@GAME@@UEAA@XZ",
+  "rva": 2716304
+ },
+ {
+  "name": "??1ShowCharacterConfigCmd@GAME@@UEAA@XZ",
+  "rva": 2716472
+ },
+ {
+  "name": "?classInfo@ControllerBaseCharacter@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2717048
+ },
+ {
+  "name": "__imp_?Finish@CharacterActionBase@GAME@@UEAAXXZ",
+  "rva": 2717072
+ },
+ {
+  "name": "__imp_?PendingActionAborted@CharacterActionBase@GAME@@UEAAXXZ",
+  "rva": 2717080
+ },
+ {
+  "name": "__imp_?ActionAborted@CharacterActionBase@GAME@@UEAAXXZ",
+  "rva": 2717088
+ },
+ {
+  "name": "__imp_?IsActive@CharacterActionBase@GAME@@UEBA_NXZ",
+  "rva": 2717096
+ },
+ {
+  "name": "__imp_?GetType@CharacterActionBase@GAME@@UEAA?AW4CharacterActionType@2@XZ",
+  "rva": 2717136
+ },
+ {
+  "name": "__imp_?GetPreAction@CharacterActionBase@GAME@@UEAAPEAVCharacterAction@2@XZ",
+  "rva": 2717144
+ },
+ {
+  "name": "__imp_?GetBlendTime@CharacterActionBase@GAME@@UEAAMXZ",
+  "rva": 2717152
+ },
+ {
+  "name": "__imp_?GetParentId@CharacterActionBase@GAME@@UEAAIXZ",
+  "rva": 2717160
+ },
+ {
+  "name": "__imp_?QueryActionPermission@AttackAction@GAME@@UEBA?AW4CharacterActionPermission@2@PEAVCharacterAction@2@0@Z",
+  "rva": 2717392
+ },
+ {
+  "name": "__imp_?Execute@SpawnAction@GAME@@UEAAXXZ",
+  "rva": 2717872
+ },
+ {
+  "name": "__imp_?ToString@SpawnAction@GAME@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2717896
+ },
+ {
+  "name": "__imp_?Execute@SpawnObjectConfigCmd@GAME@@UEAAXXZ",
+  "rva": 2718392
+ },
+ {
+  "name": "__imp_?Execute@ShowCharacterConfigCmd@GAME@@UEAAXXZ",
+  "rva": 2718680
+ },
+ {
+  "name": "?GetUIActorDescriptionRedirectId@Monster@GAME@@QEBAIXZ",
+  "rva": 2726920
+ },
+ {
+  "name": "?GetTotalCharAttribute@Character@GAME@@QEBAMW4CharAttributeType@2@@Z",
+  "rva": 2726944
+ },
+ {
+  "name": "?GetCurrentLifeInt@Character@GAME@@QEBAIXZ",
+  "rva": 2726952
+ },
+ {
+  "name": "?GetUpperHealthDisplayPercentage@Character@GAME@@QEBAMXZ",
+  "rva": 2726960
+ },
+ {
+  "name": "?GetLowerHealthDisplayPercentage@Character@GAME@@QEBAMXZ",
+  "rva": 2726968
+ },
+ {
+  "name": "?IsFriend@FactionManager@GAME@@QEAA_NPEAVCharacter@2@0@Z",
+  "rva": 2726992
+ },
+ {
+  "name": "?SendAddItemToInventory@ControllerCharacter@GAME@@QEAAXI@Z",
+  "rva": 2727056
+ },
+ {
+  "name": "?GetEquipmentCtrl@ControllerCharacter@GAME@@QEAAAEAVEquipmentCtrl@2@XZ",
+  "rva": 2727136
+ },
+ {
+  "name": "?SendRemoveItemFromInventory@ControllerCharacter@GAME@@QEAAXI@Z",
+  "rva": 2727400
+ },
+ {
+  "name": "?DecrementCharacterMana@ControllerCharacter@GAME@@QEAAXXZ",
+  "rva": 2727472
+ },
+ {
+  "name": "?DecrementCharacterStrength@ControllerCharacter@GAME@@QEAAXXZ",
+  "rva": 2727480
+ },
+ {
+  "name": "?DecrementCharacterLife@ControllerCharacter@GAME@@QEAAXH@Z",
+  "rva": 2727488
+ },
+ {
+  "name": "?DecrementCharacterIntelligence@ControllerCharacter@GAME@@QEAAXXZ",
+  "rva": 2727496
+ },
+ {
+  "name": "?DecrementCharacterDexterity@ControllerCharacter@GAME@@QEAAXXZ",
+  "rva": 2727504
+ },
+ {
+  "name": "?GetBaseCharAttributes@Character@GAME@@QEBAXAEAVCharAttributeAccumulator@2@@Z",
+  "rva": 2727552
+ },
+ {
+  "name": "?GetPointsSpent@Character@GAME@@QEBA?BIW4CharAttributeType@2@@Z",
+  "rva": 2727568
+ },
+ {
+  "name": "?GetLifePerStrength@Character@GAME@@QEBAMXZ",
+  "rva": 2727576
+ },
+ {
+  "name": "?GetOriginalCharAttribute@CharacterBio@GAME@@QEBAMW4CharAttributeType@2@@Z",
+  "rva": 2727584
+ },
+ {
+  "name": "?GetCharacterBio@Character@GAME@@QEAAAEAVCharacterBio@2@XZ",
+  "rva": 2727592
+ },
+ {
+  "name": "?GetLifeRegenValue@Character@GAME@@QEBAMMMM@Z",
+  "rva": 2727600
+ },
+ {
+  "name": "?GetLifePerDexterity@Character@GAME@@QEBAMXZ",
+  "rva": 2727608
+ },
+ {
+  "name": "?DesignerCalculatePhysicalDamagePercentage@Character@GAME@@QEBAMM@Z",
+  "rva": 2727616
+ },
+ {
+  "name": "?DesignerCalculatePhysicalDamageBonus@Character@GAME@@QEBAMXZ",
+  "rva": 2727624
+ },
+ {
+  "name": "?DesignerCalculatePierceDamage@Character@GAME@@QEBAMM@Z",
+  "rva": 2727632
+ },
+ {
+  "name": "?DesignerCalculatePhysicalDurationDamage@Character@GAME@@QEBAMM@Z",
+  "rva": 2727640
+ },
+ {
+  "name": "?GetLifePerIntelligence@Character@GAME@@QEBAMXZ",
+  "rva": 2727648
+ },
+ {
+  "name": "?DesignerCalculateMagicalDamage@Character@GAME@@QEBAMM@Z",
+  "rva": 2727656
+ },
+ {
+  "name": "?DesignerCalculateMagicalDurationDamage@Character@GAME@@QEBAMM@Z",
+  "rva": 2727664
+ },
+ {
+  "name": "?GetManaPerIntel@Character@GAME@@QEBAMXZ",
+  "rva": 2727672
+ },
+ {
+  "name": "?GetManaRegenValue@Character@GAME@@QEBAMMMMM@Z",
+  "rva": 2727680
+ },
+ {
+  "name": "?GetModifierPoints@Character@GAME@@QEBA?BIXZ",
+  "rva": 2727688
+ },
+ {
+  "name": "?GetDefenseAttributes@CharacterBio@GAME@@QEBAXAEAVCombatAttributeAccumulator@2@@Z",
+  "rva": 2727712
+ },
+ {
+  "name": "?DesignerCalculateOffensiveAbility@Character@GAME@@QEAAMM@Z",
+  "rva": 2727744
+ },
+ {
+  "name": "?DesignerCalculateProbabilityToHit@Character@GAME@@QEBAMMM@Z",
+  "rva": 2727760
+ },
+ {
+  "name": "?DesignerCalculateCriticalChance@Character@GAME@@QEBAMM@Z",
+  "rva": 2727768
+ },
+ {
+  "name": "?DesignerCalculateDefensiveAbility@Character@GAME@@QEAAMM@Z",
+  "rva": 2727776
+ },
+ {
+  "name": "?GetPhysicalDamageReductionPercent@Character@GAME@@QEBAMXZ",
+  "rva": 2727824
+ },
+ {
+  "name": "?GetElementalDamageReductionPercent@Character@GAME@@QEBAMXZ",
+  "rva": 2727832
+ },
+ {
+  "name": "?GetTotalDamageReductionPercent@Character@GAME@@QEBAMXZ",
+  "rva": 2727840
+ },
+ {
+  "name": "?GetTotalDamageReductionAbsolute@Character@GAME@@QEBAMXZ",
+  "rva": 2727848
+ },
+ {
+  "name": "?GetAllDefenseAttributes@Character@GAME@@QEBAXAEAVCombatAttributeAccumulator@2@@Z",
+  "rva": 2727864
+ },
+ {
+  "name": "?ProcessDefense@CombatAttributeAccumulator@GAME@@QEAAXAEBVCharacter@2@AEBUReductionInfo@2@MM@Z",
+  "rva": 2727872
+ },
+ {
+  "name": "?ContributeTotalResistanceReductionAbsolute@Character@GAME@@QEBAMXZ",
+  "rva": 2727888
+ },
+ {
+  "name": "?ContributeTotalResistanceReductionPercent@Character@GAME@@QEBAMXZ",
+  "rva": 2727896
+ },
+ {
+  "name": "?ContributePhysicalResistanceReductionAbsolute@Character@GAME@@QEBAMXZ",
+  "rva": 2727904
+ },
+ {
+  "name": "?ContributePhysicalResistanceReductionPercent@Character@GAME@@QEBAMXZ",
+  "rva": 2727912
+ },
+ {
+  "name": "?ContributeElementalResistanceReductionAbsolute@Character@GAME@@QEBAMXZ",
+  "rva": 2727920
+ },
+ {
+  "name": "?ContributeElementalResistanceReductionPercent@Character@GAME@@QEBAMXZ",
+  "rva": 2727928
+ },
+ {
+  "name": "?classInfo@ControllerCharacter@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2727936
+ },
+ {
+  "name": "?GetModifier@CharacterBio@GAME@@QEBA?BMW4CharAttributeType@2@@Z",
+  "rva": 2727992
+ },
+ {
+  "name": "?GetRunSpeed@Character@GAME@@QEAA?BM_N@Z",
+  "rva": 2728000
+ },
+ {
+  "name": "?GetTotalCharModifier@Character@GAME@@QEBAMW4CharAttributeType@2@@Z",
+  "rva": 2728008
+ },
+ {
+  "name": "?GetSpellCastSpeed@Character@GAME@@QEAA?BMXZ",
+  "rva": 2728096
+ },
+ {
+  "name": "?GetTotalDamageModifierType@CombatAttributeAccumulator@GAME@@QEAAMPEAVCharacter@2@W4CombatAttributeType@2@W4DamageType@CombatAttribute@2@@Z",
+  "rva": 2728152
+ },
+ {
+  "name": "?DesignerCalculateMeleeBlockChance@Character@GAME@@QEBA_NMMMAEAMAEAVRandomUniform@2@@Z",
+  "rva": 2728192
+ },
+ {
+  "name": "?GetExperiencePoints@Character@GAME@@QEBA?BIXZ",
+  "rva": 2728256
+ },
+ {
+  "name": "?GetText@Conversation@GAME@@QEBAXPEBVConversationStep@2@W4Character_Gender@2@AEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 2728552
+ },
+ {
+  "name": "?GetVisibleFaction@Character@GAME@@QEBA?AW4FactionType@2@XZ",
+  "rva": 2728640
+ },
+ {
+  "name": "?GetActionType@CharacterActionHandler@GAME@@QEAA?AW4CharacterActionType@2@XZ",
+  "rva": 2728656
+ },
+ {
+  "name": "?GetActionHandler@Character@GAME@@QEAAPEAVCharacterActionHandler@2@XZ",
+  "rva": 2728664
+ },
+ {
+  "name": "?CheckPlayerAction@GameEngine@GAME@@QEBA?AW4CharacterActionPermission@2@W4CharacterActionType@2@0@Z",
+  "rva": 2728672
+ },
+ {
+  "name": "?GetDevotionPoints@Character@GAME@@QEBA?BIXZ",
+  "rva": 2728720
+ },
+ {
+  "name": "?SubtractDevotionPoint@Character@GAME@@QEAAXXZ",
+  "rva": 2728792
+ },
+ {
+  "name": "?GetSkillManager@Character@GAME@@QEBAAEBVSkillManager@2@XZ",
+  "rva": 2728824
+ },
+ {
+  "name": "?GetAffinity@Character@GAME@@QEBA?BIW4AffinityType@2@@Z",
+  "rva": 2728872
+ },
+ {
+  "name": "?AddAffinity@Character@GAME@@QEAAXW4AffinityType@2@I@Z",
+  "rva": 2728888
+ },
+ {
+  "name": "?SubtractAffinity@Character@GAME@@QEAAXW4AffinityType@2@I@Z",
+  "rva": 2728896
+ },
+ {
+  "name": "?GetTotalDevotionPoints@Character@GAME@@QEBA?BIXZ",
+  "rva": 2728912
+ },
+ {
+  "name": "?GetMaxDevotionPoints@Character@GAME@@QEBA?BIXZ",
+  "rva": 2728920
+ },
+ {
+  "name": "?ResetAffinities@Character@GAME@@QEAAXXZ",
+  "rva": 2729000
+ },
+ {
+  "name": "?GetMaximumCraftable@ItemArtifactFormula@GAME@@QEAA?BHPEBVCharacter@2@@Z",
+  "rva": 2729152
+ },
+ {
+  "name": "?GetReagentBaseCount@ItemArtifactFormula@GAME@@QEBAHAEBVCharacter@2@_N@Z",
+  "rva": 2729176
+ },
+ {
+  "name": "?GetReagent1Count@ItemArtifactFormula@GAME@@QEBAHAEBVCharacter@2@_N@Z",
+  "rva": 2729208
+ },
+ {
+  "name": "?GetReagent2Count@ItemArtifactFormula@GAME@@QEBAHAEBVCharacter@2@_N@Z",
+  "rva": 2729240
+ },
+ {
+  "name": "?GetReagent3Count@ItemArtifactFormula@GAME@@QEBAHAEBVCharacter@2@_N@Z",
+  "rva": 2729272
+ },
+ {
+  "name": "?GetReagent4Count@ItemArtifactFormula@GAME@@QEBAHAEBVCharacter@2@_N@Z",
+  "rva": 2729304
+ },
+ {
+  "name": "?GetReagent5Count@ItemArtifactFormula@GAME@@QEBAHAEBVCharacter@2@_N@Z",
+  "rva": 2729336
+ },
+ {
+  "name": "?GetReagent6Count@ItemArtifactFormula@GAME@@QEBAHAEBVCharacter@2@_N@Z",
+  "rva": 2729368
+ },
+ {
+  "name": "?GetInventoryItems@Character@GAME@@QEBAAEBV?$vector@I@mem@@XZ",
+  "rva": 2729384
+ },
+ {
+  "name": "?GetCreationCost@ItemArtifactFormula@GAME@@QEBAIPEBVCharacter@2@@Z",
+  "rva": 2729400
+ },
+ {
+  "name": "?GetReagentBase@ItemArtifactFormula@GAME@@QEBAXAEBVCharacter@2@AEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2729472
+ },
+ {
+  "name": "?GetReagent1@ItemArtifactFormula@GAME@@QEBAXAEBVCharacter@2@AEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2729480
+ },
+ {
+  "name": "?GetReagent2@ItemArtifactFormula@GAME@@QEBAXAEBVCharacter@2@AEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2729488
+ },
+ {
+  "name": "?GetReagent3@ItemArtifactFormula@GAME@@QEBAXAEBVCharacter@2@AEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2729496
+ },
+ {
+  "name": "?GetReagent4@ItemArtifactFormula@GAME@@QEBAXAEBVCharacter@2@AEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2729504
+ },
+ {
+  "name": "?GetReagent5@ItemArtifactFormula@GAME@@QEBAXAEBVCharacter@2@AEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2729512
+ },
+ {
+  "name": "?GetReagent6@ItemArtifactFormula@GAME@@QEBAXAEBVCharacter@2@AEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2729520
+ },
+ {
+  "name": "?SendCreateArtifactCmd@ControllerCharacter@GAME@@QEAAXAEBUCreateArtifactConfigInfo@2@@Z",
+  "rva": 2729536
+ },
+ {
+  "name": "?TakeItemFromCharacter@Character@GAME@@QEAAHIH_N00@Z",
+  "rva": 2729832
+ },
+ {
+  "name": "?SendEnchanterDismantleCmd@ControllerCharacter@GAME@@QEAAXIIII@Z",
+  "rva": 2729840
+ },
+ {
+  "name": "?SendDropItemRandom@ControllerCharacter@GAME@@QEAAXI@Z",
+  "rva": 2729864
+ },
+ {
+  "name": "?SendEnchanterRecoveryCmd@ControllerCharacter@GAME@@QEAAXII_N0@Z",
+  "rva": 2729888
+ },
+ {
+  "name": "?SendCleanseShrineCmd@ControllerCharacter@GAME@@QEAAXAEBUCleanseShrineConfigInfo@2@@Z",
+  "rva": 2730304
+ },
+ {
+  "name": "?GetSkillReferenceNumber@Character@GAME@@QEBA?BII@Z",
+  "rva": 2730336
+ },
+ {
+  "name": "?GetSkillList@Character@GAME@@QEBAAEBV?$vector@PEAVSkill@GAME@@@mem@@XZ",
+  "rva": 2730392
+ },
+ {
+  "name": "?GetItemSkillList@Character@GAME@@QEBAAEBV?$vector@PEAVSkill@GAME@@@mem@@XZ",
+  "rva": 2730400
+ },
+ {
+  "name": "?GetItemSkillCache@Character@GAME@@QEBAAEBV?$vector@PEAVSkill@GAME@@@mem@@XZ",
+  "rva": 2730408
+ },
+ {
+  "name": "?GetUISkillList@Character@GAME@@QEBAAEBV?$vector@I@mem@@XZ",
+  "rva": 2730640
+ },
+ {
+  "name": "?SetCharacter@Paperdoll@GAME@@QEAAXPEAVCharacter@2@@Z",
+  "rva": 2730880
+ },
+ {
+  "name": "?GetCurrentConstitution@Character@GAME@@QEBAMXZ",
+  "rva": 2731504
+ },
+ {
+  "name": "?GetReserveMana@Character@GAME@@QEBA?BMXZ",
+  "rva": 2731512
+ },
+ {
+  "name": "?GetPotentialLife@Character@GAME@@QEBA?BMXZ",
+  "rva": 2731520
+ },
+ {
+  "name": "?GetConstitutionLimit@Character@GAME@@QEBAMXZ",
+  "rva": 2731528
+ },
+ {
+  "name": "?HasItem@Character@GAME@@QEBA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2731656
+ },
+ {
+  "name": "?GetSkillPoints@Character@GAME@@QEBA?BIXZ",
+  "rva": 2732064
+ },
+ {
+  "name": "?SubtractSkillPoint@Character@GAME@@QEAAXXZ",
+  "rva": 2732120
+ },
+ {
+  "name": "?GetSkillMasteriesActive@Character@GAME@@QEBA?BIXZ",
+  "rva": 2732144
+ },
+ {
+  "name": "?AddToSkillPoints@Character@GAME@@QEAAXH@Z",
+  "rva": 2732192
+ },
+ {
+  "name": "?GetUITempSkillList@Character@GAME@@QEBAAEBV?$vector@I@mem@@XZ",
+  "rva": 2732256
+ },
+ {
+  "name": "?GetActiveStatusSkills@Character@GAME@@QEAAXAEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 2732376
+ },
+ {
+  "name": "?GetAttribute@CharacterBio@GAME@@QEBA?BMW4CharAttributeType@2@@Z",
+  "rva": 2732384
+ },
+ {
+  "name": "?GetCurrentLife@CharacterBio@GAME@@QEBA?BNXZ",
+  "rva": 2732392
+ },
+ {
+  "name": "?GetCurrentMana@CharacterBio@GAME@@QEBA?BMXZ",
+  "rva": 2732400
+ },
+ {
+  "name": "?GetPortraitName@Character@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2732408
+ },
+ {
+  "name": "aCharacterlistC",
+  "rva": 2736648
+ },
+ {
+  "name": "aCharacterlistD",
+  "rva": 2736680
+ },
+ {
+  "name": "aCharacterlistG",
+  "rva": 2736720
+ },
+ {
+  "name": "aCharacterlistG_0",
+  "rva": 2736752
+ },
+ {
+  "name": "aSpawncoords",
+  "rva": 2739520
+ },
+ {
+  "name": "aSpawncoords_0",
+  "rva": 2739784
+ },
+ {
+  "name": "aActor",
+  "rva": 2742836
+ },
+ {
+  "name": "aEntity",
+  "rva": 2743340
+ },
+ {
+  "name": "aCharacter",
+  "rva": 2744040
+ },
+ {
+  "name": "aRemovingEntity",
+  "rva": 2781040
+ },
+ {
+  "name": "aRemovingEntity_0",
+  "rva": 2781160
+ },
+ {
+  "name": "aSpawnOfPlayerI",
+  "rva": 2781496
+ },
+ {
+  "name": "aRemovingEntity_1",
+  "rva": 2781792
+ },
+ {
+  "name": "aEntityAttempti",
+  "rva": 2782064
+ },
+ {
+  "name": "aSpawnFailedAct",
+  "rva": 2782104
+ },
+ {
+  "name": "aExistingActorS",
+  "rva": 2782152
+ },
+ {
+  "name": "aUiCharacterIte",
+  "rva": 2787464
+ },
+ {
+  "name": "aCharacterwindo",
+  "rva": 2836984
+ },
+ {
+  "name": "aCharacterview",
+  "rva": 2841632
+ },
+ {
+  "name": "aCharactertab2",
+  "rva": 2841760
+ },
+ {
+  "name": "aCharactertab1",
+  "rva": 2841776
+ },
+ {
+  "name": "aCharactertab1b",
+  "rva": 2841792
+ },
+ {
+  "name": "aCharactertab3",
+  "rva": 2841816
+ },
+ {
+  "name": "aCharactertab3b",
+  "rva": 2841832
+ },
+ {
+  "name": "aCharactertab2b",
+  "rva": 2841856
+ },
+ {
+  "name": "aCharacterclose",
+  "rva": 2842128
+ },
+ {
+  "name": "aUiCharacterIte_0",
+  "rva": 2844336
+ },
+ {
+  "name": "aUiCharacterIte_1",
+  "rva": 2844488
+ },
+ {
+  "name": "aUiCharacterIte_2",
+  "rva": 2844528
+ },
+ {
+  "name": "aUiCharacterIte_3",
+  "rva": 2844560
+ },
+ {
+  "name": "aCharacterwindo_0",
+  "rva": 2846064
+ },
+ {
+  "name": "aUiCharacterIte_4",
+  "rva": 2848080
+ },
+ {
+  "name": "aCharacterdispl",
+  "rva": 2875072
+ },
+ {
+  "name": "aCharactergoldn",
+  "rva": 2875440
+ },
+ {
+  "name": "aCharacterwindo_1",
+  "rva": 2875520
+ },
+ {
+  "name": "aCharacterdispl_0",
+  "rva": 2877952
+ },
+ {
+  "name": "aCharacterview_0",
+  "rva": 2880896
+ },
+ {
+  "name": "aGameSpawn",
+  "rva": 2885056
+ },
+ {
+  "name": "aSpawn",
+  "rva": 2885400
+ },
+ {
+  "name": "aCharacterLogda",
+  "rva": 2887144
+ },
+ {
+  "name": "aCharacterSetpl",
+  "rva": 2887344
+ },
+ {
+  "name": "aCharacterGivet_0",
+  "rva": 2887592
+ },
+ {
+  "name": "aCharacterGivet",
+  "rva": 2887624
+ },
+ {
+  "name": "aCharacterWarpc",
+  "rva": 2887768
+ },
+ {
+  "name": "aCharacterShowa",
+  "rva": 2888120
+ },
+ {
+  "name": "aCharacterMovet_0",
+  "rva": 2888232
+ },
+ {
+  "name": "aCharacterMovet",
+  "rva": 2888384
+ },
+ {
+  "name": "aCharacterShowp",
+  "rva": 2889112
+ },
+ {
+  "name": "aCharacterClear",
+  "rva": 2889256
+ },
+ {
+  "name": "aCharacterRevok",
+  "rva": 2889408
+ },
+ {
+  "name": "aCharacterGrant",
+  "rva": 2889552
+ },
+ {
+  "name": "aCharacterAnyon",
+  "rva": 2889680
+ },
+ {
+  "name": "aCharacterServe",
+  "rva": 2889816
+ }
+]

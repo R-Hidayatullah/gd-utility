@@ -1,0 +1,1035 @@
+[
+ {
+  "demangled": "public: void GAME::IOStreamRead::`default constructor closure'(void)",
+  "name": "??_FIOStreamRead@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::IOStreamRead *__hidden this)",
+  "rva": 34768
+ },
+ {
+  "demangled": "public: void GAME::ResourceLoader::`default constructor closure'(void)",
+  "name": "??_FResourceLoader@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ResourceLoader *__hidden this)",
+  "rva": 38880
+ },
+ {
+  "demangled": "public: GAME::FileSystem::FileSystem(class GAME::FileSystem const &)",
+  "name": "??0FileSystem@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::FileSystem *__hidden this, const struct GAME::FileSystem *)",
+  "rva": 46432
+ },
+ {
+  "demangled": "public: class GAME::FileSystem & GAME::FileSystem::operator=(class GAME::FileSystem const &)",
+  "name": "??4FileSystem@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 46512
+ },
+ {
+  "demangled": "public: GAME::Archive::Archive(void)",
+  "name": "??0Archive@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::Archive *__hidden this)",
+  "rva": 232832
+ },
+ {
+  "demangled": "public: GAME::Archive::~Archive(void)",
+  "name": "??1Archive@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::Archive *__hidden this)",
+  "rva": 233072
+ },
+ {
+  "demangled": "public: bool GAME::Archive::OpenRead(char const *)",
+  "name": "?OpenRead@Archive@GAME@@QEAA_NPEBD@Z",
+  "proto": "bool(GAME::Archive *__hidden this, const char *)",
+  "rva": 233456
+ },
+ {
+  "demangled": "public: void GAME::Archive::Close(bool)",
+  "name": "?Close@Archive@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Archive *__hidden this, bool)",
+  "rva": 233712
+ },
+ {
+  "demangled": "public: unsigned int GAME::Archive::FindMatchingFiles(class mem::vector<int> &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?FindMatchingFiles@Archive@GAME@@QEAAIAEAV?$vector@H@mem@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 235264
+ },
+ {
+  "demangled": "public: unsigned int GAME::Archive::GetNumFiles(void)const",
+  "name": "?GetNumFiles@Archive@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Archive *__hidden this)",
+  "rva": 235696
+ },
+ {
+  "demangled": "public: struct GAME::Archive::FileEntry const & GAME::Archive::GetFileEntry(int)const",
+  "name": "?GetFileEntry@Archive@GAME@@QEBAAEBUFileEntry@12@H@Z",
+  "proto": "const struct GAME::Archive::FileEntry *__fastcall(GAME::Archive *__hidden this, int)",
+  "rva": 235712
+ },
+ {
+  "demangled": "public: GAME::BaseResourceManager::BaseResourceManager(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class GAME::ResourceLoader *)",
+  "name": "??0BaseResourceManager@GAME@@QEAA@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAVResourceLoader@1@@Z",
+  "rva": 240096
+ },
+ {
+  "demangled": "public: virtual GAME::BaseResourceManager::~BaseResourceManager(void)",
+  "name": "??1BaseResourceManager@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::BaseResourceManager *__hidden this)",
+  "rva": 240544
+ },
+ {
+  "demangled": "public: virtual class GAME::Resource const * GAME::BaseResourceManager::LoadResource(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadResource@BaseResourceManager@GAME@@UEAAPEBVResource@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 241008
+ },
+ {
+  "demangled": "public: bool GAME::BaseResourceManager::UnloadAllResources(void)",
+  "name": "?UnloadAllResources@BaseResourceManager@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::BaseResourceManager *__hidden this)",
+  "rva": 241408
+ },
+ {
+  "demangled": "public: bool GAME::BaseResourceManager::DestroyAllResources(void)",
+  "name": "?DestroyAllResources@BaseResourceManager@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::BaseResourceManager *__hidden this)",
+  "rva": 242336
+ },
+ {
+  "demangled": "public: void GAME::BaseResourceManager::UnloadUnreferencedResources(void)",
+  "name": "?UnloadUnreferencedResources@BaseResourceManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::BaseResourceManager *__hidden this)",
+  "rva": 243552
+ },
+ {
+  "demangled": "public: void GAME::BaseResourceManager::UnloadResource(class GAME::Resource const *)",
+  "name": "?UnloadResource@BaseResourceManager@GAME@@QEAAXPEBVResource@2@@Z",
+  "proto": "void __fastcall(GAME::BaseResourceManager *__hidden this, const struct GAME::Resource *)",
+  "rva": 244064
+ },
+ {
+  "demangled": "public: void GAME::BaseResourceManager::PreLoadResource(class GAME::Resource const *)",
+  "name": "?PreLoadResource@BaseResourceManager@GAME@@QEAAXPEBVResource@2@@Z",
+  "proto": "void __fastcall(GAME::BaseResourceManager *__hidden this, const struct GAME::Resource *)",
+  "rva": 244416
+ },
+ {
+  "demangled": "public: void GAME::BaseResourceManager::EnablePreLoading(bool)",
+  "name": "?EnablePreLoading@BaseResourceManager@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::BaseResourceManager *__hidden this, bool)",
+  "rva": 244528
+ },
+ {
+  "demangled": "public: void GAME::BaseResourceManager::ListLoadedResources(void)",
+  "name": "?ListLoadedResources@BaseResourceManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::BaseResourceManager *__hidden this)",
+  "rva": 244544
+ },
+ {
+  "demangled": "public: void GAME::BaseResourceManager::AppendResourceList(class mem::vector<struct GAME::ResourceReference> &)const",
+  "name": "?AppendResourceList@BaseResourceManager@GAME@@QEBAXAEAV?$vector@UResourceReference@GAME@@@mem@@@Z",
+  "rva": 244832
+ },
+ {
+  "demangled": "public: void GAME::BaseResourceManager::WriteResourceLog(char const *, struct _iobuf *)",
+  "name": "?WriteResourceLog@BaseResourceManager@GAME@@QEAAXPEBDPEAU_iobuf@@@Z",
+  "proto": "void __fastcall(GAME::BaseResourceManager *__hidden this, const char *, struct _iobuf *)",
+  "rva": 245168
+ },
+ {
+  "demangled": "public: void GAME::BaseResourceManager::EvictOldResources(unsigned int, unsigned int, unsigned int, unsigned int)",
+  "name": "?EvictOldResources@BaseResourceManager@GAME@@QEAAXIIII@Z",
+  "proto": "void __fastcall(GAME::BaseResourceManager *__hidden this, unsigned int, unsigned int, unsigned int, unsigned int)",
+  "rva": 246096
+ },
+ {
+  "demangled": "public: unsigned int GAME::BaseResourceManager::GetMemoryUsage(void)const",
+  "name": "?GetMemoryUsage@BaseResourceManager@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::BaseResourceManager *__hidden this)",
+  "rva": 246640
+ },
+ {
+  "demangled": "public: void GAME::BaseResourceManager::IncrementMemoryUsage(unsigned int)",
+  "name": "?IncrementMemoryUsage@BaseResourceManager@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::BaseResourceManager *__hidden this, unsigned int)",
+  "rva": 246720
+ },
+ {
+  "demangled": "public: void GAME::BaseResourceManager::DecrementMemoryUsage(unsigned int)",
+  "name": "?DecrementMemoryUsage@BaseResourceManager@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::BaseResourceManager *__hidden this, unsigned int)",
+  "rva": 246784
+ },
+ {
+  "demangled": "public: virtual void GAME::BaseResourceManager::MaintainBudget(void)",
+  "name": "?MaintainBudget@BaseResourceManager@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::BaseResourceManager *__hidden this)",
+  "rva": 246848
+ },
+ {
+  "demangled": "public: GAME::ConversationResource::ConversationResource(class GAME::BaseResourceManager *, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "??0ConversationResource@GAME@@QEAA@PEAVBaseResourceManager@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 318656
+ },
+ {
+  "demangled": "public: virtual void GAME::BaseResourceManager::MaintainBudget(void)",
+  "name": "j_?MaintainBudget@BaseResourceManager@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::BaseResourceManager *__hidden this)",
+  "rva": 322032
+ },
+ {
+  "demangled": "public: virtual class GAME::Resource const * GAME::BaseResourceManager::LoadResource(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "j_?LoadResource@BaseResourceManager@GAME@@UEAAPEBVResource@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 322128
+ },
+ {
+  "demangled": "public: virtual GAME::BaseResourceManager::~BaseResourceManager(void)",
+  "name": "j_??1BaseResourceManager@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::BaseResourceManager *__hidden this)",
+  "rva": 322144
+ },
+ {
+  "demangled": "public: class GAME::BaseResourceManager const * GAME::SoundManager::GetSoundResourceManager(void)const",
+  "name": "?GetSoundResourceManager@SoundManager@GAME@@QEBAPEBVBaseResourceManager@2@XZ",
+  "proto": "const struct GAME::BaseResourceManager *__fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 383504
+ },
+ {
+  "demangled": "public: void GAME::EffectData::Save(char const *, class GAME::FileSystem *)",
+  "name": "?Save@EffectData@GAME@@QEAAXPEBDPEAVFileSystem@2@@Z",
+  "proto": "void(GAME::EffectData *__hidden this, const char *, struct GAME::FileSystem *)",
+  "rva": 397488
+ },
+ {
+  "demangled": "public: void GAME::EffectData::Load(char const *, class GAME::FileSystem *)",
+  "name": "?Load@EffectData@GAME@@QEAAXPEBDPEAVFileSystem@2@@Z",
+  "proto": "void __fastcall(GAME::EffectData *__hidden this, const char *, struct GAME::FileSystem *)",
+  "rva": 398976
+ },
+ {
+  "demangled": "public: GAME::EffectResource::EffectResource(class GAME::BaseResourceManager *, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "??0EffectResource@GAME@@QEAA@PEAVBaseResourceManager@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 414416
+ },
+ {
+  "demangled": "public: void GAME::Engine::SetFileSystem(class GAME::FileSystem *)",
+  "name": "?SetFileSystem@Engine@GAME@@QEAAXPEAVFileSystem@2@@Z",
+  "proto": "void __fastcall(GAME::Engine *__hidden this, struct GAME::FileSystem *)",
+  "rva": 469376
+ },
+ {
+  "demangled": "public: virtual void GAME::Engine::Initialize(class GAME::EWindow *, class GAME::GraphicsEngineSettings const &, bool, class GAME::FileSystem *, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool, bool, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool, bool, bool)",
+  "name": "?Initialize@Engine@GAME@@UEAAXPEAVEWindow@2@AEBVGraphicsEngineSettings@2@_NPEAVFileSystem@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N54555@Z",
+  "proto": "__int64 __usercall@<rax>(GAME::Engine *this@<rcx>, __int64, int, char, char, __int64, char, char, char)",
+  "rva": 472192
+ },
+ {
+  "demangled": "public: class GAME::ResourceManager<class GAME::EffectResource> * GAME::Engine::GetEffectResourceManager(void)",
+  "name": "?GetEffectResourceManager@Engine@GAME@@QEAAPEAV?$ResourceManager@VEffectResource@GAME@@@2@XZ",
+  "rva": 475296
+ },
+ {
+  "demangled": "public: class GAME::ResourceManager<class GAME::ImageResource> * GAME::Engine::GetImageResourceManager(void)",
+  "name": "?GetImageResourceManager@Engine@GAME@@QEAAPEAV?$ResourceManager@VImageResource@GAME@@@2@XZ",
+  "rva": 475312
+ },
+ {
+  "demangled": "public: class GAME::FileSystem * GAME::Engine::GetFileSystem(void)",
+  "name": "?GetFileSystem@Engine@GAME@@QEAAPEAVFileSystem@2@XZ",
+  "proto": "struct GAME::FileSystem *__fastcall(GAME::Engine *__hidden this)",
+  "rva": 484976
+ },
+ {
+  "demangled": "public: class GAME::DatabaseArchive * GAME::Engine::GetDatabaseArchive(void)",
+  "name": "?GetDatabaseArchive@Engine@GAME@@QEAAPEAVDatabaseArchive@2@XZ",
+  "proto": "struct GAME::DatabaseArchive *__fastcall(GAME::Engine *__hidden this)",
+  "rva": 485008
+ },
+ {
+  "demangled": "public: unsigned int GAME::Engine::GetDatabaseArchiveChecksum(void)",
+  "name": "?GetDatabaseArchiveChecksum@Engine@GAME@@QEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Engine *__hidden this)",
+  "rva": 485072
+ },
+ {
+  "demangled": "public: class GAME::ResourceLoader * GAME::Engine::GetResourceLoader(void)",
+  "name": "?GetResourceLoader@Engine@GAME@@QEAAPEAVResourceLoader@2@XZ",
+  "proto": "struct GAME::ResourceLoader *__fastcall(GAME::Engine *__hidden this)",
+  "rva": 485152
+ },
+ {
+  "demangled": "public: void GAME::FileSourceArchive::`default constructor closure'(void)",
+  "name": "??_FFileSourceArchive@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::FileSourceArchive *__hidden this)",
+  "rva": 528528
+ },
+ {
+  "demangled": "public: GAME::FileSourceArchive::FileSourceArchive(bool)",
+  "name": "??0FileSourceArchive@GAME@@QEAA@_N@Z",
+  "proto": "__int64 __fastcall(GAME::FileSourceArchive *__hidden this, bool)",
+  "rva": 530224
+ },
+ {
+  "demangled": "public: virtual GAME::FileSourceArchive::~FileSourceArchive(void)",
+  "name": "??1FileSourceArchive@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::FileSourceArchive *__hidden this)",
+  "rva": 530448
+ },
+ {
+  "demangled": "public: bool GAME::FileSourceArchive::Attach(char const *, char const *)",
+  "name": "?Attach@FileSourceArchive@GAME@@QEAA_NPEBD0@Z",
+  "proto": "bool(GAME::FileSourceArchive *__hidden this, const char *, const char *)",
+  "rva": 530768
+ },
+ {
+  "demangled": "public: void GAME::FileSourceArchive::Detach(void)",
+  "name": "?Detach@FileSourceArchive@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::FileSourceArchive *__hidden this)",
+  "rva": 531840
+ },
+ {
+  "demangled": "private: char const * GAME::FileSourceArchive::GetArchiveRelativePath(char const *)const",
+  "name": "?GetArchiveRelativePath@FileSourceArchive@GAME@@AEBAPEBDPEBD@Z",
+  "proto": "const char *__fastcall(GAME::FileSourceArchive *__hidden this, const char *)",
+  "rva": 531904
+ },
+ {
+  "demangled": "public: virtual class GAME::File * GAME::FileSourceArchive::OpenFile(char const *, enum GAME::FileMode, char const *)",
+  "name": "?OpenFile@FileSourceArchive@GAME@@UEAAPEAVFile@2@PEBDW4FileMode@2@0@Z",
+  "rva": 532208
+ },
+ {
+  "demangled": "public: virtual void GAME::FileSourceArchive::CloseFile(class GAME::File * &)",
+  "name": "?CloseFile@FileSourceArchive@GAME@@UEAAXAEAPEAVFile@2@@Z",
+  "proto": "void __fastcall(GAME::FileSourceArchive *__hidden this, struct GAME::File **)",
+  "rva": 532464
+ },
+ {
+  "demangled": "public: virtual void GAME::FileSourceArchive::GetMatchingFiles(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool, class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> &)",
+  "name": "?GetMatchingFiles@FileSourceArchive@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_NAEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 532592
+ },
+ {
+  "demangled": "public: virtual bool GAME::FileSourceArchive::FindFilePath(char const *, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &)const",
+  "name": "?FindFilePath@FileSourceArchive@GAME@@UEBA_NPEBDAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 533968
+ },
+ {
+  "demangled": "public: virtual bool GAME::FileSourceArchive::GetFileTime(char const *, struct GAME::FileTime &)const",
+  "name": "?GetFileTime@FileSourceArchive@GAME@@UEBA_NPEBDAEAUFileTime@2@@Z",
+  "proto": "bool __fastcall(GAME::FileSourceArchive *__hidden this, const char *, struct GAME::FileTime *)",
+  "rva": 534128
+ },
+ {
+  "demangled": "public: virtual char const * GAME::FileSourceArchive::GetName(void)const",
+  "name": "?GetName@FileSourceArchive@GAME@@UEBAPEBDXZ",
+  "proto": "const char *__fastcall(GAME::FileSourceArchive *__hidden this)",
+  "rva": 534240
+ },
+ {
+  "demangled": "public: GAME::FileSystem::FileSystem(void)",
+  "name": "??0FileSystem@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::FileSystem *__hidden this)",
+  "rva": 541472
+ },
+ {
+  "demangled": "public: virtual GAME::FileSystem::~FileSystem(void)",
+  "name": "??1FileSystem@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::FileSystem *__hidden this)",
+  "rva": 541552
+ },
+ {
+  "demangled": "public: bool GAME::FileSystem::AddSource(enum GAME::FileSystem::Partition, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, char const *, bool, bool, bool)",
+  "name": "?AddSource@FileSystem@GAME@@QEAA_NW4Partition@12@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBD_N33@Z",
+  "rva": 541760
+ },
+ {
+  "demangled": "public: bool GAME::FileSystem::AddSourceArchive(enum GAME::FileSystem::Partition, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, char const *, bool)",
+  "name": "?AddSourceArchive@FileSystem@GAME@@QEAA_NW4Partition@12@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBD_N@Z",
+  "rva": 543104
+ },
+ {
+  "demangled": "public: void GAME::FileSystem::RemoveSourcesFromPartition(enum GAME::FileSystem::Partition)",
+  "name": "?RemoveSourcesFromPartition@FileSystem@GAME@@QEAAXW4Partition@12@@Z",
+  "rva": 543392
+ },
+ {
+  "demangled": "public: virtual bool GAME::FileSystem::IsFileWriteable(char const *)const",
+  "name": "?IsFileWriteable@FileSystem@GAME@@UEBA_NPEBD@Z",
+  "proto": "bool __fastcall(GAME::FileSystem *__hidden this, const char *)",
+  "rva": 543552
+ },
+ {
+  "demangled": "public: virtual class GAME::File * GAME::FileSystem::OpenFile(char const *, enum GAME::FileMode)",
+  "name": "?OpenFile@FileSystem@GAME@@UEAAPEAVFile@2@PEBDW4FileMode@2@@Z",
+  "rva": 543888
+ },
+ {
+  "demangled": "public: virtual class GAME::File * GAME::FileSystem::OpenFileWithCheck(char const *, char const *, enum GAME::FileMode)",
+  "name": "?OpenFileWithCheck@FileSystem@GAME@@UEAAPEAVFile@2@PEBD0W4FileMode@2@@Z",
+  "rva": 544272
+ },
+ {
+  "demangled": "public: virtual class GAME::File * GAME::FileSystem::OpenFullFilePath(char const *, enum GAME::FileMode)",
+  "name": "?OpenFullFilePath@FileSystem@GAME@@UEAAPEAVFile@2@PEBDW4FileMode@2@@Z",
+  "rva": 544656
+ },
+ {
+  "demangled": "public: int GAME::FileSystem::GetFileSize(char const *)",
+  "name": "?GetFileSize@FileSystem@GAME@@QEAAHPEBD@Z",
+  "proto": "__int64 __fastcall(GAME::FileSystem *__hidden this, const char *)",
+  "rva": 545040
+ },
+ {
+  "demangled": "public: bool GAME::FileSystem::DoesFileExist(char const *)",
+  "name": "?DoesFileExist@FileSystem@GAME@@QEAA_NPEBD@Z",
+  "proto": "bool __fastcall(GAME::FileSystem *__hidden this, const char *)",
+  "rva": 545120
+ },
+ {
+  "demangled": "public: virtual void GAME::FileSystem::GetFileTime(char const *, struct GAME::FileTime &)const",
+  "name": "?GetFileTime@FileSystem@GAME@@UEBAXPEBDAEAUFileTime@2@@Z",
+  "proto": "void __fastcall(GAME::FileSystem *__hidden this, const char *, struct GAME::FileTime *)",
+  "rva": 545184
+ },
+ {
+  "demangled": "public: int GAME::FileSystem::CompareFileTimes(char const *, struct GAME::FileTime const &)const",
+  "name": "?CompareFileTimes@FileSystem@GAME@@QEBAHPEBDAEBUFileTime@2@@Z",
+  "proto": "__int64 __fastcall(GAME::FileSystem *__hidden this, const char *, const struct GAME::FileTime *)",
+  "rva": 545360
+ },
+ {
+  "demangled": "public: int GAME::FileSystem::CompareFileTimes(char const *, char const *)const",
+  "name": "?CompareFileTimes@FileSystem@GAME@@QEBAHPEBD0@Z",
+  "proto": "__int64 __fastcall(GAME::FileSystem *__hidden this, const char *, const char *)",
+  "rva": 545440
+ },
+ {
+  "demangled": "public: void GAME::FileSystem::DebugLog(void)",
+  "name": "?DebugLog@FileSystem@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::FileSystem *__hidden this)",
+  "rva": 545536
+ },
+ {
+  "demangled": "public: virtual void GAME::FileSystem::CloseFile(class GAME::File * &)",
+  "name": "?CloseFile@FileSystem@GAME@@UEAAXAEAPEAVFile@2@@Z",
+  "proto": "void __fastcall(GAME::FileSystem *__hidden this, struct GAME::File **)",
+  "rva": 545744
+ },
+ {
+  "demangled": "public: virtual class GAME::FileStream * GAME::FileSystem::OpenFileStream(char const *)",
+  "name": "?OpenFileStream@FileSystem@GAME@@UEAAPEAVFileStream@2@PEBD@Z",
+  "proto": "struct GAME::FileStream *__fastcall(GAME::FileSystem *__hidden this, const char *)",
+  "rva": 545792
+ },
+ {
+  "demangled": "public: virtual void GAME::FileSystem::CloseFileStream(class GAME::FileStream * &)",
+  "name": "?CloseFileStream@FileSystem@GAME@@UEAAXAEAPEAVFileStream@2@@Z",
+  "proto": "void __fastcall(GAME::FileSystem *__hidden this, struct GAME::FileStream **)",
+  "rva": 546144
+ },
+ {
+  "demangled": "public: void GAME::FileSystem::GetFileList(class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> &)",
+  "name": "?GetFileList@FileSystem@GAME@@QEAAXAEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 546192
+ },
+ {
+  "demangled": "public: void GAME::FileSystem::GetMatchingFiles(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool, class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> &, bool)",
+  "name": "?GetMatchingFiles@FileSystem@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0_NAEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@1@Z",
+  "rva": 546624
+ },
+ {
+  "demangled": "public: bool GAME::FileSystem::FindFullFilePath(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &)",
+  "name": "?FindFullFilePath@FileSystem@GAME@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV34@@Z",
+  "rva": 547232
+ },
+ {
+  "demangled": "public: static bool GAME::FileSystem::ValidateFileName(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?ValidateFileName@FileSystem@GAME@@SA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 547568
+ },
+ {
+  "demangled": "public: bool GAME::GraphicsEngine::Initialize(class GAME::EWindow *, class GAME::GraphicsEngineSettings const &, class GAME::ResourceLoader *)",
+  "name": "?Initialize@GraphicsEngine@GAME@@QEAA_NPEAVEWindow@2@AEBVGraphicsEngineSettings@2@PEAVResourceLoader@2@@Z",
+  "proto": "bool __fastcall(GAME::GraphicsEngine *__hidden this, struct GAME::EWindow *, const struct GAME::GraphicsEngineSettings *, struct GAME::ResourceLoader *)",
+  "rva": 603936
+ },
+ {
+  "demangled": "public: GAME::GraphicsAnim::GraphicsAnim(class GAME::BaseResourceManager *, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "??0GraphicsAnim@GAME@@QEAA@PEAVBaseResourceManager@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 624432
+ },
+ {
+  "demangled": "public: GAME::GraphicsCursor::GraphicsCursor(class GAME::BaseResourceManager *, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "??0GraphicsCursor@GAME@@QEAA@PEAVBaseResourceManager@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 706224
+ },
+ {
+  "demangled": "public: GAME::GraphicsFont2::GraphicsFont2(class GAME::BaseResourceManager *, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "??0GraphicsFont2@GAME@@QEAA@PEAVBaseResourceManager@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 725904
+ },
+ {
+  "demangled": "public: GAME::GraphicsMesh::GraphicsMesh(class GAME::BaseResourceManager *, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "??0GraphicsMesh@GAME@@QEAA@PEAVBaseResourceManager@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 733120
+ },
+ {
+  "demangled": "public: GAME::GraphicsShader2::GraphicsShader2(class GAME::BaseResourceManager *, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "??0GraphicsShader2@GAME@@QEAA@PEAVBaseResourceManager@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 943184
+ },
+ {
+  "demangled": "public: GAME::GraphicsTexture::GraphicsTexture(class GAME::BaseResourceManager *, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "??0GraphicsTexture@GAME@@QEAA@PEAVBaseResourceManager@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 962912
+ },
+ {
+  "demangled": "public: GAME::IOAtomicRead::IOAtomicRead(char const *, enum GAME::IOStream::IOStreamType, int)",
+  "name": "??0IOAtomicRead@GAME@@QEAA@PEBDW4IOStreamType@IOStream@1@H@Z",
+  "rva": 969120
+ },
+ {
+  "demangled": "public: GAME::IOAtomicWrite::IOAtomicWrite(char const *, enum GAME::IOStream::IOStreamType, int)",
+  "name": "??0IOAtomicWrite@GAME@@QEAA@PEBDW4IOStreamType@IOStream@1@H@Z",
+  "rva": 969472
+ },
+ {
+  "demangled": "public: GAME::IOStreamRead::IOStreamRead(char const *, enum GAME::IOStream::IOStreamType, int)",
+  "name": "??0IOStreamRead@GAME@@QEAA@PEBDW4IOStreamType@IOStream@1@H@Z",
+  "rva": 969792
+ },
+ {
+  "demangled": "public: GAME::IOStreamRead::IOStreamRead(void const *, unsigned int)",
+  "name": "??0IOStreamRead@GAME@@QEAA@PEBXI@Z",
+  "proto": "__int64 __fastcall(GAME::IOStreamRead *__hidden this, const void *, unsigned int)",
+  "rva": 969936
+ },
+ {
+  "demangled": "public: virtual GAME::IOStreamRead::~IOStreamRead(void)",
+  "name": "??1IOStreamRead@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::IOStreamRead *__hidden this)",
+  "rva": 970112
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamRead::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned char &)",
+  "name": "?StreamPropertyEx@IOStreamRead@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAE@Z",
+  "rva": 970336
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamRead::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned short &)",
+  "name": "?StreamPropertyEx@IOStreamRead@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAG@Z",
+  "rva": 970400
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamRead::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class GAME::Name &)",
+  "name": "?StreamPropertyEx@IOStreamRead@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAVName@2@@Z",
+  "rva": 970464
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamRead::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, float &)",
+  "name": "?StreamPropertyEx@IOStreamRead@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAM@Z",
+  "rva": 970528
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamRead::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool &)",
+  "name": "?StreamPropertyEx@IOStreamRead@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEA_N@Z",
+  "rva": 970592
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamRead::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &)",
+  "name": "?StreamPropertyEx@IOStreamRead@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV34@@Z",
+  "rva": 970672
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamRead::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> &)",
+  "name": "?StreamPropertyEx@IOStreamRead@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@4@@Z",
+  "rva": 970784
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamRead::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class GAME::Coords &)",
+  "name": "?StreamPropertyEx@IOStreamRead@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAVCoords@2@@Z",
+  "rva": 970880
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamRead::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class GAME::Vec3 &)",
+  "name": "?StreamPropertyEx@IOStreamRead@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAVVec3@2@@Z",
+  "rva": 971072
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamRead::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class GAME::WorldCoords &)",
+  "name": "?StreamPropertyEx@IOStreamRead@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAVWorldCoords@2@@Z",
+  "rva": 971168
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamRead::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class GAME::UniqueId &)",
+  "name": "?StreamPropertyEx@IOStreamRead@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAVUniqueId@2@@Z",
+  "rva": 971232
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamRead::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class GAME::MD5Digest &)",
+  "name": "?StreamPropertyEx@IOStreamRead@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAVMD5Digest@2@@Z",
+  "rva": 971344
+ },
+ {
+  "demangled": "public: virtual bool GAME::IOStreamRead::Shutdown(void)",
+  "name": "?Shutdown@IOStreamRead@GAME@@UEAA_NXZ",
+  "proto": "bool __fastcall(GAME::IOStreamRead *__hidden this)",
+  "rva": 971472
+ },
+ {
+  "demangled": "public: virtual bool GAME::IOStreamRead::IsValid(void)const",
+  "name": "?IsValid@IOStreamRead@GAME@@UEBA_NXZ",
+  "proto": "bool __fastcall(GAME::IOStreamRead *__hidden this)",
+  "rva": 971536
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamRead::BeginBlock(void)",
+  "name": "?BeginBlock@IOStreamRead@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::IOStreamRead *__hidden this)",
+  "rva": 971552
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamRead::EndBlock(void)",
+  "name": "?EndBlock@IOStreamRead@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::IOStreamRead *__hidden this)",
+  "rva": 971888
+ },
+ {
+  "demangled": "public: virtual bool GAME::IOStreamRead::HandlePropertyTag(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?HandlePropertyTag@IOStreamRead@GAME@@UEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 972896
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamRead::Rewind(void)",
+  "name": "?Rewind@IOStreamRead@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::IOStreamRead *__hidden this)",
+  "rva": 973280
+ },
+ {
+  "demangled": "public: unsigned int GAME::IOStreamRead::GetFileLength(void)const",
+  "name": "?GetFileLength@IOStreamRead@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::IOStreamRead *__hidden this)",
+  "rva": 973296
+ },
+ {
+  "demangled": "protected: GAME::IOStreamRead::IOStreamRead(enum GAME::IOStream::IOStreamType)",
+  "name": "??0IOStreamRead@GAME@@IEAA@W4IOStreamType@IOStream@1@@Z",
+  "rva": 973328
+ },
+ {
+  "demangled": "protected: void GAME::IOStreamRead::Initialize(char const *, enum GAME::IOStream::IOStreamType, int)",
+  "name": "?Initialize@IOStreamRead@GAME@@IEAAXPEBDW4IOStreamType@IOStream@2@H@Z",
+  "proto": "void __high(const char *, enum GAME::IOStream::IOStreamType, int)",
+  "rva": 973408
+ },
+ {
+  "demangled": "public: GAME::IOStreamWrite::IOStreamWrite(char const *, enum GAME::IOStream::IOStreamType, int)",
+  "name": "??0IOStreamWrite@GAME@@QEAA@PEBDW4IOStreamType@IOStream@1@H@Z",
+  "rva": 973872
+ },
+ {
+  "demangled": "public: virtual GAME::IOStreamWrite::~IOStreamWrite(void)",
+  "name": "??1IOStreamWrite@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::IOStreamWrite *__hidden this)",
+  "rva": 974080
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamWrite::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned char &)",
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAE@Z",
+  "rva": 974208
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamWrite::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, short &)",
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAF@Z",
+  "rva": 974336
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamWrite::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class GAME::Name &)",
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAVName@2@@Z",
+  "rva": 974480
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamWrite::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned short &)",
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAG@Z",
+  "rva": 974608
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamWrite::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, float &)",
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAM@Z",
+  "rva": 974672
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamWrite::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool &)",
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEA_N@Z",
+  "rva": 974736
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamWrite::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &)",
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV34@@Z",
+  "rva": 974800
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamWrite::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> &)",
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@4@@Z",
+  "rva": 974864
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamWrite::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class GAME::Coords &)",
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAVCoords@2@@Z",
+  "rva": 974928
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamWrite::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class GAME::Vec3 &)",
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAVVec3@2@@Z",
+  "rva": 975024
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamWrite::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class GAME::WorldCoords &)",
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAVWorldCoords@2@@Z",
+  "rva": 975088
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamWrite::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class GAME::UniqueId &)",
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAVUniqueId@2@@Z",
+  "rva": 975152
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamWrite::StreamPropertyEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class GAME::MD5Digest &)",
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAVMD5Digest@2@@Z",
+  "rva": 975216
+ },
+ {
+  "demangled": "public: virtual bool GAME::IOStreamWrite::Shutdown(void)",
+  "name": "?Shutdown@IOStreamWrite@GAME@@UEAA_NXZ",
+  "proto": "bool __fastcall(GAME::IOStreamWrite *__hidden this)",
+  "rva": 975616
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamWrite::BeginBlock(void)",
+  "name": "?BeginBlock@IOStreamWrite@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::IOStreamWrite *__hidden this)",
+  "rva": 976240
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamWrite::EndBlock(void)",
+  "name": "?EndBlock@IOStreamWrite@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::IOStreamWrite *__hidden this)",
+  "rva": 976384
+ },
+ {
+  "demangled": "public: virtual bool GAME::IOStreamWrite::HandlePropertyTag(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?HandlePropertyTag@IOStreamWrite@GAME@@UEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 976528
+ },
+ {
+  "demangled": "public: virtual void GAME::IOStreamWrite::Rewind(void)",
+  "name": "?Rewind@IOStreamWrite@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::IOStreamWrite *__hidden this)",
+  "rva": 976560
+ },
+ {
+  "demangled": "public: unsigned int GAME::IOStreamWrite::GetFileLength(void)const",
+  "name": "?GetFileLength@IOStreamWrite@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::IOStreamWrite *__hidden this)",
+  "rva": 976608
+ },
+ {
+  "demangled": "public: char const * GAME::IOStreamWrite::GetFileBuffer(void)const",
+  "name": "?GetFileBuffer@IOStreamWrite@GAME@@QEBAPEBDXZ",
+  "proto": "const char *__fastcall(GAME::IOStreamWrite *__hidden this)",
+  "rva": 976624
+ },
+ {
+  "demangled": "public: GAME::ImageResource::ImageResource(class GAME::BaseResourceManager *, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "??0ImageResource@GAME@@QEAA@PEAVBaseResourceManager@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1174640
+ },
+ {
+  "demangled": "public: GAME::IOStream::IOStream(enum GAME::IOStream::IOStreamType)",
+  "name": "??0IOStream@GAME@@QEAA@W4IOStreamType@01@@Z",
+  "rva": 1212640
+ },
+ {
+  "demangled": "public: class GAME::BaseResourceManager * GAME::Resource::GetResourceManager(void)",
+  "name": "?GetResourceManager@Resource@GAME@@QEAAPEAVBaseResourceManager@2@XZ",
+  "proto": "struct GAME::BaseResourceManager *__fastcall(GAME::Resource *__hidden this)",
+  "rva": 1247200
+ },
+ {
+  "demangled": "public: GAME::LoadTableBinary::LoadTableBinary(class GAME::DatabaseArchive *)",
+  "name": "??0LoadTableBinary@GAME@@QEAA@PEAVDatabaseArchive@1@@Z",
+  "proto": "__int64 __fastcall(GAME::LoadTableBinary *__hidden this, struct GAME::DatabaseArchive *)",
+  "rva": 1300880
+ },
+ {
+  "demangled": "public: GAME::RegionLoader::RegionLoader(class GAME::ResourceLoader *, class mem::vector<class GAME::Region *> const &, bool)",
+  "name": "??0RegionLoader@GAME@@QEAA@PEAVResourceLoader@1@AEBV?$vector@PEAVRegion@GAME@@@mem@@_N@Z",
+  "rva": 1656192
+ },
+ {
+  "demangled": "public: GAME::Resource::Resource(class GAME::BaseResourceManager *, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, enum GAME::Resource::ResourceType)",
+  "name": "??0Resource@GAME@@QEAA@PEAVBaseResourceManager@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@W4ResourceType@01@@Z",
+  "rva": 1670288
+ },
+ {
+  "demangled": "public: void GAME::Resource::SetResourceLoader(class GAME::ResourceLoader *)",
+  "name": "?SetResourceLoader@Resource@GAME@@QEAAXPEAVResourceLoader@2@@Z",
+  "proto": "void __fastcall(GAME::Resource *__hidden this, struct GAME::ResourceLoader *)",
+  "rva": 1670672
+ },
+ {
+  "demangled": "public: GAME::ResourceLoader::ResourceLoader(int)",
+  "name": "??0ResourceLoader@GAME@@QEAA@H@Z",
+  "proto": "__int64 __fastcall(GAME::ResourceLoader *__hidden this, int)",
+  "rva": 1671552
+ },
+ {
+  "demangled": "public: virtual GAME::ResourceLoader::~ResourceLoader(void)",
+  "name": "??1ResourceLoader@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ResourceLoader *__hidden this)",
+  "rva": 1672128
+ },
+ {
+  "demangled": "public: void GAME::ResourceLoader::EnqueueResource(class GAME::Resource const *, enum GAME::ResourcePriority, bool, bool)",
+  "name": "?EnqueueResource@ResourceLoader@GAME@@QEAAXPEBVResource@2@W4ResourcePriority@2@_N2@Z",
+  "rva": 1672656
+ },
+ {
+  "demangled": "public: void GAME::ResourceLoader::PurgeAllResources(void)",
+  "name": "?PurgeAllResources@ResourceLoader@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ResourceLoader *__hidden this)",
+  "rva": 1673040
+ },
+ {
+  "demangled": "public: void GAME::ResourceLoader::PurgeResource(class GAME::Resource *)",
+  "name": "?PurgeResource@ResourceLoader@GAME@@QEAAXPEAVResource@2@@Z",
+  "proto": "void __fastcall(GAME::ResourceLoader *__hidden this, struct GAME::Resource *)",
+  "rva": 1673232
+ },
+ {
+  "demangled": "public: void GAME::ResourceLoader::EnableDebugging(bool)",
+  "name": "?EnableDebugging@ResourceLoader@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::ResourceLoader *__hidden this, bool)",
+  "rva": 1673440
+ },
+ {
+  "demangled": "public: void GAME::ResourceLoader::EnableMainThreadDebugging(bool)",
+  "name": "?EnableMainThreadDebugging@ResourceLoader@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::ResourceLoader *__hidden this, bool)",
+  "rva": 1673456
+ },
+ {
+  "demangled": "public: bool GAME::ResourceLoader::IsMainThreadDebugging(void)const",
+  "name": "?IsMainThreadDebugging@ResourceLoader@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::ResourceLoader *__hidden this)",
+  "rva": 1673472
+ },
+ {
+  "demangled": "public: void GAME::ResourceLoader::LoadResource(class GAME::Resource *)",
+  "name": "?LoadResource@ResourceLoader@GAME@@QEAAXPEAVResource@2@@Z",
+  "proto": "void __fastcall(GAME::ResourceLoader *__hidden this, struct GAME::Resource *)",
+  "rva": 1673488
+ },
+ {
+  "demangled": "public: void GAME::ResourceLoader::UnloadResource(class GAME::Resource *, unsigned int)",
+  "name": "?UnloadResource@ResourceLoader@GAME@@QEAAXPEAVResource@2@I@Z",
+  "proto": "void __fastcall(GAME::ResourceLoader *__hidden this, struct GAME::Resource *, unsigned int)",
+  "rva": 1673600
+ },
+ {
+  "demangled": "public: void GAME::ResourceLoader::StartThreads(void)",
+  "name": "?StartThreads@ResourceLoader@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ResourceLoader *__hidden this)",
+  "rva": 1674064
+ },
+ {
+  "demangled": "public: void GAME::ResourceLoader::StopThreads(void)",
+  "name": "?StopThreads@ResourceLoader@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ResourceLoader *__hidden this)",
+  "rva": 1674400
+ },
+ {
+  "demangled": "public: void GAME::ResourceLoader::Update(void)",
+  "name": "?Update@ResourceLoader@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ResourceLoader *__hidden this)",
+  "rva": 1675520
+ },
+ {
+  "demangled": "public: unsigned int GAME::ResourceLoader::CreateMarker(void)",
+  "name": "?CreateMarker@ResourceLoader@GAME@@QEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::ResourceLoader *__hidden this)",
+  "rva": 1676640
+ },
+ {
+  "demangled": "public: bool GAME::ResourceLoader::GetHasMarkerPast(unsigned int)const",
+  "name": "?GetHasMarkerPast@ResourceLoader@GAME@@QEBA_NI@Z",
+  "proto": "bool __fastcall(GAME::ResourceLoader *__hidden this, unsigned int)",
+  "rva": 1676832
+ },
+ {
+  "demangled": "public: unsigned int GAME::ResourceLoader::GetMarkerCount(unsigned int)const",
+  "name": "?GetMarkerCount@ResourceLoader@GAME@@QEBAII@Z",
+  "proto": "unsigned int __fastcall(GAME::ResourceLoader *__hidden this, unsigned int)",
+  "rva": 1676960
+ },
+ {
+  "demangled": "public: bool GAME::ResourceLoader::IsIdle(void)const",
+  "name": "?IsIdle@ResourceLoader@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::ResourceLoader *__hidden this)",
+  "rva": 1677088
+ },
+ {
+  "demangled": "public: void GAME::ResourceLoader::WaitForIdle(void)",
+  "name": "?WaitForIdle@ResourceLoader@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ResourceLoader *__hidden this)",
+  "rva": 1677120
+ },
+ {
+  "demangled": "public: void GAME::ResourceLoader::Pause(void)",
+  "name": "?Pause@ResourceLoader@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ResourceLoader *__hidden this)",
+  "rva": 1677200
+ },
+ {
+  "demangled": "public: void GAME::ResourceLoader::Resume(void)",
+  "name": "?Resume@ResourceLoader@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ResourceLoader *__hidden this)",
+  "rva": 1677216
+ },
+ {
+  "demangled": "protected: virtual char const * GAME::Socket::Compress(char const *, unsigned long &)",
+  "name": "?Compress@Socket@GAME@@MEAAPEBDPEBDAEAK@Z",
+  "proto": "const char *__fastcall(GAME::Socket *__hidden this, const char *, unsigned int *)",
+  "rva": 1770320
+ },
+ {
+  "demangled": "protected: virtual char const * GAME::Socket::Decompress(char const *, unsigned long &)",
+  "name": "?Decompress@Socket@GAME@@MEAAPEBDPEBDAEAK@Z",
+  "proto": "const char *__fastcall(GAME::Socket *__hidden this, const char *, unsigned int *)",
+  "rva": 1770416
+ },
+ {
+  "demangled": "public: unsigned __int64 GAME::Socket::GetBytesSentCompressed(void)const",
+  "name": "?GetBytesSentCompressed@Socket@GAME@@QEBA_KXZ",
+  "proto": "unsigned __int64 __fastcall(GAME::Socket *__hidden this)",
+  "rva": 1771488
+ },
+ {
+  "demangled": "public: unsigned __int64 GAME::Socket::GetBytesRecvCompressed(void)const",
+  "name": "?GetBytesRecvCompressed@Socket@GAME@@QEBA_KXZ",
+  "proto": "unsigned __int64 __fastcall(GAME::Socket *__hidden this)",
+  "rva": 1771520
+ },
+ {
+  "demangled": "public: GAME::SoundManager::SoundManager(class GAME::ResourceLoader *)",
+  "name": "??0SoundManager@GAME@@QEAA@PEAVResourceLoader@1@@Z",
+  "proto": "__int64 __fastcall(GAME::SoundManager *__hidden this, struct GAME::ResourceLoader *)",
+  "rva": 1773488
+ },
+ {
+  "demangled": "public: GAME::SoundResource::SoundResource(class GAME::BaseResourceManager *, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "??0SoundResource@GAME@@QEAA@PEAVBaseResourceManager@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1806464
+ },
+ {
+  "demangled": "public: class Concurrency::details::UMSBackgroundPoller * Concurrency::details::ResourceManager::GetUMSBackgroundPoller(void)",
+  "name": "?GetUMSBackgroundPoller@ResourceManager@details@Concurrency@@QEAAPEAVUMSBackgroundPoller@23@XZ",
+  "proto": "struct Concurrency::details::UMSBackgroundPoller *__fastcall(Concurrency::details::ResourceManager *__hidden this)",
+  "rva": 1916558
+ },
+ {
+  "demangled": "public: void GAME::TriggerToken::StreamProperties(class GAME::IOStream *)",
+  "name": "?StreamProperties@TriggerToken@GAME@@QEAAXPEAVIOStream@2@@Z",
+  "proto": "void __fastcall(GAME::TriggerToken *__hidden this, struct GAME::IOStream *)",
+  "rva": 2005088
+ },
+ {
+  "name": "LZ4_versionNumber",
+  "rva": 2531120
+ },
+ {
+  "name": "LZ4_versionString",
+  "rva": 2531136
+ },
+ {
+  "name": "LZ4_compressBound",
+  "rva": 2531152
+ },
+ {
+  "name": "LZ4_sizeofState",
+  "rva": 2531200
+ },
+ {
+  "name": "LZ4_compress_fast_extState",
+  "rva": 2531216
+ },
+ {
+  "name": "LZ4_compress_fast",
+  "rva": 2535280
+ },
+ {
+  "name": "LZ4_compress_default",
+  "rva": 2535376
+ },
+ {
+  "name": "LZ4_compress_destSize",
+  "rva": 2537344
+ },
+ {
+  "name": "LZ4_createStream",
+  "rva": 2537424
+ },
+ {
+  "name": "LZ4_resetStream",
+  "rva": 2537488
+ },
+ {
+  "name": "LZ4_freeStreamDecode",
+  "rva": 2537504
+ },
+ {
+  "name": "LZ4_loadDict",
+  "rva": 2537536
+ },
+ {
+  "name": "LZ4_compress_fast_continue",
+  "rva": 2537920
+ },
+ {
+  "name": "LZ4_saveDict",
+  "rva": 2543472
+ },
+ {
+  "name": "LZ4_decompress_safe",
+  "rva": 2543584
+ },
+ {
+  "name": "LZ4_decompress_safe_partial",
+  "rva": 2544336
+ },
+ {
+  "name": "LZ4_decompress_fast",
+  "rva": 2545104
+ },
+ {
+  "name": "LZ4_createStreamDecode",
+  "rva": 2545744
+ },
+ {
+  "name": "LZ4_setStreamDecode",
+  "rva": 2545760
+ },
+ {
+  "name": "LZ4_decompress_safe_continue",
+  "rva": 2545792
+ },
+ {
+  "name": "LZ4_decompress_fast_continue",
+  "rva": 2547712
+ },
+ {
+  "name": "LZ4_decompress_safe_usingDict",
+  "rva": 2549440
+ },
+ {
+  "name": "LZ4_decompress_fast_usingDict",
+  "rva": 2552160
+ }
+]

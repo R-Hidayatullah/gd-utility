@@ -1,0 +1,97 @@
+[
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?SetRenderingEnabled@GameEngine@GAME@@QEAAX_NW4RenderingDisable@2@@Z",
+  "name": "w_GameEngine_SetRenderingEnabled",
+  "rva": 722032
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'mmCameraNearPlane'",
+  "name": "s_mmCameraNearPlane",
+  "rva": 728464
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?RenderRect@GraphicsCanvas@GAME@@QEAAXAEBVRect@2@0PEBVRenderTexture@2@AEBVColor@2@@Z",
+  "name": "w_GraphicsCanvas_RenderRect",
+  "rva": 913712
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1FrustumUpdatePacket@GAME@@UEAA@XZ",
+  "name": "w_FrustumUpdatePacket_FrustumUpdatePacket",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 981680
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?RenderRadialWipeEffect@GraphicsCanvas@GAME@@QEAAXAEBVRect@2@AEBVVec2@2@AEBVColor@2@M_N@Z",
+  "name": "w_GraphicsCanvas_RenderRadialWipeEffect",
+  "rva": 1062528
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?RenderRect@GraphicsCanvas@GAME@@QEAAXAEBVRect@2@AEBVColor@2@@Z",
+  "name": "w_GraphicsCanvas_RenderRect_2",
+  "rva": 1330416
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?RenderRect@GraphicsCanvas@GAME@@QEAAXAEBVRect@2@AEBVColor@2@@Z",
+  "name": "w_GraphicsCanvas_RenderRect_3",
+  "rva": 1601072
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?RenderRect@GraphicsCanvas@GAME@@QEAAXAEBVRect@2@AEBVColor@2@@Z",
+  "name": "w_GraphicsCanvas_RenderRect_4",
+  "rva": 1826432
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?RenderRect@GraphicsCanvas@GAME@@QEAAXAEBVRect@2@AEBVColor@2@@Z",
+  "name": "w_GraphicsCanvas_RenderRect_5",
+  "rva": 1826560
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?RenderRect@GraphicsCanvas@GAME@@QEAAXAEBVRect@2@AEBVColor@2@@Z",
+  "name": "w_GraphicsCanvas_RenderRect_6",
+  "rva": 1833504
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'WidgetConsole::Render'",
+  "name": "s_WidgetConsole_Render",
+  "rva": 2495216
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'character.WarpCursor'",
+  "name": "s_character_WarpCursor",
+  "rva": 2502704
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::SetCursor(void *)",
+  "name": "?SetCursor@WinWindow@GAME@@UEAAXPEAX@Z",
+  "proto": "void(GAME::WinWindow *__hidden this, void *)",
+  "rva": 2563884
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::DisableSetCursor(void)",
+  "name": "?DisableSetCursor@WinWindow@GAME@@UEAAXXZ",
+  "proto": "void(GAME::WinWindow *__hidden this)",
+  "rva": 2563890
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::FrustumUpdatePacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@FrustumUpdatePacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int(GAME::FrustumUpdatePacket *__hidden this)",
+  "rva": 2567034
+ },
+ {
+  "demangled": "public: virtual void GAME::FrustumUpdatePacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@FrustumUpdatePacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void(GAME::FrustumUpdatePacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 2567040
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::FrustumUpdatePacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@FrustumUpdatePacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2567046
+ },
+ {
+  "name": "IsProcessorFeaturePresent",
+  "proto": "BOOL __stdcall(DWORD ProcessorFeature)",
+  "rva": 2575062
+ }
+]

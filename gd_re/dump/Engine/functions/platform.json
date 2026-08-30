@@ -1,0 +1,335 @@
+[
+ {
+  "demangled": "public: GAME::Timer::Timer(void)",
+  "name": "??0Timer@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::Timer *__hidden this)",
+  "rva": 38416
+ },
+ {
+  "demangled": "public: GAME::Timer::Timer(class GAME::Timer const &)",
+  "name": "??0Timer@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::Timer *__hidden this, const struct GAME::Timer *)",
+  "rva": 38432
+ },
+ {
+  "demangled": "public: class GAME::Timer & GAME::Timer::operator=(class GAME::Timer const &)",
+  "name": "??4Timer@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 38528
+ },
+ {
+  "demangled": "public: GAME::GameTimer::GameTimer(class GAME::GameTimer const &)",
+  "name": "??0GameTimer@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::GameTimer *__hidden this, const struct GAME::GameTimer *)",
+  "rva": 38640
+ },
+ {
+  "demangled": "public: GAME::SystemTimer::SystemTimer(class GAME::SystemTimer const &)",
+  "name": "??0SystemTimer@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::SystemTimer *__hidden this, const struct GAME::SystemTimer *)",
+  "rva": 38736
+ },
+ {
+  "demangled": "public: GAME::CPUCoreDetector::~CPUCoreDetector(void)",
+  "name": "??1CPUCoreDetector@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::CPUCoreDetector *__hidden this)",
+  "rva": 319552
+ },
+ {
+  "demangled": "public: GAME::CPUCoreDetector::CPUCoreDetector(class GAME::CPUCoreDetector const &)",
+  "name": "??0CPUCoreDetector@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::CPUCoreDetector *__hidden this, const struct GAME::CPUCoreDetector *)",
+  "rva": 319712
+ },
+ {
+  "demangled": "public: GAME::CPUCoreDetector::CPUCoreDetector(class GAME::CPUCoreDetector &&)",
+  "name": "??0CPUCoreDetector@GAME@@QEAA@$$QEAV01@@Z",
+  "rva": 319888
+ },
+ {
+  "demangled": "public: class GAME::CPUCoreDetector & GAME::CPUCoreDetector::operator=(class GAME::CPUCoreDetector const &)",
+  "name": "??4CPUCoreDetector@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 320000
+ },
+ {
+  "demangled": "public: class GAME::CPUCoreDetector & GAME::CPUCoreDetector::operator=(class GAME::CPUCoreDetector &&)",
+  "name": "??4CPUCoreDetector@GAME@@QEAAAEAV01@$$QEAV01@@Z",
+  "rva": 320112
+ },
+ {
+  "demangled": "private: void GAME::CPUCoreDetector::CpuId(int, int *)",
+  "name": "?CpuId@CPUCoreDetector@GAME@@AEAAXHPEAH@Z",
+  "proto": "void __fastcall(GAME::CPUCoreDetector *__hidden this, int, int *)",
+  "rva": 320192
+ },
+ {
+  "demangled": "private: void GAME::CPUCoreDetector::Detect(void)",
+  "name": "?Detect@CPUCoreDetector@GAME@@AEAAXXZ",
+  "proto": "void __fastcall(GAME::CPUCoreDetector *__hidden this)",
+  "rva": 320224
+ },
+ {
+  "demangled": "public: GAME::CPUCoreDetector::CPUCoreDetector(void)",
+  "name": "??0CPUCoreDetector@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::CPUCoreDetector *__hidden this)",
+  "rva": 320800
+ },
+ {
+  "demangled": "public: void GAME::CPUCoreDetector::GetCoreInfo(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &, int &, int &)",
+  "name": "?GetCoreInfo@CPUCoreDetector@GAME@@QEAAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0AEAH1@Z",
+  "rva": 320864
+ },
+ {
+  "demangled": "public: int GAME::CPUCoreDetector::GetNumLogicalCores(void)",
+  "name": "?GetNumLogicalCores@CPUCoreDetector@GAME@@QEAAHXZ",
+  "proto": "__int64 __fastcall(GAME::CPUCoreDetector *__hidden this)",
+  "rva": 320992
+ },
+ {
+  "demangled": "public: static bool GAME::Singleton<class GAME::CPUCoreDetector>::HasInstantiated(void)",
+  "name": "?HasInstantiated@?$Singleton@VCPUCoreDetector@GAME@@@GAME@@SA_NXZ",
+  "rva": 321024
+ },
+ {
+  "demangled": "public: static class GAME::CPUCoreDetector * GAME::Singleton<class GAME::CPUCoreDetector>::Get(void)",
+  "name": "?Get@?$Singleton@VCPUCoreDetector@GAME@@@GAME@@SAPEAVCPUCoreDetector@2@XZ",
+  "rva": 321040
+ },
+ {
+  "demangled": "public: static void GAME::Singleton<class GAME::CPUCoreDetector>::Destroy(void)",
+  "name": "?Destroy@?$Singleton@VCPUCoreDetector@GAME@@@GAME@@SAXXZ",
+  "rva": 321296
+ },
+ {
+  "demangled": "public: GAME::CriticalSection::CriticalSection(void)",
+  "name": "??0CriticalSection@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::CriticalSection *__hidden this)",
+  "rva": 321584
+ },
+ {
+  "demangled": "public: virtual GAME::CriticalSection::~CriticalSection(void)",
+  "name": "??1CriticalSection@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::CriticalSection *__hidden this)",
+  "rva": 321664
+ },
+ {
+  "demangled": "public: bool GAME::CriticalSection::TryToEnter(void)",
+  "name": "?TryToEnter@CriticalSection@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::CriticalSection *__hidden this)",
+  "rva": 321776
+ },
+ {
+  "demangled": "public: GAME::CriticalSectionLock::CriticalSectionLock(char const *, class GAME::CriticalSection &, bool)",
+  "name": "??0CriticalSectionLock@GAME@@QEAA@PEBDAEAVCriticalSection@1@_N@Z",
+  "proto": "__int64 __fastcall(GAME::CriticalSectionLock *__hidden this, const char *, struct GAME::CriticalSection *, bool)",
+  "rva": 321808
+ },
+ {
+  "demangled": "public: GAME::CriticalSectionLock::~CriticalSectionLock(void)",
+  "name": "??1CriticalSectionLock@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::CriticalSectionLock *__hidden this)",
+  "rva": 321840
+ },
+ {
+  "demangled": "public: Concurrency::details::ThreadScheduler::ThreadScheduler(class Concurrency::SchedulerPolicy const &)",
+  "name": "??0ThreadScheduler@details@Concurrency@@QEAA@AEBVSchedulerPolicy@2@@Z",
+  "proto": "__int64 __fastcall(Concurrency::details::ThreadScheduler *__hidden this, const struct Concurrency::SchedulerPolicy *)",
+  "rva": 332544
+ },
+ {
+  "demangled": "public: void GAME::Engine::ResetGameTimer(void)",
+  "name": "?ResetGameTimer@Engine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Engine *__hidden this)",
+  "rva": 476032
+ },
+ {
+  "demangled": "public: void GAME::Engine::ShowThreadMonitor(bool)",
+  "name": "?ShowThreadMonitor@Engine@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Engine *__hidden this, bool)",
+  "rva": 479744
+ },
+ {
+  "demangled": "public: void GAME::Gog::SignIn(void)",
+  "name": "?SignIn@Gog@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Gog *__hidden this)",
+  "rva": 583824
+ },
+ {
+  "demangled": "public: void GAME::Gog::RequestFriendsList(void)",
+  "name": "?RequestFriendsList@Gog@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Gog *__hidden this)",
+  "rva": 583856
+ },
+ {
+  "demangled": "public: void GAME::Gog::RequestUserStatsAndAchievements(void)const",
+  "name": "?RequestUserStatsAndAchievements@Gog@GAME@@QEBAXXZ",
+  "proto": "void __fastcall(GAME::Gog *__hidden this)",
+  "rva": 583952
+ },
+ {
+  "demangled": "public: bool GAME::Gog::StatsAreAvailable(void)const",
+  "name": "?StatsAreAvailable@Gog@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Gog *__hidden this)",
+  "rva": 584000
+ },
+ {
+  "demangled": "public: bool GAME::Gog::AchievementIsUnlocked(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)const",
+  "name": "?AchievementIsUnlocked@Gog@GAME@@QEBA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 584016
+ },
+ {
+  "demangled": "public: void GAME::Gog::AchievementUnlock(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?AchievementUnlock@Gog@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 584192
+ },
+ {
+  "demangled": "public: void GAME::Gog::AchievementReset(void)",
+  "name": "?AchievementReset@Gog@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Gog *__hidden this)",
+  "rva": 584304
+ },
+ {
+  "demangled": "public: bool GAME::Gog::OwnsDLC(unsigned __int64)const",
+  "name": "?OwnsDLC@Gog@GAME@@QEBA_N_K@Z",
+  "proto": "bool __fastcall(GAME::Gog *__hidden this, unsigned __int64)",
+  "rva": 584384
+ },
+ {
+  "demangled": "public: static class GAME::Gog * GAME::Gog::Get(void)",
+  "name": "?Get@Gog@GAME@@SAPEAV12@XZ",
+  "proto": "struct GAME::Gog *(void)",
+  "rva": 585488
+ },
+ {
+  "demangled": "public: static void GAME::Gog::Destroy(void)",
+  "name": "?Destroy@Gog@GAME@@SAXXZ",
+  "proto": "void(void)",
+  "rva": 586160
+ },
+ {
+  "demangled": "public: void GAME::Gog::SyncAchievements(class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> const *)",
+  "name": "?SyncAchievements@Gog@GAME@@QEAAXPEBV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 586640
+ },
+ {
+  "demangled": "public: GAME::GogFriendList::GogFriendList(void)",
+  "name": "??0GogFriendList@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::GogFriendList *__hidden this)",
+  "rva": 591424
+ },
+ {
+  "demangled": "public: virtual GAME::GogFriendList::~GogFriendList(void)",
+  "name": "??1GogFriendList@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::GogFriendList *__hidden this)",
+  "rva": 591472
+ },
+ {
+  "demangled": "public: virtual void GAME::GogFriendList::Refresh(void)",
+  "name": "?Refresh@GogFriendList@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::GogFriendList *__hidden this)",
+  "rva": 591488
+ },
+ {
+  "demangled": "public: bool GAME::ThreadMonitor::Update(void)",
+  "name": "?Update@ThreadMonitor@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::ThreadMonitor *__hidden this)",
+  "rva": 1944896
+ },
+ {
+  "demangled": "public: void GAME::ThreadMonitor::Display(void)",
+  "name": "?Display@ThreadMonitor@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ThreadMonitor *__hidden this)",
+  "rva": 1946016
+ },
+ {
+  "demangled": "public: void GAME::ThreadMonitor::GetThreadInfos(class mem::vector<struct GAME::ThreadMonitor::ThreadInfo> &)const",
+  "name": "?GetThreadInfos@ThreadMonitor@GAME@@QEBAXAEAV?$vector@UThreadInfo@ThreadMonitor@GAME@@@mem@@@Z",
+  "rva": 1946704
+ },
+ {
+  "demangled": "public: GAME::GameTimer::GameTimer(void)",
+  "name": "??0GameTimer@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::GameTimer *__hidden this)",
+  "rva": 1956864
+ },
+ {
+  "demangled": "protected: virtual int GAME::GameTimer::GetInternalTime(void)const",
+  "name": "?GetInternalTime@GameTimer@GAME@@MEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::GameTimer *__hidden this)",
+  "rva": 1956960
+ },
+ {
+  "demangled": "public: GAME::SystemTimer::SystemTimer(void)",
+  "name": "??0SystemTimer@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::SystemTimer *__hidden this)",
+  "rva": 1956976
+ },
+ {
+  "demangled": "public: void GAME::Timer::Reset(void)",
+  "name": "?Reset@Timer@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Timer *__hidden this)",
+  "rva": 1957088
+ },
+ {
+  "demangled": "public: void GAME::Timer::Update(bool)",
+  "name": "?Update@Timer@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Timer *__hidden this, bool)",
+  "rva": 1957136
+ },
+ {
+  "demangled": "public: int GAME::Timer::GetTotalElapsedTime(void)const",
+  "name": "?GetTotalElapsedTime@Timer@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::Timer *__hidden this)",
+  "rva": 1957296
+ },
+ {
+  "demangled": "public: static unsigned int GAME::Timer::GetTime(void)",
+  "name": "?GetTime@Timer@GAME@@SAIXZ",
+  "proto": "DWORD __stdcall()",
+  "rva": 1957328
+ },
+ {
+  "demangled": "public: virtual struct Concurrency::IExecutionContext * Concurrency::details::UMSThreadVirtualProcessor::GetDefaultDestination(void)",
+  "name": "?GetDefaultDestination@UMSThreadVirtualProcessor@details@Concurrency@@UEAAPEAUIExecutionContext@3@XZ",
+  "proto": "struct Concurrency::IExecutionContext *__fastcall(Concurrency::details::UMSThreadVirtualProcessor *__hidden this)",
+  "rva": 2924368
+ },
+ {
+  "name": "__vcrt_InitializeCriticalSectionEx",
+  "rva": 2986870
+ },
+ {
+  "demangled": "int `public: Concurrency::details::ThreadProxyFactoryManager::ThreadProxyFactoryManager(void)'::`1'::dtor$0",
+  "name": "?dtor$0@?0???0ThreadProxyFactoryManager@details@Concurrency@@QEAA@XZ@4HA",
+  "rva": 3054496
+ },
+ {
+  "demangled": "int `public: Concurrency::details::ThreadProxyFactoryManager::ThreadProxyFactoryManager(void)'::`1'::dtor$0",
+  "name": "?dtor$0@?0???0ThreadProxyFactoryManager@details@Concurrency@@QEAA@XZ@4HA_0",
+  "rva": 3054512
+ },
+ {
+  "demangled": "int `public: Concurrency::details::ThreadProxyFactoryManager::ThreadProxyFactoryManager(void)'::`1'::dtor$0",
+  "name": "?dtor$0@?0???0ThreadProxyFactoryManager@details@Concurrency@@QEAA@XZ@4HA_1",
+  "rva": 3063584
+ },
+ {
+  "demangled": "int `public: Concurrency::details::ThreadProxyFactoryManager::ThreadProxyFactoryManager(void)'::`1'::dtor$0",
+  "name": "?dtor$0@?0???0ThreadProxyFactoryManager@details@Concurrency@@QEAA@XZ@4HA_2",
+  "rva": 3072560
+ },
+ {
+  "demangled": "int `public: Concurrency::details::ThreadProxyFactoryManager::ThreadProxyFactoryManager(void)'::`1'::dtor$0",
+  "name": "?dtor$0@?0???0ThreadProxyFactoryManager@details@Concurrency@@QEAA@XZ@4HA_3",
+  "rva": 3086028
+ },
+ {
+  "demangled": "int `protected: virtual void Concurrency::details::UMSThreadScheduler::VirtualProcessorActiveNotification(bool, long)'::`1'::dtor$0",
+  "name": "?dtor$0@?0??VirtualProcessorActiveNotification@UMSThreadScheduler@details@Concurrency@@MEAAX_NJ@Z@4HA",
+  "rva": 3100384
+ },
+ {
+  "demangled": "int `protected: virtual void Concurrency::details::UMSThreadScheduler::VirtualProcessorActiveNotification(bool, long)'::`1'::dtor$0",
+  "name": "?dtor$0@?0??VirtualProcessorActiveNotification@UMSThreadScheduler@details@Concurrency@@MEAAX_NJ@Z@4HA_0",
+  "rva": 3122768
+ }
+]

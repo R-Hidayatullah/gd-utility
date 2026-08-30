@@ -1,0 +1,418 @@
+[
+ {
+  "lvars": [],
+  "name": "?SetAllSkillLevelAugment@Character@GAME@@QEAAXIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 382352,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 56
+   },
+   {
+    "name": "Size",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?RemoveAllSkillLevelAugment@Character@GAME@@QEAAXIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 382960,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 32
+   },
+   {
+    "name": "Size",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetTotalAllLevelAugment@Character@GAME@@QEAAIXZ",
+  "rva": 383536,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 32
+   },
+   {
+    "name": "Size",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DefaultRequestEvadeAction@ControllerPlayerState@GAME@@IEAA_NIAEBVWorldVec3@2@@Z",
+  "rva": 1218032,
+  "stkvars": [
+   {
+    "name": "String2",
+    "off": 56
+   },
+   {
+    "name": "String1",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DefaultRequestSkillAction@ControllerPlayerState@GAME@@IEAA_N_N0IAEBVWorldVec3@2@AEAI@Z",
+  "rva": 1218656,
+  "stkvars": [
+   {
+    "name": "String2",
+    "off": 48
+   },
+   {
+    "name": "String1",
+    "off": 104
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?PostPetSpawn@Player@GAME@@UEAAXAEBVWorldVec3@2@III_N@Z",
+  "rva": 3342240,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetPlayerLevel@PlayerManagerClient@GAME@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@I@Z",
+  "rva": 3405344,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SelectPoolLocations@Proxy@GAME@@IEAAXAEBV?$vector@I@mem@@AEAV?$vector@VWorldCoords@GAME@@@4@_N@Z",
+  "rva": 3528720,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ApplyGridPositioning@SetPiece@GAME@@AEAAXXZ",
+  "rva": 3834784,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateProjectile@SkillSecondary_AttackProjectileAreaEffect@GAME@@UEAAXAEAVCharacter@2@AEBVWorldCoords@2@IAEBV?$vector@I@mem@@AEBVWorldVec3@2@IIIII@Z",
+  "rva": 3987456,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateProjectile@SkillSecondary_AttackProjectileOrbiting@GAME@@UEAAXAEAVCharacter@2@AEBVWorldCoords@2@IAEBV?$vector@I@mem@@AEBVWorldVec3@2@IIIII@Z",
+  "rva": 3991040,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SkillSpawnObject@Skill_AktaiosMirage@GAME@@UEAAXAEAVCharacter@2@AEBVWorldCoords@2@IAEBV?$vector@VWorldCoords@GAME@@@mem@@AEBV?$vector@I@6@III@Z",
+  "rva": 4017584,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateProjectile@Skill_AttackProjectile@GAME@@UEAAXAEAVCharacter@2@AEBVWorldCoords@2@IAEBV?$vector@I@mem@@AEBVWorldVec3@2@IIIII@Z",
+  "rva": 4042160,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateProjectile@Skill_AttackProjectileAreaEffect@GAME@@UEAAXAEAVCharacter@2@AEBVWorldCoords@2@IAEBV?$vector@I@mem@@AEBVWorldVec3@2@IIIII@Z",
+  "rva": 4044304,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateProjectile@Skill_AttackProjectileBurst@GAME@@UEAAXAEAVCharacter@2@AEBVWorldCoords@2@IAEBV?$vector@I@mem@@AEBVWorldVec3@2@IIIII@Z",
+  "rva": 4048832,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateProjectile@Skill_AttackProjectileChain@GAME@@UEAAXAEAVCharacter@2@AEBVWorldCoords@2@IAEBV?$vector@I@mem@@AEBVWorldVec3@2@IIIII@Z",
+  "rva": 4053600,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateProjectile@Skill_AttackProjectileMultiHit@GAME@@UEAAXAEAVCharacter@2@AEBVWorldCoords@2@IAEBV?$vector@I@mem@@AEBVWorldVec3@2@IIIII@Z",
+  "rva": 4058112,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ActivateNow@Skill_AttackProjectileRing@GAME@@UEAAXAEAVCharacter@2@AEBVName@2@IAEBVWorldVec3@2@@Z",
+  "rva": 4063376,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SkillSpawnObject@Skill_AttackProjectileRing@GAME@@UEAAXAEAVCharacter@2@AEBVWorldCoords@2@IAEBV?$vector@VWorldCoords@GAME@@@mem@@AEBV?$vector@I@6@III@Z",
+  "rva": 4065728,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 96
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SpawnPet@Skill_AttackProjectileSpawnPet@GAME@@MEAAXAEAVCharacter@2@AEBVWorldCoords@2@II@Z",
+  "rva": 4071632,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SpawnPet@Skill_AttackSpellChaosSpawnPet@GAME@@IEAAXAEAVCharacter@2@AEBVWorldCoords@2@II@Z",
+  "rva": 4094864,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ActivateNow@Skill_CharonGeysers@GAME@@UEAAXAEAVCharacter@2@AEBVName@2@IAEBVWorldVec3@2@@Z",
+  "rva": 4236240,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SpawnWall@Skill_DefensiveWall@GAME@@MEAAXAEAVCharacter@2@AEBVWorldCoords@2@II@Z",
+  "rva": 4244544,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateProjectile@Skill_DispelMagic@GAME@@UEAAXAEAVCharacter@2@AEBVWorldCoords@2@IAEBV?$vector@I@mem@@AEBVWorldVec3@2@IIIII@Z",
+  "rva": 4246320,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateProjectile@Skill_GiveBonus@GAME@@UEAAXAEAVCharacter@2@AEBVWorldCoords@2@IAEBV?$vector@I@mem@@AEBVWorldVec3@2@IIIII@Z",
+  "rva": 4256112,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SkillSpawnObject@Skill_MonsterGenerator@GAME@@UEAAXAEAVCharacter@2@AEBVWorldCoords@2@IAEBV?$vector@VWorldCoords@GAME@@@mem@@AEBV?$vector@I@6@III@Z",
+  "rva": 4276256,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SpawnActor@Skill_OnDeathSpawnActor@GAME@@MEAAXAEAVCharacter@2@AEBVWorldCoords@2@II@Z",
+  "rva": 4279312,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ActivateNow@Skill_OrmenosChainLaser@GAME@@UEAAXAEAVCharacter@2@AEBVName@2@IAEBVWorldVec3@2@@Z",
+  "rva": 4287120,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetValidTarget@Skill_PetAttack@GAME@@UEBA?B_NAEBVCharacter@2@AEAIAEBVWorldVec3@2@_NM@Z",
+  "rva": 4300400,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ActivateNow@Skill_SpawnMegalesiosSpirit@GAME@@UEAAXAEAVCharacter@2@AEBVName@2@IAEBVWorldVec3@2@@Z",
+  "rva": 4308624,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SpawnPet@Skill_SpawnPet@GAME@@MEAAIAEAVCharacter@2@AEBVWorldCoords@2@@Z",
+  "rva": 4313888,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SpawnPet@Skill_TargetedSpawnPet@GAME@@MEAAXAEAVCharacter@2@AEBVWorldCoords@2@II@Z",
+  "rva": 4318256,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateProjectile@SkillActivated@GAME@@UEAAXAEAVCharacter@2@AEBVWorldCoords@2@IAEBV?$vector@I@mem@@AEBVWorldVec3@2@IIIII@Z",
+  "rva": 4376576,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FastBuffLevelUpdate@SkillManager@GAME@@QEAAXXZ",
+  "rva": 4464672,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SpawnPet@SkillSecondary_PetSpawn@GAME@@IEAAXAEAVCharacter@2@AEBVWorldCoords@2@II@Z",
+  "rva": 4594752,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Write@TerrainDecoration@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 4764944,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ }
+]

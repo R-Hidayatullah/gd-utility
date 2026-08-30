@@ -1,0 +1,17 @@
+[
+ {
+  "lvars": [],
+  "name": "s_Items",
+  "rva": 1845408,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 88
+   },
+   {
+    "name": "Size",
+    "off": 104
+   }
+  ]
+ }
+]

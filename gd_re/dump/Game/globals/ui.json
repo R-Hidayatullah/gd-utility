@@ -1,0 +1,42 @@
+[
+ {
+  "name": "?GetStyle@StyleManager@GAME@@QEAAPEAUFontStyle@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5289664
+ },
+ {
+  "name": "?Get@?$Singleton@VStyleManager@GAME@@@GAME@@SAPEAVStyleManager@2@XZ",
+  "rva": 5289672
+ },
+ {
+  "name": "?GetUnscaledStyle@StyleManager@GAME@@QEAAPEAUFontStyle@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5290152
+ },
+ {
+  "name": "aButton",
+  "rva": 5336268
+ },
+ {
+  "name": "aActionsetMenu",
+  "rva": 5685608
+ },
+ {
+  "name": "aMenuname",
+  "rva": 5768392
+ },
+ {
+  "name": "aMenulevel",
+  "rva": 5768416
+ },
+ {
+  "name": "??_7ProxyMenu@GAME@@6B@",
+  "rva": 6586624
+ },
+ {
+  "name": "??_7ProxyMenu@GAME@@6BObject@1@@",
+  "rva": 6587720
+ },
+ {
+  "name": "?classInfo@ProxyMenu@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9345376
+ }
+]

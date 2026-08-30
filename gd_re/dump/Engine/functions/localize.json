@@ -1,0 +1,326 @@
+[
+ {
+  "demangled": "public: GAME::LocalizationManager::LocalizationManager(class GAME::LocalizationManager const &)",
+  "name": "??0LocalizationManager@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::LocalizationManager *__hidden this, const struct GAME::LocalizationManager *)",
+  "rva": 84288
+ },
+ {
+  "demangled": "public: class GAME::LocalizationManager & GAME::LocalizationManager::operator=(class GAME::LocalizationManager const &)",
+  "name": "??4LocalizationManager@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 85072
+ },
+ {
+  "demangled": "public: GAME::PortableLocalization::PortableLocalization(class GAME::PortableLocalization const &)",
+  "name": "??0PortableLocalization@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::PortableLocalization *__hidden this, const struct GAME::PortableLocalization *)",
+  "rva": 85776
+ },
+ {
+  "demangled": "public: class GAME::PortableLocalization & GAME::PortableLocalization::operator=(class GAME::PortableLocalization const &)",
+  "name": "??4PortableLocalization@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 85824
+ },
+ {
+  "demangled": "private: void GAME::LocalizationManager::LoadTags(bool)",
+  "name": "?LoadTags@LocalizationManager@GAME@@AEAAX_N@Z",
+  "proto": "void __fastcall(GAME::LocalizationManager *__hidden this, bool)",
+  "rva": 1315632
+ },
+ {
+  "demangled": "private: bool GAME::LocalizationManager::IsConsoleTagsFilename(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)const",
+  "name": "?IsConsoleTagsFilename@LocalizationManager@GAME@@AEBA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1316896
+ },
+ {
+  "demangled": "public: int GAME::LocalizationManager::GetNumLanguages(void)const",
+  "name": "?GetNumLanguages@LocalizationManager@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::LocalizationManager *__hidden this)",
+  "rva": 1317280
+ },
+ {
+  "demangled": "public: bool GAME::LocalizationManager::GetFormattedTime(unsigned short *, unsigned int)",
+  "name": "?GetFormattedTime@LocalizationManager@GAME@@QEAA_NPEAGI@Z",
+  "proto": "bool(GAME::LocalizationManager *__hidden this, unsigned __int16 *, unsigned int)",
+  "rva": 1317328
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::LocalizationManager::GetLanguageTag(int)",
+  "name": "?GetLanguageTag@LocalizationManager@GAME@@QEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H@Z",
+  "rva": 1317472
+ },
+ {
+  "demangled": "public: char const * GAME::LocalizationManager::GetLanguageString(int)",
+  "name": "?GetLanguageString@LocalizationManager@GAME@@QEAAPEBDH@Z",
+  "proto": "const char *__fastcall(GAME::LocalizationManager *__hidden this, int)",
+  "rva": 1317552
+ },
+ {
+  "demangled": "public: char const * GAME::LocalizationManager::GetLanguageString(class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &)",
+  "name": "?GetLanguageString@LocalizationManager@GAME@@QEAAPEBDAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 1317728
+ },
+ {
+  "demangled": "public: bool GAME::LocalizationManager::IsLanguageAvailable(char const *, unsigned int &)",
+  "name": "?IsLanguageAvailable@LocalizationManager@GAME@@QEAA_NPEBDAEAI@Z",
+  "proto": "bool(GAME::LocalizationManager *__hidden this, const char *, unsigned int *)",
+  "rva": 1318272
+ },
+ {
+  "demangled": "public: int GAME::LocalizationManager::GetSupportedLanguageNumber(char const *)",
+  "name": "?GetSupportedLanguageNumber@LocalizationManager@GAME@@QEAAHPEBD@Z",
+  "proto": "__int64 __fastcall(GAME::LocalizationManager *__hidden this, const char *)",
+  "rva": 1318560
+ },
+ {
+  "demangled": "public: static class GAME::LocalizationManager & GAME::LocalizationManager::Instance(void)",
+  "name": "?Instance@LocalizationManager@GAME@@SAAEAV12@XZ",
+  "proto": "struct GAME::LocalizationManager *(void)",
+  "rva": 1318800
+ },
+ {
+  "demangled": "public: virtual void GAME::LocalizationManager::Load(char const *)",
+  "name": "?Load@LocalizationManager@GAME@@UEAAXPEBD@Z",
+  "proto": "void(GAME::LocalizationManager *__hidden this, const char *)",
+  "rva": 1318944
+ },
+ {
+  "demangled": "public: virtual void GAME::LocalizationManager::LoadModStrings(void)",
+  "name": "?LoadModStrings@LocalizationManager@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::LocalizationManager *__hidden this)",
+  "rva": 1319440
+ },
+ {
+  "demangled": "public: bool GAME::LocalizationManager::IsLanguageSupported(int)const",
+  "name": "?IsLanguageSupported@LocalizationManager@GAME@@QEBA_NH@Z",
+  "proto": "bool __fastcall(GAME::LocalizationManager *__hidden this, int)",
+  "rva": 1319456
+ },
+ {
+  "demangled": "public: void GAME::LocalizationManager::ShowTagErrors(bool)",
+  "name": "?ShowTagErrors@LocalizationManager@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::LocalizationManager *__hidden this, bool)",
+  "rva": 1319520
+ },
+ {
+  "demangled": "public: unsigned short const * GAME::LocalizationManager::LocalizeWithoutParams(char const *)",
+  "name": "?LocalizeWithoutParams@LocalizationManager@GAME@@QEAAPEBGPEBD@Z",
+  "proto": "const unsigned __int16 *__fastcall(GAME::LocalizationManager *__hidden this, const char *)",
+  "rva": 1319584
+ },
+ {
+  "demangled": "public: class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const GAME::LocalizationManager::LocalizeStripColorTags(char const *, ...)",
+  "name": "?LocalizeStripColorTags@LocalizationManager@GAME@@QEAA?BV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEBDZZ",
+  "rva": 1319680
+ },
+ {
+  "demangled": "public: unsigned short const * GAME::LocalizationManager::Localize(char const *, ...)",
+  "name": "?Localize@LocalizationManager@GAME@@QEAAPEBGPEBDZZ",
+  "proto": "const unsigned __int16 *(GAME::LocalizationManager *__hidden this, const char *, ...)",
+  "rva": 1319904
+ },
+ {
+  "demangled": "public: unsigned short const * GAME::LocalizationManager::LocalizeList(char const *, char *)",
+  "name": "?LocalizeList@LocalizationManager@GAME@@QEAAPEBGPEBDPEAD@Z",
+  "proto": "const unsigned __int16 *__fastcall(GAME::LocalizationManager *__hidden this, const char *, char *)",
+  "rva": 1319952
+ },
+ {
+  "demangled": "protected: GAME::LocalizationManager::LocalizationManager(void)",
+  "name": "??0LocalizationManager@GAME@@IEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::LocalizationManager *__hidden this)",
+  "rva": 1321280
+ },
+ {
+  "demangled": "protected: GAME::LocalizationManager::~LocalizationManager(void)",
+  "name": "??1LocalizationManager@GAME@@IEAA@XZ",
+  "proto": "void __fastcall(GAME::LocalizationManager *__hidden this)",
+  "rva": 1327904
+ },
+ {
+  "demangled": "protected: class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> GAME::LocalizationManager::GetText(char const *)",
+  "name": "?GetText@LocalizationManager@GAME@@IEAA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEBD@Z",
+  "rva": 1329120
+ },
+ {
+  "demangled": "public: bool GAME::LocalizationManager::TagFoundInMap(char const *)",
+  "name": "?TagFoundInMap@LocalizationManager@GAME@@QEAA_NPEBD@Z",
+  "proto": "bool(GAME::LocalizationManager *__hidden this, const char *)",
+  "rva": 1329904
+ },
+ {
+  "demangled": "public: class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> GAME::LocalizationManager::GenderizeText(bool, class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &, bool)const",
+  "name": "?GenderizeText@LocalizationManager@GAME@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_NAEBV34@0@Z",
+  "rva": 1330256
+ },
+ {
+  "demangled": "public: void GAME::LocalizationManager::ReloadLanguage(char const *)",
+  "name": "?ReloadLanguage@LocalizationManager@GAME@@QEAAXPEBD@Z",
+  "proto": "void __fastcall(GAME::LocalizationManager *__hidden this, const char *)",
+  "rva": 1331776
+ },
+ {
+  "demangled": "public: bool GAME::LocalizationManager::LanguageFailedToLoad(void)const",
+  "name": "?LanguageFailedToLoad@LocalizationManager@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::LocalizationManager *__hidden this)",
+  "rva": 1332368
+ },
+ {
+  "demangled": "private: void GAME::LocalizationManager::FindParamTypes(int &, class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> &)",
+  "name": "?FindParamTypes@LocalizationManager@GAME@@AEAAXAEAHAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "proto": "__int64 __fastcall(GAME::LocalizationManager *this)",
+  "rva": 1332384
+ },
+ {
+  "demangled": "private: unsigned short const * GAME::LocalizationManager::BuildFinalString(int, class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &, enum GAME::SpecialFormat)",
+  "name": "?BuildFinalString@LocalizationManager@GAME@@AEAAPEBGHAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4SpecialFormat@2@@Z",
+  "rva": 1333120
+ },
+ {
+  "demangled": "public: static char * GAME::LocalizationManager::ToChar(unsigned short const *, char *, unsigned int)",
+  "name": "?ToChar@LocalizationManager@GAME@@SAPEADPEBGPEADI@Z",
+  "proto": "char *__fastcall(LPCWCH lpWideCharStr, LPSTR lpMultiByteStr, unsigned int cbMultiByte)",
+  "rva": 1335264
+ },
+ {
+  "demangled": "public: static class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::LocalizationManager::ToChar(class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &)",
+  "name": "?ToChar@LocalizationManager@GAME@@SA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@4@@Z",
+  "proto": "__int64 __fastcall(void *, LPCWCH lpWideCharStr)",
+  "rva": 1335392
+ },
+ {
+  "demangled": "public: static class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> GAME::LocalizationManager::ToWChar(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?ToWChar@LocalizationManager@GAME@@SA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@4@@Z",
+  "proto": "__int64 __fastcall(void *, LPCCH lpMultiByteStr)",
+  "rva": 1335552
+ },
+ {
+  "demangled": "public: static unsigned short * GAME::LocalizationManager::ToWChar(char const *, unsigned short *, unsigned int)",
+  "name": "?ToWChar@LocalizationManager@GAME@@SAPEAGPEBDPEAGI@Z",
+  "proto": "unsigned __int16 *__fastcall(LPCCH lpMultiByteStr, LPWSTR lpWideCharStr, unsigned int cchWideChar)",
+  "rva": 1335792
+ },
+ {
+  "demangled": "private: bool GAME::LocalizationManager::IsSymbolRecognized(unsigned short)",
+  "name": "?IsSymbolRecognized@LocalizationManager@GAME@@AEAA_NG@Z",
+  "proto": "bool __fastcall(GAME::LocalizationManager *__hidden this, unsigned __int16)",
+  "rva": 1335904
+ },
+ {
+  "demangled": "private: bool GAME::LocalizationManager::CanBeToken(unsigned short)",
+  "name": "?CanBeToken@LocalizationManager@GAME@@AEAA_NG@Z",
+  "proto": "bool __fastcall(GAME::LocalizationManager *__hidden this, unsigned __int16)",
+  "rva": 1336112
+ },
+ {
+  "demangled": "private: void GAME::LocalizationManager::ClearParamBanks(void)",
+  "name": "?ClearParamBanks@LocalizationManager@GAME@@AEAAXXZ",
+  "proto": "void __fastcall(GAME::LocalizationManager *__hidden this)",
+  "rva": 1336160
+ },
+ {
+  "demangled": "public: class GAME::InternalParam * GAME::LocalizationManager::GetInternalParam(unsigned int)",
+  "name": "?GetInternalParam@LocalizationManager@GAME@@QEAAPEAVInternalParam@2@I@Z",
+  "proto": "struct GAME::InternalParam *__fastcall(GAME::LocalizationManager *__hidden this, unsigned int)",
+  "rva": 1336256
+ },
+ {
+  "demangled": "public: bool GAME::LocalizationManager::IsEnglish(void)const",
+  "name": "?IsEnglish@LocalizationManager@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::LocalizationManager *__hidden this)",
+  "rva": 1336320
+ },
+ {
+  "demangled": "public: class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const & GAME::LocalizationManager::GetSentenceSeperators(void)const",
+  "name": "?GetSentenceSeperators@LocalizationManager@GAME@@QEBAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ",
+  "rva": 1336368
+ },
+ {
+  "demangled": "public: bool GAME::LocalizationManager::GetWordMode(void)const",
+  "name": "?GetWordMode@LocalizationManager@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::LocalizationManager *__hidden this)",
+  "rva": 1336400
+ },
+ {
+  "demangled": "public: struct __crt_locale_pointers * GAME::LocalizationManager::GetLocale(void)const",
+  "name": "?GetLocale@LocalizationManager@GAME@@QEBAQEAU__crt_locale_pointers@@XZ",
+  "proto": "struct __crt_locale_pointers *__fastcall(GAME::LocalizationManager *__hidden this)",
+  "rva": 1336432
+ },
+ {
+  "demangled": "protected: virtual void GAME::LocalizationManager::AddTagToMap(char const *, char const *, bool)",
+  "name": "?AddTagToMap@LocalizationManager@GAME@@MEAAXPEBD0_N@Z",
+  "proto": "void __fastcall(GAME::LocalizationManager *__hidden this, const char *, const char *, bool)",
+  "rva": 1336496
+ },
+ {
+  "demangled": "protected: void GAME::LocalizationManager::ClearTagMap(void)",
+  "name": "?ClearTagMap@LocalizationManager@GAME@@IEAAXXZ",
+  "proto": "void __fastcall(GAME::LocalizationManager *__hidden this)",
+  "rva": 1337840
+ },
+ {
+  "demangled": "protected: void GAME::LocalizationManager::InitializeLanguage(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?InitializeLanguage@LocalizationManager@GAME@@IEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@000@Z",
+  "rva": 1337968
+ },
+ {
+  "demangled": "protected: void GAME::LocalizationManager::InitializeBuiltinLanguages(void)",
+  "name": "?InitializeBuiltinLanguages@LocalizationManager@GAME@@IEAAXXZ",
+  "proto": "void __fastcall(GAME::LocalizationManager *__hidden this)",
+  "rva": 1339968
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::LocalizationManager::GetLanguageName(enum GAME::Language)const",
+  "name": "?GetLanguageName@LocalizationManager@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@W4Language@2@@Z",
+  "rva": 1343456
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::LocalizationManager::GetPortableLanguageName(enum GAME::Language)const",
+  "name": "?GetPortableLanguageName@LocalizationManager@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@W4Language@2@@Z",
+  "rva": 1343488
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::LocalizationManager::GetLocalizationPath(void)const",
+  "name": "?GetLocalizationPath@LocalizationManager@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 1343520
+ },
+ {
+  "demangled": "public: void GAME::LocalizationManager::LocalizerFormatStrip(class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &, class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> &)const",
+  "name": "?LocalizerFormatStrip@LocalizationManager@GAME@@QEBAXAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAV34@@Z",
+  "rva": 1343600
+ },
+ {
+  "demangled": "public: void GAME::Options::SetLanguageOptionsToSystemDefaults(void)",
+  "name": "?SetLanguageOptionsToSystemDefaults@Options@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Options *__hidden this)",
+  "rva": 1578544
+ },
+ {
+  "demangled": "public: GAME::PortableLocalization::PortableLocalization(void)",
+  "name": "??0PortableLocalization@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::PortableLocalization *__hidden this)",
+  "rva": 1603424
+ },
+ {
+  "demangled": "public: GAME::PortableLocalization::~PortableLocalization(void)",
+  "name": "??1PortableLocalization@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::PortableLocalization *__hidden this)",
+  "rva": 1603456
+ },
+ {
+  "demangled": "public: bool GAME::PortableLocalization::Read(class GAME::BinaryReader &, enum GAME::Language)",
+  "name": "?Read@PortableLocalization@GAME@@QEAA_NAEAVBinaryReader@2@W4Language@2@@Z",
+  "rva": 1603536
+ },
+ {
+  "demangled": "public: bool GAME::PortableLocalization::Read(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?Read@PortableLocalization@GAME@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0@Z",
+  "rva": 1604880
+ },
+ {
+  "demangled": "public: class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const & GAME::PortableLocalization::GetText(int)const",
+  "name": "?GetText@PortableLocalization@GAME@@QEBAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@H@Z",
+  "rva": 1606624
+ }
+]

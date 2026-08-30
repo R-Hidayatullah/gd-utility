@@ -1,0 +1,100 @@
+[
+ {
+  "name": "aBonelist",
+  "rva": 3182920,
+  "type": "const char[]"
+ },
+ {
+  "name": "aBonelist_0",
+  "rva": 3182984
+ },
+ {
+  "name": "aBonelist_1",
+  "rva": 3183048
+ },
+ {
+  "name": "aAnimationresou",
+  "rva": 3196344
+ },
+ {
+  "name": "aAnimations",
+  "rva": 3196992
+ },
+ {
+  "name": "aAnimations_0",
+  "rva": 3197152,
+  "type": "const char[]"
+ },
+ {
+  "name": "aAnimationSIlle",
+  "rva": 3199008
+ },
+ {
+  "name": "aAnimationSIlle_0",
+  "rva": 3199128
+ },
+ {
+  "name": "aAnimationSIlle_1",
+  "rva": 3199200
+ },
+ {
+  "name": "aSkeletonemitte",
+  "rva": 3203768
+ },
+ {
+  "name": "aJointdescripti",
+  "rva": 3204200
+ },
+ {
+  "name": "aJointtype",
+  "rva": 3204240
+ },
+ {
+  "name": "aJointlocation",
+  "rva": 3204264
+ },
+ {
+  "name": "aJointbasis",
+  "rva": 3204320
+ },
+ {
+  "name": "aJointaxis0",
+  "rva": 3204336
+ },
+ {
+  "name": "aJointaxis1",
+  "rva": 3204352
+ },
+ {
+  "name": "aBonematrix",
+  "rva": 3206048
+ },
+ {
+  "name": "aBonefadefactor",
+  "rva": 3206248
+ },
+ {
+  "name": "aAnimationcallb",
+  "rva": 3959089
+ },
+ {
+  "name": "aIsvalidAnimcha",
+  "rva": 4117194
+ },
+ {
+  "name": "aSetentityAnimc",
+  "rva": 4183508
+ },
+ {
+  "name": "aStoreposeAnimc",
+  "rva": 4210830
+ },
+ {
+  "name": "aUpdateAnimchan",
+  "rva": 4220954
+ },
+ {
+  "name": "?affineIdentity@SkeletalPose@GAME@@0UAffineParts@12@A",
+  "rva": 4302592
+ }
+]

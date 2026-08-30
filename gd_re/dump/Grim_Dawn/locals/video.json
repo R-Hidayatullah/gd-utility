@@ -1,0 +1,24 @@
+[
+ {
+  "lvars": [],
+  "name": "s_tagVideoLevel02",
+  "rva": 766768,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "s_tagVideoOption01",
+  "rva": 771008,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ }
+]

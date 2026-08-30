@@ -1,0 +1,2549 @@
+[
+ {
+  "name": "?GetData@ConversationResource@GAME@@QEBAPEAXXZ",
+  "rva": 5288136
+ },
+ {
+  "name": "?GetDataSize@ConversationResource@GAME@@QEBAIXZ",
+  "rva": 5288144
+ },
+ {
+  "name": "?GetHash@ConversationResource@GAME@@QEBAAEBVMD5Digest@2@XZ",
+  "rva": 5288168
+ },
+ {
+  "name": "aQuestonly",
+  "rva": 5338488
+ },
+ {
+  "name": "aConversation",
+  "rva": 5356296
+ },
+ {
+  "name": "aDialogpak",
+  "rva": 5502672,
+  "type": "const char[]"
+ },
+ {
+  "name": "aQuestitem",
+  "rva": 5504960,
+  "type": "const char[]"
+ },
+ {
+  "name": "aQuestmove",
+  "rva": 5510688
+ },
+ {
+  "name": "aQuestCannotMov",
+  "rva": 5510704
+ },
+ {
+  "name": "aQuestplayanima",
+  "rva": 5510736
+ },
+ {
+  "name": "aQuestwalk",
+  "rva": 5510760
+ },
+ {
+  "name": "aQuestuseskill_0",
+  "rva": 5510776
+ },
+ {
+  "name": "aQuestuseskill",
+  "rva": 5510792
+ },
+ {
+  "name": "aQuestCannotMov_0",
+  "rva": 5510808
+ },
+ {
+  "name": "aQuestwalk_0",
+  "rva": 5510840
+ },
+ {
+  "name": "aQuestmove_0",
+  "rva": 5510856
+ },
+ {
+  "name": "aQuestuseskill_1",
+  "rva": 5510872
+ },
+ {
+  "name": "aQuestplayanima_0",
+  "rva": 5510888
+ },
+ {
+  "name": "aQuestuseskill_2",
+  "rva": 5510912
+ },
+ {
+  "name": "aQuestmove_13",
+  "rva": 5520376
+ },
+ {
+  "name": "aQuestCannotMov_10",
+  "rva": 5520392
+ },
+ {
+  "name": "aQuestplayanima_14",
+  "rva": 5520424
+ },
+ {
+  "name": "aQuestwalk_13",
+  "rva": 5520448
+ },
+ {
+  "name": "aQuestuseskill_23",
+  "rva": 5520464
+ },
+ {
+  "name": "aQuestuseskill_24",
+  "rva": 5520480
+ },
+ {
+  "name": "aQuestCannotMov_1",
+  "rva": 5520496
+ },
+ {
+  "name": "aQuestwalk_1",
+  "rva": 5520536
+ },
+ {
+  "name": "aQuestmove_1",
+  "rva": 5520552
+ },
+ {
+  "name": "aQuestuseskill_3",
+  "rva": 5520568
+ },
+ {
+  "name": "aQuestplayanima_1",
+  "rva": 5520584
+ },
+ {
+  "name": "aQuestuseskill_4",
+  "rva": 5520608
+ },
+ {
+  "name": "aQuestCannotMov_11",
+  "rva": 5521824
+ },
+ {
+  "name": "aQuestwalk_14",
+  "rva": 5521864
+ },
+ {
+  "name": "aQuestmove_14",
+  "rva": 5521880
+ },
+ {
+  "name": "aQuestuseskill_25",
+  "rva": 5521896
+ },
+ {
+  "name": "aQuestplayanima_15",
+  "rva": 5521912
+ },
+ {
+  "name": "aQuestuseskill_26",
+  "rva": 5521944
+ },
+ {
+  "name": "aQuestmove_15",
+  "rva": 5521960
+ },
+ {
+  "name": "aQuestCannotMov_12",
+  "rva": 5521976
+ },
+ {
+  "name": "aQuestplayanima_16",
+  "rva": 5522008
+ },
+ {
+  "name": "aQuestwalk_15",
+  "rva": 5522032
+ },
+ {
+  "name": "aQuestuseskill_27",
+  "rva": 5522048
+ },
+ {
+  "name": "aQuestuseskill_28",
+  "rva": 5522064
+ },
+ {
+  "name": "aQuestCannotMov_13",
+  "rva": 5523216
+ },
+ {
+  "name": "aQuestwalk_16",
+  "rva": 5523256
+ },
+ {
+  "name": "aQuestmove_16",
+  "rva": 5523272
+ },
+ {
+  "name": "aQuestuseskill_29",
+  "rva": 5523288
+ },
+ {
+  "name": "aQuestplayanima_17",
+  "rva": 5523304
+ },
+ {
+  "name": "aQuestuseskill_30",
+  "rva": 5523328
+ },
+ {
+  "name": "aQuestCannotMov_14",
+  "rva": 5524104
+ },
+ {
+  "name": "aQuestwalk_17",
+  "rva": 5524144
+ },
+ {
+  "name": "aQuestmove_17",
+  "rva": 5524160
+ },
+ {
+  "name": "aQuestuseskill_31",
+  "rva": 5524176
+ },
+ {
+  "name": "aQuestplayanima_18",
+  "rva": 5524192
+ },
+ {
+  "name": "aQuestuseskill_32",
+  "rva": 5524216
+ },
+ {
+  "name": "aQuestmove_18",
+  "rva": 5525048
+ },
+ {
+  "name": "aQuestCannotMov_15",
+  "rva": 5525064
+ },
+ {
+  "name": "aQuestplayanima_19",
+  "rva": 5525096
+ },
+ {
+  "name": "aQuestwalk_18",
+  "rva": 5525120
+ },
+ {
+  "name": "aQuestuseskill_33",
+  "rva": 5525136
+ },
+ {
+  "name": "aQuestuseskill_34",
+  "rva": 5525152
+ },
+ {
+  "name": "aQuestCannotMov_16",
+  "rva": 5525928
+ },
+ {
+  "name": "aQuestwalk_19",
+  "rva": 5525968
+ },
+ {
+  "name": "aQuestmove_19",
+  "rva": 5525984
+ },
+ {
+  "name": "aQuestuseskill_35",
+  "rva": 5526000
+ },
+ {
+  "name": "aQuestplayanima_20",
+  "rva": 5526016
+ },
+ {
+  "name": "aQuestuseskill_36",
+  "rva": 5526040
+ },
+ {
+  "name": "aQuestmove_20",
+  "rva": 5528120
+ },
+ {
+  "name": "aQuestCannotMov_17",
+  "rva": 5528136
+ },
+ {
+  "name": "aQuestplayanima_21",
+  "rva": 5528168
+ },
+ {
+  "name": "aQuestwalk_20",
+  "rva": 5528192
+ },
+ {
+  "name": "aQuestuseskill_37",
+  "rva": 5528208
+ },
+ {
+  "name": "aQuestuseskill_38",
+  "rva": 5528224
+ },
+ {
+  "name": "aQuestCannotMov_2",
+  "rva": 5528240
+ },
+ {
+  "name": "aQuestwalk_2",
+  "rva": 5528280
+ },
+ {
+  "name": "aQuestmove_2",
+  "rva": 5528296
+ },
+ {
+  "name": "aQuestuseskill_5",
+  "rva": 5528312
+ },
+ {
+  "name": "aQuestplayanima_2",
+  "rva": 5528328
+ },
+ {
+  "name": "aQuestuseskill_6",
+  "rva": 5528360
+ },
+ {
+  "name": "aQuestmove_3",
+  "rva": 5528376
+ },
+ {
+  "name": "aQuestCannotMov_3",
+  "rva": 5528392
+ },
+ {
+  "name": "aQuestplayanima_3",
+  "rva": 5528424
+ },
+ {
+  "name": "aQuestwalk_3",
+  "rva": 5528448
+ },
+ {
+  "name": "aQuestuseskill_8",
+  "rva": 5528464
+ },
+ {
+  "name": "aQuestuseskill_7",
+  "rva": 5528480
+ },
+ {
+  "name": "aQuestCannotMov_4",
+  "rva": 5528496
+ },
+ {
+  "name": "aQuestwalk_4",
+  "rva": 5528536
+ },
+ {
+  "name": "aQuestmove_4",
+  "rva": 5528552
+ },
+ {
+  "name": "aQuestuseskill_9",
+  "rva": 5528568
+ },
+ {
+  "name": "aQuestplayanima_4",
+  "rva": 5528584
+ },
+ {
+  "name": "aQuestuseskill_10",
+  "rva": 5528608
+ },
+ {
+  "name": "aQuestmove_5",
+  "rva": 5531248
+ },
+ {
+  "name": "aQuestplayanima_5",
+  "rva": 5531280
+ },
+ {
+  "name": "aQuestwalk_5",
+  "rva": 5531304
+ },
+ {
+  "name": "aQuestuseskill_11",
+  "rva": 5531336
+ },
+ {
+  "name": "aQuestplayanima_22",
+  "rva": 5532376
+ },
+ {
+  "name": "aQuestmove_21",
+  "rva": 5532480
+ },
+ {
+  "name": "aQuestCannotMov_18",
+  "rva": 5532496
+ },
+ {
+  "name": "aQuestwalk_21",
+  "rva": 5532528
+ },
+ {
+  "name": "aQuestuseskill_39",
+  "rva": 5532544
+ },
+ {
+  "name": "aQuestuseskill_40",
+  "rva": 5532560
+ },
+ {
+  "name": "aQuestmove_22",
+  "rva": 5533896
+ },
+ {
+  "name": "aQuestCannotMov_19",
+  "rva": 5533912
+ },
+ {
+  "name": "aQuestplayanima_23",
+  "rva": 5533944
+ },
+ {
+  "name": "aQuestwalk_22",
+  "rva": 5533968
+ },
+ {
+  "name": "aQuestuseskill_41",
+  "rva": 5533984
+ },
+ {
+  "name": "aQuestuseskill_42",
+  "rva": 5534000
+ },
+ {
+  "name": "aQuestCannotMov_20",
+  "rva": 5534016
+ },
+ {
+  "name": "aQuestwalk_23",
+  "rva": 5534056
+ },
+ {
+  "name": "aQuestmove_23",
+  "rva": 5534072
+ },
+ {
+  "name": "aQuestuseskill_43",
+  "rva": 5534088
+ },
+ {
+  "name": "aQuestplayanima_24",
+  "rva": 5534104
+ },
+ {
+  "name": "aQuestuseskill_44",
+  "rva": 5534128
+ },
+ {
+  "name": "aQuestmove_24",
+  "rva": 5537104
+ },
+ {
+  "name": "aQuestCannotMov_21",
+  "rva": 5537120
+ },
+ {
+  "name": "aQuestplayanima_25",
+  "rva": 5537152
+ },
+ {
+  "name": "aQuestwalk_24",
+  "rva": 5537176
+ },
+ {
+  "name": "aQuestuseskill_45",
+  "rva": 5537192
+ },
+ {
+  "name": "aQuestuseskill_46",
+  "rva": 5537208
+ },
+ {
+  "name": "aQuestCannotMov_22",
+  "rva": 5538688
+ },
+ {
+  "name": "aQuestwalk_25",
+  "rva": 5538728
+ },
+ {
+  "name": "aQuestmove_25",
+  "rva": 5538744
+ },
+ {
+  "name": "aQuestuseskill_47",
+  "rva": 5538760
+ },
+ {
+  "name": "aQuestplayanima_26",
+  "rva": 5538776
+ },
+ {
+  "name": "aQuestuseskill_48",
+  "rva": 5538808
+ },
+ {
+  "name": "aQuestmove_6",
+  "rva": 5538824
+ },
+ {
+  "name": "aQuestCannotMov_5",
+  "rva": 5538840
+ },
+ {
+  "name": "aQuestplayanima_6",
+  "rva": 5538872
+ },
+ {
+  "name": "aQuestwalk_6",
+  "rva": 5538896
+ },
+ {
+  "name": "aQuestuseskill_13",
+  "rva": 5538912
+ },
+ {
+  "name": "aQuestuseskill_12",
+  "rva": 5538928
+ },
+ {
+  "name": "aQuestCannotMov_23",
+  "rva": 5540144
+ },
+ {
+  "name": "aQuestwalk_26",
+  "rva": 5540184
+ },
+ {
+  "name": "aQuestmove_26",
+  "rva": 5540200
+ },
+ {
+  "name": "aQuestuseskill_49",
+  "rva": 5540216
+ },
+ {
+  "name": "aQuestplayanima_27",
+  "rva": 5540232
+ },
+ {
+  "name": "aQuestuseskill_50",
+  "rva": 5540264
+ },
+ {
+  "name": "aQuestmove_27",
+  "rva": 5540280
+ },
+ {
+  "name": "aQuestCannotMov_24",
+  "rva": 5540296
+ },
+ {
+  "name": "aQuestplayanima_28",
+  "rva": 5540328
+ },
+ {
+  "name": "aQuestwalk_27",
+  "rva": 5540352
+ },
+ {
+  "name": "aQuestuseskill_51",
+  "rva": 5540368
+ },
+ {
+  "name": "aQuestuseskill_52",
+  "rva": 5540384
+ },
+ {
+  "name": "aQuestwalk_7",
+  "rva": 5540560
+ },
+ {
+  "name": "aQuestmove_7",
+  "rva": 5540576
+ },
+ {
+  "name": "aQuestorient",
+  "rva": 5540592
+ },
+ {
+  "name": "aQuestplayanima_7",
+  "rva": 5540608
+ },
+ {
+  "name": "aQuestwalk_8",
+  "rva": 5542488
+ },
+ {
+  "name": "aQuestmove_8",
+  "rva": 5542504
+ },
+ {
+  "name": "aQuestorient_0",
+  "rva": 5542520
+ },
+ {
+  "name": "aQuestplayanima_8",
+  "rva": 5542536
+ },
+ {
+  "name": "aQuestwalk_28",
+  "rva": 5545440
+ },
+ {
+  "name": "aQuestplayanima_29",
+  "rva": 5545456
+ },
+ {
+  "name": "aQuestCannotMov_25",
+  "rva": 5545480
+ },
+ {
+  "name": "aQuestmove_28",
+  "rva": 5545512
+ },
+ {
+  "name": "aQuestuseskill_53",
+  "rva": 5545528
+ },
+ {
+  "name": "aQuestuseskill_54",
+  "rva": 5545544
+ },
+ {
+  "name": "aQuestCannotMov_26",
+  "rva": 5550096
+ },
+ {
+  "name": "aQuestplayanima_30",
+  "rva": 5550168
+ },
+ {
+  "name": "aQuestuseskill_55",
+  "rva": 5550192
+ },
+ {
+  "name": "aQuestmove_29",
+  "rva": 5550208
+ },
+ {
+  "name": "aQuestwalk_29",
+  "rva": 5550224
+ },
+ {
+  "name": "aQuestCannotMov_27",
+  "rva": 5550240
+ },
+ {
+  "name": "aQuestmove_30",
+  "rva": 5550272
+ },
+ {
+  "name": "aQuestuseskill_56",
+  "rva": 5550288
+ },
+ {
+  "name": "aQuestuseskill_57",
+  "rva": 5550312
+ },
+ {
+  "name": "aQuestuseskill_58",
+  "rva": 5550328
+ },
+ {
+  "name": "aQuestwalk_30",
+  "rva": 5550344
+ },
+ {
+  "name": "aQuestplayanima_31",
+  "rva": 5550360
+ },
+ {
+  "name": "aQuestwalk_31",
+  "rva": 5551656
+ },
+ {
+  "name": "aQuestplayanima_32",
+  "rva": 5551672
+ },
+ {
+  "name": "aQuestCannotMov_28",
+  "rva": 5551696
+ },
+ {
+  "name": "aQuestmove_31",
+  "rva": 5551728
+ },
+ {
+  "name": "aQuestCannotMov_6",
+  "rva": 5551752
+ },
+ {
+  "name": "aQuestuseskill_59",
+  "rva": 5551784
+ },
+ {
+  "name": "aQuestuseskill_60",
+  "rva": 5551800
+ },
+ {
+  "name": "aQuestplayanima_9",
+  "rva": 5551816
+ },
+ {
+  "name": "aQuestuseskill_14",
+  "rva": 5551840
+ },
+ {
+  "name": "aQuestmove_9",
+  "rva": 5551856
+ },
+ {
+  "name": "aQuestwalk_9",
+  "rva": 5551872
+ },
+ {
+  "name": "aQuestuseskill_15",
+  "rva": 5551888
+ },
+ {
+  "name": "aQuestCannotMov_29",
+  "rva": 5553744
+ },
+ {
+  "name": "aQuestplayanima_33",
+  "rva": 5553816
+ },
+ {
+  "name": "aQuestuseskill_61",
+  "rva": 5553840
+ },
+ {
+  "name": "aQuestmove_32",
+  "rva": 5553856
+ },
+ {
+  "name": "aQuestwalk_32",
+  "rva": 5553872
+ },
+ {
+  "name": "aQuestCannotMov_30",
+  "rva": 5553888
+ },
+ {
+  "name": "aQuestmove_33",
+  "rva": 5553920
+ },
+ {
+  "name": "aQuestuseskill_62",
+  "rva": 5553936
+ },
+ {
+  "name": "aQuestuseskill_63",
+  "rva": 5553960
+ },
+ {
+  "name": "aQuestuseskill_64",
+  "rva": 5553976
+ },
+ {
+  "name": "aQuestwalk_33",
+  "rva": 5553992
+ },
+ {
+  "name": "aQuestplayanima_34",
+  "rva": 5554008
+ },
+ {
+  "name": "aQuestuseskill_16",
+  "rva": 5554192
+ },
+ {
+  "name": "aQuestplayanima_10",
+  "rva": 5554296
+ },
+ {
+  "name": "aQuestCannotMov_31",
+  "rva": 5555392
+ },
+ {
+  "name": "aQuestmove_34",
+  "rva": 5555424
+ },
+ {
+  "name": "aQuestuseskill_65",
+  "rva": 5555480
+ },
+ {
+  "name": "aQuestuseskill_66",
+  "rva": 5555496
+ },
+ {
+  "name": "aQuestwalk_34",
+  "rva": 5555512
+ },
+ {
+  "name": "aQuestplayanima_35",
+  "rva": 5555528
+ },
+ {
+  "name": "aQuestmove_10",
+  "rva": 5555552
+ },
+ {
+  "name": "aQuestwalk_10",
+  "rva": 5555568
+ },
+ {
+  "name": "aQuestCannotMov_7",
+  "rva": 5555592
+ },
+ {
+  "name": "aQuestuseskill_18",
+  "rva": 5555624
+ },
+ {
+  "name": "aQuestplayanima_11",
+  "rva": 5555640
+ },
+ {
+  "name": "aQuestuseskill_17",
+  "rva": 5555664
+ },
+ {
+  "name": "aQuestCannotMov_32",
+  "rva": 5557096
+ },
+ {
+  "name": "aQuestmove_35",
+  "rva": 5557128
+ },
+ {
+  "name": "aQuestuseskill_67",
+  "rva": 5557184
+ },
+ {
+  "name": "aQuestuseskill_68",
+  "rva": 5557200
+ },
+ {
+  "name": "aQuestwalk_35",
+  "rva": 5557216
+ },
+ {
+  "name": "aQuestplayanima_36",
+  "rva": 5557232
+ },
+ {
+  "name": "aQuestmove_11",
+  "rva": 5557256
+ },
+ {
+  "name": "aQuestwalk_11",
+  "rva": 5557272
+ },
+ {
+  "name": "aQuestCannotMov_8",
+  "rva": 5557296
+ },
+ {
+  "name": "aQuestuseskill_20",
+  "rva": 5557328
+ },
+ {
+  "name": "aQuestplayanima_12",
+  "rva": 5557344
+ },
+ {
+  "name": "aQuestuseskill_19",
+  "rva": 5557368
+ },
+ {
+  "name": "aQuestmove_36",
+  "rva": 5559408
+ },
+ {
+  "name": "aQuestwalk_36",
+  "rva": 5559424
+ },
+ {
+  "name": "aQuestCannotMov_33",
+  "rva": 5559440
+ },
+ {
+  "name": "aQuestuseskill_69",
+  "rva": 5559472
+ },
+ {
+  "name": "aQuestplayanima_37",
+  "rva": 5559496
+ },
+ {
+  "name": "aQuestuseskill_70",
+  "rva": 5559520
+ },
+ {
+  "name": "aQuestwalk_12",
+  "rva": 5559536
+ },
+ {
+  "name": "aQuestplayanima_13",
+  "rva": 5559552
+ },
+ {
+  "name": "aQuestCannotMov_9",
+  "rva": 5559576
+ },
+ {
+  "name": "aQuestmove_12",
+  "rva": 5559608
+ },
+ {
+  "name": "aQuestuseskill_21",
+  "rva": 5559624
+ },
+ {
+  "name": "aQuestuseskill_22",
+  "rva": 5559640
+ },
+ {
+  "name": "aConversationFi",
+  "rva": 5559752
+ },
+ {
+  "name": "aConversationS0",
+  "rva": 5560008
+ },
+ {
+  "name": "aUConversations",
+  "rva": 5560368
+ },
+ {
+  "name": "aDialogpakSAtte",
+  "rva": 5646496
+ },
+ {
+  "name": "aQuestbosschanc",
+  "rva": 5647208
+ },
+ {
+  "name": "aQuestenabled",
+  "rva": 5656352
+ },
+ {
+  "name": "aConversation_0",
+  "rva": 5657928
+ },
+ {
+  "name": "aQuest",
+  "rva": 5658492
+ },
+ {
+  "name": "aQuestitemcolor",
+  "rva": 5671200
+ },
+ {
+  "name": "aQuestitemcolor_1",
+  "rva": 5671240
+ },
+ {
+  "name": "aQuestitemcolor_0",
+  "rva": 5671264
+ },
+ {
+  "name": "aQuestitemmapnu",
+  "rva": 5671288
+ },
+ {
+  "name": "aQuestitemhighl_0",
+  "rva": 5671312
+ },
+ {
+  "name": "aQuestitemhighl",
+  "rva": 5671344
+ },
+ {
+  "name": "aQuestitemcolor_3",
+  "rva": 5671376
+ },
+ {
+  "name": "aQuestitemcolor_2",
+  "rva": 5671400
+ },
+ {
+  "name": "aQuestitemspark",
+  "rva": 5671424
+ },
+ {
+  "name": "aQuestitemhighl_2",
+  "rva": 5671448
+ },
+ {
+  "name": "aQuestitemhighl_1",
+  "rva": 5671480
+ },
+ {
+  "name": "aQuestitembeame",
+  "rva": 5671512
+ },
+ {
+  "name": "aQuestitembeaml",
+  "rva": 5671536
+ },
+ {
+  "name": "aQuestitemdrops",
+  "rva": 5671584
+ },
+ {
+  "name": "aQuestmonsterco",
+  "rva": 5673872
+ },
+ {
+  "name": "aQuest_0",
+  "rva": 5689160
+ },
+ {
+  "name": "aQuest_1",
+  "rva": 5689368
+ },
+ {
+  "name": "aSavedQuestStat",
+  "rva": 5689432
+ },
+ {
+  "name": "aLoadedQuestSta",
+  "rva": 5689528
+ },
+ {
+  "name": "aQuestcommandev_3",
+  "rva": 5690864
+ },
+ {
+  "name": "aQuestcommandev_2",
+  "rva": 5690936
+ },
+ {
+  "name": "aQuestcommandgl_2",
+  "rva": 5691000
+ },
+ {
+  "name": "aQuesteventdisp",
+  "rva": 5691040
+ },
+ {
+  "name": "aQuestcommandgl_3",
+  "rva": 5691072
+ },
+ {
+  "name": "aQuesticon",
+  "rva": 5743528
+ },
+ {
+  "name": "aQuestName",
+  "rva": 5757160
+ },
+ {
+  "name": "aQuestName_0",
+  "rva": 5757176
+ },
+ {
+  "name": "aQuestEvent",
+  "rva": 5757264
+ },
+ {
+  "name": "aQuestGlobalEve",
+  "rva": 5757280
+ },
+ {
+  "name": "aQuestName_1",
+  "rva": 5757312
+ },
+ {
+  "name": "aQuestmessageDa",
+  "rva": 5759784
+ },
+ {
+  "name": "aObjectiveTag",
+  "rva": 5760608
+ },
+ {
+  "name": "aObjectiveTag_0",
+  "rva": 5760800
+ },
+ {
+  "name": "aAddObjectives",
+  "rva": 5760920
+ },
+ {
+  "name": "aClearObjective",
+  "rva": 5760944
+ },
+ {
+  "name": "aDialogpak_0",
+  "rva": 5762552
+ },
+ {
+  "name": "aQuesttree",
+  "rva": 5767464
+ },
+ {
+  "name": "aQuestsGdd_0",
+  "rva": 5771752
+ },
+ {
+  "name": "aConversationsG",
+  "rva": 5771768
+ },
+ {
+  "name": "aQuestsGdd",
+  "rva": 5771792
+ },
+ {
+  "name": "aQuestbonus",
+  "rva": 5774344
+ },
+ {
+  "name": "aQuestFileHasIn",
+  "rva": 5787304
+ },
+ {
+  "name": "aQuestXITasks",
+  "rva": 5787368
+ },
+ {
+  "name": "aQuest2reposito_0",
+  "rva": 5787392
+ },
+ {
+  "name": "aQuestSCouldNot",
+  "rva": 5787440
+ },
+ {
+  "name": "aQuest2reposito_1",
+  "rva": 5787536
+ },
+ {
+  "name": "aQuest2reposito",
+  "rva": 5787592
+ },
+ {
+  "name": "aQuestSHasNonUn",
+  "rva": 5787640
+ },
+ {
+  "name": "aQuestRepositor",
+  "rva": 5787912
+ },
+ {
+  "name": "aQuest2reposito_6",
+  "rva": 5788016
+ },
+ {
+  "name": "aQuest2reposito_3",
+  "rva": 5788080
+ },
+ {
+  "name": "aQuest2reposito_2",
+  "rva": 5788152
+ },
+ {
+  "name": "aQuest2reposito_5",
+  "rva": 5788192
+ },
+ {
+  "name": "aQuest2reposito_4",
+  "rva": 5788264
+ },
+ {
+  "name": "aWarningQuestCo",
+  "rva": 5819640
+ },
+ {
+  "name": "aQuestblockedSI",
+  "rva": 5820872
+ },
+ {
+  "name": "aQuesttaskcompl",
+  "rva": 5821072
+ },
+ {
+  "name": "aBspawnQuestPet",
+  "rva": 5847760
+ },
+ {
+  "name": "?kVersion@Quest2@GAME@@0IB",
+  "rva": 5913048
+ },
+ {
+  "name": "?kMagic@Quest2@GAME@@0IB",
+  "rva": 5913052
+ },
+ {
+  "name": "??_7Quest2Event@GAME@@6B@",
+  "rva": 5913056
+ },
+ {
+  "name": "??_7Quest2Objective@GAME@@6B@",
+  "rva": 5913064
+ },
+ {
+  "name": "??_7QuestMoveCompletedConfigCmd@GAME@@6B@",
+  "rva": 5962328
+ },
+ {
+  "name": "??_7ControllerMonsterStateQuestWalk@GAME@@6B@",
+  "rva": 6212288
+ },
+ {
+  "name": "??_7ControllerMonsterStateQuestMove@GAME@@6B@",
+  "rva": 6212888
+ },
+ {
+  "name": "??_7ControllerNpcStateQuestOrient@GAME@@6B@",
+  "rva": 6292192
+ },
+ {
+  "name": "??_7ControllerNpcStateQuestWalk@GAME@@6B@",
+  "rva": 6292792
+ },
+ {
+  "name": "??_7ControllerNpcStateQuestMove@GAME@@6B@",
+  "rva": 6293392
+ },
+ {
+  "name": "?kUpdatePeriod@Quest2Repository@GAME@@0HB",
+  "rva": 6450380
+ },
+ {
+  "name": "?kVersion@Quest2Repository@GAME@@0IB",
+  "rva": 6450388
+ },
+ {
+  "name": "aQuestfile1",
+  "rva": 6591344
+ },
+ {
+  "name": "aQuestfile2",
+  "rva": 6591366
+ },
+ {
+  "name": "aQuestfile3",
+  "rva": 6591388
+ },
+ {
+  "name": "aQuestfile4",
+  "rva": 6591410
+ },
+ {
+  "name": "aQuestfile5",
+  "rva": 6591432
+ },
+ {
+  "name": "aQuestfile6",
+  "rva": 6591454
+ },
+ {
+  "name": "aQuestfile7",
+  "rva": 6591476
+ },
+ {
+  "name": "aQuestfile8",
+  "rva": 6591498
+ },
+ {
+  "name": "aQuestfile9",
+  "rva": 6591520
+ },
+ {
+  "name": "aQuestfile10",
+  "rva": 6591542
+ },
+ {
+  "name": "?kVersion@Conversation@GAME@@0IB",
+  "rva": 6646772
+ },
+ {
+  "name": "aBegintaskQuest",
+  "rva": 8149890
+ },
+ {
+  "name": "aClearDialogman",
+  "rva": 8179164
+ },
+ {
+  "name": "aCloneQuest2obj",
+  "rva": 8185774
+ },
+ {
+  "name": "aCompleteQuest2",
+  "rva": 8210786
+ },
+ {
+  "name": "aCompleteQuest2_0",
+  "rva": 8210819
+ },
+ {
+  "name": "aDescribeQuest2",
+  "rva": 8289444
+ },
+ {
+  "name": "aDescribeQuest2_0",
+  "rva": 8289475
+ },
+ {
+  "name": "aEvaluateQuest2",
+  "rva": 8330369
+ },
+ {
+  "name": "aEvaluateQuest2_0",
+  "rva": 8330406
+ },
+ {
+  "name": "aExecuteQuest2e",
+  "rva": 8335727
+ },
+ {
+  "name": "aExecuteQuest2o",
+  "rva": 8335762
+ },
+ {
+  "name": "aExecuteQuestan",
+  "rva": 8335801
+ },
+ {
+  "name": "aExecuteQuestmo",
+  "rva": 8335857
+ },
+ {
+  "name": "aGetbitmapQuest",
+  "rva": 8368597
+ },
+ {
+  "name": "aGetdebugQuest2",
+  "rva": 8407981
+ },
+ {
+  "name": "aGetflagsQuest2",
+  "rva": 8437646
+ },
+ {
+  "name": "aGetgroupQuest2",
+  "rva": 8444943
+ },
+ {
+  "name": "aGethashQuest2G",
+  "rva": 8445865
+ },
+ {
+  "name": "aGethashQuest2t",
+  "rva": 8445910
+ },
+ {
+  "name": "aGetidQuest2Gam",
+  "rva": 8447664
+ },
+ {
+  "name": "aGetnameQuest2G",
+  "rva": 8545249
+ },
+ {
+  "name": "aGetnameQuest2t",
+  "rva": 8545343
+ },
+ {
+  "name": "aGetquestQuest2",
+  "rva": 8605396
+ },
+ {
+  "name": "aGetquestQuest2_0",
+  "rva": 8605514
+ },
+ {
+  "name": "aGetquestQuest2_1",
+  "rva": 8605568
+ },
+ {
+  "name": "aGetquestsQuest",
+  "rva": 8606904
+ },
+ {
+  "name": "aGetstateQuest2",
+  "rva": 8662322
+ },
+ {
+  "name": "aGettextQuest2G",
+  "rva": 8696722
+ },
+ {
+  "name": "aGettextQuest2e",
+  "rva": 8696817
+ },
+ {
+  "name": "aGettextQuest2o",
+  "rva": 8696917
+ },
+ {
+  "name": "aGetuidQuest2ob",
+  "rva": 8732637
+ },
+ {
+  "name": "aGetuidQuest2ta",
+  "rva": 8732675
+ },
+ {
+  "name": "aHasnameQuest2t",
+  "rva": 8761451
+ },
+ {
+  "name": "aIsblockedQuest",
+  "rva": 8781161
+ },
+ {
+  "name": "aIsblockedQuest_0",
+  "rva": 8781194
+ },
+ {
+  "name": "aIsblockerQuest",
+  "rva": 8781231
+ },
+ {
+  "name": "aIsdirtyQuest2G",
+  "rva": 8785414
+ },
+ {
+  "name": "aIsdirtyQuest2o",
+  "rva": 8785445
+ },
+ {
+  "name": "aIsdirtyQuest2t",
+  "rva": 8785485
+ },
+ {
+  "name": "aIsstartedQuest",
+  "rva": 8804567
+ },
+ {
+  "name": "aIstrackedQuest",
+  "rva": 8807040
+ },
+ {
+  "name": "aLoadQuest2Game",
+  "rva": 8824120
+ },
+ {
+  "name": "aLoadQuest2repo",
+  "rva": 8824180
+ },
+ {
+  "name": "aLoadQuestitemG",
+  "rva": 8824217
+ },
+ {
+  "name": "aLogquestsQuest",
+  "rva": 8840143
+ },
+ {
+  "name": "aLogquestsQuest_0",
+  "rva": 8840189
+ },
+ {
+  "name": "aOnchangedQuest",
+  "rva": 8877151
+ },
+ {
+  "name": "aOnpickupQuesti",
+  "rva": 8887873
+ },
+ {
+  "name": "aPreloadQuestit",
+  "rva": 8918972
+ },
+ {
+  "name": "aQuestcommandbe",
+  "rva": 8948158
+ },
+ {
+  "name": "aQuestcommandbe_0",
+  "rva": 8948277
+ },
+ {
+  "name": "aQuestcommandbe_1",
+  "rva": 8948412
+ },
+ {
+  "name": "aQuestcommandco",
+  "rva": 8948548
+ },
+ {
+  "name": "aQuestcommandco_0",
+  "rva": 8948665
+ },
+ {
+  "name": "aQuestcommandco_1",
+  "rva": 8948798
+ },
+ {
+  "name": "aQuestcommandco_2",
+  "rva": 8948932
+ },
+ {
+  "name": "aQuestcommandco_3",
+  "rva": 8949054
+ },
+ {
+  "name": "aQuestcommandco_4",
+  "rva": 8949192
+ },
+ {
+  "name": "aQuestcommandde",
+  "rva": 8949331
+ },
+ {
+  "name": "aQuestcommandde_0",
+  "rva": 8949423
+ },
+ {
+  "name": "aQuestcommandde_1",
+  "rva": 8949531
+ },
+ {
+  "name": "aQuestcommandde_2",
+  "rva": 8949640
+ },
+ {
+  "name": "aQuestcommandde_3",
+  "rva": 8949713
+ },
+ {
+  "name": "aQuestcommandde_4",
+  "rva": 8949802
+ },
+ {
+  "name": "aQuestcommanden",
+  "rva": 8949892
+ },
+ {
+  "name": "aQuestcommanden_0",
+  "rva": 8949953
+ },
+ {
+  "name": "aQuestcommanden_1",
+  "rva": 8950030
+ },
+ {
+  "name": "aQuestcommandev",
+  "rva": 8950108
+ },
+ {
+  "name": "aQuestcommandev_0",
+  "rva": 8950217
+ },
+ {
+  "name": "aQuestcommandev_1",
+  "rva": 8950342
+ },
+ {
+  "name": "aQuestcommandgi",
+  "rva": 8950468
+ },
+ {
+  "name": "aQuestcommandgi_0",
+  "rva": 8950582
+ },
+ {
+  "name": "aQuestcommandgi_1",
+  "rva": 8950712
+ },
+ {
+  "name": "aQuestcommandgl",
+  "rva": 8950843
+ },
+ {
+  "name": "aQuestcommandgl_0",
+  "rva": 8950958
+ },
+ {
+  "name": "aQuestcommandgl_1",
+  "rva": 8951089
+ },
+ {
+  "name": "aQuestcommandlo",
+  "rva": 8951221
+ },
+ {
+  "name": "aQuestcommandlo_0",
+  "rva": 8951272
+ },
+ {
+  "name": "aQuestcommandlo_1",
+  "rva": 8951339
+ },
+ {
+  "name": "aQuestcommandlo_2",
+  "rva": 8951407
+ },
+ {
+  "name": "aQuestcommandlo_3",
+  "rva": 8951457
+ },
+ {
+  "name": "aQuestcommandlo_4",
+  "rva": 8951523
+ },
+ {
+  "name": "aQuestcommandmo",
+  "rva": 8951590
+ },
+ {
+  "name": "aQuestcommandmo_0",
+  "rva": 8951759
+ },
+ {
+  "name": "aQuestcommandmo_1",
+  "rva": 8951933
+ },
+ {
+  "name": "aQuestcommandmo_2",
+  "rva": 8952111
+ },
+ {
+  "name": "aQuestcommandmo_3",
+  "rva": 8952286
+ },
+ {
+  "name": "aQuestcommandmo_4",
+  "rva": 8952458
+ },
+ {
+  "name": "aQuestcommandmo_5",
+  "rva": 8952636
+ },
+ {
+  "name": "aQuestcommandmo_6",
+  "rva": 8952815
+ },
+ {
+  "name": "aQuestcommandmo_7",
+  "rva": 8952980
+ },
+ {
+  "name": "aQuestcommandmo_8",
+  "rva": 8953160
+ },
+ {
+  "name": "aQuestcommandmo_9",
+  "rva": 8953334
+ },
+ {
+  "name": "aQuestcommandmo_10",
+  "rva": 8953510
+ },
+ {
+  "name": "aQuestcommandmo_11",
+  "rva": 8953680
+ },
+ {
+  "name": "aQuestcommandmo_12",
+  "rva": 8953851
+ },
+ {
+  "name": "aQuestcommandmo_13",
+  "rva": 8954029
+ },
+ {
+  "name": "aQuestcommandmo_14",
+  "rva": 8954211
+ },
+ {
+  "name": "aQuestcommandmo_15",
+  "rva": 8954386
+ },
+ {
+  "name": "aQuestcommandmo_16",
+  "rva": 8954564
+ },
+ {
+  "name": "aQuestcommandmo_17",
+  "rva": 8954742
+ },
+ {
+  "name": "aQuestcommandmo_18",
+  "rva": 8954924
+ },
+ {
+  "name": "aQuestcommandmo_19",
+  "rva": 8955103
+ },
+ {
+  "name": "aQuestcommandmo_20",
+  "rva": 8955279
+ },
+ {
+  "name": "aQuestcommandmo_21",
+  "rva": 8955461
+ },
+ {
+  "name": "aQuestcommandmo_22",
+  "rva": 8955644
+ },
+ {
+  "name": "aQuestcommandmo_23",
+  "rva": 8955819
+ },
+ {
+  "name": "aQuestcommandmo_24",
+  "rva": 8956001
+ },
+ {
+  "name": "aQuestcommandmo_25",
+  "rva": 8956187
+ },
+ {
+  "name": "aQuestcommandmo_26",
+  "rva": 8956366
+ },
+ {
+  "name": "aQuestcommandmo_27",
+  "rva": 8956548
+ },
+ {
+  "name": "aQuestcommandmo_28",
+  "rva": 8956674
+ },
+ {
+  "name": "aQuestcommandmo_29",
+  "rva": 8956803
+ },
+ {
+  "name": "aQuestcommandmo_30",
+  "rva": 8956943
+ },
+ {
+  "name": "aQuestcommandmo_31",
+  "rva": 8957074
+ },
+ {
+  "name": "aQuestcommandmo_32",
+  "rva": 8957212
+ },
+ {
+  "name": "aQuestcommandmo_33",
+  "rva": 8957349
+ },
+ {
+  "name": "aQuestcommandmo_34",
+  "rva": 8957486
+ },
+ {
+  "name": "aQuestcommandmo_35",
+  "rva": 8957628
+ },
+ {
+  "name": "aQuestcommandmo_36",
+  "rva": 8957772
+ },
+ {
+  "name": "aQuestcommandmo_37",
+  "rva": 8957923
+ },
+ {
+  "name": "aQuestcommandmo_38",
+  "rva": 8958065
+ },
+ {
+  "name": "aQuestcommandmo_39",
+  "rva": 8958204
+ },
+ {
+  "name": "aQuestcommandmo_40",
+  "rva": 8958352
+ },
+ {
+  "name": "aQuestcommandmo_41",
+  "rva": 8958477
+ },
+ {
+  "name": "aQuestcommandmo_42",
+  "rva": 8958618
+ },
+ {
+  "name": "aQuestcommandop",
+  "rva": 8958760
+ },
+ {
+  "name": "aQuestcommandop_0",
+  "rva": 8958810
+ },
+ {
+  "name": "aQuestcommandop_1",
+  "rva": 8958876
+ },
+ {
+  "name": "aQuestcommandop_2",
+  "rva": 8958943
+ },
+ {
+  "name": "aQuestcommandop_3",
+  "rva": 8959004
+ },
+ {
+  "name": "aQuestcommandop_4",
+  "rva": 8959081
+ },
+ {
+  "name": "aQuestcommandor",
+  "rva": 8959159
+ },
+ {
+  "name": "aQuestcommandor_0",
+  "rva": 8959265
+ },
+ {
+  "name": "aQuestcommandor_1",
+  "rva": 8959376
+ },
+ {
+  "name": "aQuestcommandor_2",
+  "rva": 8959491
+ },
+ {
+  "name": "aQuestcommandor_3",
+  "rva": 8959603
+ },
+ {
+  "name": "aQuestcommandor_4",
+  "rva": 8959712
+ },
+ {
+  "name": "aQuestcommandor_5",
+  "rva": 8959827
+ },
+ {
+  "name": "aQuestcommandor_6",
+  "rva": 8959943
+ },
+ {
+  "name": "aQuestcommandor_7",
+  "rva": 8960045
+ },
+ {
+  "name": "aQuestcommandor_8",
+  "rva": 8960162
+ },
+ {
+  "name": "aQuestcommandor_9",
+  "rva": 8960273
+ },
+ {
+  "name": "aQuestcommandor_10",
+  "rva": 8960386
+ },
+ {
+  "name": "aQuestcommandor_11",
+  "rva": 8960493
+ },
+ {
+  "name": "aQuestcommandor_12",
+  "rva": 8960601
+ },
+ {
+  "name": "aQuestcommandor_13",
+  "rva": 8960716
+ },
+ {
+  "name": "aQuestcommandor_14",
+  "rva": 8960835
+ },
+ {
+  "name": "aQuestcommandor_15",
+  "rva": 8960947
+ },
+ {
+  "name": "aQuestcommandor_16",
+  "rva": 8961062
+ },
+ {
+  "name": "aQuestcommandor_17",
+  "rva": 8961125
+ },
+ {
+  "name": "aQuestcommandor_18",
+  "rva": 8961191
+ },
+ {
+  "name": "aQuestcommandor_19",
+  "rva": 8961268
+ },
+ {
+  "name": "aQuestcommandor_20",
+  "rva": 8961336
+ },
+ {
+  "name": "aQuestcommandor_21",
+  "rva": 8961411
+ },
+ {
+  "name": "aQuestcommandor_22",
+  "rva": 8961485
+ },
+ {
+  "name": "aQuestcommandor_23",
+  "rva": 8961559
+ },
+ {
+  "name": "aQuestcommandor_24",
+  "rva": 8961638
+ },
+ {
+  "name": "aQuestcommandor_25",
+  "rva": 8961719
+ },
+ {
+  "name": "aQuestcommandor_26",
+  "rva": 8961807
+ },
+ {
+  "name": "aQuestcommandor_27",
+  "rva": 8961886
+ },
+ {
+  "name": "aQuestcommandor_28",
+  "rva": 8961962
+ },
+ {
+  "name": "aQuestcommandpl",
+  "rva": 8962047
+ },
+ {
+  "name": "aQuestcommandpl_0",
+  "rva": 8962232
+ },
+ {
+  "name": "aQuestcommandpl_1",
+  "rva": 8962422
+ },
+ {
+  "name": "aQuestcommandpl_2",
+  "rva": 8962616
+ },
+ {
+  "name": "aQuestcommandpl_3",
+  "rva": 8962807
+ },
+ {
+  "name": "aQuestcommandpl_4",
+  "rva": 8962995
+ },
+ {
+  "name": "aQuestcommandpl_5",
+  "rva": 8963189
+ },
+ {
+  "name": "aQuestcommandpl_6",
+  "rva": 8963384
+ },
+ {
+  "name": "aQuestcommandpl_7",
+  "rva": 8963565
+ },
+ {
+  "name": "aQuestcommandpl_8",
+  "rva": 8963761
+ },
+ {
+  "name": "aQuestcommandpl_9",
+  "rva": 8963951
+ },
+ {
+  "name": "aQuestcommandpl_10",
+  "rva": 8964143
+ },
+ {
+  "name": "aQuestcommandpl_11",
+  "rva": 8964329
+ },
+ {
+  "name": "aQuestcommandpl_12",
+  "rva": 8964516
+ },
+ {
+  "name": "aQuestcommandpl_13",
+  "rva": 8964710
+ },
+ {
+  "name": "aQuestcommandpl_14",
+  "rva": 8964908
+ },
+ {
+  "name": "aQuestcommandpl_15",
+  "rva": 8965099
+ },
+ {
+  "name": "aQuestcommandpl_16",
+  "rva": 8965293
+ },
+ {
+  "name": "aQuestcommandpl_17",
+  "rva": 8965487
+ },
+ {
+  "name": "aQuestcommandpl_18",
+  "rva": 8965685
+ },
+ {
+  "name": "aQuestcommandpl_19",
+  "rva": 8965880
+ },
+ {
+  "name": "aQuestcommandpl_20",
+  "rva": 8966072
+ },
+ {
+  "name": "aQuestcommandpl_21",
+  "rva": 8966270
+ },
+ {
+  "name": "aQuestcommandpl_22",
+  "rva": 8966469
+ },
+ {
+  "name": "aQuestcommandpl_23",
+  "rva": 8966660
+ },
+ {
+  "name": "aQuestcommandpl_24",
+  "rva": 8966858
+ },
+ {
+  "name": "aQuestcommandpl_25",
+  "rva": 8967060
+ },
+ {
+  "name": "aQuestcommandpl_26",
+  "rva": 8967255
+ },
+ {
+  "name": "aQuestcommandpl_27",
+  "rva": 8967453
+ },
+ {
+  "name": "aQuestcommandpl_28",
+  "rva": 8967594
+ },
+ {
+  "name": "aQuestcommandpl_29",
+  "rva": 8967738
+ },
+ {
+  "name": "aQuestcommandpl_30",
+  "rva": 8967894
+ },
+ {
+  "name": "aQuestcommandpl_31",
+  "rva": 8968040
+ },
+ {
+  "name": "aQuestcommandpl_32",
+  "rva": 8968194
+ },
+ {
+  "name": "aQuestcommandpl_33",
+  "rva": 8968347
+ },
+ {
+  "name": "aQuestcommandpl_34",
+  "rva": 8968500
+ },
+ {
+  "name": "aQuestcommandpl_35",
+  "rva": 8968658
+ },
+ {
+  "name": "aQuestcommandpl_36",
+  "rva": 8968818
+ },
+ {
+  "name": "aQuestcommandpl_37",
+  "rva": 8968985
+ },
+ {
+  "name": "aQuestcommandpl_38",
+  "rva": 8969143
+ },
+ {
+  "name": "aQuestcommandpl_39",
+  "rva": 8969298
+ },
+ {
+  "name": "aQuestcommandpl_40",
+  "rva": 8969462
+ },
+ {
+  "name": "aQuestcommandpl_41",
+  "rva": 8969584
+ },
+ {
+  "name": "aQuestcommandpl_42",
+  "rva": 8969722
+ },
+ {
+  "name": "aQuestcommandre",
+  "rva": 8969861
+ },
+ {
+  "name": "aQuestcommandre_0",
+  "rva": 8969977
+ },
+ {
+  "name": "aQuestcommandre_1",
+  "rva": 8970109
+ },
+ {
+  "name": "aQuestcommandta",
+  "rva": 8970242
+ },
+ {
+  "name": "aQuestcommandta_0",
+  "rva": 8970358
+ },
+ {
+  "name": "aQuestcommandta_1",
+  "rva": 8970490
+ },
+ {
+  "name": "aQuestcommandto",
+  "rva": 8970623
+ },
+ {
+  "name": "aQuestcommandui",
+  "rva": 8970681
+ },
+ {
+  "name": "aQuestcommandui_0",
+  "rva": 8970793
+ },
+ {
+  "name": "aQuestcommandui_1",
+  "rva": 8970921
+ },
+ {
+  "name": "aQuestcommandus",
+  "rva": 8971050
+ },
+ {
+  "name": "aQuestcommandus_0",
+  "rva": 8971144
+ },
+ {
+  "name": "aQuestcommandus_1",
+  "rva": 8971243
+ },
+ {
+  "name": "aQuestcommandus_2",
+  "rva": 8971346
+ },
+ {
+  "name": "aQuestcommandus_3",
+  "rva": 8971446
+ },
+ {
+  "name": "aQuestcommandus_4",
+  "rva": 8971543
+ },
+ {
+  "name": "aQuestcommandus_5",
+  "rva": 8971646
+ },
+ {
+  "name": "aQuestcommandus_6",
+  "rva": 8971750
+ },
+ {
+  "name": "aQuestcommandus_7",
+  "rva": 8971840
+ },
+ {
+  "name": "aQuestcommandus_8",
+  "rva": 8971945
+ },
+ {
+  "name": "aQuestcommandus_9",
+  "rva": 8972044
+ },
+ {
+  "name": "aQuestcommandus_10",
+  "rva": 8972145
+ },
+ {
+  "name": "aQuestcommandus_11",
+  "rva": 8972240
+ },
+ {
+  "name": "aQuestcommandus_12",
+  "rva": 8972336
+ },
+ {
+  "name": "aQuestcommandus_13",
+  "rva": 8972439
+ },
+ {
+  "name": "aQuestcommandus_14",
+  "rva": 8972546
+ },
+ {
+  "name": "aQuestcommandus_15",
+  "rva": 8972646
+ },
+ {
+  "name": "aQuestcommandus_16",
+  "rva": 8972749
+ },
+ {
+  "name": "aQuestcommandus_17",
+  "rva": 8972852
+ },
+ {
+  "name": "aQuestcommandus_18",
+  "rva": 8972959
+ },
+ {
+  "name": "aQuestcommandus_19",
+  "rva": 8973063
+ },
+ {
+  "name": "aQuestcommandus_20",
+  "rva": 8973164
+ },
+ {
+  "name": "aQuestcommandus_21",
+  "rva": 8973271
+ },
+ {
+  "name": "aQuestcommandus_22",
+  "rva": 8973379
+ },
+ {
+  "name": "aQuestcommandus_23",
+  "rva": 8973479
+ },
+ {
+  "name": "aQuestcommandus_24",
+  "rva": 8973586
+ },
+ {
+  "name": "aQuestcommandus_25",
+  "rva": 8973697
+ },
+ {
+  "name": "aQuestcommandus_26",
+  "rva": 8973801
+ },
+ {
+  "name": "aQuestcommandus_27",
+  "rva": 8973908
+ },
+ {
+  "name": "aQuestcommandus_28",
+  "rva": 8974023
+ },
+ {
+  "name": "aQuestcommandus_29",
+  "rva": 8974077
+ },
+ {
+  "name": "aQuestcommandus_30",
+  "rva": 8974142
+ },
+ {
+  "name": "aQuestcommandus_31",
+  "rva": 8974219
+ },
+ {
+  "name": "aQuestcommandus_32",
+  "rva": 8974291
+ },
+ {
+  "name": "aQuestcommandus_33",
+  "rva": 8974347
+ },
+ {
+  "name": "aQuestcommandus_34",
+  "rva": 8974472
+ },
+ {
+  "name": "aQuestcommandus_35",
+  "rva": 8974589
+ },
+ {
+  "name": "aQuestcommandus_36",
+  "rva": 8974722
+ },
+ {
+  "name": "aQuestcommandwa",
+  "rva": 8974856
+ },
+ {
+  "name": "aQuestcommandwa_0",
+  "rva": 8974960
+ },
+ {
+  "name": "aQuestcommandwa_1",
+  "rva": 8975069
+ },
+ {
+  "name": "aQuestcommandwa_2",
+  "rva": 8975182
+ },
+ {
+  "name": "aQuestcommandwa_3",
+  "rva": 8975292
+ },
+ {
+  "name": "aQuestcommandwa_4",
+  "rva": 8975399
+ },
+ {
+  "name": "aQuestcommandwa_5",
+  "rva": 8975512
+ },
+ {
+  "name": "aQuestcommandwa_6",
+  "rva": 8975626
+ },
+ {
+  "name": "aQuestcommandwa_7",
+  "rva": 8975726
+ },
+ {
+  "name": "aQuestcommandwa_8",
+  "rva": 8975841
+ },
+ {
+  "name": "aQuestcommandwa_9",
+  "rva": 8975950
+ },
+ {
+  "name": "aQuestcommandwa_10",
+  "rva": 8976061
+ },
+ {
+  "name": "aQuestcommandwa_11",
+  "rva": 8976166
+ },
+ {
+  "name": "aQuestcommandwa_12",
+  "rva": 8976272
+ },
+ {
+  "name": "aQuestcommandwa_13",
+  "rva": 8976385
+ },
+ {
+  "name": "aQuestcommandwa_14",
+  "rva": 8976502
+ },
+ {
+  "name": "aQuestcommandwa_15",
+  "rva": 8976612
+ },
+ {
+  "name": "aQuestcommandwa_16",
+  "rva": 8976725
+ },
+ {
+  "name": "aQuestcommandwa_17",
+  "rva": 8976838
+ },
+ {
+  "name": "aQuestcommandwa_18",
+  "rva": 8976955
+ },
+ {
+  "name": "aQuestcommandwa_19",
+  "rva": 8977069
+ },
+ {
+  "name": "aQuestcommandwa_20",
+  "rva": 8977180
+ },
+ {
+  "name": "aQuestcommandwa_21",
+  "rva": 8977297
+ },
+ {
+  "name": "aQuestcommandwa_22",
+  "rva": 8977415
+ },
+ {
+  "name": "aQuestcommandwa_23",
+  "rva": 8977525
+ },
+ {
+  "name": "aQuestcommandwa_24",
+  "rva": 8977642
+ },
+ {
+  "name": "aQuestcommandwa_25",
+  "rva": 8977763
+ },
+ {
+  "name": "aQuestcommandwa_26",
+  "rva": 8977877
+ },
+ {
+  "name": "aQuestcommandwa_27",
+  "rva": 8977994
+ },
+ {
+  "name": "aQuestcommandwa_28",
+  "rva": 8978055
+ },
+ {
+  "name": "aQuestcommandwa_29",
+  "rva": 8978119
+ },
+ {
+  "name": "aQuestcommandwa_30",
+  "rva": 8978194
+ },
+ {
+  "name": "aQuestcommandwa_31",
+  "rva": 8978260
+ },
+ {
+  "name": "aQuestcommandwa_32",
+  "rva": 8978333
+ },
+ {
+  "name": "aQuestcommandwa_33",
+  "rva": 8978405
+ },
+ {
+  "name": "aQuestcommandwa_34",
+  "rva": 8978477
+ },
+ {
+  "name": "aQuestcommandwa_35",
+  "rva": 8978554
+ },
+ {
+  "name": "aQuestcommandwa_36",
+  "rva": 8978633
+ },
+ {
+  "name": "aQuestcommandwa_37",
+  "rva": 8978719
+ },
+ {
+  "name": "aQuestcommandwa_38",
+  "rva": 8978796
+ },
+ {
+  "name": "aQuestcommandwa_39",
+  "rva": 8978870
+ },
+ {
+  "name": "aQuestcommandwa_40",
+  "rva": 8978953
+ },
+ {
+  "name": "aQuestcommandwa_41",
+  "rva": 8979013
+ },
+ {
+  "name": "aQuestcommandwa_42",
+  "rva": 8979089
+ },
+ {
+  "name": "aRttiNewQuestit",
+  "rva": 8985585
+ },
+ {
+  "name": "aReadQuest2even",
+  "rva": 8994223
+ },
+ {
+  "name": "aReadQuest2obje",
+  "rva": 8994278
+ },
+ {
+  "name": "aReadQuest2task",
+  "rva": 8994337
+ },
+ {
+  "name": "aResetQuest2Gam",
+  "rva": 9059087
+ },
+ {
+  "name": "aResetQuest2rep",
+  "rva": 9059115
+ },
+ {
+  "name": "aResetQuest2tas",
+  "rva": 9059153
+ },
+ {
+  "name": "aSetdebugQuest2",
+  "rva": 9103572
+ },
+ {
+  "name": "aStartQuest2tas",
+  "rva": 9156266
+ },
+ {
+  "name": "aUpdateQuest2Ga",
+  "rva": 9199776
+ },
+ {
+  "name": "aUpdateQuest2re",
+  "rva": 9199805
+ },
+ {
+  "name": "aUpdateQuest2ta",
+  "rva": 9199845
+ },
+ {
+  "name": "aClassinfoQuest",
+  "rva": 9239290
+ },
+ {
+  "name": "aKmagicQuest2Ga",
+  "rva": 9251151
+ },
+ {
+  "name": "aKversionQuest2",
+  "rva": 9251889
+ },
+ {
+  "name": "aKversionQuest2_0",
+  "rva": 9251916
+ },
+ {
+  "name": "?s_criticalSection@?$Singleton@VQuest2Repository@GAME@@@GAME@@0PEAVCriticalSection@2@EA",
+  "rva": 9405512
+ },
+ {
+  "name": "?s_instance@?$Singleton@VQuest2Repository@GAME@@@GAME@@0PEAVQuest2Repository@2@EA",
+  "rva": 9405520,
+  "type": "GAME::Quest2Repository *"
+ }
+]

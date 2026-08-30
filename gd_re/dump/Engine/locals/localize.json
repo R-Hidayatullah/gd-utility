@@ -1,0 +1,288 @@
+[
+ {
+  "lvars": [],
+  "name": "?LoadTags@LocalizationManager@GAME@@AEAAX_N@Z",
+  "rva": 1315632,
+  "stkvars": [
+   {
+    "name": "String1",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?IsConsoleTagsFilename@LocalizationManager@GAME@@AEBA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1316896,
+  "stkvars": [
+   {
+    "name": "Buf",
+    "off": 40
+   },
+   {
+    "name": "MaxCount",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetFormattedTime@LocalizationManager@GAME@@QEAA_NPEAGI@Z",
+  "rva": 1317328,
+  "stkvars": [
+   {
+    "name": "lpTimeStr",
+    "off": 32
+   },
+   {
+    "name": "cchTime",
+    "off": 40
+   },
+   {
+    "name": "SystemTime",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetText@LocalizationManager@GAME@@IEAA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEBD@Z",
+  "rva": 1329120,
+  "stkvars": [
+   {
+    "name": "lpWideCharStr",
+    "off": 40
+   },
+   {
+    "name": "cchWideChar",
+    "off": 48
+   },
+   {
+    "name": "Src",
+    "off": 56
+   },
+   {
+    "name": "WideCharStr",
+    "off": 104
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GenderizeText@LocalizationManager@GAME@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_NAEBV34@0@Z",
+  "rva": 1330256,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ReloadLanguage@LocalizationManager@GAME@@QEAAXPEBD@Z",
+  "rva": 1331776,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?BuildFinalString@LocalizationManager@GAME@@AEAAPEBGHAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4SpecialFormat@2@@Z",
+  "rva": 1333120,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ToChar@LocalizationManager@GAME@@SAPEADPEBGPEADI@Z",
+  "rva": 1335264,
+  "stkvars": [
+   {
+    "name": "lpMultiByteStr",
+    "off": 32
+   },
+   {
+    "name": "cbMultiByte",
+    "off": 40
+   },
+   {
+    "name": "lpDefaultChar",
+    "off": 48
+   },
+   {
+    "name": "lpUsedDefaultChar",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ToWChar@LocalizationManager@GAME@@SA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@4@@Z",
+  "rva": 1335552,
+  "stkvars": [
+   {
+    "name": "lpWideCharStr",
+    "off": 32
+   },
+   {
+    "name": "cchWideChar",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ToWChar@LocalizationManager@GAME@@SAPEAGPEBDPEAGI@Z",
+  "rva": 1335792,
+  "stkvars": [
+   {
+    "name": "lpWideCharStr",
+    "off": 32
+   },
+   {
+    "name": "cchWideChar",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddTagToMap@LocalizationManager@GAME@@MEAAXPEBD0_N@Z",
+  "rva": 1336496,
+  "stkvars": [
+   {
+    "name": "lpWideCharStr",
+    "off": 32
+   },
+   {
+    "name": "cchWideChar",
+    "off": 40
+   },
+   {
+    "name": "Buf",
+    "off": 48
+   },
+   {
+    "name": "MaxCount",
+    "off": 64
+   },
+   {
+    "name": "lpMultiByteStr",
+    "off": 80
+   },
+   {
+    "name": "WideCharStr",
+    "off": 208
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?InitializeLanguage@LocalizationManager@GAME@@IEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@000@Z",
+  "rva": 1337968,
+  "stkvars": [
+   {
+    "name": "lpWideCharStr",
+    "off": 40
+   },
+   {
+    "name": "cchWideChar",
+    "off": 48
+   },
+   {
+    "name": "Size",
+    "off": 144
+   },
+   {
+    "name": "String1",
+    "off": 160
+   },
+   {
+    "name": "Buf",
+    "off": 288
+   },
+   {
+    "name": "MaxCount",
+    "off": 304
+   },
+   {
+    "name": "Src",
+    "off": 456
+   },
+   {
+    "name": "WideCharStr",
+    "off": 504
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Read@PortableLocalization@GAME@@QEAA_NAEAVBinaryReader@2@W4Language@2@@Z",
+  "rva": 1603536,
+  "stkvars": [
+   {
+    "name": "lpWideCharStr",
+    "off": 32
+   },
+   {
+    "name": "cchWideChar",
+    "off": 40
+   },
+   {
+    "name": "lpMultiByteStr",
+    "off": 48
+   },
+   {
+    "name": "Buf2",
+    "off": 80
+   },
+   {
+    "name": "Buf1",
+    "off": 112
+   },
+   {
+    "name": "WideCharStr",
+    "off": 192
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Read@PortableLocalization@GAME@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0@Z",
+  "rva": 1604880,
+  "stkvars": [
+   {
+    "name": "lpWideCharStr",
+    "off": 32
+   },
+   {
+    "name": "cchWideChar",
+    "off": 40
+   },
+   {
+    "name": "lpMultiByteStr",
+    "off": 80
+   },
+   {
+    "name": "Src",
+    "off": 176
+   },
+   {
+    "name": "WideCharStr",
+    "off": 288
+   }
+  ]
+ }
+]

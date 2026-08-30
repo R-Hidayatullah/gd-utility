@@ -1,0 +1,216 @@
+[
+ {
+  "name": "?GetAnimationSpeedMultiplier@Actor@GAME@@QEBAMH@Z",
+  "rva": 2706520
+ },
+ {
+  "name": "?GetCurrentAnimationName@AnimChannel@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2706528
+ },
+ {
+  "name": "?GetPreviousAnimationNames@AnimChannel@GAME@@QEBAXAEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 2706544
+ },
+ {
+  "name": "?PlayAnimationSound@Character@GAME@@QEAAXAEAVActor@2@AEBVName@2@@Z",
+  "rva": 2714296
+ },
+ {
+  "name": "?QuestCommandPlayAnimation@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@II_N1@Z",
+  "rva": 2714392
+ },
+ {
+  "name": "??0MoveToAction@GAME@@QEAA@IAEBVWorldVec3@1@0IIMW4AnimationSet_Type@1@@Z",
+  "rva": 2715264
+ },
+ {
+  "name": "??0JumpAttackAction@GAME@@QEAA@IAEBVWorldVec3@1@0IIMW4AnimationSet_Type@1@AEBVName@1@I_NAEBUTargetLeadingData@1@@Z",
+  "rva": 2715280
+ },
+ {
+  "name": "??0PlayAnimationAction@GAME@@QEAA@IW4AnimationSet_Type@1@AEBVName@1@M_NI@Z",
+  "rva": 2715392
+ },
+ {
+  "name": "??0EvadeAction@GAME@@QEAA@IAEBVWorldVec3@1@0IIMW4AnimationSet_Type@1@I@Z",
+  "rva": 2715440
+ },
+ {
+  "name": "??1PlayAnimationAction@GAME@@UEAA@XZ",
+  "rva": 2715592
+ },
+ {
+  "name": "??0QuestAnimationCompletedConfigCmd@GAME@@QEAA@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 2716048
+ },
+ {
+  "name": "??1QuestAnimationCompletedConfigCmd@GAME@@UEAA@XZ",
+  "rva": 2716504
+ },
+ {
+  "name": "__imp_?AnimationCallback@IdleAction@GAME@@UEAAXAEBVName@2@@Z",
+  "rva": 2717064
+ },
+ {
+  "name": "__imp_?AnimationCallback@LongIdleAction@GAME@@UEAAXAEBVName@2@@Z",
+  "rva": 2717184
+ },
+ {
+  "name": "__imp_?AnimationCallback@CharacterActionBase@GAME@@UEAAXAEBVName@2@@Z",
+  "rva": 2717216
+ },
+ {
+  "name": "__imp_?AnimationCallback@PickUpAction@GAME@@UEAAXAEBVName@2@@Z",
+  "rva": 2717288
+ },
+ {
+  "name": "__imp_?AnimationCallback@AttackAction@GAME@@UEAAXAEBVName@2@@Z",
+  "rva": 2717352
+ },
+ {
+  "name": "__imp_?AnimationCallback@JumpAttackAction@GAME@@UEAAXAEBVName@2@@Z",
+  "rva": 2717408
+ },
+ {
+  "name": "__imp_?AnimationCallback@EvadeAction@GAME@@UEAAXAEBVName@2@@Z",
+  "rva": 2717448
+ },
+ {
+  "name": "__imp_?AnimationCallback@MoveAttackAction@GAME@@UEAAXAEBVName@2@@Z",
+  "rva": 2717488
+ },
+ {
+  "name": "__imp_?AnimationCallback@TakeStunAction@GAME@@UEAAXAEBVName@2@@Z",
+  "rva": 2717528
+ },
+ {
+  "name": "__imp_?AnimationCallback@TakeKnockdownAction@GAME@@UEAAXAEBVName@2@@Z",
+  "rva": 2717560
+ },
+ {
+  "name": "__imp_?AnimationCallback@TakeHitAction@GAME@@UEAAXAEBVName@2@@Z",
+  "rva": 2717592
+ },
+ {
+  "name": "__imp_?AnimationCallback@TakeSleepAction@GAME@@UEAAXAEBVName@2@@Z",
+  "rva": 2717624
+ },
+ {
+  "name": "__imp_?AnimationCallback@DieAction@GAME@@UEAAXAEBVName@2@@Z",
+  "rva": 2717704
+ },
+ {
+  "name": "__imp_?AnimationCallback@ChatAction@GAME@@UEAAXAEBVName@2@@Z",
+  "rva": 2717768
+ },
+ {
+  "name": "__imp_?Execute@PlayAnimationAction@GAME@@UEAAXXZ",
+  "rva": 2717848
+ },
+ {
+  "name": "__imp_?GetNetPacket@PlayAnimationAction@GAME@@UEAAPEAVNetPacket@2@XZ",
+  "rva": 2717856
+ },
+ {
+  "name": "__imp_?ToString@PlayAnimationAction@GAME@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2717864
+ },
+ {
+  "name": "__imp_?AnimationCallback@SpawnAction@GAME@@UEAAXAEBVName@2@@Z",
+  "rva": 2717880
+ },
+ {
+  "name": "__imp_?AnimationCallback@RespawnAction@GAME@@UEAAXAEBVName@2@@Z",
+  "rva": 2717912
+ },
+ {
+  "name": "__imp_?AnimationCallback@WakeUpAction@GAME@@UEAAXAEBVName@2@@Z",
+  "rva": 2717952
+ },
+ {
+  "name": "__imp_?AnimationCallback@RotateAction@GAME@@UEAAXAEBVName@2@@Z",
+  "rva": 2717984
+ },
+ {
+  "name": "__imp_?Execute@QuestAnimationCompletedConfigCmd@GAME@@UEAAXXZ",
+  "rva": 2718744
+ },
+ {
+  "name": "__imp_?GetNetPacket@QuestAnimationCompletedConfigCmd@GAME@@UEAAPEAVNetPacket@2@XZ",
+  "rva": 2718752
+ },
+ {
+  "name": "??0QuestCommandPlayAnimationPacket@GAME@@QEAA@XZ",
+  "rva": 2719272
+ },
+ {
+  "name": "??0PlayAnimationActionPacket@GAME@@QEAA@XZ",
+  "rva": 2719880
+ },
+ {
+  "name": "??0QuestAnimationCompletedConfigCmdPacket@GAME@@QEAA@XZ",
+  "rva": 2720376
+ },
+ {
+  "name": "??1QuestCommandPlayAnimationPacket@GAME@@UEAA@XZ",
+  "rva": 2720824
+ },
+ {
+  "name": "??1PlayAnimationActionPacket@GAME@@UEAA@XZ",
+  "rva": 2721432
+ },
+ {
+  "name": "??1QuestAnimationCompletedConfigCmdPacket@GAME@@UEAA@XZ",
+  "rva": 2721928
+ },
+ {
+  "name": "__imp_?PrepareOutBuffer@QuestAnimationCompletedConfigCmdPacket@GAME@@UEAAIXZ",
+  "rva": 2723368
+ },
+ {
+  "name": "__imp_?CopyInbound@QuestAnimationCompletedConfigCmdPacket@GAME@@UEAAXPEAEH@Z",
+  "rva": 2723376
+ },
+ {
+  "name": "__imp_?GetPacketDescription@QuestAnimationCompletedConfigCmdPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2723384
+ },
+ {
+  "name": "__imp_?GetPacketDescription@PlayAnimationActionPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2724208
+ },
+ {
+  "name": "__imp_?Serialize@PlayAnimationActionPacket@GAME@@UEAAXAEAVNetPacketOutBuffer@2@@Z",
+  "rva": 2724216
+ },
+ {
+  "name": "__imp_?Deserialize@PlayAnimationActionPacket@GAME@@UEAAXAEAVNetPacketInBuffer@2@@Z",
+  "rva": 2724224
+ },
+ {
+  "name": "__imp_?PrepareOutBuffer@QuestCommandPlayAnimationPacket@GAME@@UEAAIXZ",
+  "rva": 2726128
+ },
+ {
+  "name": "__imp_?CopyInbound@QuestCommandPlayAnimationPacket@GAME@@UEAAXPEAEH@Z",
+  "rva": 2726136
+ },
+ {
+  "name": "__imp_?GetPacketDescription@QuestCommandPlayAnimationPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2726144
+ },
+ {
+  "name": "?GetUnarmedAnimSpeed@Player@GAME@@QEBAMXZ",
+  "rva": 2727984
+ },
+ {
+  "name": "aCurrentAnimSAn",
+  "rva": 2742232,
+  "type": "const char[]"
+ },
+ {
+  "name": "aPreviousAnimIS",
+  "rva": 2742272,
+  "type": "const char[]"
+ }
+]

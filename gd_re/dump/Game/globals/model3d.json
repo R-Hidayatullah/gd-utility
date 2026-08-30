@@ -1,0 +1,510 @@
+[
+ {
+  "name": "__imp_?GetPhysicsMesh@Actor@GAME@@UEBAPEBVPhysicsMeshBase@2@XZ",
+  "rva": 5284264
+ },
+ {
+  "name": "__imp_?UpdateBoundingBox@Actor@GAME@@UEAAXXZ",
+  "rva": 5284280
+ },
+ {
+  "name": "__imp_?GetAlternateMeshName@Actor@GAME@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 5284680
+ },
+ {
+  "name": "__imp_?GeometryBusStop@Actor@GAME@@UEAAXAEBVABBox@2@AEAV?$vector@UVertex@GeometryBusAdvanced@GAME@@@mem@@AEAV?$vector@UFace@GeometryBusAdvanced@GAME@@@5@M@Z",
+  "rva": 5284800
+ },
+ {
+  "name": "__imp_?GeometryBusStop@Actor@GAME@@UEAAXAEBVABBox@2@AEAV?$vector@USimpleFace@GeometryBus@GAME@@@mem@@@Z",
+  "rva": 5284808
+ },
+ {
+  "name": "__imp_?UseAlternateMesh@Actor@GAME@@UEBA_N_N@Z",
+  "rva": 5284832
+ },
+ {
+  "name": "?GetDynamicVertexBuffer@GraphicsCanvas@GAME@@QEAAPEAVRenderDynamicVertexBuffer@2@XZ",
+  "rva": 5285000
+ },
+ {
+  "name": "?GetQuadIndexBuffer@GraphicsCanvas@GAME@@QEAAPEAVRenderIndexBuffer@2@XZ",
+  "rva": 5285016
+ },
+ {
+  "name": "__imp_?GetMeshInstance@Actor@GAME@@UEBAPEAVGraphicsMeshInstance@2@XZ",
+  "rva": 5285448
+ },
+ {
+  "name": "?SetRegionBoundingBox@Entity@GAME@@QEAAXAEBVABBox@2@_N@Z",
+  "rva": 5285712
+ },
+ {
+  "name": "__imp_?GetPhysicsMesh@Entity@GAME@@UEBAPEBVPhysicsMeshBase@2@XZ",
+  "rva": 5285832
+ },
+ {
+  "name": "?SetMesh@Actor@GAME@@QEAAXPEBD@Z",
+  "rva": 5286144
+ },
+ {
+  "name": "?RestoreMesh@Actor@GAME@@QEAAXXZ",
+  "rva": 5286168
+ },
+ {
+  "name": "?RemoveAttachmentsFromMesh@Actor@GAME@@QEAAXXZ",
+  "rva": 5286176
+ },
+ {
+  "name": "?GetMesh@GraphicsMeshInstance@GAME@@QEBAPEBVGraphicsMesh@2@XZ",
+  "rva": 5286200
+ },
+ {
+  "name": "?GetMeshFileName@Actor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 5286208
+ },
+ {
+  "name": "?GetBoundingBox@Region@GAME@@QEBAAEBVABBox@2@XZ",
+  "rva": 5286512
+ },
+ {
+  "name": "?BeginDissolve@GraphicsMeshInstance@GAME@@QEAAXHHHMAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 5286592
+ },
+ {
+  "name": "?GetEntitiesInBox@World@GAME@@QEBAXAEAV?$vector@PEAVEntity@GAME@@@mem@@AEBVABBox@2@PEAVRegion@2@_N3W4EntityListType@2@@Z",
+  "rva": 5286704
+ },
+ {
+  "name": "?GetAllAttachedPoints@GraphicsMeshInstance@GAME@@QEAAXAEAV?$vector@VName@GAME@@@mem@@@Z",
+  "rva": 5286752
+ },
+ {
+  "name": "?GetSkeletalPose@GraphicsMeshInstance@GAME@@QEAAAEAVSkeletalPose@2@XZ",
+  "rva": 5286784
+ },
+ {
+  "name": "?GetBoundingBox@GraphicsMesh@GAME@@QEBAAEBVABBox@2@XZ",
+  "rva": 5286808
+ },
+ {
+  "name": "?GetScale@GraphicsMeshInstance@GAME@@QEBAAEBVVec3@2@XZ",
+  "rva": 5286888
+ },
+ {
+  "name": "?GetMIFData@GraphicsMesh@GAME@@QEBAPEBUMIFData@12@_N@Z",
+  "rva": 5286896
+ },
+ {
+  "name": "?GetAbsCoords@GraphicsMesh@GAME@@QEBA?AVCoords@2@AEBVSkeletalPose@2@AEBVName@2@@Z",
+  "rva": 5286904
+ },
+ {
+  "name": "?GetAnimChannel@GraphicsMeshInstance@GAME@@QEAAPEAUAnimChannel@2@H@Z",
+  "rva": 5286960
+ },
+ {
+  "name": "?GetRigidBodyDescription@GraphicsMesh@GAME@@QEBAPEBURigidBodyDescription@2@I@Z",
+  "rva": 5286984
+ },
+ {
+  "name": "?SetPoseFromObjectSpace@GraphicsMeshInstance@GAME@@QEAAXAEBVSkeletalPose@2@@Z",
+  "rva": 5286992
+ },
+ {
+  "name": "?GetRootMotionBone@GraphicsMesh@GAME@@QEBAAEBVName@2@XZ",
+  "rva": 5287000
+ },
+ {
+  "name": "?GetBoneIndex@GraphicsMesh@GAME@@QEBAHAEBVName@2@@Z",
+  "rva": 5287008
+ },
+ {
+  "name": "?GetBone@GraphicsMesh@GAME@@QEBAAEBUBone@12@I@Z",
+  "rva": 5287016
+ },
+ {
+  "name": "?GetNumBones@GraphicsMesh@GAME@@QEBAIXZ",
+  "rva": 5287032
+ },
+ {
+  "name": "?SetPoseFromObjectSpace@GraphicsMeshInstance@GAME@@QEAAXAEBVSkeletalPose@2@AEBVCoords@2@@Z",
+  "rva": 5287040
+ },
+ {
+  "name": "??0GraphicsMeshInstance@GAME@@QEAA@XZ",
+  "rva": 5287160
+ },
+ {
+  "name": "?SetMesh@GraphicsMeshInstance@GAME@@QEAAXPEBD@Z",
+  "rva": 5287168
+ },
+ {
+  "name": "?GetNumAnimChannels@GraphicsMeshInstance@GAME@@QEBAHXZ",
+  "rva": 5287176
+ },
+ {
+  "name": "?SetOutlineThickness@GraphicsMeshInstance@GAME@@QEAAXM@Z",
+  "rva": 5287192
+ },
+ {
+  "name": "?SetCastsShadows@GraphicsMeshInstance@GAME@@QEAAX_N@Z",
+  "rva": 5287200
+ },
+ {
+  "name": "?SetBBox@TrailEffect@GAME@@QEAAXAEBVABBox@2@@Z",
+  "rva": 5287216
+ },
+ {
+  "name": "?SetLightGroup@GraphicsMeshInstance@GAME@@QEAAXI@Z",
+  "rva": 5287320
+ },
+ {
+  "name": "?RenderBox@DebugRenderManager@GAME@@QEAAXPEAVRegion@2@AEBVABBox@2@AEBVColor@2@@Z",
+  "rva": 5287344
+ },
+ {
+  "name": "?GetNumHitBoxes@GraphicsMesh@GAME@@QEBAIXZ",
+  "rva": 5287360
+ },
+ {
+  "name": "?GetObjectSpaceBoundingBox@GraphicsMeshInstance@GAME@@QEBAAEBVABBox@2@XZ",
+  "rva": 5287368
+ },
+ {
+  "name": "__imp_?UpdateBoundingBox@Light@GAME@@UEAAXXZ",
+  "rva": 5287744
+ },
+ {
+  "name": "?BeginUnDissolve@GraphicsMeshInstance@GAME@@QEAAXHHHMAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 5287984
+ },
+ {
+  "name": "?FindClosestPointOnPathMesh@NavManager@GAME@@QEAA?AW4NavResult@2@AEBVWorldVec3@2@AEAV42@M@Z",
+  "rva": 5288032
+ },
+ {
+  "name": "?IsAttachedFromMesh@Entity@GAME@@QEBA_NXZ",
+  "rva": 5288336
+ },
+ {
+  "name": "?SetGlobalBlendAlphaMultiplier@GraphicsMeshInstance@GAME@@QEAAXM@Z",
+  "rva": 5288400
+ },
+ {
+  "name": "?SetScale@GraphicsMeshInstance@GAME@@QEAAXAEBVVec3@2@@Z",
+  "rva": 5288424
+ },
+ {
+  "name": "?SetMeshInstance@Actor@GAME@@QEAAXPEAVGraphicsMeshInstance@2@@Z",
+  "rva": 5288432
+ },
+ {
+  "name": "?SetBoneTransparancies@GraphicsMeshInstance@GAME@@QEAAXAEBV?$vector@M@mem@@@Z",
+  "rva": 5288448
+ },
+ {
+  "name": "?GetHitBox@GraphicsMesh@GAME@@QEBAPEBUHitBox@12@AEBVName@2@@Z",
+  "rva": 5288464
+ },
+ {
+  "name": "?BeginFade@GraphicsMeshInstance@GAME@@QEAAXHHHM@Z",
+  "rva": 5288488
+ },
+ {
+  "name": "?SetShadowBias@GraphicsMeshInstance@GAME@@QEAAXM@Z",
+  "rva": 5288496
+ },
+ {
+  "name": "?GetShadowBias@GraphicsMeshInstance@GAME@@QEBAMXZ",
+  "rva": 5288504
+ },
+ {
+  "name": "?GetBaseTexture@GraphicsMeshInstance@GAME@@QEAAPEBVGraphicsTexture@2@XZ",
+  "rva": 5288512
+ },
+ {
+  "name": "?SetBaseTexture@GraphicsMeshInstance@GAME@@QEAAXPEBD@Z",
+  "rva": 5288520
+ },
+ {
+  "name": "?GetBumpTexture@GraphicsMeshInstance@GAME@@QEAAPEBVGraphicsTexture@2@XZ",
+  "rva": 5288528
+ },
+ {
+  "name": "?SetBumpTexture@GraphicsMeshInstance@GAME@@QEAAXPEBD@Z",
+  "rva": 5288536
+ },
+ {
+  "name": "?GetSpecTexture@GraphicsMeshInstance@GAME@@QEAAPEBVGraphicsTexture@2@XZ",
+  "rva": 5288544
+ },
+ {
+  "name": "?SetSpecTexture@GraphicsMeshInstance@GAME@@QEAAXPEBD@Z",
+  "rva": 5288552
+ },
+ {
+  "name": "?PreLoad@GraphicsMeshInstance@GAME@@QEAAX_N@Z",
+  "rva": 5288560
+ },
+ {
+  "name": "?SaveState@GraphicsMeshInstance@GAME@@QEAAXAEAVBinaryWriter@2@@Z",
+  "rva": 5288576
+ },
+ {
+  "name": "?RestoreState@GraphicsMeshInstance@GAME@@QEAAXAEAVBinaryReader@2@@Z",
+  "rva": 5288584
+ },
+ {
+  "name": "?GetAttachPoint@GraphicsMesh@GAME@@QEBAPEBUAttachPoint@2@AEBVName@2@@Z",
+  "rva": 5288616
+ },
+ {
+  "name": "?WriteReplicationData@GraphicsMeshInstance@GAME@@QEAAXAEAVNetPacketOutBuffer@2@@Z",
+  "rva": 5288624
+ },
+ {
+  "name": "?ReadReplicationData@GraphicsMeshInstance@GAME@@QEAAXAEAVNetPacketInBuffer@2@@Z",
+  "rva": 5288632
+ },
+ {
+  "name": "?GetDynamicIndexBuffer@GraphicsCanvas@GAME@@QEAAPEAVRenderDynamicIndexBuffer@2@XZ",
+  "rva": 5289072
+ },
+ {
+  "name": "__imp_?UpdateBoundingBox@LineEffect2@GAME@@UEAAXXZ",
+  "rva": 5289120
+ },
+ {
+  "name": "__imp_?GetRenderPassBoundingBox@LineEffect2@GAME@@UEBAAEBVABBox@2@XZ",
+  "rva": 5289208
+ },
+ {
+  "name": "?SetObjectToRegionCoords@GraphicsMeshInstance@GAME@@QEAAXAEBVCoords@2@@Z",
+  "rva": 5289256
+ },
+ {
+  "name": "?GetNumCreationData@GraphicsMesh@GAME@@QEBAHXZ",
+  "rva": 5289264
+ },
+ {
+  "name": "?GetCreationData@GraphicsMesh@GAME@@QEBA_NHAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0@Z",
+  "rva": 5289272
+ },
+ {
+  "name": "?UpdateBoundingBox@GraphicsMeshInstance@GAME@@QEAAX_N@Z",
+  "rva": 5289288
+ },
+ {
+  "name": "?SetDiffuseColor@GraphicsMeshInstance@GAME@@QEAAXAEBVColor@2@@Z",
+  "rva": 5289296
+ },
+ {
+  "name": "?Update@GraphicsMeshInstance@GAME@@QEAAXHAEAVVec3@2@_N@Z",
+  "rva": 5289304
+ },
+ {
+  "name": "?UpdatePose@GraphicsMeshInstance@GAME@@QEAAXPEBV12@_N@Z",
+  "rva": 5289312
+ },
+ {
+  "name": "?GetAttachedCoords@GraphicsMesh@GAME@@QEBAXAEBVSkeletalPose@2@AEBVName@2@AEAVCoords@2@@Z",
+  "rva": 5289320
+ },
+ {
+  "name": "?IsPointOnPathMesh@NavManager@GAME@@QEAA_NAEBVWorldVec3@2@@Z",
+  "rva": 5289600
+ },
+ {
+  "name": "?IsCompatible@GMIEffectIcey@GAME@@SA_NPEAVGraphicsMeshInstance@2@@Z",
+  "rva": 5290384
+ },
+ {
+  "name": "??0GMIEffectIcey@GAME@@QEAA@PEAVGraphicsMeshInstance@1@PEAVGMIEffectListener@1@HMMMAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5290392
+ },
+ {
+  "name": "?InstallGMIEffect@GraphicsMeshInstance@GAME@@QEAAXPEAVGMIEffect@2@@Z",
+  "rva": 5290408
+ },
+ {
+  "name": "?GetBaseTextureName@GraphicsMeshInstance@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 5290792
+ },
+ {
+  "name": "?ClearBaseTextures@GraphicsMeshInstance@GAME@@QEAAXXZ",
+  "rva": 5290800
+ },
+ {
+  "name": "?GetBaseTexturesSize@GraphicsMeshInstance@GAME@@QEBAIXZ",
+  "rva": 5290808
+ },
+ {
+  "name": "?SetBaseTexture@GraphicsMeshInstance@GAME@@QEAAXPEBDI@Z",
+  "rva": 5290816
+ },
+ {
+  "name": "?GetBaseTextureName@GraphicsMeshInstance@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 5290824
+ },
+ {
+  "name": "?GetBumpTextureName@GraphicsMeshInstance@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 5290832
+ },
+ {
+  "name": "?ClearBumpTextures@GraphicsMeshInstance@GAME@@QEAAXXZ",
+  "rva": 5290840
+ },
+ {
+  "name": "?GetBumpTexturesSize@GraphicsMeshInstance@GAME@@QEBAIXZ",
+  "rva": 5290848
+ },
+ {
+  "name": "?SetBumpTexture@GraphicsMeshInstance@GAME@@QEAAXPEBDI@Z",
+  "rva": 5290856
+ },
+ {
+  "name": "?GetBumpTextureName@GraphicsMeshInstance@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 5290864
+ },
+ {
+  "name": "?GetSpecTextureName@GraphicsMeshInstance@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 5290872
+ },
+ {
+  "name": "?ClearSpecTextures@GraphicsMeshInstance@GAME@@QEAAXXZ",
+  "rva": 5290880
+ },
+ {
+  "name": "?GetSpecTexturesSize@GraphicsMeshInstance@GAME@@QEBAIXZ",
+  "rva": 5290888
+ },
+ {
+  "name": "?SetSpecTexture@GraphicsMeshInstance@GAME@@QEAAXPEBDI@Z",
+  "rva": 5290896
+ },
+ {
+  "name": "?GetSpecTextureName@GraphicsMeshInstance@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 5290904
+ },
+ {
+  "name": "?GetGlowTextureName@GraphicsMeshInstance@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 5290912
+ },
+ {
+  "name": "?SetGlowTexture@GraphicsMeshInstance@GAME@@QEAAXPEBD@Z",
+  "rva": 5290920
+ },
+ {
+  "name": "?ClearGlowTextures@GraphicsMeshInstance@GAME@@QEAAXXZ",
+  "rva": 5290928
+ },
+ {
+  "name": "?GetGlowTexturesSize@GraphicsMeshInstance@GAME@@QEBAIXZ",
+  "rva": 5290936
+ },
+ {
+  "name": "?SetGlowTexture@GraphicsMeshInstance@GAME@@QEAAXPEBDI@Z",
+  "rva": 5290944
+ },
+ {
+  "name": "?GetGlowTextureName@GraphicsMeshInstance@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 5290952
+ },
+ {
+  "name": "__imp_?UpdateBoundingBox@LineEffect@GAME@@UEAAXXZ",
+  "rva": 5291080
+ },
+ {
+  "name": "__imp_?GetRenderPassBoundingBox@LineEffect@GAME@@UEBAAEBVABBox@2@XZ",
+  "rva": 5291120
+ },
+ {
+  "name": "__imp_?UpdateBoundingBox@EffectEntity@GAME@@UEAAXXZ",
+  "rva": 5291264
+ },
+ {
+  "name": "??0Region@GAME@@QEAA@AEBVABBox@1@@Z",
+  "rva": 5291768
+ },
+ {
+  "name": "?GetIsFaded@GraphicsMeshInstance@GAME@@QEBA_NXZ",
+  "rva": 5291816
+ },
+ {
+  "name": "?GetIsDissolved@GraphicsMeshInstance@GAME@@QEBA_NXZ",
+  "rva": 5292264
+ },
+ {
+  "name": "?PrepareForRendering@GraphicsMeshInstance@GAME@@QEAAXXZ",
+  "rva": 5292272
+ },
+ {
+  "name": "?GetPhysicsMesh@GraphicsMesh@GAME@@QEBAPEBVPhysicsMeshBase@2@XZ",
+  "rva": 5292280
+ },
+ {
+  "name": "?GetHitBox@GraphicsMesh@GAME@@QEBA?AUHitBox@12@IAEBVSkeletalPose@2@@Z",
+  "rva": 5292288
+ },
+ {
+  "name": "?GetIntersection@GraphicsMeshInstance@GAME@@QEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@@Z",
+  "rva": 5292296
+ },
+ {
+  "name": "?ForceDefaultMeshFile@Actor@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5292552
+ },
+ {
+  "name": "?SetMaxGlobalBlendAlphaMultiplier@GraphicsMeshInstance@GAME@@QEAAXM@Z",
+  "rva": 5292632
+ },
+ {
+  "name": "?CreateGeometry@TerrainPatch@GAME@@QEAA_NAEBVVec3@2@PEAVGraphicsMeshInstance@2@0_N@Z",
+  "rva": 5292840
+ },
+ {
+  "name": "?PostDeviceReset@TerrainPatch@GAME@@QEAAXAEBVVec3@2@PEAVGraphicsMeshInstance@2@0@Z",
+  "rva": 5292960
+ },
+ {
+  "name": "__imp_?SetupGrassGeometry@GrassObject@GAME@@MEAAXPEAVTerrainBase@2@AEBV?$vector@I@mem@@HHHHPEAVTerrainPatch@2@@Z",
+  "rva": 5293000
+ },
+ {
+  "name": "aMesheffectname",
+  "rva": 5499960
+ },
+ {
+  "name": "aMeshname",
+  "rva": 5663632
+ },
+ {
+  "name": "aMesheffectname_0",
+  "rva": 5663784
+ },
+ {
+  "name": "aSystemMeshesSp",
+  "rva": 5840880
+ },
+ {
+  "name": "aSystemMeshesSp_0",
+  "rva": 5852112
+ },
+ {
+  "name": "??_7FxMesh@GAME@@6BObject@1@@",
+  "rva": 6448032
+ },
+ {
+  "name": "aGeometrybussto",
+  "rva": 8355505
+ },
+ {
+  "name": "aGeometrybussto_0",
+  "rva": 8355610
+ },
+ {
+  "name": "?classInfo@FxMesh@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9353776
+ }
+]

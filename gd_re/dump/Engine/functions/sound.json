@@ -1,0 +1,1324 @@
+[
+ {
+  "demangled": "public: GAME::SoundSystem::SoundSystem(void)",
+  "name": "??0SoundSystem@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::SoundSystem *__hidden this)",
+  "rva": 34608
+ },
+ {
+  "demangled": "public: GAME::SoundDescriptor::~SoundDescriptor(void)",
+  "name": "??1SoundDescriptor@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::SoundDescriptor *__hidden this)",
+  "rva": 48976
+ },
+ {
+  "demangled": "public: GAME::Sound::Sound(class GAME::Sound const &)",
+  "name": "??0Sound@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::Sound *__hidden this, const struct GAME::Sound *)",
+  "rva": 58928
+ },
+ {
+  "demangled": "public: class GAME::SoundStream & GAME::SoundStream::operator=(class GAME::SoundStream const &)",
+  "name": "??4SoundStream@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 58976
+ },
+ {
+  "demangled": "public: GAME::SoundSample::SoundSample(class GAME::SoundSample const &)",
+  "name": "??0SoundSample@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::SoundSample *__hidden this, const struct GAME::SoundSample *)",
+  "rva": 59152
+ },
+ {
+  "demangled": "public: GAME::SoundStream::SoundStream(class GAME::SoundStream const &)",
+  "name": "??0SoundStream@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::SoundStream *__hidden this, const struct GAME::SoundStream *)",
+  "rva": 59216
+ },
+ {
+  "demangled": "public: GAME::SoundDescriptor::SoundDescriptor(class GAME::SoundDescriptor const &)",
+  "name": "??0SoundDescriptor@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::SoundDescriptor *__hidden this, const struct GAME::SoundDescriptor *)",
+  "rva": 59280
+ },
+ {
+  "demangled": "public: GAME::SoundDescriptor::SoundDescriptor(class GAME::SoundDescriptor &&)",
+  "name": "??0SoundDescriptor@GAME@@QEAA@$$QEAV01@@Z",
+  "rva": 59440
+ },
+ {
+  "demangled": "public: class GAME::SoundDescriptor & GAME::SoundDescriptor::operator=(class GAME::SoundDescriptor const &)",
+  "name": "??4SoundDescriptor@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 59600
+ },
+ {
+  "demangled": "public: class GAME::SoundDescriptor & GAME::SoundDescriptor::operator=(class GAME::SoundDescriptor &&)",
+  "name": "??4SoundDescriptor@GAME@@QEAAAEAV01@$$QEAV01@@Z",
+  "rva": 59744
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::Disable2D(void)",
+  "name": "?Disable2D@SoundManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 59888
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::Disable3D(void)",
+  "name": "?Disable3D@SoundManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 59904
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::Enable2D(void)",
+  "name": "?Enable2D@SoundManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 59920
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::Enable3D(void)",
+  "name": "?Enable3D@SoundManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 59936
+ },
+ {
+  "demangled": "public: enum GAME::SoundManager::SoundManagerState GAME::SoundManager::GetState(void)const",
+  "name": "?GetState@SoundManager@GAME@@QEBA?AW4SoundManagerState@12@XZ",
+  "rva": 59952
+ },
+ {
+  "demangled": "public: static class GAME::RTTI_ClassInfo const & GAME::SoundPak::GetStaticClassInfo(void)",
+  "name": "?GetStaticClassInfo@SoundPak@GAME@@SAAEBVRTTI_ClassInfo@2@XZ",
+  "proto": "const struct GAME::RTTI_ClassInfo *(void)",
+  "rva": 59968
+ },
+ {
+  "demangled": "public: bool GAME::SoundPak::GetForce2D(void)const",
+  "name": "?GetForce2D@SoundPak@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::SoundPak *__hidden this)",
+  "rva": 59984
+ },
+ {
+  "demangled": "public: GAME::SoundPak::SoundPak(class GAME::SoundPak const &)",
+  "name": "??0SoundPak@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::SoundPak *__hidden this, const struct GAME::SoundPak *)",
+  "rva": 60000
+ },
+ {
+  "demangled": "public: class GAME::SoundPak & GAME::SoundPak::operator=(class GAME::SoundPak const &)",
+  "name": "??4SoundPak@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 60480
+ },
+ {
+  "demangled": "public: static long GAME::SoundSystem::StreamTellCallback(void *)",
+  "name": "?StreamTellCallback@SoundSystem@GAME@@SAJPEAX@Z",
+  "proto": "__int64 __fastcall(void *)",
+  "rva": 82208
+ },
+ {
+  "demangled": "public: void GAME::Actor::PlaySound(class GAME::SoundDescriptor const &, bool)",
+  "name": "?PlaySound@Actor@GAME@@QEAAXAEBVSoundDescriptor@2@_N@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, const struct GAME::SoundDescriptor *, bool)",
+  "rva": 170512
+ },
+ {
+  "demangled": "public: GAME::Jukebox::Jukebox(class GAME::Jukebox const &)",
+  "name": "??0Jukebox@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::Jukebox *__hidden this, const struct GAME::Jukebox *)",
+  "rva": 204192
+ },
+ {
+  "demangled": "public: class GAME::Jukebox & GAME::Jukebox::operator=(class GAME::Jukebox const &)",
+  "name": "??4Jukebox@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 204368
+ },
+ {
+  "demangled": "public: GAME::AmbianceManager::AmbianceManager(void)",
+  "name": "??0AmbianceManager@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::AmbianceManager *__hidden this)",
+  "rva": 204672
+ },
+ {
+  "demangled": "public: void GAME::AmbianceManager::Reset(void)",
+  "name": "?Reset@AmbianceManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::AmbianceManager *__hidden this)",
+  "rva": 205120
+ },
+ {
+  "demangled": "public: void GAME::AmbianceManager::SetLightingTransformAngle(float)",
+  "name": "?SetLightingTransformAngle@AmbianceManager@GAME@@QEAAXM@Z",
+  "proto": "void __fastcall(GAME::AmbianceManager *__hidden this, float)",
+  "rva": 205520
+ },
+ {
+  "demangled": "public: GAME::AmbianceManager::~AmbianceManager(void)",
+  "name": "??1AmbianceManager@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::AmbianceManager *__hidden this)",
+  "rva": 205632
+ },
+ {
+  "demangled": "public: void GAME::AmbianceManager::SetTarget(class GAME::WorldVec3 const &)",
+  "name": "?SetTarget@AmbianceManager@GAME@@QEAAXAEBVWorldVec3@2@@Z",
+  "proto": "void __fastcall(GAME::AmbianceManager *__hidden this, const struct GAME::WorldVec3 *)",
+  "rva": 206032
+ },
+ {
+  "demangled": "public: class GAME::Color GAME::AmbianceManager::GetLightColor(enum GAME::AmbianceManager::Environment)const",
+  "name": "?GetLightColor@AmbianceManager@GAME@@QEBA?AVColor@2@W4Environment@12@@Z",
+  "rva": 206064
+ },
+ {
+  "demangled": "public: class GAME::Color GAME::AmbianceManager::GetSkyAmbientColor(enum GAME::AmbianceManager::Environment)const",
+  "name": "?GetSkyAmbientColor@AmbianceManager@GAME@@QEBA?AVColor@2@W4Environment@12@@Z",
+  "rva": 206240
+ },
+ {
+  "demangled": "public: class GAME::Color GAME::AmbianceManager::GetGroundAmbientColor(enum GAME::AmbianceManager::Environment)const",
+  "name": "?GetGroundAmbientColor@AmbianceManager@GAME@@QEBA?AVColor@2@W4Environment@12@@Z",
+  "rva": 206480
+ },
+ {
+  "demangled": "public: class GAME::Vec3 const & GAME::AmbianceManager::GetLightDirection(enum GAME::AmbianceManager::Environment)const",
+  "name": "?GetLightDirection@AmbianceManager@GAME@@QEBAAEBVVec3@2@W4Environment@12@@Z",
+  "rva": 206720
+ },
+ {
+  "demangled": "public: bool GAME::AmbianceManager::GetIsFogEnabled(enum GAME::AmbianceManager::Environment)const",
+  "name": "?GetIsFogEnabled@AmbianceManager@GAME@@QEBA_NW4Environment@12@@Z",
+  "rva": 206752
+ },
+ {
+  "demangled": "public: class GAME::Color const & GAME::AmbianceManager::GetFogColor(enum GAME::AmbianceManager::Environment)const",
+  "name": "?GetFogColor@AmbianceManager@GAME@@QEBAAEBVColor@2@W4Environment@12@@Z",
+  "rva": 206832
+ },
+ {
+  "demangled": "public: class GAME::Vec3 const & GAME::AmbianceManager::GetDepthFog(enum GAME::AmbianceManager::Environment)const",
+  "name": "?GetDepthFog@AmbianceManager@GAME@@QEBAAEBVVec3@2@W4Environment@12@@Z",
+  "rva": 206864
+ },
+ {
+  "demangled": "public: class GAME::Vec3 const & GAME::AmbianceManager::GetHeightFog(enum GAME::AmbianceManager::Environment)const",
+  "name": "?GetHeightFog@AmbianceManager@GAME@@QEBAAEBVVec3@2@W4Environment@12@@Z",
+  "rva": 206896
+ },
+ {
+  "demangled": "public: class GAME::Vec3 const GAME::AmbianceManager::GetBloomParameters(enum GAME::AmbianceManager::Environment)const",
+  "name": "?GetBloomParameters@AmbianceManager@GAME@@QEBA?BVVec3@2@W4Environment@12@@Z",
+  "rva": 206928
+ },
+ {
+  "demangled": "public: struct GAME::AdjustmentParams GAME::AmbianceManager::GetAdjustmentParameters(enum GAME::AmbianceManager::Environment)const",
+  "name": "?GetAdjustmentParameters@AmbianceManager@GAME@@QEBA?AUAdjustmentParams@2@W4Environment@12@@Z",
+  "rva": 206992
+ },
+ {
+  "demangled": "public: void GAME::AmbianceManager::IncrementBloomParams(float, float, float)",
+  "name": "?IncrementBloomParams@AmbianceManager@GAME@@QEAAXMMM@Z",
+  "proto": "void __fastcall(GAME::AmbianceManager *__hidden this, float, float, float)",
+  "rva": 207088
+ },
+ {
+  "demangled": "public: bool GAME::AmbianceManager::TargetIsInBossMusicZone(void)const",
+  "name": "?TargetIsInBossMusicZone@AmbianceManager@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::AmbianceManager *__hidden this)",
+  "rva": 207392
+ },
+ {
+  "demangled": "public: void GAME::AmbianceManager::ResetAmbientMusic(void)",
+  "name": "?ResetAmbientMusic@AmbianceManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::AmbianceManager *__hidden this)",
+  "rva": 207408
+ },
+ {
+  "demangled": "public: void GAME::AmbianceManager::ResetAmbientSound(void)",
+  "name": "?ResetAmbientSound@AmbianceManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::AmbianceManager *__hidden this)",
+  "rva": 207440
+ },
+ {
+  "demangled": "public: void GAME::AmbianceManager::Update(int)",
+  "name": "?Update@AmbianceManager@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::AmbianceManager *__hidden this, int)",
+  "rva": 207472
+ },
+ {
+  "demangled": "public: float GAME::AmbianceManager::GetNightLightScale(enum GAME::AmbianceManager::Environment)const",
+  "name": "?GetNightLightScale@AmbianceManager@GAME@@QEBAMW4Environment@12@@Z",
+  "rva": 210432
+ },
+ {
+  "demangled": "public: float GAME::AmbianceManager::GetInterpolatedNightLightScale(void)const",
+  "name": "?GetInterpolatedNightLightScale@AmbianceManager@GAME@@QEBAMXZ",
+  "proto": "float __fastcall(GAME::AmbianceManager *__hidden this)",
+  "rva": 210464
+ },
+ {
+  "demangled": "public: float GAME::AmbianceManager::GetShadowIntensity(void)const",
+  "name": "?GetShadowIntensity@AmbianceManager@GAME@@QEBAMXZ",
+  "proto": "float __fastcall(GAME::AmbianceManager *__hidden this)",
+  "rva": 210528
+ },
+ {
+  "demangled": "public: void GAME::AmbianceManager::EnableEnvironmentEffects(bool)",
+  "name": "?EnableEnvironmentEffects@AmbianceManager@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::AmbianceManager *__hidden this, bool)",
+  "rva": 210544
+ },
+ {
+  "demangled": "public: bool GAME::AmbianceManager::GetEnvironmentEffects(void)const",
+  "name": "?GetEnvironmentEffects@AmbianceManager@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::AmbianceManager *__hidden this)",
+  "rva": 210560
+ },
+ {
+  "demangled": "public: void GAME::AmbianceManager::SetTimeEnabled(bool)",
+  "name": "?SetTimeEnabled@AmbianceManager@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::AmbianceManager *__hidden this, bool)",
+  "rva": 210576
+ },
+ {
+  "demangled": "public: bool GAME::AmbianceManager::IsTimeEnabled(void)const",
+  "name": "?IsTimeEnabled@AmbianceManager@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::AmbianceManager *__hidden this)",
+  "rva": 210592
+ },
+ {
+  "demangled": "public: void GAME::AmbianceManager::SetTime(float)",
+  "name": "?SetTime@AmbianceManager@GAME@@QEAAXM@Z",
+  "proto": "void __fastcall(GAME::AmbianceManager *__hidden this, float)",
+  "rva": 210608
+ },
+ {
+  "demangled": "public: float GAME::AmbianceManager::GetTime(void)const",
+  "name": "?GetTime@AmbianceManager@GAME@@QEBAMXZ",
+  "proto": "float __fastcall(GAME::AmbianceManager *__hidden this)",
+  "rva": 210656
+ },
+ {
+  "demangled": "public: bool GAME::AmbianceManager::GetIsDay(void)const",
+  "name": "?GetIsDay@AmbianceManager@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::AmbianceManager *__hidden this)",
+  "rva": 210736
+ },
+ {
+  "demangled": "public: void GAME::AmbianceManager::SetWeatherAdjustments(float, float, float, class GAME::Color const &)",
+  "name": "?SetWeatherAdjustments@AmbianceManager@GAME@@QEAAXMMMAEBVColor@2@@Z",
+  "proto": "void __fastcall(GAME::AmbianceManager *__hidden this, float, float, float, const struct GAME::Color *)",
+  "rva": 210752
+ },
+ {
+  "demangled": "public: void GAME::AmbianceManager::SetDebug(bool)",
+  "name": "?SetDebug@AmbianceManager@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::AmbianceManager *__hidden this, bool)",
+  "rva": 210848
+ },
+ {
+  "demangled": "public: void GAME::AmbianceManager::SetDepthFogClamp(float)",
+  "name": "?SetDepthFogClamp@AmbianceManager@GAME@@QEAAXM@Z",
+  "proto": "void __fastcall(GAME::AmbianceManager *__hidden this, float)",
+  "rva": 210864
+ },
+ {
+  "demangled": "public: void GAME::AmbianceManager::SetDepthFogClamping(bool)",
+  "name": "?SetDepthFogClamping@AmbianceManager@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::AmbianceManager *__hidden this, bool)",
+  "rva": 210880
+ },
+ {
+  "demangled": "public: void GAME::AmbianceManager::ForceUpdateFog(void)",
+  "name": "?ForceUpdateFog@AmbianceManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::AmbianceManager *__hidden this)",
+  "rva": 216656
+ },
+ {
+  "demangled": "public: static bool GAME::Singleton<class GAME::Jukebox>::HasInstantiated(void)",
+  "name": "?HasInstantiated@?$Singleton@VJukebox@GAME@@@GAME@@SA_NXZ",
+  "rva": 218928
+ },
+ {
+  "demangled": "public: static class GAME::Jukebox * GAME::Singleton<class GAME::Jukebox>::Get(void)",
+  "name": "?Get@?$Singleton@VJukebox@GAME@@@GAME@@SAPEAVJukebox@2@XZ",
+  "rva": 219392
+ },
+ {
+  "demangled": "public: static void GAME::Singleton<class GAME::Jukebox>::Destroy(void)",
+  "name": "?Destroy@?$Singleton@VJukebox@GAME@@@GAME@@SAXXZ",
+  "rva": 219664
+ },
+ {
+  "demangled": "public: unsigned int GAME::Jukebox::GetTrackedPlayer(void)const",
+  "name": "?GetTrackedPlayer@Jukebox@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Jukebox *__hidden this)",
+  "rva": 246704
+ },
+ {
+  "demangled": "public: static class GAME::RTTI_ClassInfo const & GAME::SoundEntity::GetStaticClassInfo(void)",
+  "name": "?GetStaticClassInfo@SoundEntity@GAME@@SAAEBVRTTI_ClassInfo@2@XZ",
+  "proto": "const struct GAME::RTTI_ClassInfo *(void)",
+  "rva": 301136
+ },
+ {
+  "demangled": "protected: static void * GAME::SoundEntity::RTTI_new(void)",
+  "name": "?RTTI_new@SoundEntity@GAME@@KAPEAXXZ",
+  "proto": "void *(void)",
+  "rva": 302992
+ },
+ {
+  "demangled": "protected: static void * GAME::SoundPak::RTTI_new(void)",
+  "name": "?RTTI_new@SoundPak@GAME@@KAPEAXXZ",
+  "proto": "void *(void)",
+  "rva": 303104
+ },
+ {
+  "demangled": "public: class mem::vector<unsigned int> const & GAME::Jukebox::GetTrackedBosses(void)const",
+  "name": "?GetTrackedBosses@Jukebox@GAME@@QEBAAEBV?$vector@I@mem@@XZ",
+  "rva": 332784
+ },
+ {
+  "demangled": "public: void GAME::Jukebox::SetTrackedBossesDead(bool)",
+  "name": "?SetTrackedBossesDead@Jukebox@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Jukebox *__hidden this, bool)",
+  "rva": 731872
+ },
+ {
+  "demangled": "public: void GAME::Jukebox::SetTrackedPlayerDead(bool)",
+  "name": "?SetTrackedPlayerDead@Jukebox@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Jukebox *__hidden this, bool)",
+  "rva": 731888
+ },
+ {
+  "demangled": "public: GAME::VoiceChatPacket::VoiceChatPacket(class GAME::VoiceChatPacket const &)",
+  "name": "??0VoiceChatPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::VoiceChatPacket *__hidden this, const struct GAME::VoiceChatPacket *)",
+  "rva": 1028688
+ },
+ {
+  "demangled": "public: class GAME::VoiceChatPacket & GAME::VoiceChatPacket::operator=(class GAME::VoiceChatPacket const &)",
+  "name": "??4VoiceChatPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 1028816
+ },
+ {
+  "demangled": "public: GAME::VoiceChatPacket::VoiceChatPacket(void)",
+  "name": "??0VoiceChatPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::VoiceChatPacket *__hidden this)",
+  "rva": 1029056
+ },
+ {
+  "demangled": "public: virtual GAME::VoiceChatPacket::~VoiceChatPacket(void)",
+  "name": "??1VoiceChatPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::VoiceChatPacket *__hidden this)",
+  "rva": 1029152
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::VoiceChatPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@VoiceChatPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::VoiceChatPacket *__hidden this)",
+  "rva": 1029312
+ },
+ {
+  "demangled": "public: virtual void GAME::VoiceChatPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@VoiceChatPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::VoiceChatPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 1030240
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::VoiceChatPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@VoiceChatPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1030432
+ },
+ {
+  "demangled": "public: virtual GAME::SoundSystem::~SoundSystem(void)",
+  "name": "??1SoundSystem@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::SoundSystem *__hidden this)",
+  "rva": 1190480
+ },
+ {
+  "demangled": "private: GAME::Jukebox::Jukebox(void)",
+  "name": "??0Jukebox@GAME@@AEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::Jukebox *__hidden this)",
+  "rva": 1212672
+ },
+ {
+  "demangled": "private: void GAME::Jukebox::Clean(void)",
+  "name": "?Clean@Jukebox@GAME@@AEAAXXZ",
+  "proto": "void __fastcall(GAME::Jukebox *__hidden this)",
+  "rva": 1212752
+ },
+ {
+  "demangled": "public: virtual GAME::Jukebox::~Jukebox(void)",
+  "name": "??1Jukebox@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::Jukebox *__hidden this)",
+  "rva": 1213008
+ },
+ {
+  "demangled": "public: void GAME::Jukebox::Update(int)",
+  "name": "?Update@Jukebox@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::Jukebox *__hidden this, int)",
+  "rva": 1213104
+ },
+ {
+  "demangled": "public: void GAME::Jukebox::LoadAmbientPlaylist(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool)",
+  "name": "?LoadAmbientPlaylist@Jukebox@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 1213824
+ },
+ {
+  "demangled": "public: void GAME::Jukebox::StartAmbient(void)",
+  "name": "?StartAmbient@Jukebox@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Jukebox *__hidden this)",
+  "rva": 1214192
+ },
+ {
+  "demangled": "public: void GAME::Jukebox::StopAmbient(void)",
+  "name": "?StopAmbient@Jukebox@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Jukebox *__hidden this)",
+  "rva": 1214224
+ },
+ {
+  "demangled": "public: void GAME::Jukebox::LoadMusicPlaylist(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadMusicPlaylist@Jukebox@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1214336
+ },
+ {
+  "demangled": "public: void GAME::Jukebox::StartMusic(void)",
+  "name": "?StartMusic@Jukebox@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Jukebox *__hidden this)",
+  "rva": 1214704
+ },
+ {
+  "demangled": "public: void GAME::Jukebox::StopMusic(void)",
+  "name": "?StopMusic@Jukebox@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Jukebox *__hidden this)",
+  "rva": 1214736
+ },
+ {
+  "demangled": "public: bool GAME::Jukebox::ShouldPlayMusic(void)const",
+  "name": "?ShouldPlayMusic@Jukebox@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Jukebox *__hidden this)",
+  "rva": 1214848
+ },
+ {
+  "demangled": "public: void GAME::Jukebox::PlayEventMusic(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?PlayEventMusic@Jukebox@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "proto": "__int64 __fastcall(GAME::Jukebox *this)",
+  "rva": 1214864
+ },
+ {
+  "demangled": "public: void GAME::Jukebox::StopEventMusic(void)",
+  "name": "?StopEventMusic@Jukebox@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Jukebox *__hidden this)",
+  "rva": 1215152
+ },
+ {
+  "demangled": "public: void GAME::Jukebox::PlayBossMusic(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?PlayBossMusic@Jukebox@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "proto": "__int64 __fastcall(GAME::Jukebox *this)",
+  "rva": 1215248
+ },
+ {
+  "demangled": "public: void GAME::Jukebox::StopBossMusic(void)",
+  "name": "?StopBossMusic@Jukebox@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Jukebox *__hidden this)",
+  "rva": 1215600
+ },
+ {
+  "demangled": "public: bool GAME::Jukebox::IsPlayingBossMusic(void)const",
+  "name": "?IsPlayingBossMusic@Jukebox@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Jukebox *__hidden this)",
+  "rva": 1215776
+ },
+ {
+  "demangled": "public: bool GAME::Jukebox::TrackBossDeathSpawner(void)const",
+  "name": "?TrackBossDeathSpawner@Jukebox@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Jukebox *__hidden this)",
+  "rva": 1215792
+ },
+ {
+  "demangled": "public: void GAME::Jukebox::Stop(void)",
+  "name": "?Stop@Jukebox@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Jukebox *__hidden this)",
+  "rva": 1215824
+ },
+ {
+  "demangled": "public: void GAME::Jukebox::SetTrackedPlayer(unsigned int)",
+  "name": "?SetTrackedPlayer@Jukebox@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::Jukebox *__hidden this, unsigned int)",
+  "rva": 1215840
+ },
+ {
+  "demangled": "public: void GAME::Jukebox::AddTrackedBoss(unsigned int)",
+  "name": "?AddTrackedBoss@Jukebox@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::Jukebox *__hidden this, unsigned int)",
+  "rva": 1215856
+ },
+ {
+  "demangled": "public: void GAME::Jukebox::RemoveTrackedBoss(unsigned int)",
+  "name": "?RemoveTrackedBoss@Jukebox@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::Jukebox *__hidden this, unsigned int)",
+  "rva": 1215936
+ },
+ {
+  "demangled": "public: bool GAME::Jukebox::IsTrackedBoss(unsigned int)",
+  "name": "?IsTrackedBoss@Jukebox@GAME@@QEAA_NI@Z",
+  "proto": "bool __fastcall(GAME::Jukebox *__hidden this, unsigned int)",
+  "rva": 1216016
+ },
+ {
+  "demangled": "public: void GAME::Jukebox::AddStatisticText(void)",
+  "name": "?AddStatisticText@Jukebox@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Jukebox *__hidden this)",
+  "rva": 1216064
+ },
+ {
+  "demangled": "public: void GAME::Jukebox::SetDebug(bool)",
+  "name": "?SetDebug@Jukebox@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Jukebox *__hidden this, bool)",
+  "rva": 1216496
+ },
+ {
+  "demangled": "public: void GAME::SoundEntity::SetSelfRemove(bool)",
+  "name": "?SetSelfRemove@SoundEntity@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::SoundEntity *__hidden this, bool)",
+  "rva": 1266992
+ },
+ {
+  "demangled": "public: GAME::Sound::Sound(enum GAME::Sound::Type, bool)",
+  "name": "??0Sound@GAME@@QEAA@W4Type@01@_N@Z",
+  "rva": 1771616
+ },
+ {
+  "demangled": "public: virtual GAME::SoundStream::~SoundStream(void)",
+  "name": "??1SoundStream@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::SoundStream *__hidden this)",
+  "rva": 1771648
+ },
+ {
+  "demangled": "public: int GAME::Sound::DecLoopCount(void)",
+  "name": "?DecLoopCount@Sound@GAME@@QEAAHXZ",
+  "proto": "__int64 __fastcall(GAME::Sound *__hidden this)",
+  "rva": 1771664
+ },
+ {
+  "demangled": "public: bool GAME::Sound::IsPaused(void)const",
+  "name": "?IsPaused@Sound@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Sound *__hidden this)",
+  "rva": 1771696
+ },
+ {
+  "demangled": "public: virtual bool GAME::Sound::IsPlaying(void)",
+  "name": "?IsPlaying@Sound@GAME@@UEAA_NXZ",
+  "proto": "bool __fastcall(GAME::Sound *__hidden this)",
+  "rva": 1771712
+ },
+ {
+  "demangled": "public: virtual void GAME::Sound::SetFinished(void)",
+  "name": "?SetFinished@Sound@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::Sound *__hidden this)",
+  "rva": 1771728
+ },
+ {
+  "demangled": "public: GAME::SoundDescriptor::SoundDescriptor(void)",
+  "name": "??0SoundDescriptor@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::SoundDescriptor *__hidden this)",
+  "rva": 1771744
+ },
+ {
+  "demangled": "public: char const * GAME::SoundDescriptor::GetFileName(void)const",
+  "name": "?GetFileName@SoundDescriptor@GAME@@QEBAPEBDXZ",
+  "proto": "const char *__fastcall(GAME::SoundDescriptor *__hidden this)",
+  "rva": 1771824
+ },
+ {
+  "demangled": "public: void GAME::SoundDescriptor::SetDefault(void)",
+  "name": "?SetDefault@SoundDescriptor@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundDescriptor *__hidden this)",
+  "rva": 1771856
+ },
+ {
+  "demangled": "public: void GAME::SoundDescriptor::PreLoad(enum GAME::ResourcePriority)",
+  "name": "?PreLoad@SoundDescriptor@GAME@@QEAAXW4ResourcePriority@2@@Z",
+  "rva": 1771904
+ },
+ {
+  "demangled": "public: virtual void GAME::SoundEntity::OnDestroy(void)",
+  "name": "?OnDestroy@SoundEntity@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundEntity *__hidden this)",
+  "rva": 1772128
+ },
+ {
+  "demangled": "public: GAME::SoundEntity::SoundEntity(void)",
+  "name": "??0SoundEntity@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::SoundEntity *__hidden this)",
+  "rva": 1772208
+ },
+ {
+  "demangled": "public: virtual GAME::SoundEntity::~SoundEntity(void)",
+  "name": "??1SoundEntity@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::SoundEntity *__hidden this)",
+  "rva": 1772288
+ },
+ {
+  "demangled": "public: void GAME::SoundEntity::SetSoundPak(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?SetSoundPak@SoundEntity@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1772336
+ },
+ {
+  "demangled": "public: void GAME::SoundEntity::AddToWorld(class GAME::WorldCoords const &, bool)",
+  "name": "?AddToWorld@SoundEntity@GAME@@QEAAXAEBVWorldCoords@2@_N@Z",
+  "proto": "void __fastcall(GAME::SoundEntity *__hidden this, const struct GAME::WorldCoords *, bool)",
+  "rva": 1772448
+ },
+ {
+  "demangled": "public: void GAME::SoundEntity::StartPlaying(bool)",
+  "name": "?StartPlaying@SoundEntity@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::SoundEntity *__hidden this, bool)",
+  "rva": 1772480
+ },
+ {
+  "demangled": "public: void GAME::SoundEntity::StopPlaying(int)",
+  "name": "?StopPlaying@SoundEntity@GAME@@QEAAXH@Z",
+  "proto": "void(GAME::SoundEntity *__hidden this, int)",
+  "rva": 1772496
+ },
+ {
+  "demangled": "public: void GAME::SoundEntity::MakeSelfDeletingChild(void)",
+  "name": "?MakeSelfDeletingChild@SoundEntity@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundEntity *__hidden this)",
+  "rva": 1772608
+ },
+ {
+  "demangled": "public: virtual void GAME::SoundEntity::UpdateSelf(int)",
+  "name": "?UpdateSelf@SoundEntity@GAME@@UEAAXH@Z",
+  "proto": "void __fastcall(GAME::SoundEntity *__hidden this, int)",
+  "rva": 1772624
+ },
+ {
+  "demangled": "public: virtual bool GAME::SoundEntity::PreLoad(bool)",
+  "name": "?PreLoad@SoundEntity@GAME@@UEAA_N_N@Z",
+  "proto": "bool __fastcall(GAME::SoundEntity *__hidden this, bool)",
+  "rva": 1773056
+ },
+ {
+  "demangled": "public: virtual GAME::SoundManager::~SoundManager(void)",
+  "name": "??1SoundManager@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1774560
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::GetSoundDeviceNames(class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> &)const",
+  "name": "?GetSoundDeviceNames@SoundManager@GAME@@QEBAXAEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 1775008
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::GetCaptureDeviceNames(class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> &)const",
+  "name": "?GetCaptureDeviceNames@SoundManager@GAME@@QEBAXAEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 1775040
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::DisableDistanceCheck(void)",
+  "name": "?DisableDistanceCheck@SoundManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1775072
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::EnableDistanceCheck(void)",
+  "name": "?EnableDistanceCheck@SoundManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1775088
+ },
+ {
+  "demangled": "public: bool GAME::SoundManager::Initialize(class GAME::EWindow *, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?Initialize@SoundManager@GAME@@QEAA_NPEAVEWindow@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "proto": "__int64 __fastcall(GAME::SoundManager *this)",
+  "rva": 1775104
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::EnableDebugging(bool)",
+  "name": "?EnableDebugging@SoundManager@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, bool)",
+  "rva": 1775504
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::RemoveMovingObject(class GAME::SoundDescriptor const &)",
+  "name": "?RemoveMovingObject@SoundManager@GAME@@QEAAXAEBVSoundDescriptor@2@@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, const struct GAME::SoundDescriptor *)",
+  "rva": 1775520
+ },
+ {
+  "demangled": "public: float GAME::SoundManager::GetVolumeSetMultiplier(unsigned int)const",
+  "name": "?GetVolumeSetMultiplier@SoundManager@GAME@@QEBAMI@Z",
+  "proto": "float __fastcall(GAME::SoundManager *__hidden this, unsigned int)",
+  "rva": 1775824
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::SetVolumeSetMultiplier(unsigned int, float)",
+  "name": "?SetVolumeSetMultiplier@SoundManager@GAME@@QEAAXIM@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, unsigned int, float)",
+  "rva": 1775856
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::UpdateMusicVolumes(void)",
+  "name": "?UpdateMusicVolumes@SoundManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1775888
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::UpdateAllVolumes(void)",
+  "name": "?UpdateAllVolumes@SoundManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1776304
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::Pause(void)",
+  "name": "?Pause@SoundManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1776720
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::FastUnPause(bool)",
+  "name": "?FastUnPause@SoundManager@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, bool)",
+  "rva": 1776768
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::UnPause(void)",
+  "name": "?UnPause@SoundManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1776896
+ },
+ {
+  "demangled": "private: void GAME::SoundManager::_Pause(void)",
+  "name": "?_Pause@SoundManager@GAME@@AEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1777008
+ },
+ {
+  "demangled": "private: void GAME::SoundManager::_UnPause(void)",
+  "name": "?_UnPause@SoundManager@GAME@@AEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1777104
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::RegisterMovingObject(class GAME::SoundDescriptor const &, int)",
+  "name": "?RegisterMovingObject@SoundManager@GAME@@QEAAXAEBVSoundDescriptor@2@H@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, const struct GAME::SoundDescriptor *, int)",
+  "rva": 1777184
+ },
+ {
+  "demangled": "private: int GAME::SoundManager::GetPlayCounter(void)",
+  "name": "?GetPlayCounter@SoundManager@GAME@@AEAAHXZ",
+  "proto": "__int64 __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1777520
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::Dump(void)",
+  "name": "?Dump@SoundManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1777536
+ },
+ {
+  "demangled": "private: void GAME::SoundManager::DisplayStats(void)const",
+  "name": "?DisplayStats@SoundManager@GAME@@AEBAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1779280
+ },
+ {
+  "demangled": "private: void GAME::SoundManager::DisplayDebuggingInfo(void)",
+  "name": "?DisplayDebuggingInfo@SoundManager@GAME@@AEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1783680
+ },
+ {
+  "demangled": "private: struct GAME::SoundInstance * GAME::SoundManager::GetInstanceFromIndex(int)",
+  "name": "?GetInstanceFromIndex@SoundManager@GAME@@AEAAPEAUSoundInstance@2@H@Z",
+  "proto": "struct GAME::SoundInstance *__fastcall(GAME::SoundManager *__hidden this, int)",
+  "rva": 1783824
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::MasterFadeOut(int)",
+  "name": "?MasterFadeOut@SoundManager@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, int)",
+  "rva": 1783888
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::MasterFadeIn(int)",
+  "name": "?MasterFadeIn@SoundManager@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, int)",
+  "rva": 1783920
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::EnableSound(void)",
+  "name": "?EnableSound@SoundManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1783952
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::DisableSound(void)",
+  "name": "?DisableSound@SoundManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1784000
+ },
+ {
+  "demangled": "public: bool GAME::SoundManager::IsValidPositionInFrustum(class GAME::WorldVec3 const &)const",
+  "name": "?IsValidPositionInFrustum@SoundManager@GAME@@QEBA_NAEBVWorldVec3@2@@Z",
+  "proto": "bool __fastcall(GAME::SoundManager *__hidden this, const struct GAME::WorldVec3 *)",
+  "rva": 1784080
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::SetMasterVolume(float)",
+  "name": "?SetMasterVolume@SoundManager@GAME@@QEAAXM@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, float)",
+  "rva": 1784272
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::Update(int, class GAME::WorldFrustum const *)",
+  "name": "?Update@SoundManager@GAME@@QEAAXHPEBVWorldFrustum@2@@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, int, const struct GAME::WorldFrustum *)",
+  "rva": 1784304
+ },
+ {
+  "demangled": "private: void GAME::SoundManager::CleanFadeList(struct GAME::SoundInstance *)",
+  "name": "?CleanFadeList@SoundManager@GAME@@AEAAXPEAUSoundInstance@2@@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, struct GAME::SoundInstance *)",
+  "rva": 1787360
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::EnableStats(bool)",
+  "name": "?EnableStats@SoundManager@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, bool)",
+  "rva": 1787504
+ },
+ {
+  "demangled": "private: void GAME::SoundManager::ProcessFinishedSounds(void)",
+  "name": "?ProcessFinishedSounds@SoundManager@GAME@@AEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1787520
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::UpdateAllPositions(void)",
+  "name": "?UpdateAllPositions@SoundManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1787728
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::UpdatePosition(class GAME::SoundDescriptor &, class GAME::WorldVec3 const &)",
+  "name": "?UpdatePosition@SoundManager@GAME@@QEAAXAEAVSoundDescriptor@2@AEBVWorldVec3@2@@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, struct GAME::SoundDescriptor *, const struct GAME::WorldVec3 *)",
+  "rva": 1787984
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::UpdateVolume(class GAME::SoundDescriptor &, float)",
+  "name": "?UpdateVolume@SoundManager@GAME@@QEAAXAEAVSoundDescriptor@2@M@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, struct GAME::SoundDescriptor *, float)",
+  "rva": 1788272
+ },
+ {
+  "demangled": "public: class GAME::WorldVec3 GAME::SoundManager::GetEarsPosition(void)",
+  "name": "?GetEarsPosition@SoundManager@GAME@@QEAA?AVWorldVec3@2@XZ",
+  "rva": 1788608
+ },
+ {
+  "demangled": "public: int GAME::SoundManager::GetNumPlaying(void)const",
+  "name": "?GetNumPlaying@SoundManager@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1788640
+ },
+ {
+  "demangled": "private: bool GAME::SoundManager::IsDialogPlaying(void)const",
+  "name": "?IsDialogPlaying@SoundManager@GAME@@AEBA_NXZ",
+  "proto": "bool __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1788720
+ },
+ {
+  "demangled": "public: bool GAME::SoundManager::IsPlaying(class GAME::SoundDescriptor const &)",
+  "name": "?IsPlaying@SoundManager@GAME@@QEAA_NAEBVSoundDescriptor@2@@Z",
+  "proto": "bool __fastcall(GAME::SoundManager *__hidden this, const struct GAME::SoundDescriptor *)",
+  "rva": 1788784
+ },
+ {
+  "demangled": "public: int GAME::SoundManager::GetPlayLength(class GAME::SoundDescriptor const &)",
+  "name": "?GetPlayLength@SoundManager@GAME@@QEAAHAEBVSoundDescriptor@2@@Z",
+  "proto": "__int64 __fastcall(GAME::SoundManager *__hidden this, const struct GAME::SoundDescriptor *)",
+  "rva": 1788848
+ },
+ {
+  "demangled": "public: bool GAME::SoundManager::Load(char const *, class GAME::SoundDescriptor &)",
+  "name": "?Load@SoundManager@GAME@@QEAA_NPEBDAEAVSoundDescriptor@2@@Z",
+  "proto": "bool(GAME::SoundManager *__hidden this, const char *, struct GAME::SoundDescriptor *)",
+  "rva": 1788960
+ },
+ {
+  "demangled": "private: int GAME::SoundManager::GetEmptyCurrentPlayingIndex(void)",
+  "name": "?GetEmptyCurrentPlayingIndex@SoundManager@GAME@@AEAAHXZ",
+  "proto": "__int64 __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1789248
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::StopAll(void)",
+  "name": "?StopAll@SoundManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1789392
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::StopPlaying(class GAME::SoundDescriptor const &)",
+  "name": "?StopPlaying@SoundManager@GAME@@QEAAXAEBVSoundDescriptor@2@@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, const struct GAME::SoundDescriptor *)",
+  "rva": 1789536
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::SetEarsPosition(class GAME::WorldVec3 const &)",
+  "name": "?SetEarsPosition@SoundManager@GAME@@QEAAXAEBVWorldVec3@2@@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, const struct GAME::WorldVec3 *)",
+  "rva": 1789680
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::SetEarsOrientation(class GAME::Vec3 const &, class GAME::Vec3 const &)",
+  "name": "?SetEarsOrientation@SoundManager@GAME@@QEAAXAEBVVec3@2@0@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, const struct GAME::Vec3 *, const struct GAME::Vec3 *)",
+  "rva": 1789856
+ },
+ {
+  "demangled": "public: bool GAME::SoundManager::Play2D(class GAME::SoundDescriptor const &, bool)",
+  "name": "?Play2D@SoundManager@GAME@@QEAA_NAEBVSoundDescriptor@2@_N@Z",
+  "proto": "bool __fastcall(GAME::SoundManager *__hidden this, const struct GAME::SoundDescriptor *, bool)",
+  "rva": 1790016
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::SetCameraLerp(float)",
+  "name": "?SetCameraLerp@SoundManager@GAME@@QEAAXM@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, float)",
+  "rva": 1790576
+ },
+ {
+  "demangled": "public: float GAME::SoundManager::GetCameraLerp(void)",
+  "name": "?GetCameraLerp@SoundManager@GAME@@QEAAMXZ",
+  "proto": "float __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1790592
+ },
+ {
+  "demangled": "public: bool GAME::SoundManager::FadeSound(int, int, int, bool)",
+  "name": "?FadeSound@SoundManager@GAME@@QEAA_NHHH_N@Z",
+  "proto": "bool __fastcall(GAME::SoundManager *__hidden this, int, int, int, bool)",
+  "rva": 1790608
+ },
+ {
+  "demangled": "public: bool GAME::SoundManager::Play3D(class GAME::SoundDescriptor const &, bool)",
+  "name": "?Play3D@SoundManager@GAME@@QEAA_NAEBVSoundDescriptor@2@_N@Z",
+  "proto": "bool __fastcall(GAME::SoundManager *__hidden this, const struct GAME::SoundDescriptor *, bool)",
+  "rva": 1790976
+ },
+ {
+  "demangled": "private: void GAME::SoundManager::StartStream(class GAME::SoundDescriptor const &)",
+  "name": "?StartStream@SoundManager@GAME@@AEAAXAEBVSoundDescriptor@2@@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, const struct GAME::SoundDescriptor *)",
+  "rva": 1791696
+ },
+ {
+  "demangled": "private: struct GAME::SoundInstance * GAME::SoundManager::GetFreeInstance(void)",
+  "name": "?GetFreeInstance@SoundManager@GAME@@AEAAPEAUSoundInstance@2@XZ",
+  "proto": "struct GAME::SoundInstance *__fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1792080
+ },
+ {
+  "demangled": "private: void GAME::SoundManager::ReturnInstance(struct GAME::SoundInstance *)",
+  "name": "?ReturnInstance@SoundManager@GAME@@AEAAXPEAUSoundInstance@2@@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, struct GAME::SoundInstance *)",
+  "rva": 1792272
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::Unload(class GAME::SoundDescriptor &)",
+  "name": "?Unload@SoundManager@GAME@@QEAAXAEAVSoundDescriptor@2@@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, struct GAME::SoundDescriptor *)",
+  "rva": 1792304
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::Shutdown(void)",
+  "name": "?Shutdown@SoundManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1792432
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::ReinitializeCapture(void)",
+  "name": "?ReinitializeCapture@SoundManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1793120
+ },
+ {
+  "demangled": "private: void GAME::SoundManager::UnloadPendingDescriptors(void)",
+  "name": "?UnloadPendingDescriptors@SoundManager@GAME@@AEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1793184
+ },
+ {
+  "demangled": "private: void GAME::SoundManager::InternalUnload(class GAME::SoundDescriptor &)",
+  "name": "?InternalUnload@SoundManager@GAME@@AEAAXAEAVSoundDescriptor@2@@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, struct GAME::SoundDescriptor *)",
+  "rva": 1793488
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::UnloadUnreferencedResources(void)",
+  "name": "?UnloadUnreferencedResources@SoundManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this)",
+  "rva": 1793536
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::WriteResourceLog(struct _iobuf *)",
+  "name": "?WriteResourceLog@SoundManager@GAME@@QEAAXPEAU_iobuf@@@Z",
+  "proto": "void(GAME::SoundManager *__hidden this, struct _iobuf *)",
+  "rva": 1793552
+ },
+ {
+  "demangled": "private: void GAME::SoundManager::AddBackgroundThreadSound(enum GAME::SoundManager::SoundType, class GAME::SoundDescriptor const &, bool)",
+  "name": "?AddBackgroundThreadSound@SoundManager@GAME@@AEAAXW4SoundType@12@AEBVSoundDescriptor@2@_N@Z",
+  "rva": 1793584
+ },
+ {
+  "demangled": "private: void GAME::SoundManager::PlayBackgroundThreadSound(struct GAME::SoundManager::BackgroundThreadSound const &)",
+  "name": "?PlayBackgroundThreadSound@SoundManager@GAME@@AEAAXAEBUBackgroundThreadSound@12@@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, const struct GAME::SoundManager::BackgroundThreadSound *)",
+  "rva": 1794144
+ },
+ {
+  "demangled": "public: unsigned int GAME::SoundManager::GetCapturedAudioData(unsigned char *)",
+  "name": "?GetCapturedAudioData@SoundManager@GAME@@QEAAIPEAE@Z",
+  "proto": "unsigned int __fastcall(GAME::SoundManager *__hidden this, unsigned __int8 *)",
+  "rva": 1794192
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::SetCaptureEnabled(bool)",
+  "name": "?SetCaptureEnabled@SoundManager@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, bool)",
+  "rva": 1794208
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::PlayExternalStream(enum GAME::SoundManager::ExtStreamSource, float const *, int, int, int)",
+  "name": "?PlayExternalStream@SoundManager@GAME@@QEAAXW4ExtStreamSource@12@PEBMHHH@Z",
+  "rva": 1794224
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::PlayExternalStream(enum GAME::SoundManager::ExtStreamSource, unsigned char const *, unsigned int, int, int)",
+  "name": "?PlayExternalStream@SoundManager@GAME@@QEAAXW4ExtStreamSource@12@PEBEIHH@Z",
+  "rva": 1794656
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::StopExternalStream(enum GAME::SoundManager::ExtStreamSource)",
+  "name": "?StopExternalStream@SoundManager@GAME@@QEAAXW4ExtStreamSource@12@@Z",
+  "rva": 1795088
+ },
+ {
+  "demangled": "public: float GAME::SoundManager::GetExternalStreamTime(enum GAME::SoundManager::ExtStreamSource)const",
+  "name": "?GetExternalStreamTime@SoundManager@GAME@@QEBAMW4ExtStreamSource@12@@Z",
+  "rva": 1795344
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::EvictOldResources(unsigned int)",
+  "name": "?EvictOldResources@SoundManager@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, unsigned int)",
+  "rva": 1795552
+ },
+ {
+  "demangled": "public: void GAME::SoundManager::SetTestMode(int)",
+  "name": "?SetTestMode@SoundManager@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::SoundManager *__hidden this, int)",
+  "rva": 1795600
+ },
+ {
+  "demangled": "public: GAME::SoundPak::SoundPak(void)",
+  "name": "??0SoundPak@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::SoundPak *__hidden this)",
+  "rva": 1800864
+ },
+ {
+  "demangled": "public: virtual GAME::SoundPak::~SoundPak(void)",
+  "name": "??1SoundPak@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::SoundPak *__hidden this)",
+  "rva": 1801072
+ },
+ {
+  "demangled": "public: void GAME::SoundPak::EnablePauseHack(void)",
+  "name": "?EnablePauseHack@SoundPak@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundPak *__hidden this)",
+  "rva": 1801520
+ },
+ {
+  "demangled": "public: void GAME::SoundPak::DoFalloffCheck(bool)",
+  "name": "?DoFalloffCheck@SoundPak@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::SoundPak *__hidden this, bool)",
+  "rva": 1801536
+ },
+ {
+  "demangled": "protected: int GAME::SoundPak::PickSound(void)const",
+  "name": "?PickSound@SoundPak@GAME@@IEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::SoundPak *__hidden this)",
+  "rva": 1802832
+ },
+ {
+  "demangled": "public: void GAME::SoundPak::Stop(void)",
+  "name": "?Stop@SoundPak@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundPak *__hidden this)",
+  "rva": 1802928
+ },
+ {
+  "demangled": "public: virtual void GAME::SoundPak::Play2D(bool, bool)",
+  "name": "?Play2D@SoundPak@GAME@@UEAAX_N0@Z",
+  "proto": "void __fastcall(GAME::SoundPak *__hidden this, bool, bool)",
+  "rva": 1803120
+ },
+ {
+  "demangled": "public: class GAME::WorldVec3 GAME::SoundPak::GetPlayLocation(class GAME::WorldVec3 const &)const",
+  "name": "?GetPlayLocation@SoundPak@GAME@@QEBA?AVWorldVec3@2@AEBV32@@Z",
+  "rva": 1803456
+ },
+ {
+  "demangled": "public: void GAME::SoundPak::SetVolume(float, bool)",
+  "name": "?SetVolume@SoundPak@GAME@@QEAAXM_N@Z",
+  "proto": "void __fastcall(GAME::SoundPak *__hidden this, float, bool)",
+  "rva": 1803600
+ },
+ {
+  "demangled": "public: void GAME::SoundPak::SetVolumeSet(enum GAME::VolumeSet)",
+  "name": "?SetVolumeSet@SoundPak@GAME@@QEAAXW4VolumeSet@2@@Z",
+  "rva": 1804064
+ },
+ {
+  "demangled": "public: bool GAME::SoundPak::CouldPossiblyHear(class GAME::WorldVec3 const &, float)const",
+  "name": "?CouldPossiblyHear@SoundPak@GAME@@QEBA_NAEBVWorldVec3@2@M@Z",
+  "proto": "bool __fastcall(GAME::SoundPak *__hidden this, const struct GAME::WorldVec3 *, float)",
+  "rva": 1804096
+ },
+ {
+  "demangled": "public: virtual void GAME::SoundPak::Play3D(class GAME::WorldVec3 const &, bool, bool)",
+  "name": "?Play3D@SoundPak@GAME@@UEAAXAEBVWorldVec3@2@_N1@Z",
+  "proto": "void __fastcall(GAME::SoundPak *__hidden this, const struct GAME::WorldVec3 *, bool, bool)",
+  "rva": 1804416
+ },
+ {
+  "demangled": "public: float GAME::SoundPak::GetFalloff(void)const",
+  "name": "?GetFalloff@SoundPak@GAME@@QEBAMXZ",
+  "proto": "float __fastcall(GAME::SoundPak *__hidden this)",
+  "rva": 1804896
+ },
+ {
+  "demangled": "public: int GAME::SoundPak::GetNumLoaded(void)",
+  "name": "?GetNumLoaded@SoundPak@GAME@@QEAAHXZ",
+  "proto": "__int64 __fastcall(GAME::SoundPak *__hidden this)",
+  "rva": 1804912
+ },
+ {
+  "demangled": "public: void GAME::SoundPak::StopTracking(void)",
+  "name": "?StopTracking@SoundPak@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundPak *__hidden this)",
+  "rva": 1804928
+ },
+ {
+  "demangled": "public: void GAME::SoundPak::Track(int)",
+  "name": "?Track@SoundPak@GAME@@QEAAXH@Z",
+  "proto": "void(GAME::SoundPak *__hidden this, int)",
+  "rva": 1805280
+ },
+ {
+  "demangled": "public: void GAME::SoundPak::FadeLastPlayedSound(int, bool)",
+  "name": "?FadeLastPlayedSound@SoundPak@GAME@@QEAAXH_N@Z",
+  "proto": "void(GAME::SoundPak *__hidden this, int, bool)",
+  "rva": 1805456
+ },
+ {
+  "demangled": "public: bool GAME::SoundPak::IsPlaying(void)",
+  "name": "?IsPlaying@SoundPak@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::SoundPak *__hidden this)",
+  "rva": 1805536
+ },
+ {
+  "demangled": "public: void GAME::SoundPak::PreLoad(enum GAME::ResourcePriority)",
+  "name": "?PreLoad@SoundPak@GAME@@QEAAXW4ResourcePriority@2@@Z",
+  "rva": 1805696
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::SoundPak::CalculateMemoryUsage(void)const",
+  "name": "?CalculateMemoryUsage@SoundPak@GAME@@UEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::SoundPak *__hidden this)",
+  "rva": 1805792
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::SoundPak::CalculateAllocatedMemory(void)const",
+  "name": "?CalculateAllocatedMemory@SoundPak@GAME@@UEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::SoundPak *__hidden this)",
+  "rva": 1805824
+ },
+ {
+  "demangled": "public: virtual GAME::SoundResource::~SoundResource(void)",
+  "name": "??1SoundResource@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::SoundResource *__hidden this)",
+  "rva": 1806528
+ },
+ {
+  "demangled": "public: virtual enum GAME::Resource::InitResult GAME::SoundResource::Initialize(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, void const *, int)",
+  "name": "?Initialize@SoundResource@GAME@@UEAA?AW4InitResult@Resource@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBXH@Z",
+  "rva": 1806576
+ },
+ {
+  "demangled": "public: virtual void GAME::SoundResource::Destroy(void)",
+  "name": "?Destroy@SoundResource@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::SoundResource *__hidden this)",
+  "rva": 1806736
+ },
+ {
+  "demangled": "public: unsigned int GAME::SoundResource::GetDataSize(void)const",
+  "name": "?GetDataSize@SoundResource@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::SoundResource *__hidden this)",
+  "rva": 1806928
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::SoundResource::GetSystemMemoryUsage(void)const",
+  "name": "?GetSystemMemoryUsage@SoundResource@GAME@@UEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::SoundResource *__hidden this)",
+  "rva": 1806960
+ },
+ {
+  "demangled": "public: GAME::SoundSample::SoundSample(bool)",
+  "name": "??0SoundSample@GAME@@QEAA@_N@Z",
+  "proto": "__int64 __fastcall(GAME::SoundSample *__hidden this, bool)",
+  "rva": 1806976
+ },
+ {
+  "demangled": "public: GAME::SoundStream::SoundStream(bool)",
+  "name": "??0SoundStream@GAME@@QEAA@_N@Z",
+  "proto": "__int64 __fastcall(GAME::SoundStream *__hidden this, bool)",
+  "rva": 1807008
+ },
+ {
+  "demangled": "public: static unsigned int GAME::SoundSystem::StreamOpenCallback(char const *, void * *)",
+  "name": "?StreamOpenCallback@SoundSystem@GAME@@SAIPEBDPEAPEAX@Z",
+  "proto": "unsigned int __fastcall(const char *, void **)",
+  "rva": 1807040
+ },
+ {
+  "demangled": "public: static void GAME::SoundSystem::StreamCloseCallback(void *)",
+  "name": "?StreamCloseCallback@SoundSystem@GAME@@SAXPEAX@Z",
+  "proto": "void __fastcall(void *Block)",
+  "rva": 1807168
+ },
+ {
+  "demangled": "public: static int GAME::SoundSystem::StreamSeekCallback(void *, int, int)",
+  "name": "?StreamSeekCallback@SoundSystem@GAME@@SAHPEAXHH@Z",
+  "proto": "__int64 __fastcall(void *, int, int)",
+  "rva": 1807232
+ },
+ {
+  "demangled": "public: static int GAME::SoundSystem::StreamReadCallback(void *, void *, unsigned int)",
+  "name": "?StreamReadCallback@SoundSystem@GAME@@SAHPEAX0I@Z",
+  "proto": "static int(void *, void *, unsigned int)",
+  "rva": 1807392
+ },
+ {
+  "demangled": "public: class GAME::SoundPak * GAME::WeatherManager::GetSound(int)const",
+  "name": "?GetSound@WeatherManager@GAME@@QEBAPEAVSoundPak@2@H@Z",
+  "proto": "struct GAME::SoundPak *__fastcall(GAME::WeatherManager *__hidden this, int)",
+  "rva": 2120448
+ },
+ {
+  "demangled": "public: void GAME::WorldCamera::SetListenerPosition(void)",
+  "name": "?SetListenerPosition@WorldCamera@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::WorldCamera *__hidden this)",
+  "rva": 2216656
+ }
+]

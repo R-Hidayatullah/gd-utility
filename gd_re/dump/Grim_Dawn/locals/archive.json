@@ -1,0 +1,35 @@
+[
+ {
+  "lvars": [],
+  "name": "LZ4_compress_fast_continue",
+  "rva": 2547184,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "LZ4_decompress_safe_continue",
+  "rva": 2555056,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "LZ4_decompress_safe_usingDict",
+  "rva": 2558704,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   }
+  ]
+ }
+]

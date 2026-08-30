@@ -1,0 +1,1421 @@
+[
+ {
+  "name": "__imp_lua_newstate",
+  "rva": 3136904
+ },
+ {
+  "name": "aLuaobject",
+  "rva": 3170992
+ },
+ {
+  "name": "aLuatable",
+  "rva": 3171016
+ },
+ {
+  "name": "aLuaobject_0",
+  "rva": 3172184
+ },
+ {
+  "name": "aLuatable_0",
+  "rva": 3172208
+ },
+ {
+  "name": "aLuaobject_1",
+  "rva": 3172848
+ },
+ {
+  "name": "aLuatable_1",
+  "rva": 3172872
+ },
+ {
+  "name": "aLuaobject_2",
+  "rva": 3174544
+ },
+ {
+  "name": "aLuatable_2",
+  "rva": 3174568
+ },
+ {
+  "name": "aLuaobject_3",
+  "rva": 3176112
+ },
+ {
+  "name": "aLuatable_3",
+  "rva": 3176136
+ },
+ {
+  "name": "aLuatable_4",
+  "rva": 3176896
+ },
+ {
+  "name": "aLuaobject_4",
+  "rva": 3176928
+ },
+ {
+  "name": "aLuaobject_5",
+  "rva": 3177832
+ },
+ {
+  "name": "aLuatable_5",
+  "rva": 3177864
+ },
+ {
+  "name": "aLuatable_6",
+  "rva": 3180024
+ },
+ {
+  "name": "aLuaobject_6",
+  "rva": 3180056
+ },
+ {
+  "name": "aLuatable_7",
+  "rva": 3180320
+ },
+ {
+  "name": "aLuaobject_7",
+  "rva": 3180352
+ },
+ {
+  "name": "aLuaobject_8",
+  "rva": 3180512
+ },
+ {
+  "name": "aLuatable_8",
+  "rva": 3180544
+ },
+ {
+  "name": "aLuatable_9",
+  "rva": 3181192
+ },
+ {
+  "name": "aLuaobject_9",
+  "rva": 3181224
+ },
+ {
+  "name": "aLuaobject_10",
+  "rva": 3182088
+ },
+ {
+  "name": "aLuatable_10",
+  "rva": 3182120
+ },
+ {
+  "name": "aLuaobject_11",
+  "rva": 3182360
+ },
+ {
+  "name": "aLuatable_11",
+  "rva": 3182392
+ },
+ {
+  "name": "aLuatable_12",
+  "rva": 3182736
+ },
+ {
+  "name": "aLuaobject_12",
+  "rva": 3182768
+ },
+ {
+  "name": "aLuatable_13",
+  "rva": 3183400
+ },
+ {
+  "name": "aLuaobject_13",
+  "rva": 3183432
+ },
+ {
+  "name": "aLuaobject_14",
+  "rva": 3183576
+ },
+ {
+  "name": "aLuatable_14",
+  "rva": 3183608
+ },
+ {
+  "name": "aScript",
+  "rva": 3184236
+ },
+ {
+  "name": "aLuatable_15",
+  "rva": 3185456
+ },
+ {
+  "name": "aLuaobject_15",
+  "rva": 3185488
+ },
+ {
+  "name": "aScripterr",
+  "rva": 3187768
+ },
+ {
+  "name": "aLuaobject_16",
+  "rva": 3188840
+ },
+ {
+  "name": "aLuatable_16",
+  "rva": 3188872
+ },
+ {
+  "name": "aLuaobject_17",
+  "rva": 3189632
+ },
+ {
+  "name": "aLuatable_17",
+  "rva": 3189664
+ },
+ {
+  "name": "aLuaobject_18",
+  "rva": 3191864
+ },
+ {
+  "name": "aLuatable_18",
+  "rva": 3191888
+ },
+ {
+  "name": "aLuaobject_19",
+  "rva": 3192232
+ },
+ {
+  "name": "aLuatable_19",
+  "rva": 3192280
+ },
+ {
+  "name": "aLuaobject_20",
+  "rva": 3192424
+ },
+ {
+  "name": "aLuatable_20",
+  "rva": 3192448
+ },
+ {
+  "name": "aLuaobject_21",
+  "rva": 3192664
+ },
+ {
+  "name": "aLuatable_21",
+  "rva": 3192688
+ },
+ {
+  "name": "aLuatable_22",
+  "rva": 3193120
+ },
+ {
+  "name": "aLuaobject_22",
+  "rva": 3193160
+ },
+ {
+  "name": "aLuaobject_23",
+  "rva": 3193320
+ },
+ {
+  "name": "aLuatable_23",
+  "rva": 3193344
+ },
+ {
+  "name": "aLuaobject_24",
+  "rva": 3193768
+ },
+ {
+  "name": "aLuatable_24",
+  "rva": 3193816
+ },
+ {
+  "name": "aLuaobject_25",
+  "rva": 3195920
+ },
+ {
+  "name": "aLuatable_25",
+  "rva": 3195944
+ },
+ {
+  "name": "aLuatable_26",
+  "rva": 3199416
+ },
+ {
+  "name": "aLuaobject_26",
+  "rva": 3199456
+ },
+ {
+  "name": "aLuatable_27",
+  "rva": 3201904
+ },
+ {
+  "name": "aLuatable_28",
+  "rva": 3205688
+ },
+ {
+  "name": "aLuaobject_27",
+  "rva": 3205728
+ },
+ {
+  "name": "aScript_0",
+  "rva": 3206876
+ },
+ {
+  "name": "aLuaobject_28",
+  "rva": 3207792
+ },
+ {
+  "name": "aLuatable_29",
+  "rva": 3207808
+ },
+ {
+  "name": "aLuaobject_29",
+  "rva": 3209480
+ },
+ {
+  "name": "aLuatable_30",
+  "rva": 3209520
+ },
+ {
+  "name": "aLuaobject_30",
+  "rva": 3210080
+ },
+ {
+  "name": "aLuatable_31",
+  "rva": 3210120
+ },
+ {
+  "name": "aLuaobject_31",
+  "rva": 3210464
+ },
+ {
+  "name": "aLuatable_32",
+  "rva": 3210504
+ },
+ {
+  "name": "aLuatable_33",
+  "rva": 3210848
+ },
+ {
+  "name": "aLuaobject_32",
+  "rva": 3210864
+ },
+ {
+  "name": "aLuatable_34",
+  "rva": 3211224
+ },
+ {
+  "name": "aLuaobject_33",
+  "rva": 3211240
+ },
+ {
+  "name": "aLuatable_35",
+  "rva": 3211376
+ },
+ {
+  "name": "aLuaobject_34",
+  "rva": 3211392
+ },
+ {
+  "name": "aLoadedLuaScrip",
+  "rva": 3211448
+ },
+ {
+  "name": "aUScriptsLoaded",
+  "rva": 3211616
+ },
+ {
+  "name": "aLuaVmUsingUByt",
+  "rva": 3211640
+ },
+ {
+  "name": "aLuaGarbageColl_0",
+  "rva": 3211664
+ },
+ {
+  "name": "aLuaGarbageColl",
+  "rva": 3211704
+ },
+ {
+  "name": "aLuatable_36",
+  "rva": 3216096
+ },
+ {
+  "name": "aLuaobject_35",
+  "rva": 3216128
+ },
+ {
+  "name": "aLuaobject_36",
+  "rva": 3216296
+ },
+ {
+  "name": "aLuatable_37",
+  "rva": 3216344
+ },
+ {
+  "name": "aLuaobject_37",
+  "rva": 3217832
+ },
+ {
+  "name": "aLuatable_38",
+  "rva": 3217856
+ },
+ {
+  "name": "aLuaobject_38",
+  "rva": 3218312
+ },
+ {
+  "name": "aLuatable_39",
+  "rva": 3218336
+ },
+ {
+  "name": "aLuaobject_39",
+  "rva": 3218576
+ },
+ {
+  "name": "aLuatable_40",
+  "rva": 3218600
+ },
+ {
+  "name": "aLuaobject_40",
+  "rva": 3219008
+ },
+ {
+  "name": "aLuatable_41",
+  "rva": 3219032
+ },
+ {
+  "name": "aLuaobject_41",
+  "rva": 3219680
+ },
+ {
+  "name": "aLuatable_42",
+  "rva": 3219704
+ },
+ {
+  "name": "aLuaobject_42",
+  "rva": 3223888
+ },
+ {
+  "name": "aLuatable_43",
+  "rva": 3223912
+ },
+ {
+  "name": "aLuaobject_43",
+  "rva": 3224952
+ },
+ {
+  "name": "aLuatable_44",
+  "rva": 3224976
+ },
+ {
+  "name": "aLuaobject_44",
+  "rva": 3225168
+ },
+ {
+  "name": "aLuatable_45",
+  "rva": 3225224
+ },
+ {
+  "name": "aLuaobject_45",
+  "rva": 3226432
+ },
+ {
+  "name": "aLuatable_46",
+  "rva": 3226456
+ },
+ {
+  "name": "aLuaobject_46",
+  "rva": 3226816
+ },
+ {
+  "name": "aLuatable_47",
+  "rva": 3226840
+ },
+ {
+  "name": "aLuaobject_47",
+  "rva": 3227344
+ },
+ {
+  "name": "aLuatable_48",
+  "rva": 3227368
+ },
+ {
+  "name": "aLuatable_49",
+  "rva": 3231472
+ },
+ {
+  "name": "aLuaobject_48",
+  "rva": 3231520
+ },
+ {
+  "name": "aLuaobject_49",
+  "rva": 3231832
+ },
+ {
+  "name": "aLuatable_50",
+  "rva": 3231848
+ },
+ {
+  "name": "aLuaobject_50",
+  "rva": 3238752
+ },
+ {
+  "name": "aLuatable_51",
+  "rva": 3238776
+ },
+ {
+  "name": "aLuaobject_51",
+  "rva": 3242576
+ },
+ {
+  "name": "aLuatable_52",
+  "rva": 3242624
+ },
+ {
+  "name": "aLuaobject_52",
+  "rva": 3243008
+ },
+ {
+  "name": "aLuatable_53",
+  "rva": 3243032
+ },
+ {
+  "name": "aLuaobject_53",
+  "rva": 3243312
+ },
+ {
+  "name": "aLuatable_54",
+  "rva": 3243336
+ },
+ {
+  "name": "aLuaobject_54",
+  "rva": 3245120
+ },
+ {
+  "name": "aLuatable_55",
+  "rva": 3245152
+ },
+ {
+  "name": "aLuaobject_55",
+  "rva": 3254608
+ },
+ {
+  "name": "aLuatable_56",
+  "rva": 3254712
+ },
+ {
+  "name": "aLuatable_57",
+  "rva": 3255216
+ },
+ {
+  "name": "aLuaobject_56",
+  "rva": 3255248
+ },
+ {
+  "name": "aLuatable_58",
+  "rva": 3259472
+ },
+ {
+  "name": "aLuaobject_57",
+  "rva": 3259488
+ },
+ {
+  "name": "aLuatable_59",
+  "rva": 3259928
+ },
+ {
+  "name": "aLuaobject_58",
+  "rva": 3259944
+ },
+ {
+  "name": "aLuatable_60",
+  "rva": 3260312
+ },
+ {
+  "name": "aLuaobject_59",
+  "rva": 3260328
+ },
+ {
+  "name": "aLuatable_61",
+  "rva": 3260984
+ },
+ {
+  "name": "aLuaobject_60",
+  "rva": 3261016
+ },
+ {
+  "name": "aLuatable_62",
+  "rva": 3261416
+ },
+ {
+  "name": "aLuaobject_61",
+  "rva": 3261432
+ },
+ {
+  "name": "aLuaobject_62",
+  "rva": 3262808
+ },
+ {
+  "name": "aLuatable_63",
+  "rva": 3262840
+ },
+ {
+  "name": "aLuatable_64",
+  "rva": 3266288
+ },
+ {
+  "name": "aLuaobject_63",
+  "rva": 3266336
+ },
+ {
+  "name": "aLuatable_65",
+  "rva": 3268160
+ },
+ {
+  "name": "aLuaobject_64",
+  "rva": 3268176
+ },
+ {
+  "name": "aLuatable_66",
+  "rva": 3268440
+ },
+ {
+  "name": "aLuaobject_65",
+  "rva": 3268464
+ },
+ {
+  "name": "aLuaobject_66",
+  "rva": 3269376
+ },
+ {
+  "name": "aLuatable_67",
+  "rva": 3269408
+ },
+ {
+  "name": "aLuatable_68",
+  "rva": 3269632
+ },
+ {
+  "name": "aLuaobject_67",
+  "rva": 3269656
+ },
+ {
+  "name": "aLuatable_69",
+  "rva": 3271640
+ },
+ {
+  "name": "aLuaobject_68",
+  "rva": 3271688
+ },
+ {
+  "name": "aLuatable_70",
+  "rva": 3273520
+ },
+ {
+  "name": "aLuaobject_69",
+  "rva": 3273560
+ },
+ {
+  "name": "aLuaobject_70",
+  "rva": 3273832
+ },
+ {
+  "name": "aLuatable_71",
+  "rva": 3273856
+ },
+ {
+  "name": "aLuatable_72",
+  "rva": 3274016
+ },
+ {
+  "name": "aLuaobject_71",
+  "rva": 3274056
+ },
+ {
+  "name": "aLuaobject_72",
+  "rva": 3274256
+ },
+ {
+  "name": "aLuatable_73",
+  "rva": 3274280
+ },
+ {
+  "name": "aLuatable_74",
+  "rva": 3274504
+ },
+ {
+  "name": "aLuaobject_73",
+  "rva": 3274544
+ },
+ {
+  "name": "aLuaobject_74",
+  "rva": 3275656
+ },
+ {
+  "name": "aLuatable_75",
+  "rva": 3275680
+ },
+ {
+  "name": "aLuaobject_75",
+  "rva": 3278312
+ },
+ {
+  "name": "aLuatable_76",
+  "rva": 3278336
+ },
+ {
+  "name": "aLuaobject_76",
+  "rva": 3278544
+ },
+ {
+  "name": "aLuatable_77",
+  "rva": 3278568
+ },
+ {
+  "name": "aLuaobject_77",
+  "rva": 3283384
+ },
+ {
+  "name": "aLuatable_78",
+  "rva": 3283400
+ },
+ {
+  "name": "aLuatable_79",
+  "rva": 3284392
+ },
+ {
+  "name": "aLuaobject_78",
+  "rva": 3284416
+ },
+ {
+  "name": "aLuaobject_79",
+  "rva": 3285128
+ },
+ {
+  "name": "aLuatable_80",
+  "rva": 3285144
+ },
+ {
+  "name": "aLuatable_81",
+  "rva": 3285240
+ },
+ {
+  "name": "aLuaobject_80",
+  "rva": 3285264
+ },
+ {
+  "name": "aLuatable_82",
+  "rva": 3285568
+ },
+ {
+  "name": "aLuaobject_81",
+  "rva": 3285592
+ },
+ {
+  "name": "aLuaobject_82",
+  "rva": 3285904
+ },
+ {
+  "name": "aLuatable_83",
+  "rva": 3285920
+ },
+ {
+  "name": "aLuatable_84",
+  "rva": 3286280
+ },
+ {
+  "name": "aLuaobject_83",
+  "rva": 3286304
+ },
+ {
+  "name": "aLuatable_85",
+  "rva": 3286952
+ },
+ {
+  "name": "aLuaobject_84",
+  "rva": 3286976
+ },
+ {
+  "name": "aLuaobject_85",
+  "rva": 3288528
+ },
+ {
+  "name": "aLuatable_86",
+  "rva": 3288544
+ },
+ {
+  "name": "aLuaobject_86",
+  "rva": 3288784
+ },
+ {
+  "name": "aLuatable_87",
+  "rva": 3288864
+ },
+ {
+  "name": "aLuatable_88",
+  "rva": 3290656
+ },
+ {
+  "name": "aLuaobject_87",
+  "rva": 3290680
+ },
+ {
+  "name": "aLuaobject_88",
+  "rva": 3291016
+ },
+ {
+  "name": "aLuatable_89",
+  "rva": 3291032
+ },
+ {
+  "name": "aLuatable_90",
+  "rva": 3291336
+ },
+ {
+  "name": "aLuaobject_89",
+  "rva": 3291360
+ },
+ {
+  "name": "aLuaobject_90",
+  "rva": 3291544
+ },
+ {
+  "name": "aLuatable_91",
+  "rva": 3291560
+ },
+ {
+  "name": "aLuatable_92",
+  "rva": 3291848
+ },
+ {
+  "name": "aLuaobject_91",
+  "rva": 3291864
+ },
+ {
+  "name": "aLuatable_93",
+  "rva": 3292080
+ },
+ {
+  "name": "aLuaobject_92",
+  "rva": 3292096
+ },
+ {
+  "name": "aLuaobject_93",
+  "rva": 3292280
+ },
+ {
+  "name": "aLuatable_94",
+  "rva": 3292368
+ },
+ {
+  "name": "aLuatable_95",
+  "rva": 3292640
+ },
+ {
+  "name": "aLuaobject_94",
+  "rva": 3292656
+ },
+ {
+  "name": "aLuatable_96",
+  "rva": 3292888
+ },
+ {
+  "name": "aLuaobject_95",
+  "rva": 3292904
+ },
+ {
+  "name": "aLuatable_97",
+  "rva": 3293280
+ },
+ {
+  "name": "aLuaobject_96",
+  "rva": 3293296
+ },
+ {
+  "name": "aLuatable_98",
+  "rva": 3294120
+ },
+ {
+  "name": "aLuaobject_97",
+  "rva": 3294136
+ },
+ {
+  "name": "aLuatable_99",
+  "rva": 3294296
+ },
+ {
+  "name": "aLuaobject_98",
+  "rva": 3294312
+ },
+ {
+  "name": "aLuatable_100",
+  "rva": 3294488
+ },
+ {
+  "name": "aLuaobject_99",
+  "rva": 3294504
+ },
+ {
+  "name": "aLuatable_101",
+  "rva": 3294736
+ },
+ {
+  "name": "aLuaobject_100",
+  "rva": 3294752
+ },
+ {
+  "name": "aLuatable_102",
+  "rva": 3294904
+ },
+ {
+  "name": "aLuaobject_101",
+  "rva": 3294920
+ },
+ {
+  "name": "aLuatable_103",
+  "rva": 3295152
+ },
+ {
+  "name": "aLuaobject_102",
+  "rva": 3295168
+ },
+ {
+  "name": "aLuaglueBindfun",
+  "rva": 3391424
+ },
+ {
+  "name": "aLuaglueFunctio",
+  "rva": 3391472
+ },
+ {
+  "name": "aLuaglue",
+  "rva": 3410864
+ },
+ {
+  "name": "aLuaglueVersion",
+  "rva": 3410912
+ },
+ {
+  "name": "aLuaglueFunctio_0",
+  "rva": 3410936
+ },
+ {
+  "name": "aFunctionLuaglu_1",
+  "rva": 3411520
+ },
+ {
+  "name": "aFunctionLuaglu",
+  "rva": 3412608
+ },
+ {
+  "name": "aFunctionLuaglu_0",
+  "rva": 3414752
+ },
+ {
+  "name": "aFunctionLuaglu_3",
+  "rva": 3414960
+ },
+ {
+  "name": "aFunctionLuaglu_4",
+  "rva": 3415504
+ },
+ {
+  "name": "aFunctionLuaglu_2",
+  "rva": 3416128
+ },
+ {
+  "name": "aFunctionLuaglu_6",
+  "rva": 3417152
+ },
+ {
+  "name": "aFunctionLuaglu_5",
+  "rva": 3417600
+ },
+ {
+  "name": "aLuaglueGetfunc_0",
+  "rva": 3418536
+ },
+ {
+  "name": "aLuaglueExecute",
+  "rva": 3418576
+ },
+ {
+  "name": "aFunctionLuaglu_7",
+  "rva": 3418608
+ },
+ {
+  "name": "aLuaglueVSAttac",
+  "rva": 3419728
+ },
+ {
+  "name": "aLuaglueGetfunc",
+  "rva": 3419768
+ },
+ {
+  "name": "aLuaglueExecute_0",
+  "rva": 3419832
+ },
+ {
+  "name": "aLuaStackSizeIs",
+  "rva": 3419872,
+  "type": "const char[]"
+ },
+ {
+  "name": "aLuafunctionPer",
+  "rva": 3419928
+ },
+ {
+  "name": "aLuafunctionPer_0",
+  "rva": 3419976
+ },
+ {
+  "name": "aLua51Dll_0",
+  "rva": 3420240
+ },
+ {
+  "name": "aLua51Dll_1",
+  "rva": 3420256
+ },
+ {
+  "name": "aLuaGetglobal",
+  "rva": 3420280,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuajitSetmode",
+  "rva": 3420296,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaGettop",
+  "rva": 3420312,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaSettop",
+  "rva": 3420328,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLua52Dll",
+  "rva": 3420344
+ },
+ {
+  "name": "aLua52Dll_0",
+  "rva": 3420360
+ },
+ {
+  "name": "aLua51Dll_2",
+  "rva": 3420384
+ },
+ {
+  "name": "aLua51Dll_3",
+  "rva": 3420400
+ },
+ {
+  "name": "aLuaToboolean",
+  "rva": 3420424,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaTolstring",
+  "rva": 3420440,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaTothread",
+  "rva": 3420456,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaTocfunction",
+  "rva": 3420472,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaIsnumber",
+  "rva": 3420488,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaIsstring",
+  "rva": 3420504,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaIsuserdata",
+  "rva": 3420520,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaIscfunction",
+  "rva": 3420536,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLualNewmetatab",
+  "rva": 3420552,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaNewuserdata",
+  "rva": 3420576,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPushnil",
+  "rva": 3420592,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPushboolean",
+  "rva": 3420608,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaTouserdata",
+  "rva": 3420624,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaType",
+  "rva": 3420640,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaTypename",
+  "rva": 3420656,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaCreatetable",
+  "rva": 3420672,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPushcclosur",
+  "rva": 3420688,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPushthread",
+  "rva": 3420712,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPushvalue",
+  "rva": 3420728,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaRemove",
+  "rva": 3420744,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPushnumber",
+  "rva": 3420760,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPushinteger",
+  "rva": 3420776,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPushstring",
+  "rva": 3420792,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPushlightus",
+  "rva": 3420808,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaRawset",
+  "rva": 3420832,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaRawgeti",
+  "rva": 3420848,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaRawseti",
+  "rva": 3420864,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaGettable",
+  "rva": 3420880,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaReplace",
+  "rva": 3420896,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaGetfield",
+  "rva": 3420912,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaSetfield",
+  "rva": 3420928,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaRawget",
+  "rva": 3420944,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaNewstate",
+  "rva": 3420960,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLualNewstate",
+  "rva": 3420976,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLualLoadstring",
+  "rva": 3420992,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenBase",
+  "rva": 3421008,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaSettable",
+  "rva": 3421024,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaGetmetatabl",
+  "rva": 3421040,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaSetmetatabl",
+  "rva": 3421064,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaGetupvalue",
+  "rva": 3421088,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenPackage",
+  "rva": 3421104,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenString",
+  "rva": 3421120,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenTable",
+  "rva": 3421136,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaClose",
+  "rva": 3421152,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenDebug",
+  "rva": 3421168,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenIo",
+  "rva": 3421184,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenMath",
+  "rva": 3421200,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenOs",
+  "rva": 3421216,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaGetinfo",
+  "rva": 3421232,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaRawlen",
+  "rva": 3421248
+ },
+ {
+  "name": "aLuaObjlen",
+  "rva": 3421264,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaSetglobal",
+  "rva": 3421280,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaAtpanic",
+  "rva": 3421296,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaGc",
+  "rva": 3421308,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaGetstack",
+  "rva": 3421320,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaGetlocal",
+  "rva": 3421336,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaTointegerx",
+  "rva": 3421352,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLualLoadbuffer_0",
+  "rva": 3421368,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaCallk",
+  "rva": 3421392,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPcallk",
+  "rva": 3421408,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenBit32",
+  "rva": 3421424,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenCorouti",
+  "rva": 3421440,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaCompare",
+  "rva": 3421464,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaTonumberx",
+  "rva": 3421480,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaCall",
+  "rva": 3421496,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPcall",
+  "rva": 3421512,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenBit",
+  "rva": 3421528,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenJit",
+  "rva": 3421544,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaEqual",
+  "rva": 3421560,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaTonumber",
+  "rva": 3421576,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaTointeger",
+  "rva": 3421592,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLualLoadbuffer",
+  "rva": 3421608,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenFfi",
+  "rva": 3421624,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLualRef",
+  "rva": 3421640,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLualUnref",
+  "rva": 3421656,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aDumpstackLuama",
+  "rva": 3993107
+ },
+ {
+  "name": "aGetstateLuaman",
+  "rva": 4084910
+ },
+ {
+  "name": "aGetstateLuaman_0",
+  "rva": 4084966
+ },
+ {
+  "name": "aInitializeLuam",
+  "rva": 4106383
+ },
+ {
+  "name": "aLoadLuamanager",
+  "rva": 4119766
+ },
+ {
+  "name": "aLoginfoLuamana",
+  "rva": 4126293
+ },
+ {
+  "name": "aRuncodeLuamana",
+  "rva": 4169986
+ },
+ {
+  "name": "aShutdownLuaman",
+  "rva": 4208254
+ },
+ {
+  "name": "aUpdateLuamanag",
+  "rva": 4221898
+ },
+ {
+  "name": "aLua51Dll",
+  "rva": 4244844
+ }
+]

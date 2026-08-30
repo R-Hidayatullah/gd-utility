@@ -1,0 +1,396 @@
+[
+ {
+  "demangled": "public: std::basic_string<wchar_t, struct std::char_traits<wchar_t>, class std::allocator<wchar_t>>::basic_string<wchar_t, struct std::char_traits<wchar_t>, class std::allocator<wchar_t>>(void)",
+  "name": "??0?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@QEAA@XZ",
+  "proto": "void(void *)",
+  "rva": 19680
+ },
+ {
+  "name": "_guard_check_icall_nop",
+  "rva": 20800
+ },
+ {
+  "demangled": "public: std::basic_string<wchar_t, struct std::char_traits<wchar_t>, class std::allocator<wchar_t>>::basic_string<wchar_t, struct std::char_traits<wchar_t>, class std::allocator<wchar_t>>(class std::basic_string<wchar_t, struct std::char_traits<wchar_t>, class std::allocator<wchar_t>> const &)",
+  "name": "??0?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@QEAA@AEBV01@@Z",
+  "rva": 41984
+ },
+ {
+  "name": "j_s_Someone_has_token_s",
+  "rva": 75840
+ },
+ {
+  "demangled": "private: void std::basic_filebuf<char, struct std::char_traits<char>>::_Reset_back(void)",
+  "name": "?_Reset_back@?$basic_filebuf@DU?$char_traits@D@std@@@std@@AEAAXXZ",
+  "rva": 109264
+ },
+ {
+  "demangled": "public: std::_Timevec::~_Timevec(void)",
+  "name": "??1_Timevec@std@@QEAA@XZ",
+  "rva": 964976
+ },
+ {
+  "name": "j_s_additive_2",
+  "rva": 1074000
+ },
+ {
+  "demangled": "enum __acrt_lock_id __acrt_select_exit_lock(void)",
+  "name": "?__acrt_select_exit_lock@@YA?AW4__acrt_lock_id@@XZ",
+  "rva": 1590080
+ },
+ {
+  "demangled": "public: class __crt_stdio_input::scanset_buffer<wchar_t> const & __crt_stdio_input::format_string_parser<wchar_t>::scanset(void)const",
+  "name": "?scanset@?$format_string_parser@_W@__crt_stdio_input@@QEBAAEBV?$scanset_buffer@_W@2@XZ",
+  "rva": 2121472
+ },
+ {
+  "demangled": "void _DeleteExceptionPtr(class __ExceptionPtr * const)",
+  "name": "?_DeleteExceptionPtr@@YAXQEAV__ExceptionPtr@@@Z",
+  "proto": "void __fastcall(struct __ExceptionPtr *const)",
+  "rva": 2244992
+ },
+ {
+  "demangled": "private: void std::_Func_class<void, >::_Set(class std::_Func_base<void, > *)",
+  "name": "?_Set@?$_Func_class@X$$V@std@@AEAAXPEAV?$_Func_base@X$$V@2@@Z",
+  "rva": 2272528
+ },
+ {
+  "demangled": "public: void * std::_Fac_node::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G_Fac_node@std@@QEAAPEAXI@Z",
+  "proto": "void *__fastcall(std::_Fac_node *__hidden this, unsigned int)",
+  "rva": 2569824
+ },
+ {
+  "demangled": "void std::_Facet_Register(class std::_Facet_base *)",
+  "name": "?_Facet_Register@std@@YAXPEAV_Facet_base@1@@Z",
+  "proto": "void __fastcall(struct std::_Facet_base *)",
+  "rva": 2569964
+ },
+ {
+  "demangled": "protected: virtual __int64 std::basic_streambuf<char, struct std::char_traits<char>>::showmanyc(void)",
+  "name": "?showmanyc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JXZ",
+  "rva": 2570020
+ },
+ {
+  "demangled": "protected: virtual __int64 std::basic_streambuf<char, struct std::char_traits<char>>::xsgetn(char *, __int64)",
+  "name": "?xsgetn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JPEAD_J@Z",
+  "rva": 2570026
+ },
+ {
+  "demangled": "protected: virtual __int64 std::basic_streambuf<char, struct std::char_traits<char>>::xsputn(char const *, __int64)",
+  "name": "?xsputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JPEBD_J@Z",
+  "rva": 2570032
+ },
+ {
+  "name": "j_free",
+  "proto": "void __cdecl(void *Block)",
+  "rva": 2570040
+ },
+ {
+  "name": "j_j_free",
+  "proto": "void __cdecl(void *Block)",
+  "rva": 2570048
+ },
+ {
+  "demangled": "void * operator new(unsigned __int64)",
+  "name": "??2@YAPEAX_K@Z",
+  "proto": "void *__fastcall(size_t Size)",
+  "rva": 2570056
+ },
+ {
+  "demangled": "void * operator new(unsigned __int64)",
+  "name": "j_??2@YAPEAX_K@Z",
+  "proto": "void *__fastcall(size_t Size)",
+  "rva": 2570116
+ },
+ {
+  "demangled": "void __ArrayUnwind(void *, unsigned __int64, unsigned __int64, void (*)(void *))",
+  "name": "?__ArrayUnwind@@YAXPEAX_K1P6AX0@Z@Z",
+  "proto": "void __fastcall(void *, unsigned __int64, unsigned __int64, void (*)(void *))",
+  "rva": 2570344
+ },
+ {
+  "name": "j_j_j_free",
+  "proto": "void __cdecl(void *Block)",
+  "rva": 2570444
+ },
+ {
+  "demangled": "int __scrt_initialize_thread_safe_statics(void)",
+  "name": "?__scrt_initialize_thread_safe_statics@@YAHXZ",
+  "proto": "__int64(void)",
+  "rva": 2570452
+ },
+ {
+  "demangled": "void __scrt_uninitialize_thread_safe_statics(void)",
+  "name": "?__scrt_uninitialize_thread_safe_statics@@YAXXZ",
+  "proto": "void __cdecl()",
+  "rva": 2570740
+ },
+ {
+  "name": "_Init_thread_abort",
+  "rva": 2570780
+ },
+ {
+  "name": "_Init_thread_footer",
+  "rva": 2570828
+ },
+ {
+  "name": "_Init_thread_header",
+  "rva": 2570924
+ },
+ {
+  "name": "_Init_thread_notify",
+  "rva": 2571028
+ },
+ {
+  "name": "_Init_thread_wait",
+  "proto": "__int64 __fastcall(DWORD dwMilliseconds)",
+  "rva": 2571120
+ },
+ {
+  "name": "__scrt_acquire_startup_lock",
+  "rva": 2571332
+ },
+ {
+  "name": "__scrt_initialize_crt",
+  "rva": 2571392
+ },
+ {
+  "name": "__scrt_initialize_onexit_tables",
+  "rva": 2571468
+ },
+ {
+  "name": "__scrt_is_nonwritable_in_current_image",
+  "rva": 2571672
+ },
+ {
+  "name": "__scrt_release_startup_lock",
+  "rva": 2571828
+ },
+ {
+  "name": "__scrt_uninitialize_crt",
+  "rva": 2571864
+ },
+ {
+  "name": "_onexit",
+  "proto": "_onexit_t __cdecl(_onexit_t Func)",
+  "rva": 2571908
+ },
+ {
+  "demangled": "void * operator new(unsigned __int64, struct std::nothrow_t const &)",
+  "name": "??2@YAPEAX_KAEBUnothrow_t@std@@@Z",
+  "proto": "void *__fastcall(unsigned __int64, const struct std::nothrow_t *)",
+  "rva": 2572012
+ },
+ {
+  "demangled": "int __scrt_common_main_seh(void)",
+  "name": "?__scrt_common_main_seh@@YAHXZ",
+  "proto": "__int64(void)",
+  "rva": 2572276
+ },
+ {
+  "name": "__security_check_cookie",
+  "proto": "void __cdecl(uintptr_t StackCookie)",
+  "rva": 2572688
+ },
+ {
+  "name": "j__guard_check_icall_nop",
+  "rva": 2572724
+ },
+ {
+  "name": "__scrt_fastfail",
+  "rva": 2573076
+ },
+ {
+  "name": "__scrt_get_show_window_mode",
+  "rva": 2573404
+ },
+ {
+  "name": "__scrt_is_managed_app",
+  "rva": 2573464
+ },
+ {
+  "name": "__scrt_set_unhandled_exception_filter",
+  "rva": 2573548
+ },
+ {
+  "name": "__scrt_unhandled_exception_filter",
+  "rva": 2573564
+ },
+ {
+  "name": "__scrt_is_ucrt_dll_in_use",
+  "rva": 2574076
+ },
+ {
+  "name": "__security_init_cookie",
+  "proto": "void __cdecl()",
+  "rva": 2574088
+ },
+ {
+  "name": "_get_startup_file_mode",
+  "rva": 2574260
+ },
+ {
+  "name": "__scrt_initialize_default_local_stdio_options",
+  "rva": 2574268
+ },
+ {
+  "name": "__scrt_is_user_matherr_present",
+  "rva": 2574296
+ },
+ {
+  "name": "__raise_securityfailure",
+  "proto": "__int64 __fastcall(struct _EXCEPTION_POINTERS *ExceptionInfo)",
+  "rva": 2574476
+ },
+ {
+  "name": "__report_gsfailure",
+  "proto": "void __cdecl __noreturn(uintptr_t StackCookie)",
+  "rva": 2574528
+ },
+ {
+  "name": "__std_terminate",
+  "rva": 2574864
+ },
+ {
+  "name": "__std_exception_copy",
+  "rva": 2574870
+ },
+ {
+  "name": "__std_exception_destroy",
+  "rva": 2574876
+ },
+ {
+  "name": "_purecall",
+  "rva": 2574882
+ },
+ {
+  "name": "__CxxFrameHandler3",
+  "rva": 2574888
+ },
+ {
+  "name": "__C_specific_handler",
+  "proto": "EXCEPTION_DISPOSITION __cdecl(struct _EXCEPTION_RECORD *ExceptionRecord, void *EstablisherFrame, struct _CONTEXT *ContextRecord, struct _DISPATCHER_CONTEXT *DispatcherContext)",
+  "rva": 2574894
+ },
+ {
+  "name": "_CxxThrowException",
+  "proto": "void __stdcall __noreturn(void *pExceptionObject, _ThrowInfo *pThrowInfo)",
+  "rva": 2574906
+ },
+ {
+  "name": "_callnewh",
+  "proto": "int __cdecl(size_t Size)",
+  "rva": 2574942
+ },
+ {
+  "name": "_configure_narrow_argv",
+  "proto": "errno_t __cdecl(_crt_argv_mode mode)",
+  "rva": 2574948
+ },
+ {
+  "name": "_initialize_narrow_environment",
+  "proto": "int __cdecl()",
+  "rva": 2574954
+ },
+ {
+  "name": "_initialize_onexit_table",
+  "proto": "int __cdecl(_onexit_table_t *Table)",
+  "rva": 2574960
+ },
+ {
+  "name": "_register_onexit_function",
+  "proto": "int __cdecl(_onexit_table_t *Table, _onexit_t Function)",
+  "rva": 2574966
+ },
+ {
+  "name": "_crt_atexit",
+  "proto": "int __cdecl(_PVFV Function)",
+  "rva": 2574972
+ },
+ {
+  "name": "_cexit",
+  "proto": "void __cdecl()",
+  "rva": 2574978
+ },
+ {
+  "name": "_seh_filter_exe",
+  "proto": "int __cdecl(unsigned int ExceptionNum, struct _EXCEPTION_POINTERS *ExceptionPtr)",
+  "rva": 2574984
+ },
+ {
+  "name": "_set_app_type",
+  "proto": "void __cdecl(_crt_app_type Type)",
+  "rva": 2574990
+ },
+ {
+  "name": "__setusermatherr",
+  "proto": "void __cdecl(_UserMathErrorFunctionPointer UserMathErrorFunction)",
+  "rva": 2574996
+ },
+ {
+  "name": "_get_narrow_winmain_command_line",
+  "proto": "char *__cdecl()",
+  "rva": 2575002
+ },
+ {
+  "name": "_initterm",
+  "proto": "void __cdecl(_PVFV *First, _PVFV *Last)",
+  "rva": 2575008
+ },
+ {
+  "name": "_initterm_e",
+  "proto": "int __cdecl(_PIFV *First, _PIFV *Last)",
+  "rva": 2575014
+ },
+ {
+  "name": "_exit",
+  "proto": "void __cdecl __noreturn(int Code)",
+  "rva": 2575020
+ },
+ {
+  "name": "_set_fmode",
+  "proto": "errno_t __cdecl(int Mode)",
+  "rva": 2575026
+ },
+ {
+  "name": "_c_exit",
+  "proto": "void __cdecl()",
+  "rva": 2575032
+ },
+ {
+  "name": "_register_thread_local_exe_atexit_callback",
+  "proto": "void __cdecl(_tls_callback_type Callback)",
+  "rva": 2575038
+ },
+ {
+  "name": "_configthreadlocale",
+  "proto": "int __cdecl(int Flag)",
+  "rva": 2575044
+ },
+ {
+  "name": "_set_new_mode",
+  "proto": "int __cdecl(int NewMode)",
+  "rva": 2575050
+ },
+ {
+  "name": "__p__commode",
+  "proto": "int *__cdecl()",
+  "rva": 2575056
+ },
+ {
+  "name": "__GSHandlerCheck",
+  "rva": 2575068
+ },
+ {
+  "name": "__GSHandlerCheckCommon",
+  "rva": 2575100
+ },
+ {
+  "name": "_alloca_probe",
+  "rva": 2575216
+ },
+ {
+  "name": "_guard_dispatch_icall_nop",
+  "rva": 2575504
+ }
+]

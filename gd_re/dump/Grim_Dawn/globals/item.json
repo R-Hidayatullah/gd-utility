@@ -1,0 +1,1361 @@
+[
+ {
+  "name": "?GetInstancedLoot@GameInfo@GAME@@QEBA_NXZ",
+  "rva": 2708296
+ },
+ {
+  "name": "?SetInstancedLoot@GameInfo@GAME@@QEAAX_N@Z",
+  "rva": 2708360
+ },
+ {
+  "name": "?SetPlayerInfo@GameInfo@GAME@@QEAAXAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@4@AEBV?$vector@VGameInfoAttachedInventoryItem@GAME@@@mem@@H1_NH1@Z",
+  "rva": 2708760
+ },
+ {
+  "name": "?GetInventorySack@TradeState@GAME@@QEAAAEAVInventorySack@2@XZ",
+  "rva": 2711192
+ },
+ {
+  "name": "?HandleAddItemOutbound@TradeManager@GAME@@QEAA_NAEBVVec2@2@I@Z",
+  "rva": 2711200
+ },
+ {
+  "name": "?MaxSacks@PlayerInventoryCtrl@GAME@@2IB",
+  "rva": 2711208
+ },
+ {
+  "name": "?SortPrimarySack@PlayerInventoryCtrl@GAME@@QEAAXI@Z",
+  "rva": 2711216
+ },
+ {
+  "name": "?SortSecondarySack@PlayerInventoryCtrl@GAME@@QEAAXI@Z",
+  "rva": 2711224
+ },
+ {
+  "name": "?GetInventoryCtrl@ControllerPlayer@GAME@@QEBAAEBVPlayerInventoryCtrl@2@XZ",
+  "rva": 2711232
+ },
+ {
+  "name": "?GetFocusSackNumber@PlayerInventoryCtrl@GAME@@QEBAIXZ",
+  "rva": 2711240
+ },
+ {
+  "name": "?GetSelectedSackNumber@PlayerInventoryCtrl@GAME@@QEBAIXZ",
+  "rva": 2711248
+ },
+ {
+  "name": "?SetSelectedSackNumber@PlayerInventoryCtrl@GAME@@QEAAXI@Z",
+  "rva": 2711256
+ },
+ {
+  "name": "?IsItemAddedWhileNotTheCurrentlySelectedInventoryTab@PlayerInventoryCtrl@GAME@@QEBA_NH@Z",
+  "rva": 2711264
+ },
+ {
+  "name": "?SetItemAddedWhileNotTheCurrentlySelectedInventoryTab@PlayerInventoryCtrl@GAME@@QEAAX_NH@Z",
+  "rva": 2711272
+ },
+ {
+  "name": "?classInfo@ItemTransmuter@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2711464
+ },
+ {
+  "name": "?SetItemAppearance@Paperdoll@GAME@@QEAAXW4EquipLocations@2@PEAVItem@2@@Z",
+  "rva": 2711472
+ },
+ {
+  "name": "?GetItemLocation@EquipManager@GAME@@QEBA?BW4EquipLocations@2@I@Z",
+  "rva": 2711496
+ },
+ {
+  "name": "?IsMaleCompatible@Item@GAME@@QEBA_NXZ",
+  "rva": 2711512
+ },
+ {
+  "name": "?ToggleLootBeam@Item@GAME@@QEAAX_N@Z",
+  "rva": 2711592
+ },
+ {
+  "name": "__imp_?Execute@FixedItemStateChangeConfigCmd@GAME@@UEAAXXZ",
+  "rva": 2711632
+ },
+ {
+  "name": "?DestroyAllItems@InventorySack@GAME@@QEAAXXZ",
+  "rva": 2712760
+ },
+ {
+  "name": "?SetDims@InventorySack@GAME@@QEAAXHH_N@Z",
+  "rva": 2712768
+ },
+ {
+  "name": "?classInfo@Item@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2713144
+ },
+ {
+  "name": "?classInfo@FixedItemContainer@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2713160
+ },
+ {
+  "name": "?classInfo@FixedItemBlastContainer@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2713168
+ },
+ {
+  "name": "?classInfo@FixedItemTeleport@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2713552
+ },
+ {
+  "name": "?HasRelic@ItemEquipment@GAME@@QEBA_NXZ",
+  "rva": 2713768
+ },
+ {
+  "name": "?classInfo@ItemEquipment@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2713888
+ },
+ {
+  "name": "?classInfo@FixedItemShrine@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2713896
+ },
+ {
+  "name": "?classInfo@FixedItemDoor@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2713904
+ },
+ {
+  "name": "?classInfo@FixedItemGravestone@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2713992
+ },
+ {
+  "name": "?GetItems@AreaTrigger@GAME@@QEBAXAEAV?$vector@I@mem@@@Z",
+  "rva": 2714056
+ },
+ {
+  "name": "?HasAffix@Item@GAME@@QEBA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2714104
+ },
+ {
+  "name": "?classInfo@ItemRelic@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2714152
+ },
+ {
+  "name": "?CreateItem@Item@GAME@@SAPEAV12@AEBUItemReplicaInfo@2@@Z",
+  "rva": 2714208
+ },
+ {
+  "name": "?QuestCommandTakeItem@GameEngine@GAME@@QEAAXIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I_N@Z",
+  "rva": 2714216
+ },
+ {
+  "name": "?GetAttachedItems@EquipManager@GAME@@QEBAAEBV?$vector@VEquipManagerContainer@GAME@@@mem@@XZ",
+  "rva": 2714968
+ },
+ {
+  "name": "?GetEquipManager@CombatManager@GAME@@QEAAAEAVEquipManager@2@XZ",
+  "rva": 2714976
+ },
+ {
+  "name": "??1EquipManagerContainer@GAME@@QEAA@XZ",
+  "rva": 2714992
+ },
+ {
+  "name": "??0AttachItemConfigCmd@GAME@@QEAA@IIW4EquipLocations@1@@Z",
+  "rva": 2715656
+ },
+ {
+  "name": "??0DetachItemConfigCmd@GAME@@QEAA@II@Z",
+  "rva": 2715664
+ },
+ {
+  "name": "??0UseItemConfigCmd@GAME@@QEAA@IIW4ItemSource@1@_N@Z",
+  "rva": 2715680
+ },
+ {
+  "name": "??0UseItemOnConfigCmd@GAME@@QEAA@IIUItemReplicaInfo@1@IW4ItemSource@1@II_N@Z",
+  "rva": 2715688
+ },
+ {
+  "name": "??0CompleteRelicsConfigCmd@GAME@@QEAA@IAEBV?$vector@U?$pair@IUItemReplicaInfo@GAME@@@std@@@mem@@@Z",
+  "rva": 2715696
+ },
+ {
+  "name": "??0CreateRemoveSkillBuffConfigCmd@GAME@@QEAA@IIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@IIAEBV?$vector@USkillBuffModifier@GAME@@@mem@@HI_N0I20W4EquipmentCtrlLocation@1@2_N@Z",
+  "rva": 2715880
+ },
+ {
+  "name": "??0RemoveInventoryItemConfigCmd@GAME@@QEAA@II@Z",
+  "rva": 2715888
+ },
+ {
+  "name": "??0AddInventoryItemConfigCmd@GAME@@QEAA@II@Z",
+  "rva": 2715896
+ },
+ {
+  "name": "??0CreateArtifactConfigCmd@GAME@@QEAA@IAEBUCreateArtifactConfigInfo@1@@Z",
+  "rva": 2715904
+ },
+ {
+  "name": "??0TransmuteItemsConfigCmd@GAME@@QEAA@IAEBV?$map@IV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@I@Z",
+  "rva": 2715944
+ },
+ {
+  "name": "??0FixedItemStateChangeConfigCmd@GAME@@QEAA@IW4FixedItem_State@1@I_N@Z",
+  "rva": 2715968
+ },
+ {
+  "name": "??0FixedItemTargetConfigCmd@GAME@@QEAA@IIAEBV?$vector@I@mem@@@Z",
+  "rva": 2715976
+ },
+ {
+  "name": "??0FixedItemSkillTargetConfigCmd@GAME@@QEAA@IIAEBV?$vector@I@mem@@@Z",
+  "rva": 2715984
+ },
+ {
+  "name": "??1AttachItemConfigCmd@GAME@@UEAA@XZ",
+  "rva": 2716112
+ },
+ {
+  "name": "??1DetachItemConfigCmd@GAME@@UEAA@XZ",
+  "rva": 2716120
+ },
+ {
+  "name": "??1UseItemConfigCmd@GAME@@UEAA@XZ",
+  "rva": 2716136
+ },
+ {
+  "name": "??1UseItemOnConfigCmd@GAME@@UEAA@XZ",
+  "rva": 2716144
+ },
+ {
+  "name": "??1CompleteRelicsConfigCmd@GAME@@UEAA@XZ",
+  "rva": 2716152
+ },
+ {
+  "name": "??1RemoveInventoryItemConfigCmd@GAME@@UEAA@XZ",
+  "rva": 2716344
+ },
+ {
+  "name": "??1AddInventoryItemConfigCmd@GAME@@UEAA@XZ",
+  "rva": 2716352
+ },
+ {
+  "name": "??1CreateArtifactConfigCmd@GAME@@UEAA@XZ",
+  "rva": 2716360
+ },
+ {
+  "name": "??1TransmuteItemsConfigCmd@GAME@@UEAA@XZ",
+  "rva": 2716400
+ },
+ {
+  "name": "??1FixedItemStateChangeConfigCmd@GAME@@UEAA@XZ",
+  "rva": 2716424
+ },
+ {
+  "name": "??1FixedItemTargetConfigCmd@GAME@@UEAA@XZ",
+  "rva": 2716432
+ },
+ {
+  "name": "??1FixedItemSkillTargetConfigCmd@GAME@@UEAA@XZ",
+  "rva": 2716440
+ },
+ {
+  "name": "?IsPickupOk@Item@GAME@@QEAA_NXZ",
+  "rva": 2716640
+ },
+ {
+  "name": "?HandleAddItemInbound@TradeManager@GAME@@QEAAXIAEBVVec2@2@AEBUItemReplicaInfo@2@@Z",
+  "rva": 2716704
+ },
+ {
+  "name": "?HandleRemoveItemInbound@TradeManager@GAME@@QEAAXII@Z",
+  "rva": 2716712
+ },
+ {
+  "name": "__imp_?Execute@UseItemConfigCmd@GAME@@UEAAXXZ",
+  "rva": 2718008
+ },
+ {
+  "name": "__imp_?Execute@UseItemOnConfigCmd@GAME@@UEAAXXZ",
+  "rva": 2718024
+ },
+ {
+  "name": "__imp_?Execute@CompleteRelicsConfigCmd@GAME@@UEAAXXZ",
+  "rva": 2718040
+ },
+ {
+  "name": "__imp_?Execute@AttachItemConfigCmd@GAME@@UEAAXXZ",
+  "rva": 2718056
+ },
+ {
+  "name": "__imp_?Execute@DetachItemConfigCmd@GAME@@UEAAXXZ",
+  "rva": 2718072
+ },
+ {
+  "name": "__imp_?Execute@RemoveInventoryItemConfigCmd@GAME@@UEAAXXZ",
+  "rva": 2718456
+ },
+ {
+  "name": "__imp_?Execute@AddInventoryItemConfigCmd@GAME@@UEAAXXZ",
+  "rva": 2718472
+ },
+ {
+  "name": "__imp_?Execute@CreateArtifactConfigCmd@GAME@@UEAAXXZ",
+  "rva": 2718488
+ },
+ {
+  "name": "__imp_?Execute@TransmuteItemsConfigCmd@GAME@@UEAAXXZ",
+  "rva": 2718568
+ },
+ {
+  "name": "__imp_?Execute@FixedItemTargetConfigCmd@GAME@@UEAAXXZ",
+  "rva": 2718872
+ },
+ {
+  "name": "__imp_?Execute@FixedItemSkillTargetConfigCmd@GAME@@UEAAXXZ",
+  "rva": 2718888
+ },
+ {
+  "name": "?classInfo@ItemEnchantment@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2727032
+ },
+ {
+  "name": "?GetItemUnderPoint@InventorySack@GAME@@QEBAIVVec2@2@@Z",
+  "rva": 2727040
+ },
+ {
+  "name": "?RemoveItemFromTransfer@GameEngine@GAME@@QEAA_NI@Z",
+  "rva": 2727072
+ },
+ {
+  "name": "?RemoveItemFromPrivateStash@Player@GAME@@QEAA_NI@Z",
+  "rva": 2727080
+ },
+ {
+  "name": "?GetCompatibleItems@Player@GAME@@QEAAXIAEAV?$vector@I@mem@@@Z",
+  "rva": 2727088
+ },
+ {
+  "name": "?GetInventoryCtrl@ControllerPlayer@GAME@@QEAAAEAVPlayerInventoryCtrl@2@XZ",
+  "rva": 2727096
+ },
+ {
+  "name": "?AddItemCompatibleWithRelics@PlayerInventoryCtrl@GAME@@QEAA_NI@Z",
+  "rva": 2727104
+ },
+ {
+  "name": "?AddItemCompatibleWithEnchants@PlayerInventoryCtrl@GAME@@QEAA_NI@Z",
+  "rva": 2727112
+ },
+ {
+  "name": "?GetItemId@EquipmentCtrl@GAME@@QEBAIW4EquipmentCtrlLocation@2@@Z",
+  "rva": 2727128
+ },
+ {
+  "name": "?SmartAutoInsert@EquipmentCtrl@GAME@@QEAA_NIAEAV?$vector@I@mem@@_N@Z",
+  "rva": 2727144
+ },
+ {
+  "name": "?GetInventory@InventorySack@GAME@@QEAAAEAV?$map@IVRect@GAME@@@mem@@XZ",
+  "rva": 2727152
+ },
+ {
+  "name": "?IsSpaceForItem@InventorySack@GAME@@QEBA_NPEBVItem@2@_N@Z",
+  "rva": 2727168
+ },
+ {
+  "name": "?AddItemToTransfer@GameEngine@GAME@@QEAA_NII_N@Z",
+  "rva": 2727176
+ },
+ {
+  "name": "?AddItemToPrivateStash@Player@GAME@@QEAA_NII_N@Z",
+  "rva": 2727192
+ },
+ {
+  "name": "?RemoveItem@EquipmentCtrl@GAME@@QEAA_NI@Z",
+  "rva": 2727208
+ },
+ {
+  "name": "?PlaceItem@EquipmentCtrl@GAME@@QEAAIW4EquipmentCtrlLocation@2@I_N1@Z",
+  "rva": 2727216
+ },
+ {
+  "name": "?AddItemToTransfer@GameEngine@GAME@@QEAA_NIAEBVVec2@2@I_N@Z",
+  "rva": 2727232
+ },
+ {
+  "name": "?AddItemToPrivateStash@Player@GAME@@QEAA_NIAEBVVec2@2@I_N@Z",
+  "rva": 2727240
+ },
+ {
+  "name": "?SearchItems@InventorySack@GAME@@QEAAXAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAV?$vector@VRect@GAME@@@mem@@1@Z",
+  "rva": 2727256
+ },
+ {
+  "name": "?GetNumberOfSacks@PlayerInventoryCtrl@GAME@@QEBAIXZ",
+  "rva": 2727376
+ },
+ {
+  "name": "?GetSack@PlayerInventoryCtrl@GAME@@QEAAPEAVInventorySack@2@H@Z",
+  "rva": 2727384
+ },
+ {
+  "name": "?RemoveItem@PlayerInventoryCtrl@GAME@@QEAA_NI_N@Z",
+  "rva": 2727392
+ },
+ {
+  "name": "?classInfo@ItemArtifact@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2727944
+ },
+ {
+  "name": "?IsItemAttached@EquipmentCtrl@GAME@@QEBA_NI@Z",
+  "rva": 2728280
+ },
+ {
+  "name": "?GetItemColorText@GameEngine@GAME@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4ItemClassification@2@@Z",
+  "rva": 2728288
+ },
+ {
+  "name": "?GetDropClassification@Item@GAME@@QEBA?AW4ItemClassification@2@XZ",
+  "rva": 2728296
+ },
+ {
+  "name": "?classInfo@ItemNote@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2728360
+ },
+ {
+  "name": "?GetCodexTitleTag@ItemNote@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2728368
+ },
+ {
+  "name": "?GetItemTextTag@Item@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2728376
+ },
+ {
+  "name": "?GetCodexSubHeadingTag@ItemNote@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2728384
+ },
+ {
+  "name": "?RequestToOpen@FixedItemBlastContainer@GAME@@QEAAXI@Z",
+  "rva": 2728680
+ },
+ {
+  "name": "?OnConversationEnd@FixedItemBlastContainer@GAME@@QEAAXI@Z",
+  "rva": 2728688
+ },
+ {
+  "name": "?classInfo@ItemArtifactFormula@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2729064
+ },
+ {
+  "name": "?classInfo@LootItemTable_DynWeight@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2729072
+ },
+ {
+  "name": "?classInfo@LootMasterTable@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2729080
+ },
+ {
+  "name": "?classInfo@LootRandomizerTable@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2729096
+ },
+ {
+  "name": "?GetArtifact@ItemArtifactFormula@GAME@@QEBAIXZ",
+  "rva": 2729112
+ },
+ {
+  "name": "?AddItemToFormulas@GameEngine@GAME@@QEAA_NII@Z",
+  "rva": 2729120
+ },
+ {
+  "name": "?GetArtifactClass@ItemArtifact@GAME@@QEBA?BW4ItemArtifactClass@12@XZ",
+  "rva": 2729128
+ },
+ {
+  "name": "?RemoveItemFromFormulas@GameEngine@GAME@@QEAA_NI@Z",
+  "rva": 2729136
+ },
+ {
+  "name": "?GetArtifactInfo@ItemArtifactFormula@GAME@@QEAAXAEAUItemReplicaInfo@2@@Z",
+  "rva": 2729144
+ },
+ {
+  "name": "?GetReagentBaseQuantityForFormula@ItemArtifactFormula@GAME@@QEBA?BHXZ",
+  "rva": 2729160
+ },
+ {
+  "name": "?GetReagentBaseId@ItemArtifactFormula@GAME@@QEBA?BIXZ",
+  "rva": 2729168
+ },
+ {
+  "name": "?GetReagentBaseDisplayName@ItemArtifactFormula@GAME@@QEBAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N@Z",
+  "rva": 2729184
+ },
+ {
+  "name": "?GetReagent1QuantityForFormula@ItemArtifactFormula@GAME@@QEBA?BHXZ",
+  "rva": 2729192
+ },
+ {
+  "name": "?GetReagent1Id@ItemArtifactFormula@GAME@@QEBA?BIXZ",
+  "rva": 2729200
+ },
+ {
+  "name": "?GetReagent1DisplayName@ItemArtifactFormula@GAME@@QEBAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N@Z",
+  "rva": 2729216
+ },
+ {
+  "name": "?GetReagent2QuantityForFormula@ItemArtifactFormula@GAME@@QEBA?BHXZ",
+  "rva": 2729224
+ },
+ {
+  "name": "?GetReagent2Id@ItemArtifactFormula@GAME@@QEBA?BIXZ",
+  "rva": 2729232
+ },
+ {
+  "name": "?GetReagent2DisplayName@ItemArtifactFormula@GAME@@QEBAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N@Z",
+  "rva": 2729248
+ },
+ {
+  "name": "?GetReagent3QuantityForFormula@ItemArtifactFormula@GAME@@QEBA?BHXZ",
+  "rva": 2729256
+ },
+ {
+  "name": "?GetReagent3Id@ItemArtifactFormula@GAME@@QEBA?BIXZ",
+  "rva": 2729264
+ },
+ {
+  "name": "?GetReagent3DisplayName@ItemArtifactFormula@GAME@@QEBAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N@Z",
+  "rva": 2729280
+ },
+ {
+  "name": "?GetReagent4QuantityForFormula@ItemArtifactFormula@GAME@@QEBA?BHXZ",
+  "rva": 2729288
+ },
+ {
+  "name": "?GetReagent4Id@ItemArtifactFormula@GAME@@QEBA?BIXZ",
+  "rva": 2729296
+ },
+ {
+  "name": "?GetReagent4DisplayName@ItemArtifactFormula@GAME@@QEBAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N@Z",
+  "rva": 2729312
+ },
+ {
+  "name": "?GetReagent5QuantityForFormula@ItemArtifactFormula@GAME@@QEBA?BHXZ",
+  "rva": 2729320
+ },
+ {
+  "name": "?GetReagent5Id@ItemArtifactFormula@GAME@@QEBA?BIXZ",
+  "rva": 2729328
+ },
+ {
+  "name": "?GetReagent5DisplayName@ItemArtifactFormula@GAME@@QEBAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N@Z",
+  "rva": 2729344
+ },
+ {
+  "name": "?GetReagent6QuantityForFormula@ItemArtifactFormula@GAME@@QEBA?BHXZ",
+  "rva": 2729352
+ },
+ {
+  "name": "?GetReagent6Id@ItemArtifactFormula@GAME@@QEBA?BIXZ",
+  "rva": 2729360
+ },
+ {
+  "name": "?GetReagent6DisplayName@ItemArtifactFormula@GAME@@QEBAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N@Z",
+  "rva": 2729376
+ },
+ {
+  "name": "?GetArtifactCreateQuantity@ItemArtifactFormula@GAME@@QEBA?BHXZ",
+  "rva": 2729392
+ },
+ {
+  "name": "?GetAllEntries@LootRandomizerTable@GAME@@QEBAAEBV?$vector@U?$pair@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@std@@@mem@@XZ",
+  "rva": 2729448
+ },
+ {
+  "name": "?LoadAffix@AttributeRange@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2729456
+ },
+ {
+  "name": "?classInfo@ItemSetFormula@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2729560
+ },
+ {
+  "name": "?classInfo@ItemRandomSetFormula@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2729568
+ },
+ {
+  "name": "?GetItemSetName@ItemEquipment@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2729576
+ },
+ {
+  "name": "??0ItemSet@GAME@@QEAA@XZ",
+  "rva": 2729592
+ },
+ {
+  "name": "?GetSetMembers@ItemSet@GAME@@QEBAXAEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 2729608
+ },
+ {
+  "name": "??1ItemSet@GAME@@UEAA@XZ",
+  "rva": 2729624
+ },
+ {
+  "name": "__imp_?GetUIDisplayText@ItemSet@GAME@@UEBAXAEBV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@AEAV?$vector@UGameTextLine@GAME@@@4@_N@Z",
+  "rva": 2729792
+ },
+ {
+  "name": "__imp_?CreateMemberDisplayName@ItemSet@GAME@@MEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@4@@Z",
+  "rva": 2729800
+ },
+ {
+  "name": "?classInfo@QuestItem@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2729808
+ },
+ {
+  "name": "?RemoveRelic@ItemEquipment@GAME@@QEAAPEAVItemRelic@2@XZ",
+  "rva": 2729824
+ },
+ {
+  "name": "?GetItemColor@GameEngine@GAME@@QEBA?AVColor@2@W4ItemClassification@2@@Z",
+  "rva": 2729848
+ },
+ {
+  "name": "?GiveItemToPlayer@ControllerPlayer@GAME@@QEAA_NI_N@Z",
+  "rva": 2729856
+ },
+ {
+  "name": "?HasEnchantment@ItemEquipment@GAME@@QEBA_NXZ",
+  "rva": 2729880
+ },
+ {
+  "name": "?GetRelic@ItemEquipment@GAME@@QEBAPEAVItemRelic@2@XZ",
+  "rva": 2729992
+ },
+ {
+  "name": "?AddRelicCompatibleWithItems@PlayerInventoryCtrl@GAME@@QEAA_NI@Z",
+  "rva": 2730000
+ },
+ {
+  "name": "?IsItemCompatibleWithRelic@PlayerInventoryCtrl@GAME@@QEBA_NI@Z",
+  "rva": 2730008
+ },
+ {
+  "name": "?IsItemCompatibleWithEnchants@PlayerInventoryCtrl@GAME@@QEBA_NI@Z",
+  "rva": 2730016
+ },
+ {
+  "name": "?GetItemId@EquipManager@GAME@@QEBA?BIW4EquipLocations@2@@Z",
+  "rva": 2730024
+ },
+ {
+  "name": "?ClearRelicsCompatibleWithItems@PlayerInventoryCtrl@GAME@@QEAAXXZ",
+  "rva": 2730032
+ },
+ {
+  "name": "?CanItemBePlaced@EquipmentCtrl@GAME@@QEBA_NW4EquipmentCtrlLocation@2@I@Z",
+  "rva": 2730040
+ },
+ {
+  "name": "?SetLootFilterDefaults@Player@GAME@@QEAAXXZ",
+  "rva": 2730216
+ },
+ {
+  "name": "?GetLootFilter@Player@GAME@@QEAA_NW4LootFilterOption@2@@Z",
+  "rva": 2730224
+ },
+ {
+  "name": "?SetLootFilter@Player@GAME@@QEAAXW4LootFilterOption@2@_N@Z",
+  "rva": 2730232
+ },
+ {
+  "name": "?GetItems@StaticShrine@GAME@@QEBAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@00@Z",
+  "rva": 2730280
+ },
+ {
+  "name": "?GetUniquePotionsOfType@PlayerInventoryCtrl@GAME@@QEBAXW4SLOT_TYPE@HotSlotOption@2@AEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 2730648
+ },
+ {
+  "name": "?GetPotionText@PlayerInventoryCtrl@GAME@@QEBA?BV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@4@@Z",
+  "rva": 2730688
+ },
+ {
+  "name": "?GetScrollType@PlayerInventoryCtrl@GAME@@QEBA?AW4OneShot_Scroll_Type@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2731112
+ },
+ {
+  "name": "?GetCurrentScrollCooldown@PlayerInventoryCtrl@GAME@@QEBAHW4OneShot_Scroll_Type@2@@Z",
+  "rva": 2731128
+ },
+ {
+  "name": "?GetTotalScrollCooldown@PlayerInventoryCtrl@GAME@@QEBAHW4OneShot_Scroll_Type@2@@Z",
+  "rva": 2731136
+ },
+ {
+  "name": "?GetCurrentCooldown@PlayerInventoryCtrl@GAME@@QEBAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2731144
+ },
+ {
+  "name": "?GetTotalCooldown@PlayerInventoryCtrl@GAME@@QEBAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2731152
+ },
+ {
+  "name": "?GetItemHighlightColor@GameEngine@GAME@@QEBA?AVColor@2@W4ItemClassification@2@@Z",
+  "rva": 2731160
+ },
+ {
+  "name": "?GetInventoryInSack@PlayerInventoryCtrl@GAME@@QEBAAEBV?$map@IVRect@GAME@@@mem@@H@Z",
+  "rva": 2731168
+ },
+ {
+  "name": "?AreRequirementsMet@EquipmentCtrl@GAME@@QEBA_NPEBVItem@2@@Z",
+  "rva": 2731176
+ },
+ {
+  "name": "?IsNewPickup@Item@GAME@@QEAA_NXZ",
+  "rva": 2731184
+ },
+ {
+  "name": "?IsRelicCompatibleWithItem@PlayerInventoryCtrl@GAME@@QEBA_NI@Z",
+  "rva": 2731192
+ },
+ {
+  "name": "?GetInventoryCellSize@GameEngine@GAME@@QEAAXAEAM0@Z",
+  "rva": 2731200
+ },
+ {
+  "name": "?SetFocusSackNumber@PlayerInventoryCtrl@GAME@@QEAAXI@Z",
+  "rva": 2731208
+ },
+ {
+  "name": "?GetItemUnderPoint@PlayerInventoryCtrl@GAME@@QEBAIVVec2@2@H@Z",
+  "rva": 2731216
+ },
+ {
+  "name": "?GetItemLocation@PlayerInventoryCtrl@GAME@@QEBA?AVVec2@2@I@Z",
+  "rva": 2731224
+ },
+ {
+  "name": "?IsSpaceAvailable@PlayerInventoryCtrl@GAME@@QEBA_NPEBVItem@2@0@Z",
+  "rva": 2731232
+ },
+ {
+  "name": "?AddItem@PlayerInventoryCtrl@GAME@@QEAA_NI_N0@Z",
+  "rva": 2731240
+ },
+ {
+  "name": "?IsSpaceAvailable@PlayerInventoryCtrl@GAME@@QEBA_NPEBVItem@2@@Z",
+  "rva": 2731248
+ },
+ {
+  "name": "?AddItem@PlayerInventoryCtrl@GAME@@QEAA_NVVec2@2@IH_N@Z",
+  "rva": 2731256
+ },
+ {
+  "name": "?HasTransmute@ItemEquipment@GAME@@QEBA_NXZ",
+  "rva": 2731296
+ },
+ {
+  "name": "?GetMarketItemStatus@GameEngine@GAME@@QEBA?AW4MarketItemStatus@2@II@Z",
+  "rva": 2731312
+ },
+ {
+  "name": "?GetMarketInventorySack@GameEngine@GAME@@QEAAPEAVInventorySack@2@IW4Market_TypeEnum@2@@Z",
+  "rva": 2731320
+ },
+ {
+  "name": "?ArrangeUnpositionedItems@InventorySack@GAME@@QEAA_NXZ",
+  "rva": 2731328
+ },
+ {
+  "name": "?GetMarketIsItemAffordable@GameEngine@GAME@@QEBA_NII@Z",
+  "rva": 2731336
+ },
+ {
+  "name": "?CreateFixedItemTeleport@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2731624
+ },
+ {
+  "name": "?GetVisiblePlayer@Item@GAME@@QEBAIXZ",
+  "rva": 2731648
+ },
+ {
+  "name": "?CannotPickUpMultiple@Item@GAME@@QEBA_NXZ",
+  "rva": 2731664
+ },
+ {
+  "name": "?GetUIItemSkillList@SkillManager@GAME@@QEBAAEBV?$vector@I@mem@@XZ",
+  "rva": 2732264
+ },
+ {
+  "name": "?ChecksumInventory@PlayerNetBasicInfo@GAME@@QEAAHXZ",
+  "rva": 2732416
+ },
+ {
+  "name": "?Sort@InventorySack@GAME@@QEAA_NI@Z",
+  "rva": 2732464
+ },
+ {
+  "name": "?HandleRemoveItemOutbound@TradeManager@GAME@@QEAA_NI@Z",
+  "rva": 2732472
+ },
+ {
+  "name": "aRelicU",
+  "rva": 2742352,
+  "type": "const char[]"
+ },
+ {
+  "name": "aItem",
+  "rva": 2743600
+ },
+ {
+  "name": "aArtifact",
+  "rva": 2783832
+ },
+ {
+  "name": "aArtifact_0",
+  "rva": 2783936
+ },
+ {
+  "name": "aItemx_2",
+  "rva": 2784740
+ },
+ {
+  "name": "aItemxsize_2",
+  "rva": 2785592
+ },
+ {
+  "name": "aItemysize_2",
+  "rva": 2785608
+ },
+ {
+  "name": "aItemy_2",
+  "rva": 2785620
+ },
+ {
+  "name": "aInventoryxsize",
+  "rva": 2787584
+ },
+ {
+  "name": "aInventoryysize",
+  "rva": 2787624
+ },
+ {
+  "name": "aInventorycosta",
+  "rva": 2787792
+ },
+ {
+  "name": "aInventorydbr",
+  "rva": 2787840
+ },
+ {
+  "name": "aInventorydbr_0",
+  "rva": 2787952
+ },
+ {
+  "name": "aArtifactbox",
+  "rva": 2825464
+ },
+ {
+  "name": "aArtifactnamete",
+  "rva": 2825984
+ },
+ {
+  "name": "aItemlevel",
+  "rva": 2827824
+ },
+ {
+  "name": "aItembox",
+  "rva": 2828152
+ },
+ {
+  "name": "aItemweights",
+  "rva": 2828496
+ },
+ {
+  "name": "aItemgenerated",
+  "rva": 2828512
+ },
+ {
+  "name": "aItemlevel_0",
+  "rva": 2828776,
+  "type": "const char[]"
+ },
+ {
+  "name": "aItemy",
+  "rva": 2829024
+ },
+ {
+  "name": "aItemx",
+  "rva": 2829032
+ },
+ {
+  "name": "aItemysize",
+  "rva": 2829080
+ },
+ {
+  "name": "aItemxsize",
+  "rva": 2829096
+ },
+ {
+  "name": "aItembox_0",
+  "rva": 2830272
+ },
+ {
+  "name": "aItemgenerated_0",
+  "rva": 2830528
+ },
+ {
+  "name": "aItemweights_0",
+  "rva": 2830640
+ },
+ {
+  "name": "aRelictinkercos",
+  "rva": 2830712
+ },
+ {
+  "name": "aRelictinkercos_0",
+  "rva": 2830800
+ },
+ {
+  "name": "aRelicbonustabl",
+  "rva": 2830816
+ },
+ {
+  "name": "aItemy_0",
+  "rva": 2830852
+ },
+ {
+  "name": "aItemlevel_2",
+  "rva": 2830944
+ },
+ {
+  "name": "aItemx_0",
+  "rva": 2831640
+ },
+ {
+  "name": "aItemxsize_0",
+  "rva": 2831728
+ },
+ {
+  "name": "aItemysize_0",
+  "rva": 2831816
+ },
+ {
+  "name": "aLootfilterbitm",
+  "rva": 2834496
+ },
+ {
+  "name": "aLootfiltertitl",
+  "rva": 2834520
+ },
+ {
+  "name": "aLootfilterwind",
+  "rva": 2834544
+ },
+ {
+  "name": "aLootfiltertitl_1",
+  "rva": 2834568
+ },
+ {
+  "name": "aLootfiltertitl_0",
+  "rva": 2834592
+ },
+ {
+  "name": "aLootfilterclos",
+  "rva": 2834616
+ },
+ {
+  "name": "aLootfiltertitl_2",
+  "rva": 2834640
+ },
+ {
+  "name": "aLootfiltercolu_0",
+  "rva": 2834664
+ },
+ {
+  "name": "aLootfiltercolu",
+  "rva": 2834688
+ },
+ {
+  "name": "aLootfilterrese",
+  "rva": 2834712
+ },
+ {
+  "name": "aLootfilterrows_0",
+  "rva": 2834736
+ },
+ {
+  "name": "aLootfilterrows",
+  "rva": 2834760
+ },
+ {
+  "name": "aLootfiltercolu_1",
+  "rva": 2834784
+ },
+ {
+  "name": "aLootfilterspac",
+  "rva": 2834832
+ },
+ {
+  "name": "aLootfilterchec",
+  "rva": 2834856
+ },
+ {
+  "name": "aLootfilterwind_0",
+  "rva": 2837184
+ },
+ {
+  "name": "aItemxsize_1",
+  "rva": 2840816
+ },
+ {
+  "name": "aItemy_1",
+  "rva": 2840828
+ },
+ {
+  "name": "aItemx_1",
+  "rva": 2840836
+ },
+ {
+  "name": "aItemysize_1",
+  "rva": 2840936
+ },
+ {
+  "name": "aEquipneck",
+  "rva": 2841880
+ },
+ {
+  "name": "aEquiphead",
+  "rva": 2841896
+ },
+ {
+  "name": "aEquipchest",
+  "rva": 2841912
+ },
+ {
+  "name": "aEquipartifact",
+  "rva": 2841928
+ },
+ {
+  "name": "aEquipfeet",
+  "rva": 2841944
+ },
+ {
+  "name": "aEquiplegs",
+  "rva": 2841960
+ },
+ {
+  "name": "aEquipwaist",
+  "rva": 2841976
+ },
+ {
+  "name": "aEquiphands",
+  "rva": 2841992
+ },
+ {
+  "name": "aEquiphandleft",
+  "rva": 2842008
+ },
+ {
+  "name": "aEquipshoulders",
+  "rva": 2842024
+ },
+ {
+  "name": "aEquipfinger1",
+  "rva": 2842040
+ },
+ {
+  "name": "aEquiphandright",
+  "rva": 2842056
+ },
+ {
+  "name": "aEquipmedal",
+  "rva": 2842072
+ },
+ {
+  "name": "aEquipfinger2",
+  "rva": 2842088
+ },
+ {
+  "name": "aInventoryx",
+  "rva": 2843704
+ },
+ {
+  "name": "aInventoryy",
+  "rva": 2843720
+ },
+ {
+  "name": "aInventoryxsize_0",
+  "rva": 2843736
+ },
+ {
+  "name": "aInventoryysize_0",
+  "rva": 2843752
+ },
+ {
+  "name": "aItemoverlayfon",
+  "rva": 2844312
+ },
+ {
+  "name": "aItemmasterlist",
+  "rva": 2844800
+ },
+ {
+  "name": "aItems",
+  "rva": 2844908
+ },
+ {
+  "name": "aItems_0",
+  "rva": 2844964
+ },
+ {
+  "name": "aLootfilterwind_1",
+  "rva": 2846240
+ },
+ {
+  "name": "aInventoryx_0",
+  "rva": 2847592
+ },
+ {
+  "name": "aInventoryy_0",
+  "rva": 2847736
+ },
+ {
+  "name": "aInventoryxsize_1",
+  "rva": 2847752
+ },
+ {
+  "name": "aInventoryysize_1",
+  "rva": 2847768
+ },
+ {
+  "name": "aItemspacing",
+  "rva": 2849608
+ },
+ {
+  "name": "aItemwidth",
+  "rva": 2849624
+ },
+ {
+  "name": "aItemheight",
+  "rva": 2849640
+ },
+ {
+  "name": "aItemspacing_0",
+  "rva": 2856624
+ },
+ {
+  "name": "aItemborderadju",
+  "rva": 2856640
+ },
+ {
+  "name": "aItemsectionspa",
+  "rva": 2856864
+ },
+ {
+  "name": "aItemborderul",
+  "rva": 2857848
+ },
+ {
+  "name": "aItemborderll",
+  "rva": 2857864
+ },
+ {
+  "name": "aItemspacing_1",
+  "rva": 2857896
+ },
+ {
+  "name": "aItemborderadju_0",
+  "rva": 2857912
+ },
+ {
+  "name": "aItemborderl",
+  "rva": 2857936
+ },
+ {
+  "name": "aItemborderr",
+  "rva": 2857952
+ },
+ {
+  "name": "aItemborderur",
+  "rva": 2857968
+ },
+ {
+  "name": "aItemborderlr",
+  "rva": 2857984
+ },
+ {
+  "name": "aItembordert",
+  "rva": 2858088
+ },
+ {
+  "name": "aItemborderb",
+  "rva": 2858104
+ },
+ {
+  "name": "aItemsectionspa_0",
+  "rva": 2858136
+ },
+ {
+  "name": "aItemoverlayfon_0",
+  "rva": 2858304
+ },
+ {
+  "name": "aArtifactformul",
+  "rva": 2858672
+ },
+ {
+  "name": "aInventoryx_1",
+  "rva": 2873736
+ },
+ {
+  "name": "aInventoryy_1",
+  "rva": 2873752
+ },
+ {
+  "name": "aInventoryxsize_2",
+  "rva": 2873768
+ },
+ {
+  "name": "aInventoryysize_2",
+  "rva": 2873784
+ },
+ {
+  "name": "aEquipswap1left",
+  "rva": 2875096
+ },
+ {
+  "name": "aEquipswapbutto",
+  "rva": 2875120
+ },
+ {
+  "name": "aInventorygrid",
+  "rva": 2875160
+ },
+ {
+  "name": "aInventorytab3b",
+  "rva": 2875176
+ },
+ {
+  "name": "aInventorytab4b",
+  "rva": 2875200
+ },
+ {
+  "name": "aInventorytab1b",
+  "rva": 2875224
+ },
+ {
+  "name": "aInventorytab2b",
+  "rva": 2875248
+ },
+ {
+  "name": "aInventorytab2b_0",
+  "rva": 2875272
+ },
+ {
+  "name": "aInventorytab3b_0",
+  "rva": 2875296
+ },
+ {
+  "name": "aInventorytab5b",
+  "rva": 2875320
+ },
+ {
+  "name": "aInventorytab1b_0",
+  "rva": 2875344
+ },
+ {
+  "name": "aInventorytabac",
+  "rva": 2875368
+ },
+ {
+  "name": "aInventorytab4b_0",
+  "rva": 2875392
+ },
+ {
+  "name": "aInventorytab5b_0",
+  "rva": 2875416
+ },
+ {
+  "name": "aInventorytabin",
+  "rva": 2875496
+ },
+ {
+  "name": "aEquipswap1left_0",
+  "rva": 2881072
+ },
+ {
+  "name": "aEquipchest_0",
+  "rva": 2881192
+ },
+ {
+  "name": "aEquiplegs_0",
+  "rva": 2881208
+ },
+ {
+  "name": "aEquipswapbutto_0",
+  "rva": 2881224
+ },
+ {
+  "name": "aEquiphead_0",
+  "rva": 2881248
+ },
+ {
+  "name": "aEquipshoulders_0",
+  "rva": 2881264
+ },
+ {
+  "name": "aEquipmedal_0",
+  "rva": 2881280
+ },
+ {
+  "name": "aEquipfeet_0",
+  "rva": 2881296
+ },
+ {
+  "name": "aEquiphands_0",
+  "rva": 2881312
+ },
+ {
+  "name": "aEquiphandright_0",
+  "rva": 2881368
+ },
+ {
+  "name": "aEquiphandleft_0",
+  "rva": 2881384
+ },
+ {
+  "name": "aEquipswapU",
+  "rva": 2881744
+ },
+ {
+  "name": "aItemlevel_1",
+  "rva": 2881800,
+  "type": "const char[]"
+ },
+ {
+  "name": "aLootitemtableF",
+  "rva": 2891160
+ },
+ {
+  "name": "aLootitemtableD",
+  "rva": 2891264
+ },
+ {
+  "name": "aCanTTestLootTa",
+  "rva": 2891288
+ },
+ {
+  "name": "aDLootTablesFou",
+  "rva": 2891344
+ },
+ {
+  "name": "aRecordsItemsTr_0",
+  "rva": 2969824
+ },
+ {
+  "name": "aRecordsItemsTr_1",
+  "rva": 2969880
+ },
+ {
+  "name": "aRecordsItemsTr",
+  "rva": 2969928
+ }
+]

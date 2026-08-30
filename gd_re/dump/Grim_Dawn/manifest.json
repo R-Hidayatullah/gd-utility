@@ -1,0 +1,43 @@
+{
+ "categories": [
+  "animation",
+  "archive",
+  "database",
+  "entity",
+  "font",
+  "input",
+  "item",
+  "localize",
+  "misc",
+  "model3d",
+  "network",
+  "particle",
+  "physics",
+  "platform",
+  "quest",
+  "render",
+  "runtime",
+  "save",
+  "script",
+  "shader",
+  "skill",
+  "sound",
+  "texture",
+  "ui",
+  "video",
+  "world"
+ ],
+ "counts": {
+  "comments": 0,
+  "functions": 2931,
+  "globals": 10610,
+  "lvars": 0,
+  "stkvars": 1209,
+  "types": 438
+ },
+ "format": 1,
+ "imagebase": 5368709120,
+ "input_file": "C:\\GOG Games\\Grim Dawn\\x64\\Grim Dawn.exe",
+ "md5": "3172d581311e21c3a5ee740fd3c2d771",
+ "module": "Grim_Dawn"
+}

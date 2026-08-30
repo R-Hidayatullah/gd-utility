@@ -1,0 +1,243 @@
+[
+ {
+  "demangled": "public: static class GAME::RTTI_ClassInfo const & GAME::GibEffectEntity::GetStaticClassInfo(void)",
+  "name": "?GetStaticClassInfo@GibEffectEntity@GAME@@SAAEBVRTTI_ClassInfo@2@XZ",
+  "proto": "const struct GAME::RTTI_ClassInfo *(void)",
+  "rva": 277040
+ },
+ {
+  "demangled": "public: void GAME::Character::OneShotParticleEffect(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?OneShotParticleEffect@Character@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0@Z",
+  "rva": 335552
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::Character::AddParticleEffect(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?AddParticleEffect@Character@GAME@@UEAAIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0@Z",
+  "rva": 385632
+ },
+ {
+  "demangled": "public: virtual void GAME::Character::StartParticleEffect(unsigned int)",
+  "name": "?StartParticleEffect@Character@GAME@@UEAAXI@Z",
+  "proto": "void __fastcall(GAME::Character *__hidden this, unsigned int)",
+  "rva": 385648
+ },
+ {
+  "demangled": "public: virtual void GAME::Character::StopParticleEffect(unsigned int)",
+  "name": "?StopParticleEffect@Character@GAME@@UEAAXI@Z",
+  "proto": "void __fastcall(GAME::Character *__hidden this, unsigned int)",
+  "rva": 385664
+ },
+ {
+  "demangled": "public: virtual void GAME::Character::RemoveParticleEffect(unsigned int &)",
+  "name": "?RemoveParticleEffect@Character@GAME@@UEAAXAEAI@Z",
+  "proto": "void __fastcall(GAME::Character *__hidden this, unsigned int *)",
+  "rva": 385680
+ },
+ {
+  "demangled": "public: virtual void GAME::Character::SetParticleVisibility(unsigned int, bool)",
+  "name": "?SetParticleVisibility@Character@GAME@@UEAAXI_N@Z",
+  "proto": "void __fastcall(GAME::Character *__hidden this, unsigned int, bool)",
+  "rva": 385840
+ },
+ {
+  "demangled": "protected: void GAME::CharFxPak::LoadParticle(void)",
+  "name": "?LoadParticle@CharFxPak@GAME@@IEAAXXZ",
+  "proto": "void __fastcall(GAME::CharFxPak *__hidden this)",
+  "rva": 752784
+ },
+ {
+  "demangled": "protected: void GAME::CharFxPak::RemoveParticles(void)",
+  "name": "?RemoveParticles@CharFxPak@GAME@@IEAAXXZ",
+  "proto": "void __fastcall(GAME::CharFxPak *__hidden this)",
+  "rva": 753312
+ },
+ {
+  "demangled": "protected: static void * GAME::GibEffectEntity::RTTI_new(void)",
+  "name": "?RTTI_new@GibEffectEntity@GAME@@KAPEAXXZ",
+  "proto": "void *(void)",
+  "rva": 841328
+ },
+ {
+  "demangled": "public: GAME::GibEffectEntity::GibEffectEntity(void)",
+  "name": "??0GibEffectEntity@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::GibEffectEntity *__hidden this)",
+  "rva": 2887936
+ },
+ {
+  "demangled": "public: virtual GAME::GibEffectEntity::~GibEffectEntity(void)",
+  "name": "??1GibEffectEntity@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::GibEffectEntity *__hidden this)",
+  "rva": 2888048
+ },
+ {
+  "demangled": "public: virtual bool GAME::GibEffectEntity::PreLoad(bool)",
+  "name": "?PreLoad@GibEffectEntity@GAME@@UEAA_N_N@Z",
+  "proto": "bool __fastcall(GAME::GibEffectEntity *__hidden this, bool)",
+  "rva": 2890016
+ },
+ {
+  "demangled": "public: virtual void GAME::GibEffectEntity::InitialUpdate(void)",
+  "name": "?InitialUpdate@GibEffectEntity@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::GibEffectEntity *__hidden this)",
+  "rva": 2890176
+ },
+ {
+  "demangled": "public: virtual void GAME::GibEffectEntity::OnDestroy(void)",
+  "name": "?OnDestroy@GibEffectEntity@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::GibEffectEntity *__hidden this)",
+  "rva": 2891024
+ },
+ {
+  "demangled": "public: void GAME::PFxManager::StartParticleEffect(unsigned int)",
+  "name": "?StartParticleEffect@PFxManager@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::PFxManager *__hidden this, unsigned int)",
+  "rva": 3234144
+ },
+ {
+  "demangled": "public: void GAME::PFxManager::StopParticleEffect(unsigned int)",
+  "name": "?StopParticleEffect@PFxManager@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::PFxManager *__hidden this, unsigned int)",
+  "rva": 3234464
+ },
+ {
+  "demangled": "public: void GAME::PFxManager::RemoveParticleEffect(unsigned int &)",
+  "name": "?RemoveParticleEffect@PFxManager@GAME@@QEAAXAEAI@Z",
+  "proto": "void __fastcall(GAME::PFxManager *__hidden this, unsigned int *)",
+  "rva": 3234672
+ },
+ {
+  "demangled": "public: unsigned int GAME::PFxManager::AddParticleEffect(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?AddParticleEffect@PFxManager@GAME@@QEAAIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0@Z",
+  "rva": 3234768
+ },
+ {
+  "demangled": "public: void GAME::PFxManager::OneShotParticleEffect(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?OneShotParticleEffect@PFxManager@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0@Z",
+  "rva": 3235344
+ },
+ {
+  "demangled": "public: void GAME::PFxManager::SetParticleVisibility(unsigned int, bool)",
+  "name": "?SetParticleVisibility@PFxManager@GAME@@QEAAXI_N@Z",
+  "proto": "void __fastcall(GAME::PFxManager *__hidden this, unsigned int, bool)",
+  "rva": 3236976
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const GAME::Skill::GetParticleEffect1(void)const",
+  "name": "?GetParticleEffect1@Skill@GAME@@UEBA?BV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 3943104
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const GAME::Skill::GetParticleEffect2(void)const",
+  "name": "?GetParticleEffect2@Skill@GAME@@UEBA?BV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 3943552
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const GAME::Skill::GetParticleEffect3(void)const",
+  "name": "?GetParticleEffect3@Skill@GAME@@UEBA?BV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 3944000
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill::ParticleEffect1(class GAME::Character &, bool)",
+  "name": "?ParticleEffect1@Skill@GAME@@UEAAXAEAVCharacter@2@_N@Z",
+  "proto": "void __fastcall(GAME::Skill *__hidden this, struct GAME::Character *, bool)",
+  "rva": 3944448
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill::ParticleEffect2(class GAME::Character &, bool)",
+  "name": "?ParticleEffect2@Skill@GAME@@UEAAXAEAVCharacter@2@_N@Z",
+  "proto": "void __fastcall(GAME::Skill *__hidden this, struct GAME::Character *, bool)",
+  "rva": 3944944
+ },
+ {
+  "demangled": "public: virtual void GAME::Skill::ParticleEffect3(class GAME::Character &, bool)",
+  "name": "?ParticleEffect3@Skill@GAME@@UEAAXAEAVCharacter@2@_N@Z",
+  "proto": "void __fastcall(GAME::Skill *__hidden this, struct GAME::Character *, bool)",
+  "rva": 3945440
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::Skill_Modifier::GetModifierParticleEffect(enum GAME::Skill::Particle_EffectType)const",
+  "name": "?GetModifierParticleEffect@Skill_Modifier@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@W4Particle_EffectType@Skill@2@@Z",
+  "rva": 4269312
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const GAME::SkillActivatedWeaponPool::GetParticleEffect1(void)const",
+  "name": "?GetParticleEffect1@SkillActivatedWeaponPool@GAME@@UEBA?BV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 4388944
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const GAME::SkillActivatedWeaponPool::GetParticleEffect2(void)const",
+  "name": "?GetParticleEffect2@SkillActivatedWeaponPool@GAME@@UEBA?BV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 4389152
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const GAME::SkillActivatedWeaponPool::GetParticleEffect3(void)const",
+  "name": "?GetParticleEffect3@SkillActivatedWeaponPool@GAME@@UEBA?BV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 4389360
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::SkillProfile::GetParticleEffectName1(void)const",
+  "name": "?GetParticleEffectName1@SkillProfile@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 4538464
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::SkillProfile::GetParticleEffectAttachPoint1(void)const",
+  "name": "?GetParticleEffectAttachPoint1@SkillProfile@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 4538480
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::SkillProfile::GetParticleEffectName2(void)const",
+  "name": "?GetParticleEffectName2@SkillProfile@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 4538496
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::SkillProfile::GetParticleEffectAttachPoint2(void)const",
+  "name": "?GetParticleEffectAttachPoint2@SkillProfile@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 4538512
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::SkillProfile::GetParticleEffectName3(void)const",
+  "name": "?GetParticleEffectName3@SkillProfile@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 4538528
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::SkillProfile::GetParticleEffectAttachPoint3(void)const",
+  "name": "?GetParticleEffectAttachPoint3@SkillProfile@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 4538544
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::EffectEntity::CalculateMemoryUsage(void)const",
+  "name": "?CalculateMemoryUsage@EffectEntity@GAME@@UEBAIXZ",
+  "proto": "unsigned int(GAME::EffectEntity *__hidden this)",
+  "rva": 5115708
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::EffectEntity::CalculateAllocatedMemory(void)const",
+  "name": "?CalculateAllocatedMemory@EffectEntity@GAME@@UEBAIXZ",
+  "proto": "unsigned int(GAME::EffectEntity *__hidden this)",
+  "rva": 5115714
+ },
+ {
+  "demangled": "public: virtual bool GAME::EffectEntity::IsSavedByEditor(void)const",
+  "name": "?IsSavedByEditor@EffectEntity@GAME@@UEBA_NXZ",
+  "proto": "bool(GAME::EffectEntity *__hidden this)",
+  "rva": 5115720
+ },
+ {
+  "demangled": "public: virtual void GAME::EffectEntity::AddToScene(class GAME::GraphicsScene &, class GAME::Frustum const *)",
+  "name": "?AddToScene@EffectEntity@GAME@@UEAAXAEAVGraphicsScene@2@PEBVFrustum@2@@Z",
+  "proto": "void(GAME::EffectEntity *__hidden this, struct GAME::GraphicsScene *, const struct GAME::Frustum *)",
+  "rva": 5115726
+ },
+ {
+  "demangled": "public: virtual void GAME::EffectEntity::UpdateSelf(int)",
+  "name": "?UpdateSelf@EffectEntity@GAME@@UEAAXH@Z",
+  "proto": "void(GAME::EffectEntity *__hidden this, int)",
+  "rva": 5115744
+ },
+ {
+  "demangled": "public: virtual void GAME::EffectEntity::AddToWorld(class GAME::WorldCoords const &, bool)",
+  "name": "?AddToWorld@EffectEntity@GAME@@UEAAXAEBVWorldCoords@2@_N@Z",
+  "proto": "void(GAME::EffectEntity *__hidden this, const struct GAME::WorldCoords *, bool)",
+  "rva": 5115750
+ }
+]

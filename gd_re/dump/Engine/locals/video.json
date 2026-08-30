@@ -1,0 +1,49 @@
+[
+ {
+  "lvars": [],
+  "name": "?Play@TheoraVideoPlayer@GAME@@UEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1936784,
+  "stkvars": [
+   {
+    "name": "lpWideCharStr",
+    "off": 32
+   },
+   {
+    "name": "cchWideChar",
+    "off": 40
+   },
+   {
+    "name": "Buf",
+    "off": 48
+   },
+   {
+    "name": "MaxCount",
+    "off": 64
+   },
+   {
+    "name": "lpMultiByteStr",
+    "off": 80
+   },
+   {
+    "name": "cbMultiByte",
+    "off": 96
+   },
+   {
+    "name": "FileName",
+    "off": 144
+   },
+   {
+    "name": "String",
+    "off": 280
+   },
+   {
+    "name": "Stream",
+    "off": 464
+   },
+   {
+    "name": "Block",
+    "off": 472
+   }
+  ]
+ }
+]

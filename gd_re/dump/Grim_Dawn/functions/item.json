@@ -1,0 +1,263 @@
+[
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?QuestCommandTakeItem@GameEngine@GAME@@QEAAXIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I_N@Z",
+  "name": "w_GameEngine_QuestCommandTakeItem",
+  "rva": 325536
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string '^bAddInventory::Item did not exist, creating one'",
+  "name": "s_bAddInventory_Item_did_not_exist_creating_one",
+  "rva": 921568
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1AttachItemConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_AttachItemConfigCmd_AttachItemConfigCmd",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 927632
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1DetachItemConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_DetachItemConfigCmd_DetachItemConfigCmd",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 927696
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1UseItemConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_UseItemConfigCmd_UseItemConfigCmd",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 927824
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1UseItemOnConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_UseItemOnConfigCmd_UseItemOnConfigCmd",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 927888
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1CompleteRelicsConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_CompleteRelicsConfigCmd_CompleteRelicsConfigCmd",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 927952
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1RemoveInventoryItemConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_RemoveInventoryItemConfigCmd_RemoveInventoryItem",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 929488
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1AddInventoryItemConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_AddInventoryItemConfigCmd_AddInventoryItemConfig",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 929552
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1CreateArtifactConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_CreateArtifactConfigCmd_CreateArtifactConfigCmd",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 930304
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1TransmuteItemsConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_TransmuteItemsConfigCmd_TransmuteItemsConfigCmd",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 930832
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1FixedItemStateChangeConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_FixedItemStateChangeConfigCmd_FixedItemStateChan",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 931024
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1FixedItemTargetConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_FixedItemTargetConfigCmd_FixedItemTargetConfigCm",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 931088
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1FixedItemSkillTargetConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_FixedItemSkillTargetConfigCmd_FixedItemSkillTarg",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 931152
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?SetDims@InventorySack@GAME@@QEAAXHH_N@Z",
+  "name": "w_InventorySack_SetDims",
+  "rva": 1087296
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'InventoryCostArray'",
+  "name": "s_InventoryCostArray",
+  "rva": 1095856
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'MoveRelicsButtonRollover'",
+  "name": "s_MoveRelicsButtonRollover",
+  "rva": 1108832
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1ItemSet@GAME@@UEAA@XZ",
+  "name": "w_ItemSet_ItemSet",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 1575616
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagDismantleDestroyItemComponentWarning'",
+  "name": "s_tagDismantleDestroyItemComponentWarning",
+  "rva": 1580944
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'legendaryItemBonusWeight'",
+  "name": "s_legendaryItemBonusWeight",
+  "rva": 1581440
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?HasRelic@ItemEquipment@GAME@@QEBA_NXZ",
+  "name": "w_ItemEquipment_HasRelic",
+  "rva": 1601328
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?PlaceItem@EquipmentCtrl@GAME@@QEAAIW4EquipmentCtrlLocation@2@I_N1@Z",
+  "name": "w_EquipmentCtrl_PlaceItem",
+  "rva": 1629152
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagLootFilterResetConfirm'",
+  "name": "s_tagLootFilterResetConfirm",
+  "rva": 1682880
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagGamePadMoveItem'",
+  "name": "s_tagGamePadMoveItem",
+  "rva": 1693696
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'Items'",
+  "name": "s_Items",
+  "rva": 1845408
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'DisplayGroundItemPopupsFilterCommonItems'",
+  "name": "s_DisplayGroundItemPopupsFilterCommonItems",
+  "proto": "__int64 __fastcall(void *Buf1)",
+  "rva": 1859520
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagLootFilterToggleOff'",
+  "name": "s_tagLootFilterToggleOff",
+  "rva": 1962864
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?Sort@InventorySack@GAME@@QEAA_NI@Z",
+  "name": "w_InventorySack_Sort",
+  "rva": 2257152
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'craftingTabArtifactButtonRollover'",
+  "name": "s_craftingTabArtifactButtonRollover",
+  "rva": 2311392
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?SetItemAppearance@Paperdoll@GAME@@QEAAXW4EquipLocations@2@PEAVItem@2@@Z",
+  "name": "w_Paperdoll_SetItemAppearance",
+  "rva": 2369712
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'EquipSwap %u'",
+  "name": "s_EquipSwap_u",
+  "rva": 2384208
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagTransmuteNoItems'",
+  "name": "s_tagTransmuteNoItems",
+  "rva": 2385520
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagItemCompareGround'",
+  "name": "s_tagItemCompareGround",
+  "rva": 2423792
+ },
+ {
+  "demangled": "public: virtual void GAME::UseItemConfigCmd::Execute(void)",
+  "name": "?Execute@UseItemConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::UseItemConfigCmd *__hidden this)",
+  "rva": 2565090
+ },
+ {
+  "demangled": "public: virtual void GAME::UseItemOnConfigCmd::Execute(void)",
+  "name": "?Execute@UseItemOnConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::UseItemOnConfigCmd *__hidden this)",
+  "rva": 2565102
+ },
+ {
+  "demangled": "public: virtual void GAME::CompleteRelicsConfigCmd::Execute(void)",
+  "name": "?Execute@CompleteRelicsConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::CompleteRelicsConfigCmd *__hidden this)",
+  "rva": 2565114
+ },
+ {
+  "demangled": "public: virtual void GAME::AttachItemConfigCmd::Execute(void)",
+  "name": "?Execute@AttachItemConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::AttachItemConfigCmd *__hidden this)",
+  "rva": 2565126
+ },
+ {
+  "demangled": "public: virtual void GAME::DetachItemConfigCmd::Execute(void)",
+  "name": "?Execute@DetachItemConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::DetachItemConfigCmd *__hidden this)",
+  "rva": 2565138
+ },
+ {
+  "demangled": "public: virtual void GAME::RemoveInventoryItemConfigCmd::Execute(void)",
+  "name": "?Execute@RemoveInventoryItemConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::RemoveInventoryItemConfigCmd *__hidden this)",
+  "rva": 2565426
+ },
+ {
+  "demangled": "public: virtual void GAME::AddInventoryItemConfigCmd::Execute(void)",
+  "name": "?Execute@AddInventoryItemConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::AddInventoryItemConfigCmd *__hidden this)",
+  "rva": 2565438
+ },
+ {
+  "demangled": "public: virtual void GAME::CreateArtifactConfigCmd::Execute(void)",
+  "name": "?Execute@CreateArtifactConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::CreateArtifactConfigCmd *__hidden this)",
+  "rva": 2565450
+ },
+ {
+  "demangled": "public: virtual void GAME::TransmuteItemsConfigCmd::Execute(void)",
+  "name": "?Execute@TransmuteItemsConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::TransmuteItemsConfigCmd *__hidden this)",
+  "rva": 2565510
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedItemStateChangeConfigCmd::Execute(void)",
+  "name": "?Execute@FixedItemStateChangeConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::FixedItemStateChangeConfigCmd *__hidden this)",
+  "rva": 2565726
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedItemTargetConfigCmd::Execute(void)",
+  "name": "?Execute@FixedItemTargetConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::FixedItemTargetConfigCmd *__hidden this)",
+  "rva": 2565738
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedItemSkillTargetConfigCmd::Execute(void)",
+  "name": "?Execute@FixedItemSkillTargetConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::FixedItemSkillTargetConfigCmd *__hidden this)",
+  "rva": 2565750
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemSet::GetUIDisplayText(class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> const &, class mem::vector<struct GAME::GameTextLine> &, bool)const",
+  "name": "?GetUIDisplayText@ItemSet@GAME@@UEBAXAEBV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@AEAV?$vector@UGameTextLine@GAME@@@4@_N@Z",
+  "rva": 2569518
+ },
+ {
+  "demangled": "protected: virtual void GAME::ItemSet::CreateMemberDisplayName(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> &)const",
+  "name": "?CreateMemberDisplayName@ItemSet@GAME@@MEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@4@@Z",
+  "rva": 2569524
+ }
+]

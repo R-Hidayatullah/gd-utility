@@ -1,0 +1,78 @@
+[
+ {
+  "name": "aGdx1DatabaseGd",
+  "rva": 3185760
+ },
+ {
+  "name": "aDatabaseDataba",
+  "rva": 3185784
+ },
+ {
+  "name": "aGdx3DatabaseGd",
+  "rva": 3185808
+ },
+ {
+  "name": "aGdx2DatabaseGd",
+  "rva": 3185832
+ },
+ {
+  "name": "aModsDatabaseAr",
+  "rva": 3185912
+ },
+ {
+  "name": "aDatabase",
+  "rva": 3186048
+ },
+ {
+  "name": "aLoadedDatabase",
+  "rva": 3186144
+ },
+ {
+  "name": "aGdx1DatabaseGd_0",
+  "rva": 3187888
+ },
+ {
+  "name": "aGdx3DatabaseGd_0",
+  "rva": 3187960
+ },
+ {
+  "name": "aGdx2DatabaseGd_0",
+  "rva": 3187984
+ },
+ {
+  "name": "aModsLpDatabase_0",
+  "rva": 3188008
+ },
+ {
+  "name": "aModsLpDatabase",
+  "rva": 3188048
+ },
+ {
+  "name": "aDatabase_0",
+  "rva": 3188288
+ },
+ {
+  "name": "aDatabase_1",
+  "rva": 3232536
+ },
+ {
+  "name": "aDatabaseChecks",
+  "rva": 3245600
+ },
+ {
+  "name": "aDatabaseArz",
+  "rva": 3359496
+ },
+ {
+  "name": "aDatabaseArc",
+  "rva": 3359512
+ },
+ {
+  "name": "??_7LoadTable@GAME@@6B@",
+  "rva": 3398520
+ },
+ {
+  "name": "??_7LoadTableBinary@GAME@@6B@",
+  "rva": 3398728
+ }
+]

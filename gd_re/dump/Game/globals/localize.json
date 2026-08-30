@@ -1,0 +1,78 @@
+[
+ {
+  "name": "?LocalizeWithoutParams@LocalizationManager@GAME@@QEAAPEBGPEBD@Z",
+  "rva": 5283928
+ },
+ {
+  "name": "?Instance@LocalizationManager@GAME@@SAAEAV12@XZ",
+  "rva": 5283936
+ },
+ {
+  "name": "?Localize@LocalizationManager@GAME@@QEAAPEBGPEBDZZ",
+  "rva": 5284136
+ },
+ {
+  "name": "?ToChar@LocalizationManager@GAME@@SA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@4@@Z",
+  "rva": 5287808
+ },
+ {
+  "name": "?GenderizeText@LocalizationManager@GAME@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_NAEBV34@0@Z",
+  "rva": 5288088
+ },
+ {
+  "name": "??0PortableLocalization@GAME@@QEAA@XZ",
+  "rva": 5288176
+ },
+ {
+  "name": "?IsEnglish@LocalizationManager@GAME@@QEBA_NXZ",
+  "rva": 5288184
+ },
+ {
+  "name": "?Read@PortableLocalization@GAME@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0@Z",
+  "rva": 5288192
+ },
+ {
+  "name": "?GetLocalizationPath@LocalizationManager@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 5288200
+ },
+ {
+  "name": "?Read@PortableLocalization@GAME@@QEAA_NAEAVBinaryReader@2@W4Language@2@@Z",
+  "rva": 5288208
+ },
+ {
+  "name": "?GetText@PortableLocalization@GAME@@QEBAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@H@Z",
+  "rva": 5288216
+ },
+ {
+  "name": "??1PortableLocalization@GAME@@QEAA@XZ",
+  "rva": 5288224
+ },
+ {
+  "name": "?ToWChar@LocalizationManager@GAME@@SA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@4@@Z",
+  "rva": 5289576
+ },
+ {
+  "name": "?ToWChar@LocalizationManager@GAME@@SAPEAGPEBDPEAGI@Z",
+  "rva": 5289640
+ },
+ {
+  "name": "?LocalizerFormatStrip@LocalizationManager@GAME@@QEBAXAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAV34@@Z",
+  "rva": 5290336
+ },
+ {
+  "name": "?GetLocale@LocalizationManager@GAME@@QEBAQEAU__crt_locale_pointers@@XZ",
+  "rva": 5290672
+ },
+ {
+  "name": "?LocalizeStripColorTags@LocalizationManager@GAME@@QEAA?BV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEBDZZ",
+  "rva": 5290680
+ },
+ {
+  "name": "?GetSentenceSeperators@LocalizationManager@GAME@@QEBAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ",
+  "rva": 5291032
+ },
+ {
+  "name": "?ToChar@LocalizationManager@GAME@@SAPEADPEBGPEADI@Z",
+  "rva": 5291920
+ }
+]

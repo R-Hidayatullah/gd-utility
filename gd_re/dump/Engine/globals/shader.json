@@ -1,0 +1,438 @@
+[
+ {
+  "name": "aShader",
+  "rva": 3171132
+ },
+ {
+  "name": "aShader_0",
+  "rva": 3175972
+ },
+ {
+  "name": "aShadersParticl",
+  "rva": 3176184
+ },
+ {
+  "name": "aShaderfilename",
+  "rva": 3176240
+ },
+ {
+  "name": "aShadersEffects",
+  "rva": 3177008,
+  "type": "const char[]"
+ },
+ {
+  "name": "aShader_1",
+  "rva": 3179180
+ },
+ {
+  "name": "aShader_2",
+  "rva": 3179924
+ },
+ {
+  "name": "aShadersEffects_0",
+  "rva": 3180808
+ },
+ {
+  "name": "aShadersEditorE_0",
+  "rva": 3182168,
+  "type": "const char[]"
+ },
+ {
+  "name": "aShadersEditorE",
+  "rva": 3182200,
+  "type": "const char[]"
+ },
+ {
+  "name": "aShadersParticl_0",
+  "rva": 3183656
+ },
+ {
+  "name": "aShadersParticl_1",
+  "rva": 3183760
+ },
+ {
+  "name": "aShadersParticl_2",
+  "rva": 3183808
+ },
+ {
+  "name": "aShadersParticl_3",
+  "rva": 3183848
+ },
+ {
+  "name": "aShadersParticl_5",
+  "rva": 3183896
+ },
+ {
+  "name": "aShadersParticl_4",
+  "rva": 3183936
+ },
+ {
+  "name": "aShadersParticl_7",
+  "rva": 3183992
+ },
+ {
+  "name": "aShadersParticl_6",
+  "rva": 3184032
+ },
+ {
+  "name": "aShadersParticl_9",
+  "rva": 3184096
+ },
+ {
+  "name": "aShadersParticl_8",
+  "rva": 3184152
+ },
+ {
+  "name": "aShadersParticl_11",
+  "rva": 3184192
+ },
+ {
+  "name": "aShadersParticl_10",
+  "rva": 3184248
+ },
+ {
+  "name": "aShadersParticl_13",
+  "rva": 3184288
+ },
+ {
+  "name": "aShadersParticl_12",
+  "rva": 3184352
+ },
+ {
+  "name": "aShadersParticl_15",
+  "rva": 3184392
+ },
+ {
+  "name": "aShadersParticl_14",
+  "rva": 3184432
+ },
+ {
+  "name": "aShadersIceyunu",
+  "rva": 3193456
+ },
+ {
+  "name": "aShadersIceyski",
+  "rva": 3193496
+ },
+ {
+  "name": "aShadersIceyunu_0",
+  "rva": 3193568
+ },
+ {
+  "name": "aShadersIceysta",
+  "rva": 3193616,
+  "type": "const char[]"
+ },
+ {
+  "name": "aShaderresource",
+  "rva": 3196400
+ },
+ {
+  "name": "aShadersBasicSs",
+  "rva": 3196424
+ },
+ {
+  "name": "aShadersOverlay",
+  "rva": 3196456
+ },
+ {
+  "name": "aShaders",
+  "rva": 3196760
+ },
+ {
+  "name": "aShaders_0",
+  "rva": 3197168,
+  "type": "const char[]"
+ },
+ {
+  "name": "aShadersPostpro_0",
+  "rva": 3199488
+ },
+ {
+  "name": "aShadersPostpro_1",
+  "rva": 3199528
+ },
+ {
+  "name": "aShadersFilterS",
+  "rva": 3199560
+ },
+ {
+  "name": "aShadersPostpro",
+  "rva": 3199584
+ },
+ {
+  "name": "aShadersPostpro_4",
+  "rva": 3199624
+ },
+ {
+  "name": "aShadersPostpro_5",
+  "rva": 3199664
+ },
+ {
+  "name": "aShadersPostpro_2",
+  "rva": 3199704
+ },
+ {
+  "name": "aShadersPostpro_3",
+  "rva": 3199744
+ },
+ {
+  "name": "aShadersBasicSs_0",
+  "rva": 3199776
+ },
+ {
+  "name": "aShadersPostpro_6",
+  "rva": 3199808
+ },
+ {
+  "name": "aShadersBasicte",
+  "rva": 3199840
+ },
+ {
+  "name": "aMaterialtextur",
+  "rva": 3202064
+ },
+ {
+  "name": "aMaterialtextur_0",
+  "rva": 3202184
+ },
+ {
+  "name": "aMaterialtextur_1",
+  "rva": 3202640
+ },
+ {
+  "name": "aMaterialtextur_2",
+  "rva": 3202872
+ },
+ {
+  "name": "aShadersDeferre",
+  "rva": 3203128
+ },
+ {
+  "name": "aShadersBasicte_1",
+  "rva": 3203368
+ },
+ {
+  "name": "aShadersBasicte_0",
+  "rva": 3203456
+ },
+ {
+  "name": "aShadersStandar_0",
+  "rva": 3204456
+ },
+ {
+  "name": "aShadersStandar_2",
+  "rva": 3204568
+ },
+ {
+  "name": "aShadersStandar",
+  "rva": 3204696
+ },
+ {
+  "name": "aShadersStandar_3",
+  "rva": 3204728
+ },
+ {
+  "name": "aShadersStandar_5",
+  "rva": 3204760
+ },
+ {
+  "name": "aShadersStandar_1",
+  "rva": 3205016
+ },
+ {
+  "name": "aShadersStandar_6",
+  "rva": 3205048
+ },
+ {
+  "name": "aShadersStandar_4",
+  "rva": 3205096
+ },
+ {
+  "name": "aShadersStandar_7",
+  "rva": 3205760
+ },
+ {
+  "name": "aShadersStandar_8",
+  "rva": 3205808
+ },
+ {
+  "name": "aShadersStandar_9",
+  "rva": 3205880
+ },
+ {
+  "name": "aShadersStandar_10",
+  "rva": 3205928
+ },
+ {
+  "name": "aShadersDebugSh",
+  "rva": 3208176
+ },
+ {
+  "name": "aShadersNoisete",
+  "rva": 3209040
+ },
+ {
+  "name": "aShader_3",
+  "rva": 3224044
+ },
+ {
+  "name": "aShadersEffects_1",
+  "rva": 3225488
+ },
+ {
+  "name": "aShader_4",
+  "rva": 3226036
+ },
+ {
+  "name": "aShadersEffects_2",
+  "rva": 3226512
+ },
+ {
+  "name": "aShadersEffects_3",
+  "rva": 3226992
+ },
+ {
+  "name": "aShadersBasicte_2",
+  "rva": 3260160
+ },
+ {
+  "name": "aShader_5",
+  "rva": 3263332
+ },
+ {
+  "name": "aShaderSSortUPa",
+  "rva": 3263912,
+  "type": "const char[]"
+ },
+ {
+  "name": "aRenderStates",
+  "rva": 3263960
+ },
+ {
+  "name": "aShaderSStyleSS",
+  "rva": 3264072,
+  "type": "const char[]"
+ },
+ {
+  "name": "aShadersDebugIm",
+  "rva": 3273448
+ },
+ {
+  "name": "aShadersDebugIm_0",
+  "rva": 3273480
+ },
+ {
+  "name": "aShadersDebugIm_1",
+  "rva": 3273576
+ },
+ {
+  "name": "aShadersTerrain",
+  "rva": 3274408
+ },
+ {
+  "name": "aShadersGrassSs",
+  "rva": 3274464
+ },
+ {
+  "name": "aShadersClutter",
+  "rva": 3274632
+ },
+ {
+  "name": "aShader_6",
+  "rva": 3276548
+ },
+ {
+  "name": "aShadersGrassSs_0",
+  "rva": 3277208
+ },
+ {
+  "name": "aShadersClutter_0",
+  "rva": 3277240
+ },
+ {
+  "name": "aShadersTerrain_2",
+  "rva": 3277360
+ },
+ {
+  "name": "aShadersTerrain_0",
+  "rva": 3277424
+ },
+ {
+  "name": "aShadersTerrain_1",
+  "rva": 3277464
+ },
+ {
+  "name": "aShaderfilename_0",
+  "rva": 3279168
+ },
+ {
+  "name": "aShadersEffects_4",
+  "rva": 3283664
+ },
+ {
+  "name": "aShadersWaterWa",
+  "rva": 3284792
+ },
+ {
+  "name": "aShadersWaterWa_0",
+  "rva": 3287328
+ },
+ {
+  "name": "aShadersWaterWa_1",
+  "rva": 3287536
+ },
+ {
+  "name": "aShadersWaterLa",
+  "rva": 3287656
+ },
+ {
+  "name": "aShadersParticl_19",
+  "rva": 3288880
+ },
+ {
+  "name": "aShadersParticl_20",
+  "rva": 3288936
+ },
+ {
+  "name": "aShadersParticl_17",
+  "rva": 3288984
+ },
+ {
+  "name": "aShadersParticl_18",
+  "rva": 3289032
+ },
+ {
+  "name": "aShadersParticl_16",
+  "rva": 3289104
+ },
+ {
+  "name": "aShadersParticl_23",
+  "rva": 3289272
+ },
+ {
+  "name": "aShadersParticl_21",
+  "rva": 3289336
+ },
+ {
+  "name": "aShadersParticl_22",
+  "rva": 3289392
+ },
+ {
+  "name": "aShaderloadEffe",
+  "rva": 4206754
+ },
+ {
+  "name": "aShadernameWate",
+  "rva": 4206796
+ },
+ {
+  "name": "aShadernameWate_0",
+  "rva": 4206896
+ },
+ {
+  "name": "?kDefaultShaderName@WaterType@GAME@@2PEBDEB",
+  "rva": 4278376,
+  "type": "void *"
+ }
+]

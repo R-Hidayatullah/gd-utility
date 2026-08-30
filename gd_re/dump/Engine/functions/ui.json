@@ -1,0 +1,389 @@
+[
+ {
+  "demangled": "public: GAME::DisplayWidget::DisplayWidget(void)",
+  "name": "??0DisplayWidget@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::DisplayWidget *__hidden this)",
+  "rva": 386112
+ },
+ {
+  "demangled": "public: void GAME::Display::RemoveWidget(class GAME::DisplayWidget *)",
+  "name": "?RemoveWidget@Display@GAME@@QEAAXPEAVDisplayWidget@2@@Z",
+  "proto": "void __fastcall(GAME::Display *__hidden this, struct GAME::DisplayWidget *)",
+  "rva": 386400
+ },
+ {
+  "demangled": "public: void GAME::Display::HandleKeyEvent(class GAME::InputDevice::ButtonEvent const &)",
+  "name": "?HandleKeyEvent@Display@GAME@@QEAAXAEBVButtonEvent@InputDevice@2@@Z",
+  "proto": "void __fastcall(GAME::Display *__hidden this, const struct GAME::InputDevice::ButtonEvent *)",
+  "rva": 386512
+ },
+ {
+  "demangled": "public: void GAME::Engine::AddWidget(class GAME::DisplayWidget *)",
+  "name": "?AddWidget@Engine@GAME@@QEAAXPEAVDisplayWidget@2@@Z",
+  "proto": "void __fastcall(GAME::Engine *__hidden this, struct GAME::DisplayWidget *)",
+  "rva": 487152
+ },
+ {
+  "demangled": "public: void GAME::Engine::RemoveWidget(class GAME::DisplayWidget *)",
+  "name": "?RemoveWidget@Engine@GAME@@QEAAXPEAVDisplayWidget@2@@Z",
+  "proto": "void __fastcall(GAME::Engine *__hidden this, struct GAME::DisplayWidget *)",
+  "rva": 487168
+ },
+ {
+  "demangled": "public: static bool GAME::Singleton<class GAME::StyleManager>::HasInstantiated(void)",
+  "name": "?HasInstantiated@?$Singleton@VStyleManager@GAME@@@GAME@@SA_NXZ",
+  "rva": 496720
+ },
+ {
+  "demangled": "public: static class GAME::StyleManager * GAME::Singleton<class GAME::StyleManager>::Get(void)",
+  "name": "?Get@?$Singleton@VStyleManager@GAME@@@GAME@@SAPEAVStyleManager@2@XZ",
+  "rva": 499120
+ },
+ {
+  "demangled": "public: static void GAME::Singleton<class GAME::StyleManager>::Destroy(void)",
+  "name": "?Destroy@?$Singleton@VStyleManager@GAME@@@GAME@@SAXXZ",
+  "rva": 499312
+ },
+ {
+  "demangled": "public: virtual GAME::HwndWindow::~HwndWindow(void)",
+  "name": "??1HwndWindow@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::HwndWindow *__hidden this)",
+  "rva": 601712
+ },
+ {
+  "demangled": "public: GAME::WindowEventHandler::WindowEventHandler(void)",
+  "name": "??0WindowEventHandler@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::WindowEventHandler *__hidden this)",
+  "rva": 601728
+ },
+ {
+  "demangled": "public: GAME::WinWindow::WinWindow(class GAME::WinWindow const &)",
+  "name": "??0WinWindow@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::WinWindow *__hidden this, const struct GAME::WinWindow *)",
+  "rva": 601744
+ },
+ {
+  "demangled": "public: class GAME::WinWindow & GAME::WinWindow::operator=(class GAME::WinWindow const &)",
+  "name": "??4WinWindow@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 601840
+ },
+ {
+  "demangled": "public: GAME::HwndWindow::HwndWindow(class GAME::HwndWindow const &)",
+  "name": "??0HwndWindow@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::HwndWindow *__hidden this, const struct GAME::HwndWindow *)",
+  "rva": 967872
+ },
+ {
+  "demangled": "public: class GAME::HwndWindow & GAME::HwndWindow::operator=(class GAME::HwndWindow const &)",
+  "name": "??4HwndWindow@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 967904
+ },
+ {
+  "demangled": "public: GAME::HwndWindow::HwndWindow(struct HWND__ * const)",
+  "name": "??0HwndWindow@GAME@@QEAA@QEAUHWND__@@@Z",
+  "proto": "__int64 __fastcall(GAME::HwndWindow *__hidden this, HWND)",
+  "rva": 968064
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::SetCaption(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?SetCaption@WinWindow@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 968096
+ },
+ {
+  "demangled": "public: virtual void GAME::HwndWindow::SetSize(int, int, enum GAME::EWindow::Style)",
+  "name": "?SetSize@HwndWindow@GAME@@UEAAXHHW4Style@EWindow@2@@Z",
+  "rva": 968128
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::SetTopmost(bool)",
+  "name": "?SetTopmost@WinWindow@GAME@@UEAAX_N@Z",
+  "proto": "void __fastcall(GAME::WinWindow *__hidden this, bool)",
+  "rva": 968352
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::Maximize(void)",
+  "name": "?Maximize@WinWindow@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::WinWindow *__hidden this)",
+  "rva": 968432
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::Minimize(void)",
+  "name": "?Minimize@WinWindow@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::WinWindow *__hidden this)",
+  "rva": 968448
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::Show(bool)",
+  "name": "?Show@WinWindow@GAME@@UEAAX_N@Z",
+  "proto": "void __fastcall(GAME::WinWindow *__hidden this, bool)",
+  "rva": 968464
+ },
+ {
+  "demangled": "public: virtual void GAME::HwndWindow::Center(void)",
+  "name": "?Center@HwndWindow@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::HwndWindow *__hidden this)",
+  "rva": 968496
+ },
+ {
+  "demangled": "public: virtual void GAME::HwndWindow::Close(void)",
+  "name": "?Close@HwndWindow@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::HwndWindow *__hidden this)",
+  "rva": 968656
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::Activate(void)",
+  "name": "?Activate@WinWindow@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::WinWindow *__hidden this)",
+  "rva": 968672
+ },
+ {
+  "demangled": "public: virtual bool GAME::WinWindow::IsActive(void)",
+  "name": "?IsActive@WinWindow@GAME@@UEAA_NXZ",
+  "proto": "bool __fastcall(GAME::WinWindow *__hidden this)",
+  "rva": 968688
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::GetMonitorRect(struct tagRECT &, bool)",
+  "name": "?GetMonitorRect@WinWindow@GAME@@UEAAXAEAUtagRECT@@_N@Z",
+  "proto": "void __fastcall(GAME::WinWindow *__hidden this, struct tagRECT *, bool)",
+  "rva": 968848
+ },
+ {
+  "demangled": "public: virtual int GAME::WinWindow::GetX(void)const",
+  "name": "?GetX@WinWindow@GAME@@UEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::WinWindow *__hidden this)",
+  "rva": 968944
+ },
+ {
+  "demangled": "public: virtual int GAME::WinWindow::GetY(void)const",
+  "name": "?GetY@WinWindow@GAME@@UEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::WinWindow *__hidden this)",
+  "rva": 968976
+ },
+ {
+  "demangled": "public: virtual int GAME::HwndWindow::GetWidth(void)const",
+  "name": "?GetWidth@HwndWindow@GAME@@UEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::HwndWindow *__hidden this)",
+  "rva": 969008
+ },
+ {
+  "demangled": "public: virtual int GAME::HwndWindow::GetHeight(void)const",
+  "name": "?GetHeight@HwndWindow@GAME@@UEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::HwndWindow *__hidden this)",
+  "rva": 969040
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::SetGammaRamp(void const *)",
+  "name": "?SetGammaRamp@WinWindow@GAME@@UEAAXPEBX@Z",
+  "proto": "void __fastcall(GAME::WinWindow *__hidden this, const void *)",
+  "rva": 969072
+ },
+ {
+  "demangled": "public: GAME::InputDevice::ButtonEvent::ButtonEvent(void)",
+  "name": "??0ButtonEvent@InputDevice@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::InputDevice::ButtonEvent *__hidden this)",
+  "rva": 1187104
+ },
+ {
+  "demangled": "public: virtual GAME::InputDevice::ButtonEvent::~ButtonEvent(void)",
+  "name": "??1ButtonEvent@InputDevice@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::InputDevice::ButtonEvent *__hidden this)",
+  "rva": 1187168
+ },
+ {
+  "demangled": "protected: bool GAME::InputDevice::GetDefaultButtonName(enum GAME::InputDevice::Button, class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> &)const",
+  "name": "?GetDefaultButtonName@InputDevice@GAME@@IEBA_NW4Button@12@AEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 1187184
+ },
+ {
+  "demangled": "protected: bool GAME::InputDevice::GetDefaultShortButtonName(enum GAME::InputDevice::Button, class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> &)const",
+  "name": "?GetDefaultShortButtonName@InputDevice@GAME@@IEBA_NW4Button@12@AEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 1188016
+ },
+ {
+  "demangled": "public: void GAME::InputDevice::MouseEvent::ConvertToButtonEvent(class GAME::InputDevice::ButtonEvent &)const",
+  "name": "?ConvertToButtonEvent@MouseEvent@InputDevice@GAME@@QEBAXAEAVButtonEvent@23@@Z",
+  "proto": "void __fastcall(GAME::InputDevice::MouseEvent *__hidden this, struct GAME::InputDevice::ButtonEvent *)",
+  "rva": 1190496
+ },
+ {
+  "demangled": "public: bool GAME::InputDevice::JoystickEvent::ConvertToButtonEvent(class GAME::InputDevice::ButtonEvent &)const",
+  "name": "?ConvertToButtonEvent@JoystickEvent@InputDevice@GAME@@QEBA_NAEAVButtonEvent@23@@Z",
+  "proto": "bool __fastcall(GAME::InputDevice::JoystickEvent *__hidden this, struct GAME::InputDevice::ButtonEvent *)",
+  "rva": 1190800
+ },
+ {
+  "demangled": "public: GAME::InterfaceSkin::InterfaceSkin(class GAME::InterfaceSkin const &)",
+  "name": "??0InterfaceSkin@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::InterfaceSkin *__hidden this, const struct GAME::InterfaceSkin *)",
+  "rva": 1209776
+ },
+ {
+  "demangled": "public: class GAME::InterfaceSkin & GAME::InterfaceSkin::operator=(class GAME::InterfaceSkin const &)",
+  "name": "??4InterfaceSkin@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 1209920
+ },
+ {
+  "demangled": "public: GAME::InterfaceSkin::InterfaceSkin(char const *)",
+  "name": "??0InterfaceSkin@GAME@@QEAA@PEBD@Z",
+  "proto": "__int64 __fastcall(GAME::InterfaceSkin *__hidden this, const char *)",
+  "rva": 1210112
+ },
+ {
+  "demangled": "private: bool GAME::InterfaceSkin::LoadUIS(char const *)",
+  "name": "?LoadUIS@InterfaceSkin@GAME@@AEAA_NPEBD@Z",
+  "proto": "bool __fastcall(GAME::InterfaceSkin *__hidden this, const char *)",
+  "rva": 1210208
+ },
+ {
+  "demangled": "public: struct GAME::InterfaceSkin::Area const * GAME::InterfaceSkin::GetArea(char const *)const",
+  "name": "?GetArea@InterfaceSkin@GAME@@QEBAPEBUArea@12@PEBD@Z",
+  "proto": "const struct GAME::InterfaceSkin::Area *__fastcall(GAME::InterfaceSkin *__hidden this, const char *)",
+  "rva": 1212288
+ },
+ {
+  "demangled": "public: virtual GAME::InterfaceSkin::~InterfaceSkin(void)",
+  "name": "??1InterfaceSkin@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::InterfaceSkin *__hidden this)",
+  "rva": 1212448
+ },
+ {
+  "demangled": "public: virtual int GAME::WinWindow::GetWidth(void)const",
+  "name": "?GetWidth@WinWindow@GAME@@UEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::WinWindow *__hidden this)",
+  "rva": 1474064
+ },
+ {
+  "demangled": "public: virtual enum GAME::EWindow::Style GAME::WinWindow::GetStyle(void)const",
+  "name": "?GetStyle@WinWindow@GAME@@UEBA?AW4Style@EWindow@2@XZ",
+  "rva": 1680144
+ },
+ {
+  "demangled": "public: GAME::StyleManager::~StyleManager(void)",
+  "name": "??1StyleManager@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::StyleManager *__hidden this)",
+  "rva": 1811120
+ },
+ {
+  "demangled": "public: struct GAME::FontStyle * GAME::StyleManager::GetStyle(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?GetStyle@StyleManager@GAME@@QEAAPEAUFontStyle@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1811152
+ },
+ {
+  "demangled": "public: struct GAME::FontStyle * GAME::StyleManager::GetUnscaledStyle(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?GetUnscaledStyle@StyleManager@GAME@@QEAAPEAUFontStyle@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1811280
+ },
+ {
+  "demangled": "public: void GAME::StyleManager::UnloadAll(void)",
+  "name": "?UnloadAll@StyleManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::StyleManager *__hidden this)",
+  "rva": 1812016
+ },
+ {
+  "demangled": "public: void GAME::StyleManager::ReloadAll(void)",
+  "name": "?ReloadAll@StyleManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::StyleManager *__hidden this)",
+  "rva": 1812496
+ },
+ {
+  "demangled": "private: void GAME::StyleManager::LoadStyle(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool)",
+  "name": "?LoadStyle@StyleManager@GAME@@AEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 1812624
+ },
+ {
+  "demangled": "private: void GAME::WinWindow::Destroy(void)",
+  "name": "?Destroy@WinWindow@GAME@@AEAAXXZ",
+  "proto": "void __fastcall(GAME::WinWindow *__hidden this)",
+  "rva": 2144736
+ },
+ {
+  "demangled": "public: GAME::WinWindow::WinWindow(void)",
+  "name": "??0WinWindow@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::WinWindow *__hidden this)",
+  "rva": 2144784
+ },
+ {
+  "demangled": "public: virtual GAME::WinWindow::~WinWindow(void)",
+  "name": "??1WinWindow@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::WinWindow *__hidden this)",
+  "rva": 2144896
+ },
+ {
+  "demangled": "public: void GAME::WinWindow::OnMinimize(void)",
+  "name": "?OnMinimize@WinWindow@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::WinWindow *__hidden this)",
+  "rva": 2145056
+ },
+ {
+  "demangled": "public: void GAME::WinWindow::OnRestore(void)",
+  "name": "?OnRestore@WinWindow@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::WinWindow *__hidden this)",
+  "rva": 2145152
+ },
+ {
+  "demangled": "public: void GAME::WinWindow::OnToggleFullscreen(void)",
+  "name": "?OnToggleFullscreen@WinWindow@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::WinWindow *__hidden this)",
+  "rva": 2145248
+ },
+ {
+  "demangled": "public: void GAME::WinWindow::OnActivate(bool)",
+  "name": "?OnActivate@WinWindow@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::WinWindow *__hidden this, bool)",
+  "rva": 2145344
+ },
+ {
+  "demangled": "public: virtual bool GAME::WinWindow::Initialize(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, int, int, int, int, void const *, enum GAME::EWindow::Style, struct HWND__ *)",
+  "name": "?Initialize@WinWindow@GAME@@UEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@HHHHPEBXW4Style@EWindow@2@PEAUHWND__@@@Z",
+  "proto": "__int64 __usercall@<rax>(LPVOID lpParam@<rcx>, LPCSTR lpClassName@<rdx>, int, int, __int64, int, HWND hWnd)",
+  "rva": 2145456
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::RegisterEventHandler(class GAME::WindowEventHandler *)",
+  "name": "?RegisterEventHandler@WinWindow@GAME@@UEAAXPEAVWindowEventHandler@2@@Z",
+  "proto": "void __fastcall(GAME::WinWindow *__hidden this, struct GAME::WindowEventHandler *)",
+  "rva": 2146064
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::UnregisterEventHandler(class GAME::WindowEventHandler *)",
+  "name": "?UnregisterEventHandler@WinWindow@GAME@@UEAAXPEAVWindowEventHandler@2@@Z",
+  "proto": "void __fastcall(GAME::WinWindow *__hidden this, struct GAME::WindowEventHandler *)",
+  "rva": 2146288
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::SetSize(int, int, enum GAME::EWindow::Style)",
+  "name": "?SetSize@WinWindow@GAME@@UEAAXHHW4Style@EWindow@2@@Z",
+  "rva": 2146656
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::Center(void)",
+  "name": "?Center@WinWindow@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::WinWindow *__hidden this)",
+  "rva": 2146880
+ },
+ {
+  "demangled": "public: virtual bool GAME::WinWindow::ProcessMessages(void)",
+  "name": "?ProcessMessages@WinWindow@GAME@@UEAA_NXZ",
+  "proto": "bool __fastcall(GAME::WinWindow *__hidden this)",
+  "rva": 2147056
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::Close(void)",
+  "name": "?Close@WinWindow@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::WinWindow *__hidden this)",
+  "rva": 2147184
+ },
+ {
+  "demangled": "private: static __int64 GAME::WinWindow::WindowProc(struct HWND__ *, unsigned int, unsigned __int64, __int64)",
+  "name": "?WindowProc@WinWindow@GAME@@CA_JPEAUHWND__@@I_K_J@Z",
+  "proto": "__int64 __fastcall(HWND hWnd, UINT Msg, WPARAM wParam, LPARAM lParam)",
+  "rva": 2147216
+ },
+ {
+  "demangled": "private: static __int64 GAME::WinWindow::ScreenSaverWindowProc(struct HWND__ *, unsigned int, unsigned __int64, __int64)",
+  "name": "?ScreenSaverWindowProc@WinWindow@GAME@@CA_JPEAUHWND__@@I_K_J@Z",
+  "proto": "__int64 __fastcall(HWND hWnd, UINT Msg, WPARAM wParam, LPARAM lParam)",
+  "rva": 2147600
+ }
+]

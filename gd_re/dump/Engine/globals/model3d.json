@@ -1,0 +1,464 @@
+[
+ {
+  "name": "??_7btScaledBvhTriangleMeshShape@@6B@",
+  "rva": 3142704
+ },
+ {
+  "name": "??_7btStridingMeshInterface@@6B@",
+  "rva": 3145432
+ },
+ {
+  "name": "??_7btTriangleIndexVertexArray@@6B@",
+  "rva": 3145552
+ },
+ {
+  "name": "??_7btBvhTriangleMeshShape@@6B@",
+  "rva": 3145936
+ },
+ {
+  "name": "??_7MyNodeOverlapCallback@?1??performRaycast@btBvhTriangleMeshShape@@QEAAXPEAVbtTriangleCallback@@AEBVbtVector3@@1@Z@6B@",
+  "rva": 3146120
+ },
+ {
+  "name": "??_7MyNodeOverlapCallback@?1??performConvexcast@btBvhTriangleMeshShape@@QEAAXPEAVbtTriangleCallback@@AEBVbtVector3@@111@Z@6B@",
+  "rva": 3146144
+ },
+ {
+  "name": "??_7MyNodeOverlapCallback@?1??processAllTriangles@btBvhTriangleMeshShape@@UEBAXPEAVbtTriangleCallback@@AEBVbtVector3@@1@Z@6B@",
+  "rva": 3146168
+ },
+ {
+  "name": "??_7btTriangleMeshShape@@6B@",
+  "rva": 3149952
+ },
+ {
+  "name": "??_7SupportVertexCallback@@6B@",
+  "rva": 3150120
+ },
+ {
+  "name": "??_7FilteredCallback@?1??processAllTriangles@btTriangleMeshShape@@UEBAXPEAVbtTriangleCallback@@AEBVbtVector3@@1@Z@6B@",
+  "rva": 3150144
+ },
+ {
+  "name": "??_7NodeTriangleCallback@?1??build@btOptimizedBvh@@QEAAXPEAVbtStridingMeshInterface@@_NAEBVbtVector3@@2@Z@6B@",
+  "rva": 3150552
+ },
+ {
+  "name": "??_7QuantizedNodeTriangleCallback@?1??build@btOptimizedBvh@@QEAAXPEAVbtStridingMeshInterface@@_NAEBVbtVector3@@2@Z@6B@",
+  "rva": 3150576
+ },
+ {
+  "name": "aMesh",
+  "rva": 3171124
+ },
+ {
+  "name": "aMeshes",
+  "rva": 3192740
+ },
+ {
+  "name": "aMeshes_0",
+  "rva": 3192820,
+  "type": "const char[]"
+ },
+ {
+  "name": "aMeshresourcema",
+  "rva": 3196320
+ },
+ {
+  "name": "aMeshSMaterialU",
+  "rva": 3204496
+ },
+ {
+  "name": "aMeshSMaterialU_1",
+  "rva": 3204608
+ },
+ {
+  "name": "aMeshSMaterialU_0",
+  "rva": 3204816
+ },
+ {
+  "name": "aMeshSMaterialU_2",
+  "rva": 3204912
+ },
+ {
+  "name": "aMeshSMaterialU_3",
+  "rva": 3205184
+ },
+ {
+  "name": "aVertexbufferP",
+  "rva": 3205304
+ },
+ {
+  "name": "aMeshSMaterialU_4",
+  "rva": 3205328
+ },
+ {
+  "name": "aMeshSHasABadHi",
+  "rva": 3205432
+ },
+ {
+  "name": "aMeshNull",
+  "rva": 3206568
+ },
+ {
+  "name": "aUPhysicsMeshes",
+  "rva": 3215048,
+  "type": "const char[]"
+ },
+ {
+  "name": "aRegionGeometry",
+  "rva": 3261512
+ },
+ {
+  "name": "aRegionGeometry_0",
+  "rva": 3261536
+ },
+ {
+  "name": "aMesh_0",
+  "rva": 3268248
+ },
+ {
+  "name": "??_7PhysicsMesh@GAME@@6B@",
+  "rva": 3366208
+ },
+ {
+  "name": "??_7PhysicsMeshBase@GAME@@6B@",
+  "rva": 3366288
+ },
+ {
+  "name": "??_7GPDTex2VertexBuilder@GAME@@6B@",
+  "rva": 3368312
+ },
+ {
+  "name": "??_7GPDDefaultVertexBuilder@GAME@@6B@",
+  "rva": 3368328
+ },
+ {
+  "name": "??_7RenderVertexDeclaration@GAME@@6B@",
+  "rva": 3368344
+ },
+ {
+  "name": "??_7RenderIndexBuffer@GAME@@6B@",
+  "rva": 3368736
+ },
+ {
+  "name": "??_7RenderVertexBuffer@GAME@@6B@",
+  "rva": 3368768
+ },
+ {
+  "name": "??_7RenderDynamicVertexBuffer@GAME@@6B@",
+  "rva": 3378392
+ },
+ {
+  "name": "??_7RenderVertexShader@GAME@@6B@",
+  "rva": 3390072
+ },
+ {
+  "name": "??_7PhysicsMesh_Bullet@GAME@@6B@",
+  "rva": 3392880
+ },
+ {
+  "name": "??_R4btScaledBvhTriangleMeshShape@@6B@",
+  "rva": 3505400
+ },
+ {
+  "name": "??_R3btScaledBvhTriangleMeshShape@@8",
+  "rva": 3505440
+ },
+ {
+  "name": "??_R2btScaledBvhTriangleMeshShape@@8",
+  "rva": 3505464
+ },
+ {
+  "name": "??_R1A@?0A@EA@btScaledBvhTriangleMeshShape@@8",
+  "rva": 3505496
+ },
+ {
+  "name": "??_R4btStridingMeshInterface@@6B@",
+  "rva": 3508360
+ },
+ {
+  "name": "??_R3btStridingMeshInterface@@8",
+  "rva": 3508400
+ },
+ {
+  "name": "??_R2btStridingMeshInterface@@8",
+  "rva": 3508424
+ },
+ {
+  "name": "??_R1A@?0A@EA@btStridingMeshInterface@@8",
+  "rva": 3508440
+ },
+ {
+  "name": "??_R4btTriangleIndexVertexArray@@6B@",
+  "rva": 3508480
+ },
+ {
+  "name": "??_R3btTriangleIndexVertexArray@@8",
+  "rva": 3508520
+ },
+ {
+  "name": "??_R2btTriangleIndexVertexArray@@8",
+  "rva": 3508544
+ },
+ {
+  "name": "??_R1A@?0A@EA@btTriangleIndexVertexArray@@8",
+  "rva": 3508568
+ },
+ {
+  "name": "??_R4btBvhTriangleMeshShape@@6B@",
+  "rva": 3508728
+ },
+ {
+  "name": "??_R3btBvhTriangleMeshShape@@8",
+  "rva": 3508768
+ },
+ {
+  "name": "??_R2btBvhTriangleMeshShape@@8",
+  "rva": 3508792
+ },
+ {
+  "name": "??_R1A@?0A@EA@btBvhTriangleMeshShape@@8",
+  "rva": 3508832
+ },
+ {
+  "name": "??_R1A@?0A@EA@btTriangleMeshShape@@8",
+  "rva": 3508872
+ },
+ {
+  "name": "??_R3btTriangleMeshShape@@8",
+  "rva": 3508912
+ },
+ {
+  "name": "??_R2btTriangleMeshShape@@8",
+  "rva": 3508936
+ },
+ {
+  "name": "??_R4MyNodeOverlapCallback@?1??performRaycast@btBvhTriangleMeshShape@@QEAAXPEAVbtTriangleCallback@@AEBVbtVector3@@1@Z@6B@",
+  "rva": 3508968
+ },
+ {
+  "name": "??_R3MyNodeOverlapCallback@?1??performRaycast@btBvhTriangleMeshShape@@QEAAXPEAVbtTriangleCallback@@AEBVbtVector3@@1@Z@8",
+  "rva": 3509008
+ },
+ {
+  "name": "??_R2MyNodeOverlapCallback@?1??performRaycast@btBvhTriangleMeshShape@@QEAAXPEAVbtTriangleCallback@@AEBVbtVector3@@1@Z@8",
+  "rva": 3509032
+ },
+ {
+  "name": "??_R1A@?0A@EA@MyNodeOverlapCallback@?1??performRaycast@btBvhTriangleMeshShape@@QEAAXPEAVbtTriangleCallback@@AEBVbtVector3@@1@Z@8",
+  "rva": 3509056
+ },
+ {
+  "name": "??_R4MyNodeOverlapCallback@?1??performConvexcast@btBvhTriangleMeshShape@@QEAAXPEAVbtTriangleCallback@@AEBVbtVector3@@111@Z@6B@",
+  "rva": 3509096
+ },
+ {
+  "name": "??_R3MyNodeOverlapCallback@?1??performConvexcast@btBvhTriangleMeshShape@@QEAAXPEAVbtTriangleCallback@@AEBVbtVector3@@111@Z@8",
+  "rva": 3509136
+ },
+ {
+  "name": "??_R2MyNodeOverlapCallback@?1??performConvexcast@btBvhTriangleMeshShape@@QEAAXPEAVbtTriangleCallback@@AEBVbtVector3@@111@Z@8",
+  "rva": 3509160
+ },
+ {
+  "name": "??_R1A@?0A@EA@MyNodeOverlapCallback@?1??performConvexcast@btBvhTriangleMeshShape@@QEAAXPEAVbtTriangleCallback@@AEBVbtVector3@@111@Z@8",
+  "rva": 3509184
+ },
+ {
+  "name": "??_R4MyNodeOverlapCallback@?1??processAllTriangles@btBvhTriangleMeshShape@@UEBAXPEAVbtTriangleCallback@@AEBVbtVector3@@1@Z@6B@",
+  "rva": 3509224
+ },
+ {
+  "name": "??_R3MyNodeOverlapCallback@?1??processAllTriangles@btBvhTriangleMeshShape@@UEBAXPEAVbtTriangleCallback@@AEBVbtVector3@@1@Z@8",
+  "rva": 3509264
+ },
+ {
+  "name": "??_R2MyNodeOverlapCallback@?1??processAllTriangles@btBvhTriangleMeshShape@@UEBAXPEAVbtTriangleCallback@@AEBVbtVector3@@1@Z@8",
+  "rva": 3509288
+ },
+ {
+  "name": "??_R1A@?0A@EA@MyNodeOverlapCallback@?1??processAllTriangles@btBvhTriangleMeshShape@@UEBAXPEAVbtTriangleCallback@@AEBVbtVector3@@1@Z@8",
+  "rva": 3509312
+ },
+ {
+  "name": "??_R4btTriangleMeshShape@@6B@",
+  "rva": 3513096
+ },
+ {
+  "name": "??_R4SupportVertexCallback@@6B@",
+  "rva": 3513136
+ },
+ {
+  "name": "??_R3SupportVertexCallback@@8",
+  "rva": 3513176
+ },
+ {
+  "name": "??_R2SupportVertexCallback@@8",
+  "rva": 3513200
+ },
+ {
+  "name": "??_R1A@?0A@EA@SupportVertexCallback@@8",
+  "rva": 3513224
+ },
+ {
+  "name": "??_R4FilteredCallback@?1??processAllTriangles@btTriangleMeshShape@@UEBAXPEAVbtTriangleCallback@@AEBVbtVector3@@1@Z@6B@",
+  "rva": 3513264
+ },
+ {
+  "name": "??_R3FilteredCallback@?1??processAllTriangles@btTriangleMeshShape@@UEBAXPEAVbtTriangleCallback@@AEBVbtVector3@@1@Z@8",
+  "rva": 3513304
+ },
+ {
+  "name": "??_R2FilteredCallback@?1??processAllTriangles@btTriangleMeshShape@@UEBAXPEAVbtTriangleCallback@@AEBVbtVector3@@1@Z@8",
+  "rva": 3513328
+ },
+ {
+  "name": "??_R1A@?0A@EA@FilteredCallback@?1??processAllTriangles@btTriangleMeshShape@@UEBAXPEAVbtTriangleCallback@@AEBVbtVector3@@1@Z@8",
+  "rva": 3513352
+ },
+ {
+  "name": "??_R4NodeTriangleCallback@?1??build@btOptimizedBvh@@QEAAXPEAVbtStridingMeshInterface@@_NAEBVbtVector3@@2@Z@6B@",
+  "rva": 3513640
+ },
+ {
+  "name": "??_R3NodeTriangleCallback@?1??build@btOptimizedBvh@@QEAAXPEAVbtStridingMeshInterface@@_NAEBVbtVector3@@2@Z@8",
+  "rva": 3513680
+ },
+ {
+  "name": "??_R2NodeTriangleCallback@?1??build@btOptimizedBvh@@QEAAXPEAVbtStridingMeshInterface@@_NAEBVbtVector3@@2@Z@8",
+  "rva": 3513704
+ },
+ {
+  "name": "??_R1A@?0A@EA@NodeTriangleCallback@?1??build@btOptimizedBvh@@QEAAXPEAVbtStridingMeshInterface@@_NAEBVbtVector3@@2@Z@8",
+  "rva": 3513728
+ },
+ {
+  "name": "??_R4QuantizedNodeTriangleCallback@?1??build@btOptimizedBvh@@QEAAXPEAVbtStridingMeshInterface@@_NAEBVbtVector3@@2@Z@6B@",
+  "rva": 3513768
+ },
+ {
+  "name": "??_R3QuantizedNodeTriangleCallback@?1??build@btOptimizedBvh@@QEAAXPEAVbtStridingMeshInterface@@_NAEBVbtVector3@@2@Z@8",
+  "rva": 3513808
+ },
+ {
+  "name": "??_R2QuantizedNodeTriangleCallback@?1??build@btOptimizedBvh@@QEAAXPEAVbtStridingMeshInterface@@_NAEBVbtVector3@@2@Z@8",
+  "rva": 3513832
+ },
+ {
+  "name": "??_R1A@?0A@EA@QuantizedNodeTriangleCallback@?1??build@btOptimizedBvh@@QEAAXPEAVbtStridingMeshInterface@@_NAEBVbtVector3@@2@Z@8",
+  "rva": 3513856
+ },
+ {
+  "name": "aGeometrybussto",
+  "rva": 4003538
+ },
+ {
+  "name": "aGeometrybussto_0",
+  "rva": 4003636
+ },
+ {
+  "name": "aGeometrybussto_1",
+  "rva": 4003787
+ },
+ {
+  "name": "aGeometrybussto_2",
+  "rva": 4003921
+ },
+ {
+  "name": "aGeometrybussto_3",
+  "rva": 4004108
+ },
+ {
+  "name": "aGeometrybussto_4",
+  "rva": 4004223
+ },
+ {
+  "name": "aGeometrybussto_5",
+  "rva": 4004391
+ },
+ {
+  "name": "aGeometrybussto_6",
+  "rva": 4004573
+ },
+ {
+  "name": "aGeometrybussto_7",
+  "rva": 4004690
+ },
+ {
+  "name": "aGeometrybussto_8",
+  "rva": 4004796
+ },
+ {
+  "name": "aGeometrybussto_9",
+  "rva": 4004955
+ },
+ {
+  "name": "aGeometrybussto_10",
+  "rva": 4005069
+ },
+ {
+  "name": "aGeometrybussto_11",
+  "rva": 4005236
+ },
+ {
+  "name": "aGeometrybussto_12",
+  "rva": 4005354
+ },
+ {
+  "name": "aGeometrybussto_13",
+  "rva": 4005525
+ },
+ {
+  "name": "aGeometrybussto_14",
+  "rva": 4005638
+ },
+ {
+  "name": "??_R0?AVbtScaledBvhTriangleMeshShape@@@8",
+  "rva": 4282176
+ },
+ {
+  "name": "??_R0?AVbtStridingMeshInterface@@@8",
+  "rva": 4283568
+ },
+ {
+  "name": "??_R0?AVbtTriangleIndexVertexArray@@@8",
+  "rva": 4283616
+ },
+ {
+  "name": "??_R0?AVbtBvhTriangleMeshShape@@@8",
+  "rva": 4283720
+ },
+ {
+  "name": "??_R0?AVbtTriangleMeshShape@@@8",
+  "rva": 4283768
+ },
+ {
+  "name": "??_R0?AUMyNodeOverlapCallback@?1??performRaycast@btBvhTriangleMeshShape@@QEAAXPEAVbtTriangleCallback@@AEBVbtVector3@@1@Z@@8",
+  "rva": 4283824
+ },
+ {
+  "name": "??_R0?AUMyNodeOverlapCallback@?1??performConvexcast@btBvhTriangleMeshShape@@QEAAXPEAVbtTriangleCallback@@AEBVbtVector3@@111@Z@@8",
+  "rva": 4283968
+ },
+ {
+  "name": "??_R0?AUMyNodeOverlapCallback@?1??processAllTriangles@btBvhTriangleMeshShape@@UEBAXPEAVbtTriangleCallback@@AEBVbtVector3@@1@Z@@8",
+  "rva": 4284112
+ },
+ {
+  "name": "??_R0?AVSupportVertexCallback@@@8",
+  "rva": 4286552
+ },
+ {
+  "name": "??_R0?AUFilteredCallback@?1??processAllTriangles@btTriangleMeshShape@@UEBAXPEAVbtTriangleCallback@@AEBVbtVector3@@1@Z@@8",
+  "rva": 4286608
+ },
+ {
+  "name": "??_R0?AUNodeTriangleCallback@?1??build@btOptimizedBvh@@QEAAXPEAVbtStridingMeshInterface@@_NAEBVbtVector3@@2@Z@@8",
+  "rva": 4286832
+ },
+ {
+  "name": "??_R0?AUQuantizedNodeTriangleCallback@?1??build@btOptimizedBvh@@QEAAXPEAVbtStridingMeshInterface@@_NAEBVbtVector3@@2@Z@@8",
+  "rva": 4286960
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "name": "?LoadTableFile@ObjectManager@GAME@@QEAAPEBVLoadTable@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5283984
+ },
+ {
+  "name": "__imp_?Load@Object@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 5284088
+ },
+ {
+  "name": "__imp_?LoadWithoutScripts@Entity@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 5284216
+ },
+ {
+  "name": "__imp_?LoadLite@Actor@GAME@@UEAAXAEBVLoadTable@2@_N@Z",
+  "rva": 5284712
+ },
+ {
+  "name": "__imp_?Load@Actor@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 5285584
+ },
+ {
+  "name": "?Load@Entity@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 5285680
+ },
+ {
+  "name": "__imp_?LoadFromTable@HookPack@GAME@@UEAAXIAEBVLoadTable@2@@Z",
+  "rva": 5285688
+ },
+ {
+  "name": "?LoadHooks@HookPack@GAME@@MEAA_NIAEBVLoadTable@2@@Z",
+  "rva": 5286112
+ },
+ {
+  "name": "?LoadEventHook@HookPack@GAME@@IEAAXAEBVLoadTable@2@IAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5286120
+ },
+ {
+  "name": "?GetLoadTable@ObjectManager@GAME@@QEBAAEBVLoadTable@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5286272
+ },
+ {
+  "name": "__imp_?Load@Light@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 5287728
+ },
+ {
+  "name": "?LoadAnimation@LoadTable@GAME@@QEBAPEBVGraphicsAnim@2@PEBDI@Z",
+  "rva": 5288416
+ },
+ {
+  "name": "__imp_?Load@LineEffect2@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 5289096
+ },
+ {
+  "name": "?GetDbrShaderName@Actor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 5290784
+ },
+ {
+  "name": "?GetDbrShaderName@GraphicsMeshInstance@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 5290960
+ },
+ {
+  "name": "?SetDbrOverrideShader@GraphicsMeshInstance@GAME@@QEAAPEBVGraphicsShader2@2@PEBD@Z",
+  "rva": 5290968
+ },
+ {
+  "name": "?DisableDbrShader@GraphicsMeshInstance@GAME@@QEAAX_N@Z",
+  "rva": 5290976
+ },
+ {
+  "name": "?Load@EffectEntity@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 5291208
+ },
+ {
+  "name": "?CreateName@LoadTable@GAME@@QEBA?AVName@2@PEBD@Z",
+  "rva": 5292488
+ },
+ {
+  "name": "__imp_?Load@ChaosBeam@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 5292576
+ },
+ {
+  "name": "??_7AttributePak@GAME@@6B@",
+  "rva": 5942176
+ },
+ {
+  "name": "??_7ItemSet@GAME@@6BAttributePak@1@@",
+  "rva": 5960848
+ }
+]

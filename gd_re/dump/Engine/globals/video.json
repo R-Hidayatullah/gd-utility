@@ -1,0 +1,349 @@
+[
+ {
+  "name": "a02fMbVideoMemo",
+  "rva": 3197400,
+  "type": "const char[]"
+ },
+ {
+  "name": "aKbVideo",
+  "rva": 3210408
+ },
+ {
+  "name": "a02fMbVideoMemo_0",
+  "rva": 3263992,
+  "type": "const char[]"
+ },
+ {
+  "name": "??_7VideoPlayer@GAME@@6B@",
+  "rva": 3404536
+ },
+ {
+  "name": "aTheora",
+  "rva": 3409324
+ },
+ {
+  "name": "aTheoragenerice",
+  "rva": 3409336
+ },
+ {
+  "name": "aCreatingVideoF",
+  "rva": 3409488
+ },
+ {
+  "name": "??_7TheoraVideoManager@@6B@",
+  "rva": 3409704
+ },
+ {
+  "name": "??_7_TheoraGenericException@@6B@",
+  "rva": 3409720
+ },
+ {
+  "name": "??_7TheoraTimer@@6B@",
+  "rva": 3409752
+ },
+ {
+  "name": "??_7TheoraVideoClip@@6B@",
+  "rva": 3409840
+ },
+ {
+  "name": "??_7TheoraVideoFrame@@6B@",
+  "rva": 3409920
+ },
+ {
+  "name": "??_7TheoraWorkerThread@@6B@",
+  "rva": 3410072
+ },
+ {
+  "name": "aInvalidTheoraS",
+  "rva": 3410112
+ },
+ {
+  "name": "aTheoraplayerSr",
+  "rva": 3410176
+ },
+ {
+  "name": "??_7TheoraVideoClip_Theora@@6B@",
+  "rva": 3410416
+ },
+ {
+  "name": "aTheoraplayerSr_0",
+  "rva": 3410488
+ },
+ {
+  "name": "aCanTOpenVideoF",
+  "rva": 3410528
+ },
+ {
+  "name": "??_7TheoraFileDataSource@@6B@",
+  "rva": 3410568
+ },
+ {
+  "name": "??_7TheoraDataSource@@6B@",
+  "rva": 3410624
+ },
+ {
+  "name": "??_7TheoraThread@@6B@",
+  "rva": 3410728
+ },
+ {
+  "name": "aTheoraframeque",
+  "rva": 3410800
+ },
+ {
+  "name": "??_R4_TheoraGenericException@@6B@",
+  "rva": 3519832
+ },
+ {
+  "name": "??_R2_TheoraGenericException@@8",
+  "rva": 3519872
+ },
+ {
+  "name": "??_R4TheoraVideoManager@@6B@",
+  "rva": 3519888
+ },
+ {
+  "name": "??_R1A@?0A@EA@_TheoraGenericException@@8",
+  "rva": 3519928
+ },
+ {
+  "name": "??_R3_TheoraGenericException@@8",
+  "rva": 3519968
+ },
+ {
+  "name": "??_R3TheoraVideoManager@@8",
+  "rva": 3519992
+ },
+ {
+  "name": "??_R1A@?0A@EA@TheoraVideoManager@@8",
+  "rva": 3520016
+ },
+ {
+  "name": "??_R2TheoraVideoManager@@8",
+  "rva": 3520056
+ },
+ {
+  "name": "??_R4TheoraTimer@@6B@",
+  "rva": 3520072
+ },
+ {
+  "name": "??_R2TheoraTimer@@8",
+  "rva": 3520112
+ },
+ {
+  "name": "??_R3TheoraTimer@@8",
+  "rva": 3520128
+ },
+ {
+  "name": "??_R1A@?0A@EA@TheoraTimer@@8",
+  "rva": 3520152
+ },
+ {
+  "name": "??_R1A@?0A@EA@TheoraVideoClip@@8",
+  "rva": 3520192
+ },
+ {
+  "name": "??_R2TheoraVideoClip@@8",
+  "rva": 3520232
+ },
+ {
+  "name": "??_R3TheoraVideoClip@@8",
+  "rva": 3520248
+ },
+ {
+  "name": "??_R4TheoraVideoClip@@6B@",
+  "rva": 3520272
+ },
+ {
+  "name": "??_R1A@?0A@EA@TheoraVideoFrame@@8",
+  "rva": 3520312
+ },
+ {
+  "name": "??_R4TheoraVideoFrame@@6B@",
+  "rva": 3520352
+ },
+ {
+  "name": "??_R3TheoraVideoFrame@@8",
+  "rva": 3520392
+ },
+ {
+  "name": "??_R2TheoraVideoFrame@@8",
+  "rva": 3520416
+ },
+ {
+  "name": "??_R2TheoraWorkerThread@@8",
+  "rva": 3520432
+ },
+ {
+  "name": "??_R3TheoraThread@@8",
+  "rva": 3520456
+ },
+ {
+  "name": "??_R1A@?0A@EA@TheoraThread@@8",
+  "rva": 3520480
+ },
+ {
+  "name": "??_R4TheoraWorkerThread@@6B@",
+  "rva": 3520520
+ },
+ {
+  "name": "??_R1A@?0A@EA@TheoraWorkerThread@@8",
+  "rva": 3520560
+ },
+ {
+  "name": "??_R2TheoraThread@@8",
+  "rva": 3520600
+ },
+ {
+  "name": "??_R3TheoraWorkerThread@@8",
+  "rva": 3520616
+ },
+ {
+  "name": "??_R3TheoraVideoClip_Theora@@8",
+  "rva": 3520736
+ },
+ {
+  "name": "??_R2TheoraVideoClip_Theora@@8",
+  "rva": 3520784
+ },
+ {
+  "name": "??_R4TheoraVideoClip_Theora@@6B@",
+  "rva": 3520816
+ },
+ {
+  "name": "??_R1A@?0A@EA@TheoraVideoClip_Theora@@8",
+  "rva": 3520856
+ },
+ {
+  "name": "??_R3TheoraDataSource@@8",
+  "rva": 3520896
+ },
+ {
+  "name": "??_R1A@?0A@EA@TheoraFileDataSource@@8",
+  "rva": 3520920
+ },
+ {
+  "name": "??_R1A@?0A@EA@TheoraDataSource@@8",
+  "rva": 3520960
+ },
+ {
+  "name": "??_R4TheoraFileDataSource@@6B@",
+  "rva": 3521000
+ },
+ {
+  "name": "??_R2TheoraFileDataSource@@8",
+  "rva": 3521040
+ },
+ {
+  "name": "??_R2TheoraDataSource@@8",
+  "rva": 3521064
+ },
+ {
+  "name": "??_R3TheoraFileDataSource@@8",
+  "rva": 3521080
+ },
+ {
+  "name": "??_R4TheoraDataSource@@6B@",
+  "rva": 3521104
+ },
+ {
+  "name": "??_R4TheoraThread@@6B@",
+  "rva": 3521144
+ },
+ {
+  "name": "__TI1?AV_TheoraGenericException@@",
+  "rva": 3833400,
+  "type": "const _ThrowInfo"
+ },
+ {
+  "name": "__CT??_R0?AV_TheoraGenericException@@@8_180224E60",
+  "rva": 3833432
+ },
+ {
+  "name": "__CTA1?AV_TheoraGenericException@@",
+  "rva": 3833472
+ },
+ {
+  "name": "aIsplayingVideo",
+  "rva": 4114807
+ },
+ {
+  "name": "aPauseTheoravid",
+  "rva": 4133138
+ },
+ {
+  "name": "aPauseVideoplay",
+  "rva": 4133179
+ },
+ {
+  "name": "aPlayTheoravide",
+  "rva": 4136537
+ },
+ {
+  "name": "aPlayVideoplaye",
+  "rva": 4136641
+ },
+ {
+  "name": "aRenderTheoravi",
+  "rva": 4155400
+ },
+ {
+  "name": "aRenderVideopla",
+  "rva": 4155526
+ },
+ {
+  "name": "aStopTheoravide",
+  "rva": 4209876
+ },
+ {
+  "name": "aStopVideoplaye",
+  "rva": 4209946
+ },
+ {
+  "name": "aUpdateTheoravi",
+  "rva": 4222722
+ },
+ {
+  "name": "aUpdateVideopla",
+  "rva": 4222861
+ },
+ {
+  "name": "??_R0?AV_TheoraGenericException@@@8",
+  "rva": 4290160
+ },
+ {
+  "name": "??_R0?AVTheoraVideoManager@@@8",
+  "rva": 4290208
+ },
+ {
+  "name": "??_R0?AVTheoraTimer@@@8",
+  "rva": 4290256
+ },
+ {
+  "name": "??_R0?AVTheoraVideoClip@@@8",
+  "rva": 4290296
+ },
+ {
+  "name": "??_R0?AVTheoraVideoFrame@@@8",
+  "rva": 4290376
+ },
+ {
+  "name": "??_R0?AVTheoraWorkerThread@@@8",
+  "rva": 4290416
+ },
+ {
+  "name": "??_R0?AVTheoraThread@@@8",
+  "rva": 4290464
+ },
+ {
+  "name": "??_R0?AVTheoraVideoClip_Theora@@@8",
+  "rva": 4290552
+ },
+ {
+  "name": "??_R0?AVTheoraDataSource@@@8",
+  "rva": 4290600
+ },
+ {
+  "name": "??_R0?AVTheoraFileDataSource@@@8",
+  "rva": 4290640
+ }
+]

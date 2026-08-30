@@ -1,0 +1,134 @@
+[
+ {
+  "name": "?CleanseDatabase@Engine@GAME@@QEAAXXZ",
+  "rva": 2705216
+ },
+ {
+  "name": "?LoadTableFile@ObjectManager@GAME@@QEAAPEBVLoadTable@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2705976
+ },
+ {
+  "name": "?GetLoadTable@ObjectManager@GAME@@QEBAAEBVLoadTable@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2705984
+ },
+ {
+  "name": "?LoadFromDatabase@ColorPulse@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2708464
+ },
+ {
+  "name": "?ReloadDatabase@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2712152
+ },
+ {
+  "name": "?GetDatabase@GameEngine@GAME@@QEBAAEBVLoadTable@2@XZ",
+  "rva": 2715088
+ },
+ {
+  "name": "?GetArtifactDatabase@ItemArtifactFormula@GAME@@QEAAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2729528
+ },
+ {
+  "name": "__imp_?LoadFromDatabase@ItemSet@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2729600
+ },
+ {
+  "name": "__imp_?LoadFromDatabase@AttributePak@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I_NI@Z",
+  "rva": 2729632
+ },
+ {
+  "name": "__imp_?LoadFromTable@AttributePak@GAME@@UEAAXAEBVLoadTable@2@MI@Z",
+  "rva": 2729640
+ },
+ {
+  "name": "__imp_?SetRandomGen@AttributePak@GAME@@UEAAXPEAVRandomUniform@2@@Z",
+  "rva": 2729648
+ },
+ {
+  "name": "__imp_?GetCharAttributes@AttributePak@GAME@@UEBAXAEAVCharAttributeAccumulator@2@I@Z",
+  "rva": 2729656
+ },
+ {
+  "name": "__imp_?GetSkillAttributes@AttributePak@GAME@@UEBAXAEAVSkillAttributeAccumulator@2@I@Z",
+  "rva": 2729664
+ },
+ {
+  "name": "__imp_?GetOffensiveDamageAttributes@AttributePak@GAME@@UEBAXIAEAVCombatAttributeAccumulator@2@IM@Z",
+  "rva": 2729672
+ },
+ {
+  "name": "__imp_?GetOffensiveModifierAttributes@AttributePak@GAME@@UEBAXAEAVCombatAttributeAccumulator@2@I@Z",
+  "rva": 2729680
+ },
+ {
+  "name": "__imp_?GetRetaliationAttributes@AttributePak@GAME@@UEBAXIAEAVCombatAttributeAccumulator@2@IM@Z",
+  "rva": 2729688
+ },
+ {
+  "name": "__imp_?GetRetaliationModifierAttributes@AttributePak@GAME@@UEBAXAEAVCombatAttributeAccumulator@2@I@Z",
+  "rva": 2729696
+ },
+ {
+  "name": "__imp_?GetDefenseAttributes@AttributePak@GAME@@UEBAXAEAVCombatAttributeAccumulator@2@I@Z",
+  "rva": 2729704
+ },
+ {
+  "name": "__imp_?GetConversionAttributes@AttributePak@GAME@@UEBAXAEAVConversionAttributeAccumulator@2@I@Z",
+  "rva": 2729712
+ },
+ {
+  "name": "__imp_?IsDamageTypePresent@AttributePak@GAME@@UEBA_NW4CombatAttributeType@2@@Z",
+  "rva": 2729720
+ },
+ {
+  "name": "__imp_?IsRetaliationTypePresent@AttributePak@GAME@@UEBA_NW4CombatAttributeType@2@@Z",
+  "rva": 2729728
+ },
+ {
+  "name": "__imp_?IsRetaliationPresent@AttributePak@GAME@@UEBA_NXZ",
+  "rva": 2729736
+ },
+ {
+  "name": "__imp_?IsDefenseTypePresent@AttributePak@GAME@@UEBA_NW4CombatAttributeType@2@@Z",
+  "rva": 2729744
+ },
+ {
+  "name": "__imp_?IsCharacterAttributePresent@AttributePak@GAME@@UEBA_NW4CharAttributeType@2@@Z",
+  "rva": 2729752
+ },
+ {
+  "name": "__imp_?IsSkillAttributePresent@AttributePak@GAME@@UEBA_NW4SkillAttributeType@2@@Z",
+  "rva": 2729760
+ },
+ {
+  "name": "__imp_?SetDefensiveCombatRegion@AttributePak@GAME@@UEBAXW4CombatAttributeRegion@2@@Z",
+  "rva": 2729768
+ },
+ {
+  "name": "__imp_?GetUIDisplayText@AttributePak@GAME@@UEBAXIW4GameTextClass@2@AEAV?$vector@UGameTextLine@GAME@@@mem@@_N2@Z",
+  "rva": 2729776
+ },
+ {
+  "name": "__imp_?GetUIDisplayNextText@AttributePak@GAME@@UEBAXIIW4GameTextClass@2@AEAV?$vector@UGameTextLine@GAME@@@mem@@@Z",
+  "rva": 2729784
+ },
+ {
+  "name": "?GetAttributePak@Mutator@GAME@@QEBAAEBVAttributePak@2@XZ",
+  "rva": 2730240
+ },
+ {
+  "name": "?HasAutocastInDbr@Skill@GAME@@QEBA_NXZ",
+  "rva": 2730456
+ },
+ {
+  "name": "aDatabase",
+  "rva": 2767344
+ },
+ {
+  "name": "aDbrarray",
+  "rva": 2844920
+ },
+ {
+  "name": "aDbrarray_0",
+  "rva": 2844936
+ }
+]

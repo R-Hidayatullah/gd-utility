@@ -1,0 +1,84 @@
+[
+ {
+  "name": "?GetInputDevice@Engine@GAME@@QEAAPEAVInputDevice@2@XZ",
+  "rva": 2704640
+ },
+ {
+  "name": "?ConvertToMouseEvent@JoystickEvent@InputDevice@GAME@@QEBA_NAEAUMouseEvent@23@AEBVVec2@3@@Z",
+  "rva": 2706408
+ },
+ {
+  "name": "??0JoystickEvent@InputDevice@GAME@@QEAA@XZ",
+  "rva": 2706416
+ },
+ {
+  "name": "??0MouseEvent@InputDevice@GAME@@QEAA@XZ",
+  "rva": 2707168
+ },
+ {
+  "name": "?GetInputMode@GameEngine@GAME@@QEBA?AW4InputMode@2@XZ",
+  "rva": 2711736
+ },
+ {
+  "name": "?UnlockMouse@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2711992
+ },
+ {
+  "name": "?SetInputMode@GameEngine@GAME@@QEAAXW4InputMode@2@@Z",
+  "rva": 2713112
+ },
+ {
+  "name": "?IsMouseLocked@GameEngine@GAME@@QEBA_NXZ",
+  "rva": 2713248
+ },
+ {
+  "name": "?SetNewMouseCommand@ControllerPlayer@GAME@@QEAAX_N@Z",
+  "rva": 2713280
+ },
+ {
+  "name": "?SetPreventJoystickMovement@PlayerHotSlotCtrl@GAME@@QEAAX_N@Z",
+  "rva": 2713584
+ },
+ {
+  "name": "?IsJoystickMovementAllowed@PlayerHotSlotCtrl@GAME@@QEBA_NXZ",
+  "rva": 2713640
+ },
+ {
+  "name": "?ConvertToJoystickEvent@GameController@GAME@@QEAA_NAEBUControllerEvent@InputDevice@2@AEAUJoystickEvent@42@@Z",
+  "rva": 2713648
+ },
+ {
+  "name": "?ConvertToMouseEvent@GameController@GAME@@QEBA_NAEBUControllerEvent@InputDevice@2@AEBVVec2@2@AEAUMouseEvent@42@@Z",
+  "rva": 2713664
+ },
+ {
+  "name": "?LockMouse@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2713856
+ },
+ {
+  "name": "?IsNewMouseCommand@ControllerPlayer@GAME@@QEBA_NXZ",
+  "rva": 2731552
+ },
+ {
+  "name": "GetKeyboardLayout",
+  "rva": 2733320,
+  "type": "HKL (__stdcall *)(DWORD idThread)"
+ },
+ {
+  "name": "SendInput",
+  "rva": 2733344,
+  "type": "UINT (__stdcall *)(UINT cInputs, LPINPUT pInputs, int cbSize)"
+ },
+ {
+  "name": "aGamepadclosela",
+  "rva": 2813232
+ },
+ {
+  "name": "aGamepadclosebu",
+  "rva": 2813256
+ },
+ {
+  "name": "aInputbox",
+  "rva": 2840208
+ }
+]

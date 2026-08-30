@@ -1,0 +1,86 @@
+[
+ {
+  "name": "?ShowCinematicText@Engine@GAME@@QEAAXAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@0W4CinematicTextType@2@AEBVColor@2@_N@Z",
+  "rva": 2703752
+ },
+ {
+  "name": "??0TheoraVideoPlayer@GAME@@QEAA@XZ",
+  "rva": 2704432
+ },
+ {
+  "name": "?GetCinematicTextEvents@Engine@GAME@@QEBAAEBV?$deque@UCinematicText@GAME@@@mem@@XZ",
+  "rva": 2710896
+ },
+ {
+  "name": "?ClearCinematicText@Engine@GAME@@QEAAXXZ",
+  "rva": 2710904
+ },
+ {
+  "name": "?StopVideoRequest@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2711896
+ },
+ {
+  "name": "?IsPlayingVideo@GameEngine@GAME@@QEBA_NI@Z",
+  "rva": 2713272
+ },
+ {
+  "name": "??0PlayVideoRequestPacket@GAME@@QEAA@XZ",
+  "rva": 2719568
+ },
+ {
+  "name": "??0PlayVideoCommandPacket@GAME@@QEAA@XZ",
+  "rva": 2719576
+ },
+ {
+  "name": "??0StopVideoRequestPacket@GAME@@QEAA@XZ",
+  "rva": 2719584
+ },
+ {
+  "name": "??1PlayVideoRequestPacket@GAME@@UEAA@XZ",
+  "rva": 2721120
+ },
+ {
+  "name": "??1PlayVideoCommandPacket@GAME@@UEAA@XZ",
+  "rva": 2721128
+ },
+ {
+  "name": "??1StopVideoRequestPacket@GAME@@UEAA@XZ",
+  "rva": 2721136
+ },
+ {
+  "name": "__imp_?PrepareOutBuffer@PlayVideoRequestPacket@GAME@@UEAAIXZ",
+  "rva": 2724760
+ },
+ {
+  "name": "__imp_?CopyInbound@PlayVideoRequestPacket@GAME@@UEAAXPEAEH@Z",
+  "rva": 2724768
+ },
+ {
+  "name": "__imp_?GetPacketDescription@PlayVideoRequestPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2724776
+ },
+ {
+  "name": "__imp_?PrepareOutBuffer@PlayVideoCommandPacket@GAME@@UEAAIXZ",
+  "rva": 2724784
+ },
+ {
+  "name": "__imp_?CopyInbound@PlayVideoCommandPacket@GAME@@UEAAXPEAEH@Z",
+  "rva": 2724792
+ },
+ {
+  "name": "__imp_?GetPacketDescription@PlayVideoCommandPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2724800
+ },
+ {
+  "name": "__imp_?PrepareOutBuffer@StopVideoRequestPacket@GAME@@UEAAIXZ",
+  "rva": 2724808
+ },
+ {
+  "name": "__imp_?CopyInbound@StopVideoRequestPacket@GAME@@UEAAXPEAEH@Z",
+  "rva": 2724816
+ },
+ {
+  "name": "__imp_?GetPacketDescription@StopVideoRequestPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2724824
+ }
+]

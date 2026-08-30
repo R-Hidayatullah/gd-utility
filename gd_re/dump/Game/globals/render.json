@@ -1,0 +1,976 @@
+[
+ {
+  "name": "??0WorldFrustum@GAME@@QEAA@XZ",
+  "rva": 5283840
+ },
+ {
+  "name": "__imp_?GetOpacity@GraphicsRenderable@GAME@@UEBAMHAEBVName@2@@Z",
+  "rva": 5284040
+ },
+ {
+  "name": "__imp_?GetCastsShadows@GraphicsRenderable@GAME@@UEBA_NI@Z",
+  "rva": 5284048
+ },
+ {
+  "name": "__imp_?GetLightGroup@GraphicsRenderable@GAME@@UEBAIXZ",
+  "rva": 5284056
+ },
+ {
+  "name": "??0GraphicsRenderable@GAME@@QEAA@AEBV01@@Z",
+  "rva": 5284064
+ },
+ {
+  "name": "__imp_?SetTransparency@Actor@GAME@@UEAAXAEBVFrustum@2@@Z",
+  "rva": 5284360
+ },
+ {
+  "name": "__imp_?SendCameraShakeEvent@Actor@GAME@@UEAAXHM@Z",
+  "rva": 5284784
+ },
+ {
+  "name": "?GetGraphicsEngine@Engine@GAME@@QEBAPEAVGraphicsEngine@2@XZ",
+  "rva": 5284872
+ },
+ {
+  "name": "?GetRenderDevice@GraphicsEngine@GAME@@QEAAPEAVRenderDevice@2@XZ",
+  "rva": 5284880
+ },
+ {
+  "name": "?AddRenderable@GraphicsScene@GAME@@QEAAXPEAVGraphicsRenderable@2@PEAVRegion@2@@Z",
+  "rva": 5284960
+ },
+ {
+  "name": "??0GraphicsRenderable@GAME@@QEAA@XZ",
+  "rva": 5285072
+ },
+ {
+  "name": "?Get@?$Singleton@VDebugRenderManager@GAME@@@GAME@@SAPEAVDebugRenderManager@2@XZ",
+  "rva": 5285136
+ },
+ {
+  "name": "__imp_?AddAttachedEntitiesToScene@Entity@GAME@@UEAAXAEAVGraphicsScene@2@PEBVFrustum@2@@Z",
+  "rva": 5285328
+ },
+ {
+  "name": "__imp_?AddToScene@Actor@GAME@@UEAAXAEAVGraphicsScene@2@PEBVFrustum@2@@Z",
+  "rva": 5285336
+ },
+ {
+  "name": "__imp_?GetShouldRenderAcrossPortals@Entity@GAME@@UEBA_NXZ",
+  "rva": 5285416
+ },
+ {
+  "name": "__imp_?ShouldRenderForScene@Actor@GAME@@MEBA_NAEBVGraphicsScene@2@@Z",
+  "rva": 5285480
+ },
+ {
+  "name": "__imp_?AddToScene@Entity@GAME@@UEAAXAEAVGraphicsScene@2@PEBVFrustum@2@@Z",
+  "rva": 5285824
+ },
+ {
+  "name": "__imp_?SetTransparency@Entity@GAME@@UEAAXAEBVFrustum@2@@Z",
+  "rva": 5285912
+ },
+ {
+  "name": "?RenderBox@DebugRenderManager@GAME@@QEAAXPEAVRegion@2@AEBVOBBox@2@AEBVColor@2@@Z",
+  "rva": 5286376
+ },
+ {
+  "name": "??0LightRig@GAME@@QEAA@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5286456
+ },
+ {
+  "name": "?RenderText@DebugRenderManager@GAME@@QEAAXPEBDPEAVRegion@2@AEBVVec3@2@AEBVColor@2@@Z",
+  "rva": 5286776
+ },
+ {
+  "name": "?InRenderPreLoadFrustum@Entity@GAME@@QEBA_NXZ",
+  "rva": 5287232
+ },
+ {
+  "name": "?IsRenderFlagSet@GraphicsScene@GAME@@QEBA_NW4RenderFlag@2@@Z",
+  "rva": 5287288
+ },
+ {
+  "name": "?GetSceneType@GraphicsScene@GAME@@QEBA?AW4SceneType@12@XZ",
+  "rva": 5287296
+ },
+ {
+  "name": "?ShouldRender@LightRig@GAME@@QEBA_NXZ",
+  "rva": 5287304
+ },
+ {
+  "name": "?AssignLightGroup@LightRig@GAME@@QEAAXAEAVGraphicsScene@2@@Z",
+  "rva": 5287312
+ },
+ {
+  "name": "?GetLightGroup@LightRig@GAME@@QEBAIXZ",
+  "rva": 5287328
+ },
+ {
+  "name": "?GetSceneRenderablesList@LightRig@GAME@@QEAAAEAV?$vector@PEBVGraphicsRenderable@GAME@@@mem@@XZ",
+  "rva": 5287336
+ },
+ {
+  "name": "?AddToScene@LightRig@GAME@@QEAAXAEAVGraphicsScene@2@AEBVWorldCoords@2@AEBV?$vector@PEBVGraphicsRenderable@GAME@@@mem@@@Z",
+  "rva": 5287352
+ },
+ {
+  "name": "??1LightRig@GAME@@QEAA@XZ",
+  "rva": 5287416
+ },
+ {
+  "name": "?GetCoords@WorldCamera@GAME@@QEBA?AVWorldCoords@2@XZ",
+  "rva": 5287496
+ },
+ {
+  "name": "?RenderCircle@DebugRenderManager@GAME@@QEAAXPEAVRegion@2@AEBVVec3@2@1MAEBVColor@2@@Z",
+  "rva": 5287608
+ },
+ {
+  "name": "?classInfo@Light@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 5287672
+ },
+ {
+  "name": "??0Light@GAME@@QEAA@XZ",
+  "rva": 5287712
+ },
+ {
+  "name": "??1Light@GAME@@UEAA@XZ",
+  "rva": 5287720
+ },
+ {
+  "name": "__imp_?AddToScene@Light@GAME@@UEAAXAEAVGraphicsScene@2@PEBVFrustum@2@@Z",
+  "rva": 5287736
+ },
+ {
+  "name": "__imp_?GetRadius@Light@GAME@@UEBAMXZ",
+  "rva": 5287760
+ },
+ {
+  "name": "__imp_?GetShouldRenderAcrossPortals@Light@GAME@@UEBA_NXZ",
+  "rva": 5287768
+ },
+ {
+  "name": "__imp_?IncludeInMinimap@Light@GAME@@UEAA_NXZ",
+  "rva": 5287776
+ },
+ {
+  "name": "__imp_?Enable@Light@GAME@@UEAAXXZ",
+  "rva": 5287784
+ },
+ {
+  "name": "__imp_?Disable@Light@GAME@@UEAAXXZ",
+  "rva": 5287792
+ },
+ {
+  "name": "?GetCameraDistance@WorldCamera@GAME@@QEBAMXZ",
+  "rva": 5288072
+ },
+ {
+  "name": "?GetCameraYaw@WorldCamera@GAME@@QEBAMXZ",
+  "rva": 5288080
+ },
+ {
+  "name": "?IsUIScalingEnabled@GraphicsEngine@GAME@@QEBA_NXZ",
+  "rva": 5288312
+ },
+ {
+  "name": "?GetUIScaledRect@GraphicsEngine@GAME@@QEBAXAEBVRect@2@AEAV32@@Z",
+  "rva": 5288320
+ },
+ {
+  "name": "?SetRadius@Light@GAME@@QEAAXM@Z",
+  "rva": 5288384
+ },
+ {
+  "name": "?SetColor@Light@GAME@@QEAAXAEBVColor@2@@Z",
+  "rva": 5288392
+ },
+ {
+  "name": "?RenderCircleXZ@DebugRenderManager@GAME@@QEAAXPEAVRegion@2@AEBVVec3@2@MAEBVColor@2@@Z",
+  "rva": 5288816
+ },
+ {
+  "name": "?RenderSphere@DebugRenderManager@GAME@@QEAAXPEAVRegion@2@AEBVSphere@2@AEBVColor@2@@Z",
+  "rva": 5289040
+ },
+ {
+  "name": "?GetCoords@Camera@GAME@@QEBAAEBVCoords@2@XZ",
+  "rva": 5289080
+ },
+ {
+  "name": "?GetCamera@GraphicsScene@GAME@@QEBAAEBVCamera@2@XZ",
+  "rva": 5289088
+ },
+ {
+  "name": "__imp_?AddToScene@LineEffect2@GAME@@UEAAXAEAVGraphicsScene@2@PEBVFrustum@2@@Z",
+  "rva": 5289112
+ },
+ {
+  "name": "__imp_?GetNumRenderPasses@LineEffect2@GAME@@UEBAHAEBVName@2@W4RenderGenerationId@2@@Z",
+  "rva": 5289200
+ },
+ {
+  "name": "__imp_?GetRenderPassSortOrder@LineEffect2@GAME@@UEBAHHAEBVName@2@IW4RenderGenerationId@2@@Z",
+  "rva": 5289216
+ },
+ {
+  "name": "??0WorldCamera@GAME@@QEAA@XZ",
+  "rva": 5289360
+ },
+ {
+  "name": "?GetZoomTimer@WorldCamera@GAME@@IEAAAEAVSystemTimer@2@XZ",
+  "rva": 5289376
+ },
+ {
+  "name": "__imp_?SetCameraDistance@WorldCamera@GAME@@UEAAXM@Z",
+  "rva": 5289392
+ },
+ {
+  "name": "?SetCameraPitch@WorldCamera@GAME@@QEAAXM@Z",
+  "rva": 5289400
+ },
+ {
+  "name": "?GetCameraPitch@WorldCamera@GAME@@QEBAMXZ",
+  "rva": 5289408
+ },
+ {
+  "name": "?GetCameraOffset@WorldCamera@GAME@@IEBAAEBVVec3@2@XZ",
+  "rva": 5289416
+ },
+ {
+  "name": "?GetRegion@WorldCamera@GAME@@QEBAPEAVRegion@2@XZ",
+  "rva": 5289424
+ },
+ {
+  "name": "?GetRegionFrustum@WorldCamera@GAME@@QEBA?AVFrustum@2@AEBVViewport@2@@Z",
+  "rva": 5289432
+ },
+ {
+  "name": "?GetCameraDistanceDefault@WorldCamera@GAME@@QEBAMXZ",
+  "rva": 5289440
+ },
+ {
+  "name": "?SetCameraFOV@WorldCamera@GAME@@QEAAXM@Z",
+  "rva": 5289448
+ },
+ {
+  "name": "?UpdateTransparency@GridRegion@GAME@@QEAAXAEBVFrustum@2@@Z",
+  "rva": 5289464
+ },
+ {
+  "name": "?RenderFrustum@DebugRenderManager@GAME@@QEAAXPEAVRegion@2@AEBVFrustum@2@AEBVColor@2@@Z",
+  "rva": 5289472
+ },
+ {
+  "name": "??0WorldFrustum@GAME@@QEAA@PEAVRegion@1@AEBVFrustum@1@@Z",
+  "rva": 5289480
+ },
+ {
+  "name": "?Update@WorldCamera@GAME@@UEAAXXZ",
+  "rva": 5289488
+ },
+ {
+  "name": "?GetCameraOffset@WorldCamera@GAME@@IEAAAEAVVec3@2@XZ",
+  "rva": 5289496
+ },
+ {
+  "name": "?SetCameraYaw@WorldCamera@GAME@@UEAAXM@Z",
+  "rva": 5289504
+ },
+ {
+  "name": "__imp_?CalculateViewPosition@WorldCamera@GAME@@MEBA?AVWorldVec3@2@AEBV32@@Z",
+  "rva": 5289528
+ },
+ {
+  "name": "?SetCameraDistanceDefault@WorldCamera@GAME@@QEAAXM@Z",
+  "rva": 5289648
+ },
+ {
+  "name": "?SetCameraPitchDefault@WorldCamera@GAME@@QEAAXM@Z",
+  "rva": 5289656
+ },
+ {
+  "name": "?GetRegion@WorldFrustum@GAME@@QEBAPEAVRegion@2@XZ",
+  "rva": 5289728
+ },
+ {
+  "name": "?GetEntitiesInFrustum@World@GAME@@QEBAXAEAV?$vector@PEAVEntity@GAME@@@mem@@AEBVWorldFrustum@2@_NW4EntityListType@2@22@Z",
+  "rva": 5289736
+ },
+ {
+  "name": "?DebugRender@NavManager@GAME@@QEAAXPEAVRegion@2@@Z",
+  "rva": 5289744
+ },
+ {
+  "name": "??0Viewport@GAME@@QEAA@HHHH@Z",
+  "rva": 5289872
+ },
+ {
+  "name": "?GetFrustum@WorldCamera@GAME@@QEBA?AVWorldFrustum@2@AEBVViewport@2@M@Z",
+  "rva": 5289880
+ },
+ {
+  "name": "?GetHeight@GraphicsEngine@GAME@@QEBAHXZ",
+  "rva": 5289888
+ },
+ {
+  "name": "?GetWidth@GraphicsEngine@GAME@@QEBAHXZ",
+  "rva": 5289896
+ },
+ {
+  "name": "?GetRegionFrustum@WorldFrustum@GAME@@QEBAAEBVFrustum@2@XZ",
+  "rva": 5290120
+ },
+ {
+  "name": "?SetCameraFarPlane@WorldCamera@GAME@@QEAAXM@Z",
+  "rva": 5290176
+ },
+ {
+  "name": "?GetUIScaleFactor@GraphicsEngine@GAME@@QEBAMXZ",
+  "rva": 5290328
+ },
+ {
+  "name": "?SetType@Light@GAME@@QEAAXW4Type@12@@Z",
+  "rva": 5291040
+ },
+ {
+  "name": "__imp_?InitialUpdate@Light@GAME@@UEAAXXZ",
+  "rva": 5291048
+ },
+ {
+  "name": "__imp_?AddToScene@LineEffect@GAME@@UEAAXAEAVGraphicsScene@2@PEBVFrustum@2@@Z",
+  "rva": 5291096
+ },
+ {
+  "name": "__imp_?GetNumRenderPasses@LineEffect@GAME@@UEBAHAEBVName@2@W4RenderGenerationId@2@@Z",
+  "rva": 5291112
+ },
+ {
+  "name": "__imp_?GetRenderPassSortOrder@LineEffect@GAME@@UEBAHHAEBVName@2@IW4RenderGenerationId@2@@Z",
+  "rva": 5291128
+ },
+ {
+  "name": "__imp_?RenderPass@LineEffect@GAME@@UEBAXAEBURenderablePass@2@AEBVName@2@AEAVGraphicsCanvas@2@AEBVGraphicsScene@2@@Z",
+  "rva": 5291160
+ },
+ {
+  "name": "?GetRegionFrustum@WorldFrustum@GAME@@QEAAAEAVFrustum@2@XZ",
+  "rva": 5291688
+ },
+ {
+  "name": "?GetRegionsInFrustum@World@GAME@@QEBAXAEAV?$vector@PEAVRegion@GAME@@@mem@@PEAVRegion@2@AEBVFrustum@2@_N@Z",
+  "rva": 5291704
+ },
+ {
+  "name": "?SetFrustum@RegionLoader@GAME@@QEAAXAEBVWorldFrustum@2@@Z",
+  "rva": 5291720
+ },
+ {
+  "name": "?SetLocalRegion@DebugRenderManager@GAME@@QEAAXPEAVRegion@2@@Z",
+  "rva": 5291872
+ },
+ {
+  "name": "?SetShadowPriority@Light@GAME@@QEAAXH@Z",
+  "rva": 5291880
+ },
+ {
+  "name": "?GetHeight@GraphicsCanvas@GAME@@QEBAHXZ",
+  "rva": 5292192
+ },
+ {
+  "name": "?GetWidth@GraphicsCanvas@GAME@@QEBAHXZ",
+  "rva": 5292200
+ },
+ {
+  "name": "?RenderRect@GraphicsCanvas@GAME@@QEAAXAEBVRect@2@AEBVColor@2@@Z",
+  "rva": 5292208
+ },
+ {
+  "name": "?GraphicsAlign@GAME@@YAXIIW4GraphicsXAlign@1@W4GraphicsYAlign@1@AEAM2@Z",
+  "rva": 5292216
+ },
+ {
+  "name": "?UpdateFrustum@Engine@GAME@@QEAAXHAEBVWorldFrustum@2@AEBVSphere@2@@Z",
+  "rva": 5292256
+ },
+ {
+  "name": "?classInfo@Lightning2@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 5292456
+ },
+ {
+  "name": "?IsFinished@Lightning2@GAME@@QEBA_NXZ",
+  "rva": 5292464
+ },
+ {
+  "name": "?SetEnd@Lightning2@GAME@@QEAAXAEBVWorldVec3@2@@Z",
+  "rva": 5292472
+ },
+ {
+  "name": "?SetFromSky@Lightning2@GAME@@QEAAX_N@Z",
+  "rva": 5292480
+ },
+ {
+  "name": "?AddToScene@TerrainPatch@GAME@@QEAAXAEAVGraphicsScene@2@@Z",
+  "rva": 5292904
+ },
+ {
+  "name": "__imp_IsProcessorFeaturePresent",
+  "rva": 5293240,
+  "type": "BOOL (__stdcall *)(DWORD ProcessorFeature)"
+ },
+ {
+  "name": "IsDebuggerPresent",
+  "rva": 5293248,
+  "type": "BOOL (__stdcall *)()"
+ },
+ {
+  "name": "aLight",
+  "rva": 5339240
+ },
+ {
+  "name": "aLightningdamag",
+  "rva": 5354120
+ },
+ {
+  "name": "aLightrig",
+  "rva": 5356312
+ },
+ {
+  "name": "aLightning",
+  "rva": 5503832,
+  "type": "const char[]"
+ },
+ {
+  "name": "aLightanchor",
+  "rva": 5503848,
+  "type": "const char[]"
+ },
+ {
+  "name": "aLighttorch",
+  "rva": 5503880,
+  "type": "const char[]"
+ },
+ {
+  "name": "aLightoframarke",
+  "rva": 5504992,
+  "type": "const char[]"
+ },
+ {
+  "name": "aLightning_1",
+  "rva": 5560680
+ },
+ {
+  "name": "aCamerashakeamp",
+  "rva": 5663928
+ },
+ {
+  "name": "aCamerashakedur",
+  "rva": 5663952
+ },
+ {
+  "name": "aCamera",
+  "rva": 5664316
+ },
+ {
+  "name": "aCameradistance",
+  "rva": 5673848
+ },
+ {
+  "name": "aCameradistance_1",
+  "rva": 5673920
+ },
+ {
+  "name": "aCamerapitchmax",
+  "rva": 5673944
+ },
+ {
+  "name": "aCamerapitchmin",
+  "rva": 5673960
+ },
+ {
+  "name": "aCameradistance_0",
+  "rva": 5673976
+ },
+ {
+  "name": "aCameradepthfog",
+  "rva": 5674024
+ },
+ {
+  "name": "aCamerapitchdef",
+  "rva": 5674048
+ },
+ {
+  "name": "aLightingtransf",
+  "rva": 5685160
+ },
+ {
+  "name": "aLightning_2",
+  "rva": 5713480
+ },
+ {
+  "name": "aCameraRotation",
+  "rva": 5758096
+ },
+ {
+  "name": "aLight_0",
+  "rva": 5766176
+ },
+ {
+  "name": "aBaktaiosLightO",
+  "rva": 5828592
+ },
+ {
+  "name": "aLightningoverr",
+  "rva": 5843712
+ },
+ {
+  "name": "aCamerashakedur_0",
+  "rva": 5849912
+ },
+ {
+  "name": "aCamerashakeamp_0",
+  "rva": 5849936
+ },
+ {
+  "name": "aLightningdamag_0",
+  "rva": 5882448
+ },
+ {
+  "name": "aLightningname",
+  "rva": 5884880
+ },
+ {
+  "name": "??_7CursorHandlerItemMove@GAME@@6B@",
+  "rva": 5947176
+ },
+ {
+  "name": "??_7CursorHandler@GAME@@6B@",
+  "rva": 5947584
+ },
+ {
+  "name": "??_7SkillSecondary_ForkLightning@GAME@@6B@",
+  "rva": 6023232
+ },
+ {
+  "name": "??_7SkillSecondary_ChainLightning@GAME@@6B@",
+  "rva": 6024792
+ },
+ {
+  "name": "??_7Skill_BuffAttackRadiusLightning@GAME@@6BSkillActivatedBuffSelf@1@@",
+  "rva": 6150024
+ },
+ {
+  "name": "??_7Skill_AttackRadiusLightningSpawnPet@GAME@@6B@",
+  "rva": 6170368
+ },
+ {
+  "name": "??_7Skill_AttackRadiusLightning2@GAME@@6B@",
+  "rva": 6172080
+ },
+ {
+  "name": "??_7Skill_AttackRadiusLightning@GAME@@6B@",
+  "rva": 6173776
+ },
+ {
+  "name": "??_7Skill_AktaiosLightOfRa@GAME@@6B@",
+  "rva": 6204512
+ },
+ {
+  "name": "aLightning_0",
+  "rva": 6257592
+ },
+ {
+  "name": "??_7CursorHandlerAttributeReset@GAME@@6B@",
+  "rva": 6342312
+ },
+ {
+  "name": "??_7CursorHandlerDevotionReset@GAME@@6B@",
+  "rva": 6342720
+ },
+ {
+  "name": "??_7CursorHandlerEnchant@GAME@@6B@",
+  "rva": 6343128
+ },
+ {
+  "name": "??_7CursorHandlerFactionBooster@GAME@@6B@",
+  "rva": 6343552
+ },
+ {
+  "name": "??_7CursorHandlerHotSlotOption@GAME@@6B@",
+  "rva": 6344120
+ },
+ {
+  "name": "??_7CursorHandlerItemUse@GAME@@6B@",
+  "rva": 6344560
+ },
+ {
+  "name": "??_7CursorHandlerRelicCombine@GAME@@6B@",
+  "rva": 6344968
+ },
+ {
+  "name": "??_7CursorHandlerTransmute@GAME@@6B@",
+  "rva": 6345392
+ },
+ {
+  "name": "??_7DamageAttributeAbsMod_Lightning@GAME@@6B@",
+  "rva": 6354208
+ },
+ {
+  "name": "??_7DamageAttributeDur_Lightning@GAME@@6B@",
+  "rva": 6367056
+ },
+ {
+  "name": "??_7DamageAttributeAbs_Lightning@GAME@@6B@",
+  "rva": 6371272
+ },
+ {
+  "name": "??_7DamageAttributeAbsBase_Lightning@GAME@@6B@",
+  "rva": 6375232
+ },
+ {
+  "name": "??_7DamageAttributeDurMod_Lightning@GAME@@6B@",
+  "rva": 6388432
+ },
+ {
+  "name": "??_7DefenseAttributeDefenseCap_Lightning@GAME@@6B@",
+  "rva": 6393776
+ },
+ {
+  "name": "??_7DefenseAttributeDurMod_Lightning@GAME@@6B@",
+  "rva": 6395712
+ },
+ {
+  "name": "??_7DefenseAttributeAbsMod_Lightning@GAME@@6B@",
+  "rva": 6398352
+ },
+ {
+  "name": "??_7DefenseAttributeDur_Lightning@GAME@@6B@",
+  "rva": 6402224
+ },
+ {
+  "name": "??_7DefenseAttributeAbs_Lightning@GAME@@6B@",
+  "rva": 6405744
+ },
+ {
+  "name": "??_7Lightning@GAME@@6BIPhysics2@1@@",
+  "rva": 6448824
+ },
+ {
+  "name": "??_7HallOfFameCamera@GAME@@6BObject@1@@",
+  "rva": 6455904
+ },
+ {
+  "name": "??_7Lightning@GAME@@6BObject@1@@",
+  "rva": 6490912
+ },
+ {
+  "name": "??_7FrustumUpdatePacket@GAME@@6B@",
+  "rva": 6516408
+ },
+ {
+  "name": "??_7RetaliationAttributeDurMod_Lightning@GAME@@6B@",
+  "rva": 6597600
+ },
+ {
+  "name": "??_7RetaliationAttributeAbsMod_Lightning@GAME@@6B@",
+  "rva": 6601480
+ },
+ {
+  "name": "??_7RetaliationAttributeDur_Lightning@GAME@@6B@",
+  "rva": 6609672
+ },
+ {
+  "name": "??_7RetaliationAttributeAbs_Lightning@GAME@@6B@",
+  "rva": 6612352
+ },
+ {
+  "name": "??_7LightOfRaMarker@GAME@@6BObject@1@@",
+  "rva": 6627280
+ },
+ {
+  "name": "??_7Lightning@GAME@@6B@",
+  "rva": 6636048
+ },
+ {
+  "name": "aCamerashakeSki",
+  "rva": 8161690
+ },
+ {
+  "name": "aCancelCursorha",
+  "rva": 8166557
+ },
+ {
+  "name": "aCancelCursorha_0",
+  "rva": 8166608
+ },
+ {
+  "name": "aCancelCursorha_1",
+  "rva": 8166658
+ },
+ {
+  "name": "aCancelCursorha_2",
+  "rva": 8166702
+ },
+ {
+  "name": "aCancelCursorha_3",
+  "rva": 8166753
+ },
+ {
+  "name": "aCancelCursorha_4",
+  "rva": 8166803
+ },
+ {
+  "name": "aCancelCursorha_5",
+  "rva": 8166848
+ },
+ {
+  "name": "aCancelCursorha_6",
+  "rva": 8166892
+ },
+ {
+  "name": "aCancelCursorha_7",
+  "rva": 8166941
+ },
+ {
+  "name": "aEscapeCursorha",
+  "rva": 8327615
+ },
+ {
+  "name": "aEscapeCursorha_0",
+  "rva": 8327652
+ },
+ {
+  "name": "aEscapeCursorha_1",
+  "rva": 8327703
+ },
+ {
+  "name": "aEscapeCursorha_2",
+  "rva": 8327753
+ },
+ {
+  "name": "aEscapeCursorha_3",
+  "rva": 8327797
+ },
+ {
+  "name": "aEscapeCursorha_4",
+  "rva": 8327848
+ },
+ {
+  "name": "aEscapeCursorha_5",
+  "rva": 8327893
+ },
+ {
+  "name": "aEscapeCursorha_6",
+  "rva": 8327942
+ },
+ {
+  "name": "aGenerateLightn",
+  "rva": 8354207
+ },
+ {
+  "name": "aGetidCursorhan",
+  "rva": 8447586
+ },
+ {
+  "name": "aGetidCursorhan_0",
+  "rva": 8447621
+ },
+ {
+  "name": "aLoadLightningG",
+  "rva": 8821919
+ },
+ {
+  "name": "aRttiNewLightof",
+  "rva": 8983293
+ },
+ {
+  "name": "aRttiNewLightni",
+  "rva": 8983334
+ },
+ {
+  "name": "aRenderActivity",
+  "rva": 9012022
+ },
+ {
+  "name": "aRenderCursorha",
+  "rva": 9012081
+ },
+ {
+  "name": "aRenderCursorha_0",
+  "rva": 9012152
+ },
+ {
+  "name": "aRenderCursorha_1",
+  "rva": 9012222
+ },
+ {
+  "name": "aRenderCursorha_2",
+  "rva": 9012286
+ },
+ {
+  "name": "aRenderCursorha_3",
+  "rva": 9012357
+ },
+ {
+  "name": "aRenderCursorha_4",
+  "rva": 9012427
+ },
+ {
+  "name": "aRenderCursorha_5",
+  "rva": 9012492
+ },
+ {
+  "name": "aRenderCursorha_6",
+  "rva": 9012556
+ },
+ {
+  "name": "aRenderCursorha_7",
+  "rva": 9012625
+ },
+ {
+  "name": "aRendereditorbo",
+  "rva": 9012691
+ },
+ {
+  "name": "aRenderpassAmbi",
+  "rva": 9012737
+ },
+ {
+  "name": "aRenderpassFlam",
+  "rva": 9012850
+ },
+ {
+  "name": "aSetidCursorhan",
+  "rva": 9112189
+ },
+ {
+  "name": "aSetidCursorhan_0",
+  "rva": 9112225
+ },
+ {
+  "name": "aSetidCursorhan_1",
+  "rva": 9112275
+ },
+ {
+  "name": "aSetidCursorhan_2",
+  "rva": 9112324
+ },
+ {
+  "name": "aSetidCursorhan_3",
+  "rva": 9112367
+ },
+ {
+  "name": "aSetidCursorhan_4",
+  "rva": 9112417
+ },
+ {
+  "name": "aSetidCursorhan_5",
+  "rva": 9112466
+ },
+ {
+  "name": "aSetidCursorhan_6",
+  "rva": 9112510
+ },
+ {
+  "name": "aSetidCursorhan_7",
+  "rva": 9112553
+ },
+ {
+  "name": "aSetidCursorhan_8",
+  "rva": 9112601
+ },
+ {
+  "name": "aSettargetLight",
+  "rva": 9134299
+ },
+ {
+  "name": "aSetvaluesLight",
+  "rva": 9135584
+ },
+ {
+  "name": "aUpdateCursorha",
+  "rva": 9198541
+ },
+ {
+  "name": "aUpdateCursorha_0",
+  "rva": 9198577
+ },
+ {
+  "name": "aUpdateCursorha_1",
+  "rva": 9198627
+ },
+ {
+  "name": "aUpdateCursorha_2",
+  "rva": 9198676
+ },
+ {
+  "name": "aUpdateCursorha_3",
+  "rva": 9198719
+ },
+ {
+  "name": "aUpdateCursorha_4",
+  "rva": 9198769
+ },
+ {
+  "name": "aUpdateCursorha_5",
+  "rva": 9198813
+ },
+ {
+  "name": "aUpdateCursorha_6",
+  "rva": 9198861
+ },
+ {
+  "name": "aDraweditorarro",
+  "rva": 9231075
+ },
+ {
+  "name": "aClassinfoLight",
+  "rva": 9236244
+ },
+ {
+  "name": "aClassinfoLight_0",
+  "rva": 9236298
+ },
+ {
+  "name": "?classInfo@HallOfFameCamera@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9342256
+ },
+ {
+  "name": "?classInfo@Lightning@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9342976
+ },
+ {
+  "name": "?classInfo@LightOfRaMarker@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9345712
+ },
+ {
+  "name": "?classInfo@Skill_AktaiosLightOfRa@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9345856
+ },
+ {
+  "name": "?classInfo@Skill_AttackRadiusLightning@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9346720
+ },
+ {
+  "name": "?classInfo@Skill_AttackRadiusLightningSpawnPet@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9346768
+ },
+ {
+  "name": "?classInfo@Skill_AttackRadiusLightning2@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9346816
+ },
+ {
+  "name": "?classInfo@Skill_BuffAttackRadiusLightning@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9347632
+ },
+ {
+  "name": "?classInfo@SkillSecondary_ChainLightning@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9351712
+ },
+ {
+  "name": "?classInfo@SkillSecondary_ForkLightning@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9351760
+ }
+]

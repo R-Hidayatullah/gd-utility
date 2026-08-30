@@ -1,0 +1,848 @@
+[
+ {
+  "demangled": "public: class mem::vector<class GAME::ScriptableCondition *> const & GAME::ScriptableConditionCollection::GetConditions(void)const",
+  "name": "?GetConditions@ScriptableConditionCollection@GAME@@QEBAAEBV?$vector@PEAVScriptableCondition@GAME@@@mem@@XZ",
+  "rva": 85072
+ },
+ {
+  "demangled": "public: enum GAME::ScriptableAction::Type GAME::ScriptableAction::GetType(void)const",
+  "name": "?GetType@ScriptableAction@GAME@@QEBA?AW4Type@12@XZ",
+  "rva": 146000
+ },
+ {
+  "demangled": "public: enum GAME::ScriptableCondition::Type GAME::ScriptableCondition::GetType(void)const",
+  "name": "?GetType@ScriptableCondition@GAME@@QEBA?AW4Type@12@XZ",
+  "rva": 146016
+ },
+ {
+  "demangled": "public: GAME::ScriptableActionCollection::ScriptableActionCollection(class GAME::ScriptableActionCollection const &)",
+  "name": "??0ScriptableActionCollection@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ScriptableActionCollection *__hidden this, const struct GAME::ScriptableActionCollection *)",
+  "rva": 154352
+ },
+ {
+  "demangled": "public: GAME::ScriptableConditionCollection::ScriptableConditionCollection(void)",
+  "name": "??0ScriptableConditionCollection@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ScriptableConditionCollection *__hidden this)",
+  "rva": 199136
+ },
+ {
+  "demangled": "public: static class GAME::RTTI_ClassInfo const & GAME::ScriptEntity::GetStaticClassInfo(void)",
+  "name": "?GetStaticClassInfo@ScriptEntity@GAME@@SAAEBVRTTI_ClassInfo@2@XZ",
+  "proto": "const struct GAME::RTTI_ClassInfo *(void)",
+  "rva": 778400
+ },
+ {
+  "demangled": "protected: static void * GAME::ScriptEntity::RTTI_new(void)",
+  "name": "?RTTI_new@ScriptEntity@GAME@@KAPEAXXZ",
+  "proto": "void *(void)",
+  "rva": 845296
+ },
+ {
+  "demangled": "public: unsigned int GAME::ScriptableAction_BeginQuestTask::GetTaskUid(void)const",
+  "name": "?GetTaskUid@ScriptableAction_BeginQuestTask@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::ScriptableAction_BeginQuestTask *__hidden this)",
+  "rva": 954064
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_BeginQuestTask::ScriptableAction_BeginQuestTask(class GAME::ScriptableAction_BeginQuestTask const &)",
+  "name": "??0ScriptableAction_BeginQuestTask@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_BeginQuestTask *__hidden this, const struct GAME::ScriptableAction_BeginQuestTask *)",
+  "rva": 1300816
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_BeginQuestTask::ScriptableAction_BeginQuestTask(class GAME::ScriptableAction_BeginQuestTask &&)",
+  "name": "??0ScriptableAction_BeginQuestTask@GAME@@QEAA@$$QEAV01@@Z",
+  "rva": 1300960
+ },
+ {
+  "demangled": "public: class GAME::ScriptableAction_BeginQuestTask & GAME::ScriptableAction_BeginQuestTask::operator=(class GAME::ScriptableAction_BeginQuestTask const &)",
+  "name": "??4ScriptableAction_BeginQuestTask@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 1301072
+ },
+ {
+  "demangled": "public: class GAME::ScriptableAction_BeginQuestTask & GAME::ScriptableAction_BeginQuestTask::operator=(class GAME::ScriptableAction_BeginQuestTask &&)",
+  "name": "??4ScriptableAction_BeginQuestTask@GAME@@QEAAAEAV01@$$QEAV01@@Z",
+  "rva": 1301152
+ },
+ {
+  "demangled": "public: class GAME::ScriptableAction & GAME::ScriptableAction::operator=(class GAME::ScriptableAction const &)",
+  "name": "??4ScriptableAction@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 1307200
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction::ScriptableAction(class GAME::ScriptableAction const &)",
+  "name": "??0ScriptableAction@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction *__hidden this, const struct GAME::ScriptableAction *)",
+  "rva": 1307360
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::SetLuaGlueLogging(bool)",
+  "name": "?SetLuaGlueLogging@GameEngine@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this, bool)",
+  "rva": 2333424
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::ScriptEvent(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?ScriptEvent@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2401552
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::LuaCommandGlobalEvent(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LuaCommandGlobalEvent@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2420240
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::CallLuaQuestCommandEvent(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?CallLuaQuestCommandEvent@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2420448
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::CallLuaQuestCommandGlobalEvent(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?CallLuaQuestCommandGlobalEvent@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2420656
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::PostLuaInitialize(void)",
+  "name": "?PostLuaInitialize@GameEngine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2420864
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::PreLuaShutdown(void)",
+  "name": "?PreLuaShutdown@GameEngine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2420976
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineOutboundInterface::LuaCommandGlobalEvent(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LuaCommandGlobalEvent@GameEngineOutboundInterface@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2514896
+ },
+ {
+  "demangled": "public: virtual GAME::ScriptableAction_UnlockTutorial::~ScriptableAction_UnlockTutorial(void)",
+  "name": "??1ScriptableAction_UnlockTutorial@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ScriptableAction_UnlockTutorial *__hidden this)",
+  "rva": 2666416
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_GiveSkillPoint::ScriptableAction_GiveSkillPoint(class GAME::ScriptableAction_GiveSkillPoint const &)",
+  "name": "??0ScriptableAction_GiveSkillPoint@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_GiveSkillPoint *__hidden this, const struct GAME::ScriptableAction_GiveSkillPoint *)",
+  "rva": 2666432
+ },
+ {
+  "demangled": "public: class GAME::ScriptableAction_GiveSkillPoint & GAME::ScriptableAction_GiveSkillPoint::operator=(class GAME::ScriptableAction_GiveSkillPoint const &)",
+  "name": "??4ScriptableAction_GiveSkillPoint@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 2666480
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_GiveAttribPoint::ScriptableAction_GiveAttribPoint(class GAME::ScriptableAction_GiveAttribPoint const &)",
+  "name": "??0ScriptableAction_GiveAttribPoint@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_GiveAttribPoint *__hidden this, const struct GAME::ScriptableAction_GiveAttribPoint *)",
+  "rva": 2666656
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_GenerateRandomValue::ScriptableAction_GenerateRandomValue(class GAME::ScriptableAction_GenerateRandomValue const &)",
+  "name": "??0ScriptableAction_GenerateRandomValue@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_GenerateRandomValue *__hidden this, const struct GAME::ScriptableAction_GenerateRandomValue *)",
+  "rva": 3579008
+ },
+ {
+  "demangled": "public: class GAME::ScriptableAction_GenerateRandomValue & GAME::ScriptableAction_GenerateRandomValue::operator=(class GAME::ScriptableAction_GenerateRandomValue const &)",
+  "name": "??4ScriptableAction_GenerateRandomValue@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 3579152
+ },
+ {
+  "demangled": "private: bool GAME::Quest2Task::IsObjectiveCondition(class GAME::ScriptableCondition const *)const",
+  "name": "?IsObjectiveCondition@Quest2Task@GAME@@AEBA_NPEBVScriptableCondition@2@@Z",
+  "proto": "bool __fastcall(GAME::Quest2Task *__hidden this, const struct GAME::ScriptableCondition *)",
+  "rva": 3590624
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_GiveMoney::ScriptableAction_GiveMoney(class GAME::ScriptableAction_GiveMoney const &)",
+  "name": "??0ScriptableAction_GiveMoney@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_GiveMoney *__hidden this, const struct GAME::ScriptableAction_GiveMoney *)",
+  "rva": 3776256
+ },
+ {
+  "demangled": "public: class GAME::ScriptableAction_UnlockTutorial & GAME::ScriptableAction_UnlockTutorial::operator=(class GAME::ScriptableAction_UnlockTutorial const &)",
+  "name": "??4ScriptableAction_UnlockTutorial@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 3776304
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_GiveItem::ScriptableAction_GiveItem(class GAME::ScriptableAction_GiveItem const &)",
+  "name": "??0ScriptableAction_GiveItem@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_GiveItem *__hidden this, const struct GAME::ScriptableAction_GiveItem *)",
+  "rva": 3776336
+ },
+ {
+  "demangled": "public: class GAME::ScriptableAction_GiveItem & GAME::ScriptableAction_GiveItem::operator=(class GAME::ScriptableAction_GiveItem const &)",
+  "name": "??4ScriptableAction_GiveItem@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 3776528
+ },
+ {
+  "demangled": "public: void GAME::ScriptableAction_GiveItem::`default constructor closure'(void)",
+  "name": "??_FScriptableAction_GiveItem@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ScriptableAction_GiveItem *__hidden this)",
+  "rva": 3776640
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_GiveRandomItem::ScriptableAction_GiveRandomItem(class GAME::ScriptableAction_GiveRandomItem const &)",
+  "name": "??0ScriptableAction_GiveRandomItem@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_GiveRandomItem *__hidden this, const struct GAME::ScriptableAction_GiveRandomItem *)",
+  "rva": 3776848
+ },
+ {
+  "demangled": "public: class GAME::ScriptableAction_GiveRandomItem & GAME::ScriptableAction_GiveRandomItem::operator=(class GAME::ScriptableAction_GiveRandomItem const &)",
+  "name": "??4ScriptableAction_GiveRandomItem@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 3776896
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_GiveExperience::ScriptableAction_GiveExperience(class GAME::ScriptableAction_GiveExperience const &)",
+  "name": "??0ScriptableAction_GiveExperience@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_GiveExperience *__hidden this, const struct GAME::ScriptableAction_GiveExperience *)",
+  "rva": 3777120
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_CastSkill::ScriptableAction_CastSkill(class GAME::ScriptableAction_CastSkill const &)",
+  "name": "??0ScriptableAction_CastSkill@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_CastSkill *__hidden this, const struct GAME::ScriptableAction_CastSkill *)",
+  "rva": 3777168
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_CastSkill::ScriptableAction_CastSkill(class GAME::ScriptableAction_CastSkill &&)",
+  "name": "??0ScriptableAction_CastSkill@GAME@@QEAA@$$QEAV01@@Z",
+  "rva": 3777296
+ },
+ {
+  "demangled": "public: class GAME::ScriptableAction_CastSkill & GAME::ScriptableAction_CastSkill::operator=(class GAME::ScriptableAction_CastSkill const &)",
+  "name": "??4ScriptableAction_CastSkill@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 3777392
+ },
+ {
+  "demangled": "public: class GAME::ScriptableAction_CastSkill & GAME::ScriptableAction_CastSkill::operator=(class GAME::ScriptableAction_CastSkill &&)",
+  "name": "??4ScriptableAction_CastSkill@GAME@@QEAAAEAV01@$$QEAV01@@Z",
+  "rva": 3777456
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_GiveDevotion::ScriptableAction_GiveDevotion(class GAME::ScriptableAction_GiveDevotion const &)",
+  "name": "??0ScriptableAction_GiveDevotion@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_GiveDevotion *__hidden this, const struct GAME::ScriptableAction_GiveDevotion *)",
+  "rva": 3777648
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_GiveTribute::ScriptableAction_GiveTribute(class GAME::ScriptableAction_GiveTribute const &)",
+  "name": "??0ScriptableAction_GiveTribute@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_GiveTribute *__hidden this, const struct GAME::ScriptableAction_GiveTribute *)",
+  "rva": 3777696
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_UnlockTutorial::ScriptableAction_UnlockTutorial(class GAME::ScriptableAction_UnlockTutorial const &)",
+  "name": "??0ScriptableAction_UnlockTutorial@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_UnlockTutorial *__hidden this, const struct GAME::ScriptableAction_UnlockTutorial *)",
+  "rva": 3777744
+ },
+ {
+  "demangled": "protected: GAME::ScriptableAction::ScriptableAction(enum GAME::ScriptableAction::Type)",
+  "name": "??0ScriptableAction@GAME@@IEAA@W4Type@01@@Z",
+  "rva": 3778192
+ },
+ {
+  "demangled": "public: static class GAME::ScriptableAction * GAME::ScriptableAction::Create(enum GAME::ScriptableAction::Type, int)",
+  "name": "?Create@ScriptableAction@GAME@@SAPEAV12@W4Type@12@H@Z",
+  "rva": 3778224
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> GAME::ScriptableCondition::Localize(class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &)const",
+  "name": "?Localize@ScriptableCondition@GAME@@UEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV34@@Z",
+  "rva": 3779568
+ },
+ {
+  "demangled": "public: bool GAME::ScriptableAction::IsReward(void)",
+  "name": "?IsReward@ScriptableAction@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::ScriptableAction *__hidden this)",
+  "rva": 3779632
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_BeginQuestTask::ScriptableAction_BeginQuestTask(void)",
+  "name": "??0ScriptableAction_BeginQuestTask@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_BeginQuestTask *__hidden this)",
+  "rva": 3781056
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_BeginQuestTask::Read(class GAME::BinaryReader &)",
+  "name": "?Read@ScriptableAction_BeginQuestTask@GAME@@UEAAXAEAVBinaryReader@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_BeginQuestTask *__hidden this, struct GAME::BinaryReader *)",
+  "rva": 3781104
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_BeginQuestTask::Execute(class GAME::Entity *)",
+  "name": "?Execute@ScriptableAction_BeginQuestTask@GAME@@UEAAXPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_BeginQuestTask *__hidden this, struct GAME::Entity *)",
+  "rva": 3781168
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_CastSkill::Read(class GAME::BinaryReader &)",
+  "name": "?Read@ScriptableAction_CastSkill@GAME@@UEAAXAEAVBinaryReader@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_CastSkill *__hidden this, struct GAME::BinaryReader *)",
+  "rva": 3781808
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_GenerateRandomValue::ScriptableAction_GenerateRandomValue(void)",
+  "name": "??0ScriptableAction_GenerateRandomValue@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_GenerateRandomValue *__hidden this)",
+  "rva": 3781936
+ },
+ {
+  "demangled": "public: virtual GAME::ScriptableAction_GenerateRandomValue::~ScriptableAction_GenerateRandomValue(void)",
+  "name": "??1ScriptableAction_GenerateRandomValue@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ScriptableAction_GenerateRandomValue *__hidden this)",
+  "rva": 3781984
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_GenerateRandomValue::Read(class GAME::BinaryReader &)",
+  "name": "?Read@ScriptableAction_GenerateRandomValue@GAME@@UEAAXAEAVBinaryReader@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_GenerateRandomValue *__hidden this, struct GAME::BinaryReader *)",
+  "rva": 3782144
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_GenerateRandomValue::Execute(class GAME::Entity *)",
+  "name": "?Execute@ScriptableAction_GenerateRandomValue@GAME@@UEAAXPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_GenerateRandomValue *__hidden this, struct GAME::Entity *)",
+  "rva": 3782960
+ },
+ {
+  "demangled": "public: static bool GAME::ScriptableAction_GenerateRandomValue::GetRandomValue(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, int &)",
+  "name": "?GetRandomValue@ScriptableAction_GenerateRandomValue@GAME@@SA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAH@Z",
+  "rva": 3783088
+ },
+ {
+  "demangled": "public: static void GAME::ScriptableAction_GenerateRandomValue::ClearAllRandomValues(void)",
+  "name": "?ClearAllRandomValues@ScriptableAction_GenerateRandomValue@GAME@@SAXXZ",
+  "proto": "void(void)",
+  "rva": 3783184
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_GiveAttribPoint::ScriptableAction_GiveAttribPoint(void)",
+  "name": "??0ScriptableAction_GiveAttribPoint@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_GiveAttribPoint *__hidden this)",
+  "rva": 3787408
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_GiveSkillPoint::Read(class GAME::BinaryReader &)",
+  "name": "?Read@ScriptableAction_GiveSkillPoint@GAME@@UEAAXAEAVBinaryReader@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_GiveSkillPoint *__hidden this, struct GAME::BinaryReader *)",
+  "rva": 3787440
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_GiveAttribPoint::Execute(class GAME::Entity *)",
+  "name": "?Execute@ScriptableAction_GiveAttribPoint@GAME@@UEAAXPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_GiveAttribPoint *__hidden this, struct GAME::Entity *)",
+  "rva": 3787472
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> GAME::ScriptableAction_GiveAttribPoint::Localize(class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &)const",
+  "name": "?Localize@ScriptableAction_GiveAttribPoint@GAME@@UEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV34@@Z",
+  "rva": 3787712
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_GiveSkillPoint::ModifyValue(unsigned int)",
+  "name": "?ModifyValue@ScriptableAction_GiveSkillPoint@GAME@@UEAAXI@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_GiveSkillPoint *__hidden this, unsigned int)",
+  "rva": 3787920
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_GiveDevotion::ScriptableAction_GiveDevotion(void)",
+  "name": "??0ScriptableAction_GiveDevotion@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_GiveDevotion *__hidden this)",
+  "rva": 3787936
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_UnlockTutorial::Read(class GAME::BinaryReader &)",
+  "name": "?Read@ScriptableAction_UnlockTutorial@GAME@@UEAAXAEAVBinaryReader@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_UnlockTutorial *__hidden this, struct GAME::BinaryReader *)",
+  "rva": 3787968
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_GiveDevotion::Execute(class GAME::Entity *)",
+  "name": "?Execute@ScriptableAction_GiveDevotion@GAME@@UEAAXPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_GiveDevotion *__hidden this, struct GAME::Entity *)",
+  "rva": 3788000
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> GAME::ScriptableAction_GiveDevotion::Localize(class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &)const",
+  "name": "?Localize@ScriptableAction_GiveDevotion@GAME@@UEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV34@@Z",
+  "rva": 3788592
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_GiveExperience::ScriptableAction_GiveExperience(void)",
+  "name": "??0ScriptableAction_GiveExperience@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_GiveExperience *__hidden this)",
+  "rva": 3788800
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_GiveExperience::Execute(class GAME::Entity *)",
+  "name": "?Execute@ScriptableAction_GiveExperience@GAME@@UEAAXPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_GiveExperience *__hidden this, struct GAME::Entity *)",
+  "rva": 3788832
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> GAME::ScriptableAction_GiveExperience::Localize(class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &)const",
+  "name": "?Localize@ScriptableAction_GiveExperience@GAME@@UEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV34@@Z",
+  "rva": 3789072
+ },
+ {
+  "demangled": "public: int GAME::ScriptableAction_GiveFaction::GetAmount(void)",
+  "name": "?GetAmount@ScriptableAction_GiveFaction@GAME@@QEAAHXZ",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_GiveFaction *__hidden this)",
+  "rva": 3789920
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::ScriptableAction_UnlockFaction::GetFactionTag(void)",
+  "name": "?GetFactionTag@ScriptableAction_UnlockFaction@GAME@@QEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 3790208
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_GiveItem::ScriptableAction_GiveItem(enum GAME::ScriptableAction::Type)",
+  "name": "??0ScriptableAction_GiveItem@GAME@@QEAA@W4Type@ScriptableAction@1@@Z",
+  "rva": 3790256
+ },
+ {
+  "demangled": "public: virtual GAME::ScriptableAction_GiveItem::~ScriptableAction_GiveItem(void)",
+  "name": "??1ScriptableAction_GiveItem@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ScriptableAction_GiveItem *__hidden this)",
+  "rva": 3790320
+ },
+ {
+  "demangled": "public: void GAME::ScriptableAction_GiveItem::GetItemIds(class mem::vector<unsigned int> &)const",
+  "name": "?GetItemIds@ScriptableAction_GiveItem@GAME@@QEBAXAEAV?$vector@I@mem@@@Z",
+  "rva": 3790464
+ },
+ {
+  "demangled": "public: class GAME::Item * GAME::ScriptableAction_GiveItem::GetInfoItem(unsigned int)const",
+  "name": "?GetInfoItem@ScriptableAction_GiveItem@GAME@@QEBAPEAVItem@2@I@Z",
+  "proto": "struct GAME::Item *__fastcall(GAME::ScriptableAction_GiveItem *__hidden this, unsigned int)",
+  "rva": 3790640
+ },
+ {
+  "demangled": "public: unsigned int GAME::ScriptableAction_GiveItem::GetNumItems(void)const",
+  "name": "?GetNumItems@ScriptableAction_GiveItem@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::ScriptableAction_GiveItem *__hidden this)",
+  "rva": 3790880
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_GiveItem::Read(class GAME::BinaryReader &)",
+  "name": "?Read@ScriptableAction_GiveItem@GAME@@UEAAXAEAVBinaryReader@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_GiveItem *__hidden this, struct GAME::BinaryReader *)",
+  "rva": 3790928
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_GiveItem::Execute(class GAME::Entity *)",
+  "name": "?Execute@ScriptableAction_GiveItem@GAME@@UEAAXPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_GiveItem *__hidden this, struct GAME::Entity *)",
+  "rva": 3791040
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_GiveItem::OnActivate(void)",
+  "name": "?OnActivate@ScriptableAction_GiveItem@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ScriptableAction_GiveItem *__hidden this)",
+  "rva": 3791568
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_GiveItem::OnDeactivate(void)",
+  "name": "?OnDeactivate@ScriptableAction_GiveItem@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ScriptableAction_GiveItem *__hidden this)",
+  "rva": 3791904
+ },
+ {
+  "demangled": "protected: void GAME::ScriptableAction_GiveItem::DeleteInfoItems(void)",
+  "name": "?DeleteInfoItems@ScriptableAction_GiveItem@GAME@@IEAAXXZ",
+  "proto": "void __fastcall(GAME::ScriptableAction_GiveItem *__hidden this)",
+  "rva": 3791920
+ },
+ {
+  "demangled": "protected: void GAME::ScriptableAction_GiveItem::DeleteUnusedItems(void)",
+  "name": "?DeleteUnusedItems@ScriptableAction_GiveItem@GAME@@IEAAXXZ",
+  "proto": "void __fastcall(GAME::ScriptableAction_GiveItem *__hidden this)",
+  "rva": 3792128
+ },
+ {
+  "demangled": "protected: virtual class GAME::Item * GAME::ScriptableAction_GiveItem::GenerateItem(void)",
+  "name": "?GenerateItem@ScriptableAction_GiveItem@GAME@@MEAAPEAVItem@2@XZ",
+  "proto": "struct GAME::Item *__fastcall(GAME::ScriptableAction_GiveItem *__hidden this)",
+  "rva": 3792400
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_GiveMoney::ScriptableAction_GiveMoney(void)",
+  "name": "??0ScriptableAction_GiveMoney@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_GiveMoney *__hidden this)",
+  "rva": 3793888
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_GiveMoney::Execute(class GAME::Entity *)",
+  "name": "?Execute@ScriptableAction_GiveMoney@GAME@@UEAAXPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_GiveMoney *__hidden this, struct GAME::Entity *)",
+  "rva": 3793920
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> GAME::ScriptableAction_GiveMoney::Localize(class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &)const",
+  "name": "?Localize@ScriptableAction_GiveMoney@GAME@@UEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV34@@Z",
+  "rva": 3794192
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_GiveRandomItem::ScriptableAction_GiveRandomItem(void)",
+  "name": "??0ScriptableAction_GiveRandomItem@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_GiveRandomItem *__hidden this)",
+  "rva": 3794400
+ },
+ {
+  "demangled": "public: virtual GAME::ScriptableAction_GiveRandomItem::~ScriptableAction_GiveRandomItem(void)",
+  "name": "??1ScriptableAction_GiveRandomItem@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ScriptableAction_GiveRandomItem *__hidden this)",
+  "rva": 3794480
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_GiveRandomItem::OnActivate(void)",
+  "name": "?OnActivate@ScriptableAction_GiveRandomItem@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ScriptableAction_GiveRandomItem *__hidden this)",
+  "rva": 3794496
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_GiveRandomItem::Execute(class GAME::Entity *)",
+  "name": "?Execute@ScriptableAction_GiveRandomItem@GAME@@UEAAXPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_GiveRandomItem *__hidden this, struct GAME::Entity *)",
+  "rva": 3794832
+ },
+ {
+  "demangled": "protected: virtual class GAME::Item * GAME::ScriptableAction_GiveRandomItem::GenerateItem(void)",
+  "name": "?GenerateItem@ScriptableAction_GiveRandomItem@GAME@@MEAAPEAVItem@2@XZ",
+  "proto": "struct GAME::Item *__fastcall(GAME::ScriptableAction_GiveRandomItem *__hidden this)",
+  "rva": 3795264
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_GiveSkillPoint::ScriptableAction_GiveSkillPoint(void)",
+  "name": "??0ScriptableAction_GiveSkillPoint@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_GiveSkillPoint *__hidden this)",
+  "rva": 3796592
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_GiveSkillPoint::Execute(class GAME::Entity *)",
+  "name": "?Execute@ScriptableAction_GiveSkillPoint@GAME@@UEAAXPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_GiveSkillPoint *__hidden this, struct GAME::Entity *)",
+  "rva": 3796624
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> GAME::ScriptableAction_GiveSkillPoint::Localize(class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &)const",
+  "name": "?Localize@ScriptableAction_GiveSkillPoint@GAME@@UEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV34@@Z",
+  "rva": 3796864
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_GiveTribute::ScriptableAction_GiveTribute(void)",
+  "name": "??0ScriptableAction_GiveTribute@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_GiveTribute *__hidden this)",
+  "rva": 3797264
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_GiveTribute::Execute(class GAME::Entity *)",
+  "name": "?Execute@ScriptableAction_GiveTribute@GAME@@UEAAXPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_GiveTribute *__hidden this, struct GAME::Entity *)",
+  "rva": 3797296
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> GAME::ScriptableAction_GiveTribute::Localize(class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &)const",
+  "name": "?Localize@ScriptableAction_GiveTribute@GAME@@UEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV34@@Z",
+  "rva": 3797488
+ },
+ {
+  "demangled": "private: class GAME::ScriptableAction * GAME::ScriptableActionCollection::SpawnAction(class GAME::BinaryReader &)",
+  "name": "?SpawnAction@ScriptableActionCollection@GAME@@AEAAPEAVScriptableAction@2@AEAVBinaryReader@2@@Z",
+  "proto": "struct GAME::ScriptableAction *__fastcall(GAME::ScriptableActionCollection *__hidden this, struct GAME::BinaryReader *)",
+  "rva": 3801344
+ },
+ {
+  "demangled": "public: GAME::ScriptableActionCollection::~ScriptableActionCollection(void)",
+  "name": "??1ScriptableActionCollection@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::ScriptableActionCollection *__hidden this)",
+  "rva": 3801424
+ },
+ {
+  "demangled": "public: void GAME::ScriptableActionCollection::Read(unsigned int, class GAME::BinaryReader &)",
+  "name": "?Read@ScriptableActionCollection@GAME@@QEAAXIAEAVBinaryReader@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableActionCollection *__hidden this, unsigned int, struct GAME::BinaryReader *)",
+  "rva": 3801680
+ },
+ {
+  "demangled": "public: void GAME::ScriptableActionCollection::Execute(class GAME::Entity *)const",
+  "name": "?Execute@ScriptableActionCollection@GAME@@QEBAXPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableActionCollection *__hidden this, struct GAME::Entity *)",
+  "rva": 3801936
+ },
+ {
+  "demangled": "public: void GAME::ScriptableActionCollection::OnActivate(void)",
+  "name": "?OnActivate@ScriptableActionCollection@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ScriptableActionCollection *__hidden this)",
+  "rva": 3802048
+ },
+ {
+  "demangled": "public: void GAME::ScriptableActionCollection::OnDeactivate(void)",
+  "name": "?OnDeactivate@ScriptableActionCollection@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ScriptableActionCollection *__hidden this)",
+  "rva": 3802128
+ },
+ {
+  "demangled": "public: bool GAME::ScriptableActionCollection::HasRewardActions(void)",
+  "name": "?HasRewardActions@ScriptableActionCollection@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::ScriptableActionCollection *__hidden this)",
+  "rva": 3802208
+ },
+ {
+  "demangled": "public: void GAME::ScriptableActionCollection::AdjustRewards(unsigned int)",
+  "name": "?AdjustRewards@ScriptableActionCollection@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::ScriptableActionCollection *__hidden this, unsigned int)",
+  "rva": 3802336
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_UnlockTutorial::ScriptableAction_UnlockTutorial(void)",
+  "name": "??0ScriptableAction_UnlockTutorial@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_UnlockTutorial *__hidden this)",
+  "rva": 3803072
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_UnlockTutorial::Execute(class GAME::Entity *)",
+  "name": "?Execute@ScriptableAction_UnlockTutorial@GAME@@UEAAXPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_UnlockTutorial *__hidden this, struct GAME::Entity *)",
+  "rva": 3803104
+ },
+ {
+  "demangled": "public: virtual GAME::ScriptableCondition_HasFaction::~ScriptableCondition_HasFaction(void)",
+  "name": "??1ScriptableCondition_HasFaction@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ScriptableCondition_HasFaction *__hidden this)",
+  "rva": 3803136
+ },
+ {
+  "demangled": "public: GAME::ScriptableCondition_HasFaction::ScriptableCondition_HasFaction(class GAME::ScriptableCondition_HasFaction const &)",
+  "name": "??0ScriptableCondition_HasFaction@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ScriptableCondition_HasFaction *__hidden this, const struct GAME::ScriptableCondition_HasFaction *)",
+  "rva": 3803232
+ },
+ {
+  "demangled": "public: GAME::ScriptableCondition_HasFaction::ScriptableCondition_HasFaction(class GAME::ScriptableCondition_HasFaction &&)",
+  "name": "??0ScriptableCondition_HasFaction@GAME@@QEAA@$$QEAV01@@Z",
+  "rva": 3803408
+ },
+ {
+  "demangled": "public: class GAME::ScriptableCondition_HasFaction & GAME::ScriptableCondition_HasFaction::operator=(class GAME::ScriptableCondition_HasFaction const &)",
+  "name": "??4ScriptableCondition_HasFaction@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 3803536
+ },
+ {
+  "demangled": "public: class GAME::ScriptableCondition_HasFaction & GAME::ScriptableCondition_HasFaction::operator=(class GAME::ScriptableCondition_HasFaction &&)",
+  "name": "??4ScriptableCondition_HasFaction@GAME@@QEAAAEAV01@$$QEAV01@@Z",
+  "rva": 3803648
+ },
+ {
+  "demangled": "protected: GAME::ScriptableCondition::ScriptableCondition(enum GAME::ScriptableCondition::Type, int)",
+  "name": "??0ScriptableCondition@GAME@@IEAA@W4Type@01@H@Z",
+  "rva": 3803888
+ },
+ {
+  "demangled": "protected: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::ScriptableCondition::AddStateDebugText(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)const",
+  "name": "?AddStateDebugText@ScriptableCondition@GAME@@IEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV34@@Z",
+  "rva": 3803936
+ },
+ {
+  "demangled": "protected: char const * GAME::ScriptableCondition::GetComparisonText(void)const",
+  "name": "?GetComparisonText@ScriptableCondition@GAME@@IEBAPEBDXZ",
+  "proto": "const char *__fastcall(GAME::ScriptableCondition *__hidden this)",
+  "rva": 3804016
+ },
+ {
+  "demangled": "public: static class GAME::ScriptableCondition * GAME::ScriptableCondition::Create(enum GAME::ScriptableCondition::Type, int)",
+  "name": "?Create@ScriptableCondition@GAME@@SAPEAV12@W4Type@12@H@Z",
+  "rva": 3804128
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableCondition::WriteProperties(class GAME::CheckedWriter &)const",
+  "name": "?WriteProperties@ScriptableCondition@GAME@@UEBAXAEAVCheckedWriter@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableCondition *__hidden this, struct GAME::CheckedWriter *)",
+  "rva": 3805840
+ },
+ {
+  "demangled": "public: virtual GAME::ScriptableCondition::~ScriptableCondition(void)",
+  "name": "??1ScriptableCondition@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ScriptableCondition *__hidden this)",
+  "rva": 3805856
+ },
+ {
+  "demangled": "public: class GAME::ScriptableCondition * GAME::ScriptableCondition::Clone(void)const",
+  "name": "?Clone@ScriptableCondition@GAME@@QEBAPEAV12@XZ",
+  "proto": "struct GAME::ScriptableCondition *__fastcall(GAME::ScriptableCondition *__hidden this)",
+  "rva": 3805872
+ },
+ {
+  "demangled": "public: void GAME::ScriptableCondition::SetComparator(enum GAME::ScriptableCondition::Comparator)",
+  "name": "?SetComparator@ScriptableCondition@GAME@@QEAAXW4Comparator@12@@Z",
+  "rva": 3805920
+ },
+ {
+  "demangled": "public: bool GAME::ScriptableCondition::IsDirty(void)const",
+  "name": "?IsDirty@ScriptableCondition@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::ScriptableCondition *__hidden this)",
+  "rva": 3805936
+ },
+ {
+  "demangled": "public: bool GAME::ScriptableCondition::HasChanged(void)",
+  "name": "?HasChanged@ScriptableCondition@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::ScriptableCondition *__hidden this)",
+  "rva": 3805952
+ },
+ {
+  "demangled": "public: class GAME::ScriptableCondition & GAME::ScriptableCondition::operator=(class GAME::ScriptableCondition const &)",
+  "name": "??4ScriptableCondition@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 3805968
+ },
+ {
+  "demangled": "public: GAME::ScriptableCondition::ScriptableCondition(class GAME::ScriptableCondition const &)",
+  "name": "??0ScriptableCondition@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ScriptableCondition *__hidden this, const struct GAME::ScriptableCondition *)",
+  "rva": 3806160
+ },
+ {
+  "demangled": "public: GAME::ScriptableCondition_HasFaction::ScriptableCondition_HasFaction(void)",
+  "name": "??0ScriptableCondition_HasFaction@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ScriptableCondition_HasFaction *__hidden this)",
+  "rva": 3807728
+ },
+ {
+  "demangled": "public: enum GAME::FactionType GAME::ScriptableCondition_HasFaction::GetFactionType(void)const",
+  "name": "?GetFactionType@ScriptableCondition_HasFaction@GAME@@QEBA?AW4FactionType@2@XZ",
+  "rva": 3807792
+ },
+ {
+  "demangled": "public: int GAME::ScriptableCondition_HasFaction::GetFactionRequirement(void)const",
+  "name": "?GetFactionRequirement@ScriptableCondition_HasFaction@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::ScriptableCondition_HasFaction *__hidden this)",
+  "rva": 3807808
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableCondition_HasFaction::Read(class GAME::BinaryReader &)",
+  "name": "?Read@ScriptableCondition_HasFaction@GAME@@UEAAXAEAVBinaryReader@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableCondition_HasFaction *__hidden this, struct GAME::BinaryReader *)",
+  "rva": 3807824
+ },
+ {
+  "demangled": "public: virtual bool GAME::ScriptableCondition_HasFaction::Evaluate(class GAME::Entity *)const",
+  "name": "?Evaluate@ScriptableCondition_HasFaction@GAME@@UEBA_NPEAVEntity@2@@Z",
+  "proto": "bool __fastcall(GAME::ScriptableCondition_HasFaction *__hidden this, struct GAME::Entity *)",
+  "rva": 3807952
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::ScriptableCondition_HasFaction::GetDescription(void)",
+  "name": "?GetDescription@ScriptableCondition_HasFaction@GAME@@QEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 3808288
+ },
+ {
+  "demangled": "private: class GAME::ScriptableCondition * GAME::ScriptableConditionCollection::SpawnCondition(class GAME::BinaryReader &)",
+  "name": "?SpawnCondition@ScriptableConditionCollection@GAME@@AEAAPEAVScriptableCondition@2@AEAVBinaryReader@2@@Z",
+  "proto": "struct GAME::ScriptableCondition *__fastcall(GAME::ScriptableConditionCollection *__hidden this, struct GAME::BinaryReader *)",
+  "rva": 3822000
+ },
+ {
+  "demangled": "public: GAME::ScriptableConditionCollection::~ScriptableConditionCollection(void)",
+  "name": "??1ScriptableConditionCollection@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::ScriptableConditionCollection *__hidden this)",
+  "rva": 3822112
+ },
+ {
+  "demangled": "public: class GAME::ScriptableConditionCollection * GAME::ScriptableConditionCollection::Clone(void)const",
+  "name": "?Clone@ScriptableConditionCollection@GAME@@QEBAPEAV12@XZ",
+  "proto": "struct GAME::ScriptableConditionCollection *__fastcall(GAME::ScriptableConditionCollection *__hidden this)",
+  "rva": 3822368
+ },
+ {
+  "demangled": "public: void GAME::ScriptableConditionCollection::Read(unsigned int, class GAME::BinaryReader &)",
+  "name": "?Read@ScriptableConditionCollection@GAME@@QEAAXIAEAVBinaryReader@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableConditionCollection *__hidden this, unsigned int, struct GAME::BinaryReader *)",
+  "rva": 3822656
+ },
+ {
+  "demangled": "public: bool GAME::ScriptableConditionCollection::Evaluate(class GAME::Entity *, bool)const",
+  "name": "?Evaluate@ScriptableConditionCollection@GAME@@QEBA_NPEAVEntity@2@_N@Z",
+  "proto": "bool __fastcall(GAME::ScriptableConditionCollection *__hidden this, struct GAME::Entity *, bool)",
+  "rva": 3822944
+ },
+ {
+  "demangled": "public: void GAME::ScriptableConditionCollection::SetDifficultyComparison(int)",
+  "name": "?SetDifficultyComparison@ScriptableConditionCollection@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::ScriptableConditionCollection *__hidden this, int)",
+  "rva": 3823184
+ },
+ {
+  "demangled": "public: GAME::ScriptEntity::ScriptEntity(void)",
+  "name": "??0ScriptEntity@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ScriptEntity *__hidden this)",
+  "rva": 3825280
+ },
+ {
+  "demangled": "public: virtual GAME::ScriptEntity::~ScriptEntity(void)",
+  "name": "??1ScriptEntity@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ScriptEntity *__hidden this)",
+  "rva": 3825376
+ },
+ {
+  "demangled": "public: virtual bool GAME::ScriptEntity::PreLoad(bool)",
+  "name": "?PreLoad@ScriptEntity@GAME@@UEAA_N_N@Z",
+  "proto": "bool __fastcall(GAME::ScriptEntity *__hidden this, bool)",
+  "rva": 3826848
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::ScriptEntity::GetNumHitBoxes(void)const",
+  "name": "?GetNumHitBoxes@ScriptEntity@GAME@@UEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::ScriptEntity *__hidden this)",
+  "rva": 3827920
+ },
+ {
+  "demangled": "public: virtual class GAME::OBBox GAME::ScriptEntity::GetHitBox(int)const",
+  "name": "?GetHitBox@ScriptEntity@GAME@@UEBA?AVOBBox@2@H@Z",
+  "rva": 3827968
+ },
+ {
+  "demangled": "public: virtual bool GAME::ScriptEntity::OccludesPathing(void)const",
+  "name": "?OccludesPathing@ScriptEntity@GAME@@UEBA_NXZ",
+  "proto": "bool __fastcall(GAME::ScriptEntity *__hidden this)",
+  "rva": 3828208
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_CastSkill::ScriptableAction_CastSkill(void)",
+  "name": "??0ScriptableAction_CastSkill@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_CastSkill *__hidden this)",
+  "rva": 4620512
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_CastSkill::Execute(class GAME::Entity *)",
+  "name": "?Execute@ScriptableAction_CastSkill@GAME@@UEAAXPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_CastSkill *__hidden this, struct GAME::Entity *)",
+  "rva": 4620560
+ },
+ {
+  "demangled": "public: class GAME::ScriptableActionCollection & GAME::ScriptableActionCollection::operator=(class GAME::ScriptableActionCollection const &)",
+  "name": "??4ScriptableActionCollection@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 4688816
+ },
+ {
+  "demangled": "public: GAME::ScriptableConditionCollection::ScriptableConditionCollection(class GAME::ScriptableConditionCollection const &)",
+  "name": "??0ScriptableConditionCollection@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ScriptableConditionCollection *__hidden this, const struct GAME::ScriptableConditionCollection *)",
+  "rva": 4691920
+ },
+ {
+  "demangled": "public: class GAME::ScriptableConditionCollection & GAME::ScriptableConditionCollection::operator=(class GAME::ScriptableConditionCollection const &)",
+  "name": "??4ScriptableConditionCollection@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 4691968
+ },
+ {
+  "name": "lua_newstate",
+  "rva": 4850980
+ }
+]

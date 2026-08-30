@@ -1,19 +1,107 @@
+# ---------------------------------------------------------------------------
+# gd-utility
+#
+# The research IS the repository: every .md, .json, .py, .log and decompiler
+# dump under gd_re/ is tracked on purpose. What is excluded below is only
+# what can be rebuilt, what is copyrighted game data, and what is too large
+# and too binary to belong in git.
+# ---------------------------------------------------------------------------
+
+# --- build output ----------------------------------------------------------
+build/
+build-*/
+out/
+cmake-build-*/
+Debug/
+Release/
+RelWithDebInfo/
+MinSizeRel/
+
+# CMake scaffolding
 CMakeLists.txt.user
 CMakeCache.txt
-CMakeFiles
-CMakeScripts
-Testing
+CMakeFiles/
+CMakeScripts/
+Testing/
 Makefile
 cmake_install.cmake
 install_manifest.txt
 compile_commands.json
 CTestTestfile.cmake
-_deps
+_deps/
 CMakeUserPresets.json
 
-# CLion
-#  JetBrains specific template is maintained in a separate JetBrains.gitignore that can
-#  be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
-#  and can be added to the global gitignore or merged into this file.  For a more nuclear
-#  option (not recommended) you can uncomment the following to ignore the entire idea folder.
-#cmake-build-*
+# --- compiled artefacts ----------------------------------------------------
+*.exe
+*.dll
+*.so
+*.dylib
+*.obj
+*.o
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.res
+*.idb
+
+# --- IDA Pro databases -----------------------------------------------------
+# The .i64/.id* set is a working database rebuilt from the binary, hundreds of
+# megabytes, and it carries the disassembled game code itself. The scripts in
+# gd_re/scripts/ regenerate the analysis; the databases never get committed.
+*.i64
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.$$$
+ida.log
+
+# --- the game's own files --------------------------------------------------
+# Grim Dawn's shipped data is Crate Entertainment's, not ours. Format notes and
+# parser code are research; extracted assets are redistribution.
+*.arc
+*.arz
+*.tex
+*.msh
+*.ssh
+*.anm
+*.pfx
+*.qst
+*.cnv
+*.fnt
+*.tpl
+*.dbr
+*.wav
+*.ogg
+*.bik
+*.map
+sample.*
+
+# --- Python ----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# --- editors and OS --------------------------------------------------------
+.vs/
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- scratch ---------------------------------------------------------------
+*.tmp
+*.bak
+d3ddbg.txt
+cbdump.txt

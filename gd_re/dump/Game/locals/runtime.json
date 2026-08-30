@@ -1,0 +1,59 @@
+[
+ {
+  "lvars": [],
+  "name": "__scrt_dllmain_exception_filter",
+  "rva": 5117608,
+  "stkvars": [
+   {
+    "name": "ExceptionNum",
+    "off": 80
+   },
+   {
+    "name": "ExceptionPtr",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "__scrt_fastfail",
+  "rva": 5121272,
+  "stkvars": [
+   {
+    "name": "HandlerData",
+    "off": 40
+   },
+   {
+    "name": "EstablisherFrame",
+    "off": 48
+   },
+   {
+    "name": "ExceptionInfo",
+    "off": 64
+   },
+   {
+    "name": "ContextRecord",
+    "off": 240
+   },
+   {
+    "name": "ImageBase",
+    "off": 1496
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "__security_init_cookie",
+  "rva": 5121612,
+  "stkvars": [
+   {
+    "name": "SystemTimeAsFileTime",
+    "off": 56
+   },
+   {
+    "name": "PerformanceCount",
+    "off": 64
+   }
+  ]
+ }
+]

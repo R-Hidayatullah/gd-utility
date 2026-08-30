@@ -1,0 +1,40 @@
+[
+ {
+  "lvars": [],
+  "name": "?UpdateMesh@Item@GAME@@QEAAXXZ",
+  "rva": 2618288,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 48
+   },
+   {
+    "name": "Buf1",
+    "off": 80
+   },
+   {
+    "name": "Size",
+    "off": 96
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SyncMesh@Paperdoll@GAME@@AEAAX_N@Z",
+  "rva": 3206416,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 120
+   },
+   {
+    "name": "Buf1",
+    "off": 152
+   },
+   {
+    "name": "Size",
+    "off": 168
+   }
+  ]
+ }
+]

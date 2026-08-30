@@ -1,0 +1,1084 @@
+[
+ {
+  "demangled": "public: virtual enum GAME::PhysicsSurface GAME::IPhysics2::PhysicsGetSurfaceType(int)",
+  "name": "?PhysicsGetSurfaceType@IPhysics2@GAME@@UEAA?AW4PhysicsSurface@2@H@Z",
+  "rva": 52320
+ },
+ {
+  "demangled": "public: GAME::RenderTexture::RenderTexture(void)",
+  "name": "??0RenderTexture@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::RenderTexture *__hidden this)",
+  "rva": 156528
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::Actor::GetBaseTextureName(void)const",
+  "name": "?GetBaseTextureName@Actor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 168256
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::Actor::GetBumpTextureName(void)const",
+  "name": "?GetBumpTextureName@Actor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 168320
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::Actor::GetSpecTextureName(void)const",
+  "name": "?GetSpecTextureName@Actor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 168384
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::Actor::GetGlowTextureName(void)const",
+  "name": "?GetGlowTextureName@Actor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 168448
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::Actor::GetBaseTextureName(unsigned int)const",
+  "name": "?GetBaseTextureName@Actor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 168512
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::Actor::GetBumpTextureName(unsigned int)const",
+  "name": "?GetBumpTextureName@Actor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 168656
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::Actor::GetSpecTextureName(unsigned int)const",
+  "name": "?GetSpecTextureName@Actor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 168800
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::Actor::GetGlowTextureName(unsigned int)const",
+  "name": "?GetGlowTextureName@Actor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 168944
+ },
+ {
+  "demangled": "public: unsigned int GAME::Actor::GetBaseTexturesSize(void)const",
+  "name": "?GetBaseTexturesSize@Actor@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Actor *__hidden this)",
+  "rva": 169088
+ },
+ {
+  "demangled": "public: unsigned int GAME::Actor::GetBumpTexturesSize(void)const",
+  "name": "?GetBumpTexturesSize@Actor@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Actor *__hidden this)",
+  "rva": 169120
+ },
+ {
+  "demangled": "public: unsigned int GAME::Actor::GetSpecTexturesSize(void)const",
+  "name": "?GetSpecTexturesSize@Actor@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Actor *__hidden this)",
+  "rva": 169152
+ },
+ {
+  "demangled": "public: unsigned int GAME::Actor::GetGlowTexturesSize(void)const",
+  "name": "?GetGlowTexturesSize@Actor@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Actor *__hidden this)",
+  "rva": 169184
+ },
+ {
+  "demangled": "public: void GAME::Actor::SetBaseTexture(char const *)",
+  "name": "?SetBaseTexture@Actor@GAME@@QEAAXPEBD@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, const char *)",
+  "rva": 169216
+ },
+ {
+  "demangled": "public: void GAME::Actor::SetBumpTexture(char const *)",
+  "name": "?SetBumpTexture@Actor@GAME@@QEAAXPEBD@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, const char *)",
+  "rva": 169264
+ },
+ {
+  "demangled": "public: void GAME::Actor::SetSpecTexture(char const *)",
+  "name": "?SetSpecTexture@Actor@GAME@@QEAAXPEBD@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, const char *)",
+  "rva": 169312
+ },
+ {
+  "demangled": "public: void GAME::Actor::SetGlowTexture(char const *)",
+  "name": "?SetGlowTexture@Actor@GAME@@QEAAXPEBD@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, const char *)",
+  "rva": 169360
+ },
+ {
+  "demangled": "public: void GAME::Actor::RestoreBaseTextures(void)",
+  "name": "?RestoreBaseTextures@Actor@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Actor *__hidden this)",
+  "rva": 169408
+ },
+ {
+  "demangled": "public: void GAME::Actor::RestoreBumpTextures(void)",
+  "name": "?RestoreBumpTextures@Actor@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Actor *__hidden this)",
+  "rva": 169568
+ },
+ {
+  "demangled": "public: void GAME::Actor::RestoreSpecTextures(void)",
+  "name": "?RestoreSpecTextures@Actor@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Actor *__hidden this)",
+  "rva": 169728
+ },
+ {
+  "demangled": "public: void GAME::Actor::RestoreGlowTextures(void)",
+  "name": "?RestoreGlowTextures@Actor@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Actor *__hidden this)",
+  "rva": 169888
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface, bool)const",
+  "name": "?GetIntersection@Actor@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "rva": 182048
+ },
+ {
+  "demangled": "public: class GAME::GraphicsTexture const * GAME::Actor::GetCustomNuggetBitmap(void)const",
+  "name": "?GetCustomNuggetBitmap@Actor@GAME@@QEBAPEBVGraphicsTexture@2@XZ",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::Actor *__hidden this)",
+  "rva": 188192
+ },
+ {
+  "demangled": "public: GAME::RenderSurface::RenderSurface(void)",
+  "name": "??0RenderSurface@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::RenderSurface *__hidden this)",
+  "rva": 253408
+ },
+ {
+  "demangled": "public: void GAME::Billboard::SetTexture(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?SetTexture@Billboard@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 254128
+ },
+ {
+  "demangled": "public: virtual void GAME::Billboard::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface, bool)const",
+  "name": "?GetIntersection@Billboard@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "rva": 255344
+ },
+ {
+  "demangled": "public: class GAME::Vec3 GAME::Camera::GetImagePoint(class GAME::Vec2 const &, class GAME::Viewport const &)const",
+  "name": "?GetImagePoint@Camera@GAME@@QEBA?AVVec3@2@AEBVVec2@2@AEBVViewport@2@@Z",
+  "rva": 281392
+ },
+ {
+  "demangled": "public: class GAME::Vec2 GAME::Camera::ProjectToImageSpace(class GAME::Vec3 const &, class GAME::Viewport const &)const",
+  "name": "?ProjectToImageSpace@Camera@GAME@@QEBA?AVVec2@2@AEBVVec3@2@AEBVViewport@2@@Z",
+  "rva": 282496
+ },
+ {
+  "demangled": "public: class GAME::Ray GAME::Camera::GetRayThroughImagePoint(class GAME::Vec2 const &, class GAME::Viewport const &)const",
+  "name": "?GetRayThroughImagePoint@Camera@GAME@@QEBA?AVRay@2@AEBVVec2@2@AEBVViewport@2@@Z",
+  "rva": 286736
+ },
+ {
+  "demangled": "public: static class GAME::RTTI_ClassInfo const & GAME::NoiseTexture::GetStaticClassInfo(void)",
+  "name": "?GetStaticClassInfo@NoiseTexture@GAME@@SAAEBVRTTI_ClassInfo@2@XZ",
+  "proto": "const struct GAME::RTTI_ClassInfo *(void)",
+  "rva": 298656
+ },
+ {
+  "demangled": "public: GAME::NoiseTexture::NoiseTexture(class GAME::NoiseTexture const &)",
+  "name": "??0NoiseTexture@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::NoiseTexture *__hidden this, const struct GAME::NoiseTexture *)",
+  "rva": 298672
+ },
+ {
+  "demangled": "public: class GAME::NoiseTexture & GAME::NoiseTexture::operator=(class GAME::NoiseTexture const &)",
+  "name": "??4NoiseTexture@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 298848
+ },
+ {
+  "demangled": "protected: static void * GAME::NoiseTexture::RTTI_new(void)",
+  "name": "?RTTI_new@NoiseTexture@GAME@@KAPEAXXZ",
+  "proto": "void *(void)",
+  "rva": 302896
+ },
+ {
+  "demangled": "public: bool GAME::ImageResource::GetIsReadyToUse(void)const",
+  "name": "?GetIsReadyToUse@ImageResource@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::ImageResource *__hidden this)",
+  "rva": 319456
+ },
+ {
+  "demangled": "public: virtual void GAME::Decal::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface, bool)const",
+  "name": "?GetIntersection@Decal@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "rva": 362672
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::Decal::GetTexture(int, class GAME::Name const &)const",
+  "name": "?GetTexture@Decal@GAME@@UEBAPEBVGraphicsTexture@2@HAEBVName@2@@Z",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::Decal *__hidden this, int, const struct GAME::Name *)",
+  "rva": 365728
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::DecalSet::GetTexture(int, class GAME::Name const &)const",
+  "name": "?GetTexture@DecalSet@GAME@@UEBAPEBVGraphicsTexture@2@HAEBVName@2@@Z",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::DecalSet *__hidden this, int, const struct GAME::Name *)",
+  "rva": 374512
+ },
+ {
+  "demangled": "public: void GAME::EffectData::ImageLoad(int, char const *)",
+  "name": "?ImageLoad@EffectData@GAME@@QEAAXHPEBD@Z",
+  "proto": "void(GAME::EffectData *__hidden this, int, const char *)",
+  "rva": 400976
+ },
+ {
+  "demangled": "public: virtual void GAME::EffectEntity::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface, bool)const",
+  "name": "?GetIntersection@EffectEntity@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "rva": 405952
+ },
+ {
+  "demangled": "public: void GAME::EmitterData::SetTextureName(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?SetTextureName@EmitterData@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 423632
+ },
+ {
+  "demangled": "public: void GAME::Emitter::UpdateTexture(class GAME::EmitterData const *)",
+  "name": "?UpdateTexture@Emitter@GAME@@QEAAXPEBVEmitterData@2@@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, const struct GAME::EmitterData *)",
+  "rva": 432160
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::Emitter::GetTexture(int, class GAME::Name const &)const",
+  "name": "?GetTexture@Emitter@GAME@@UEBAPEBVGraphicsTexture@2@HAEBVName@2@@Z",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::Emitter *__hidden this, int, const struct GAME::Name *)",
+  "rva": 451824
+ },
+ {
+  "demangled": "public: class GAME::Vec2 const & GAME::WaterType::TextureScale(void)const",
+  "name": "?TextureScale@WaterType@GAME@@QEBAAEBVVec2@2@XZ",
+  "proto": "const struct GAME::Vec2 *__fastcall(GAME::WaterType *__hidden this)",
+  "rva": 460800
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::WaterType::NoiseTextureName(void)const",
+  "name": "?NoiseTextureName@WaterType@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 460848
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::WaterType::WakeSplashTexture(void)const",
+  "name": "?WakeSplashTexture@WaterType@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 468592
+ },
+ {
+  "demangled": "public: void GAME::Engine::PresentSurface(void)",
+  "name": "?PresentSurface@Engine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Engine *__hidden this)",
+  "rva": 480128
+ },
+ {
+  "demangled": "public: bool GAME::Engine::SaveScreenShot(char const *, enum GAME::Image::FileFormat)const",
+  "name": "?SaveScreenShot@Engine@GAME@@QEBA_NPEBDW4FileFormat@Image@2@@Z",
+  "proto": "bool __fastcall(GAME::Engine *__hidden this, const char *, enum FileFormat)",
+  "rva": 484944
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::GetIntersection(class GAME::Ray const &, float, class GAME::Intersection &, enum GAME::PhysicsSurface)const",
+  "name": "?GetIntersection@Entity@GAME@@UEBAXAEBVRay@2@MAEAVIntersection@2@W4PhysicsSurface@2@@Z",
+  "rva": 513408
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface, bool)const",
+  "name": "?GetIntersection@Entity@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "rva": 513504
+ },
+ {
+  "demangled": "public: void GAME::Terrain::ShowTextureComplexity(bool)",
+  "name": "?ShowTextureComplexity@Terrain@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Terrain *__hidden this, bool)",
+  "rva": 516304
+ },
+ {
+  "demangled": "public: void GAME::FogOfWar::UpdateTexture(void)",
+  "name": "?UpdateTexture@FogOfWar@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::FogOfWar *__hidden this)",
+  "rva": 565328
+ },
+ {
+  "demangled": "private: void GAME::FogOfWar::CreateTexture(void)",
+  "name": "?CreateTexture@FogOfWar@GAME@@AEAAXXZ",
+  "proto": "void __fastcall(GAME::FogOfWar *__hidden this)",
+  "rva": 567296
+ },
+ {
+  "demangled": "public: void GAME::GraphicsEngine::SetTextureReduction(int)",
+  "name": "?SetTextureReduction@GraphicsEngine@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::GraphicsEngine *__hidden this, int)",
+  "rva": 605824
+ },
+ {
+  "demangled": "public: int GAME::GraphicsEngine::GetTextureReduction(void)const",
+  "name": "?GetTextureReduction@GraphicsEngine@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::GraphicsEngine *__hidden this)",
+  "rva": 605856
+ },
+ {
+  "demangled": "public: int GAME::GraphicsEngine::GetTextureReduction(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)const",
+  "name": "?GetTextureReduction@GraphicsEngine@GAME@@QEBAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 605872
+ },
+ {
+  "demangled": "public: void GAME::GraphicsEngine::SetDirectoryTextureReduction(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, int)",
+  "name": "?SetDirectoryTextureReduction@GraphicsEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H@Z",
+  "rva": 606096
+ },
+ {
+  "demangled": "public: class GAME::GraphicsTexture const * GAME::GraphicsEngine::LoadTexture(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadTexture@GraphicsEngine@GAME@@QEAAPEBVGraphicsTexture@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 606800
+ },
+ {
+  "demangled": "public: void GAME::GraphicsEngine::UnloadTexture(class GAME::GraphicsTexture const *)",
+  "name": "?UnloadTexture@GraphicsEngine@GAME@@QEAAXPEBVGraphicsTexture@2@@Z",
+  "proto": "void __fastcall(GAME::GraphicsEngine *__hidden this, const struct GAME::GraphicsTexture *)",
+  "rva": 606832
+ },
+ {
+  "demangled": "public: bool GAME::GraphicsEngine::SaveScreenShot(char const *, enum GAME::Image::FileFormat)const",
+  "name": "?SaveScreenShot@GraphicsEngine@GAME@@QEBA_NPEBDW4FileFormat@Image@2@@Z",
+  "proto": "bool __fastcall(GAME::GraphicsEngine *__hidden this, const char *, enum FileFormat)",
+  "rva": 609536
+ },
+ {
+  "demangled": "public: bool GAME::GraphicsEngine::SaveRenderSurface(char const *, enum GAME::Image::FileFormat, class GAME::RenderSurface *)const",
+  "name": "?SaveRenderSurface@GraphicsEngine@GAME@@QEBA_NPEBDW4FileFormat@Image@2@PEAVRenderSurface@2@@Z",
+  "proto": "bool __fastcall(GAME::GraphicsEngine *__hidden this, const char *, enum FileFormat, struct GAME::RenderSurface *)",
+  "rva": 609552
+ },
+ {
+  "demangled": "public: void GAME::GraphicsEngine::PresentSurface(void)",
+  "name": "?PresentSurface@GraphicsEngine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::GraphicsEngine *__hidden this)",
+  "rva": 611088
+ },
+ {
+  "demangled": "public: class GAME::RenderTexture * GAME::GraphicsEngine::GetDefaultTexture(void)const",
+  "name": "?GetDefaultTexture@GraphicsEngine@GAME@@QEBAPEAVRenderTexture@2@XZ",
+  "proto": "struct GAME::RenderTexture *__fastcall(GAME::GraphicsEngine *__hidden this)",
+  "rva": 611824
+ },
+ {
+  "demangled": "public: class GAME::RenderTexture * GAME::GraphicsEngine::GetEmptyTexture(void)const",
+  "name": "?GetEmptyTexture@GraphicsEngine@GAME@@QEBAPEAVRenderTexture@2@XZ",
+  "proto": "struct GAME::RenderTexture *__fastcall(GAME::GraphicsEngine *__hidden this)",
+  "rva": 611840
+ },
+ {
+  "demangled": "public: int GAME::ImageResource::GetWidth(void)const",
+  "name": "?GetWidth@ImageResource@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::ImageResource *__hidden this)",
+  "rva": 613984
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::WaterType::ObjectSplashTexture(void)const",
+  "name": "?ObjectSplashTexture@WaterType@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 631056
+ },
+ {
+  "demangled": "public: GAME::GraphicsCanvas::GraphicsCanvas(class GAME::RenderDevice *, class GAME::RenderSurface *)",
+  "name": "??0GraphicsCanvas@GAME@@QEAA@PEAVRenderDevice@1@PEAVRenderSurface@1@@Z",
+  "proto": "__int64 __fastcall(GAME::GraphicsCanvas *__hidden this, struct GAME::RenderDevice *, struct GAME::RenderSurface *)",
+  "rva": 634784
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::PresentSurface(class GAME::RenderSurface *)",
+  "name": "?PresentSurface@GraphicsCanvas@GAME@@QEAAXPEAVRenderSurface@2@@Z",
+  "proto": "void __fastcall(GAME::GraphicsCanvas *__hidden this, struct GAME::RenderSurface *)",
+  "rva": 638800
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::ClearRenderSurface(class GAME::RenderSurface *, class GAME::Color const &, unsigned int)",
+  "name": "?ClearRenderSurface@GraphicsCanvas@GAME@@QEAAXPEAVRenderSurface@2@AEBVColor@2@I@Z",
+  "proto": "void __fastcall(GAME::GraphicsCanvas *__hidden this, struct GAME::RenderSurface *, const struct GAME::Color *, unsigned int)",
+  "rva": 638880
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::SetPrimarySurface(class GAME::RenderSurface *)",
+  "name": "?SetPrimarySurface@GraphicsCanvas@GAME@@QEAAXPEAVRenderSurface@2@@Z",
+  "proto": "void __fastcall(GAME::GraphicsCanvas *__hidden this, struct GAME::RenderSurface *)",
+  "rva": 639072
+ },
+ {
+  "demangled": "public: class GAME::RenderSurface * GAME::GraphicsCanvas::GetPrimarySurface(void)const",
+  "name": "?GetPrimarySurface@GraphicsCanvas@GAME@@QEBAPEAVRenderSurface@2@XZ",
+  "proto": "struct GAME::RenderSurface *__fastcall(GAME::GraphicsCanvas *__hidden this)",
+  "rva": 639104
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::SetTargetSurface(class GAME::RenderSurface *)",
+  "name": "?SetTargetSurface@GraphicsCanvas@GAME@@QEAAXPEAVRenderSurface@2@@Z",
+  "proto": "void __fastcall(GAME::GraphicsCanvas *__hidden this, struct GAME::RenderSurface *)",
+  "rva": 639120
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::SetRenderTarget(int, class GAME::RenderSurface *)",
+  "name": "?SetRenderTarget@GraphicsCanvas@GAME@@QEAAXHPEAVRenderSurface@2@@Z",
+  "proto": "void __fastcall(GAME::GraphicsCanvas *__hidden this, int, struct GAME::RenderSurface *)",
+  "rva": 639216
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::SetDepthTarget(class GAME::RenderSurface *)",
+  "name": "?SetDepthTarget@GraphicsCanvas@GAME@@QEAAXPEAVRenderSurface@2@@Z",
+  "proto": "void __fastcall(GAME::GraphicsCanvas *__hidden this, struct GAME::RenderSurface *)",
+  "rva": 639248
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::Lightning2::GetTexture(int, class GAME::Name const &)const",
+  "name": "?GetTexture@Lightning2@GAME@@UEBAPEBVGraphicsTexture@2@HAEBVName@2@@Z",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::Lightning2 *__hidden this, int, const struct GAME::Name *)",
+  "rva": 639280
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::RenderShadedRect(class GAME::Rect const &, class GAME::Rect const &, class GAME::RenderTexture const *, class GAME::GraphicsShader2 const *, class GAME::Name const &, class GAME::Color const &, float)",
+  "name": "?RenderShadedRect@GraphicsCanvas@GAME@@QEAAXAEBVRect@2@0PEBVRenderTexture@2@PEBVGraphicsShader2@2@AEBVName@2@AEBVColor@2@M@Z",
+  "proto": "void(GAME::GraphicsCanvas *__hidden this, const struct GAME::Rect *, const struct GAME::Rect *, const struct GAME::RenderTexture *, const struct GAME::GraphicsShader2 *, const struct GAME::Name *, const struct GAME::Color *, float)",
+  "rva": 642320
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::RenderStyledRect(class GAME::Rect const &, class GAME::Rect const &, class GAME::RenderTexture const *, class GAME::Name const &, class GAME::Color const &, float)",
+  "name": "?RenderStyledRect@GraphicsCanvas@GAME@@QEAAXAEBVRect@2@0PEBVRenderTexture@2@AEBVName@2@AEBVColor@2@M@Z",
+  "proto": "void __fastcall(GAME::GraphicsCanvas *__hidden this, const struct GAME::Rect *, const struct GAME::Rect *, const struct GAME::RenderTexture *, const struct GAME::Name *, const struct GAME::Color *, float)",
+  "rva": 643008
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::RenderRect(class GAME::Rect const &, class GAME::Rect const &, class GAME::RenderTexture const *, class GAME::Color const &)",
+  "name": "?RenderRect@GraphicsCanvas@GAME@@QEAAXAEBVRect@2@0PEBVRenderTexture@2@AEBVColor@2@@Z",
+  "proto": "void __fastcall(GAME::GraphicsCanvas *__hidden this, const struct GAME::Rect *, const struct GAME::Rect *, const struct GAME::RenderTexture *, const struct GAME::Color *)",
+  "rva": 643088
+ },
+ {
+  "demangled": "public: class GAME::RenderSurface * GAME::GraphicsCanvas::CreateTemporaryTextureSurface(int, int, enum GAME::RenderTextureFormat, enum GAME::RenderTextureFormat, bool)",
+  "name": "?CreateTemporaryTextureSurface@GraphicsCanvas@GAME@@QEAAPEAVRenderSurface@2@HHW4RenderTextureFormat@2@0_N@Z",
+  "rva": 667456
+ },
+ {
+  "demangled": "public: class GAME::RenderSurface * GAME::GraphicsCanvas::CreateTextureSurface(int, int, enum GAME::RenderTextureFormat, enum GAME::RenderTextureFormat)",
+  "name": "?CreateTextureSurface@GraphicsCanvas@GAME@@QEAAPEAVRenderSurface@2@HHW4RenderTextureFormat@2@0@Z",
+  "rva": 667968
+ },
+ {
+  "demangled": "public: class GAME::RenderSurface * GAME::GraphicsCanvas::CreateTextureSurface(int, int, class GAME::RenderTexture const *, enum GAME::RenderTextureFormat)",
+  "name": "?CreateTextureSurface@GraphicsCanvas@GAME@@QEAAPEAVRenderSurface@2@HHPEBVRenderTexture@2@W4RenderTextureFormat@2@@Z",
+  "rva": 668016
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::DestroySurface(class GAME::RenderSurface *)",
+  "name": "?DestroySurface@GraphicsCanvas@GAME@@QEAAXPEAVRenderSurface@2@@Z",
+  "proto": "void __fastcall(GAME::GraphicsCanvas *__hidden this, struct GAME::RenderSurface *)",
+  "rva": 668032
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::ApplyAdjustment(class GAME::GraphicsShader2 const *, class GAME::GraphicsTexture const *, float)",
+  "name": "?ApplyAdjustment@GraphicsCanvas@GAME@@QEAAXPEBVGraphicsShader2@2@PEBVGraphicsTexture@2@M@Z",
+  "proto": "void __fastcall(GAME::GraphicsCanvas *__hidden this, const struct GAME::GraphicsShader2 *, const struct GAME::GraphicsTexture *, float)",
+  "rva": 668320
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::ApplyGlow(class GAME::RenderSurface *, float, float)",
+  "name": "?ApplyGlow@GraphicsCanvas@GAME@@QEAAXPEAVRenderSurface@2@MM@Z",
+  "proto": "void __fastcall(GAME::GraphicsCanvas *__hidden this, struct GAME::RenderSurface *, float, float)",
+  "rva": 670880
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::ApplyDepthOfField(class GAME::RenderTexture *, float, float, float, float)",
+  "name": "?ApplyDepthOfField@GraphicsCanvas@GAME@@QEAAXPEAVRenderTexture@2@MMMM@Z",
+  "proto": "void __usercall(GAME::GraphicsCanvas *__hidden this@<rcx>, struct GAME::RenderTexture *@<rdx>, float@<xmm2>, float@<xmm3>, float, float)",
+  "rva": 671632
+ },
+ {
+  "demangled": "public: void GAME::GraphicsCanvas::ApplySSAO(class GAME::RenderTexture *, float, float)",
+  "name": "?ApplySSAO@GraphicsCanvas@GAME@@QEAAXPEAVRenderTexture@2@MM@Z",
+  "proto": "void __fastcall(GAME::GraphicsCanvas *__hidden this, struct GAME::RenderTexture *, float, float)",
+  "rva": 674112
+ },
+ {
+  "demangled": "public: class GAME::RenderSurface * GAME::GraphicsCanvas::BlurFrameBuffer2(unsigned int, unsigned int, class GAME::Rect const &, enum GAME::RenderTextureFormat)",
+  "name": "?BlurFrameBuffer2@GraphicsCanvas@GAME@@QEAAPEAVRenderSurface@2@IIAEBVRect@2@W4RenderTextureFormat@2@@Z",
+  "rva": 682048
+ },
+ {
+  "demangled": "public: unsigned char const * GAME::GraphicsCursor::GetTextureData(void)const",
+  "name": "?GetTextureData@GraphicsCursor@GAME@@QEBAPEBEXZ",
+  "proto": "const unsigned __int8 *__fastcall(GAME::GraphicsCursor *__hidden this)",
+  "rva": 706640
+ },
+ {
+  "demangled": "private: void GAME::GraphicsDeferredRenderer::RenderDebugSurface(class GAME::Viewport const &, class GAME::RenderSurface *)",
+  "name": "?RenderDebugSurface@GraphicsDeferredRenderer@GAME@@AEAAXAEBVViewport@2@PEAVRenderSurface@2@@Z",
+  "proto": "void __fastcall(GAME::GraphicsDeferredRenderer *__hidden this, const struct GAME::Viewport *, struct GAME::RenderSurface *)",
+  "rva": 717392
+ },
+ {
+  "demangled": "private: void GAME::GraphicsFont2::ResetDynamicTexture(void)const",
+  "name": "?ResetDynamicTexture@GraphicsFont2@GAME@@AEBAXXZ",
+  "proto": "void __fastcall(GAME::GraphicsFont2 *__hidden this)",
+  "rva": 721760
+ },
+ {
+  "demangled": "public: class GAME::RenderTexture const * GAME::GraphicsFont2::GetTexture(void)const",
+  "name": "?GetTexture@GraphicsFont2@GAME@@QEBAPEBVRenderTexture@2@XZ",
+  "proto": "const struct GAME::RenderTexture *__fastcall(GAME::GraphicsFont2 *__hidden this)",
+  "rva": 731184
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::LineEffect2::GetTexture(int, class GAME::Name const &)const",
+  "name": "?GetTexture@LineEffect2@GAME@@UEBAPEBVGraphicsTexture@2@HAEBVName@2@@Z",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::LineEffect2 *__hidden this, int, const struct GAME::Name *)",
+  "rva": 785328
+ },
+ {
+  "demangled": "public: void GAME::GraphicsMTRenderer::SetBackgroundTexture(class GAME::GraphicsTexture const *)",
+  "name": "?SetBackgroundTexture@GraphicsMTRenderer@GAME@@QEAAXPEBVGraphicsTexture@2@@Z",
+  "proto": "void __fastcall(GAME::GraphicsMTRenderer *__hidden this, const struct GAME::GraphicsTexture *)",
+  "rva": 877152
+ },
+ {
+  "demangled": "public: class GAME::RenderTexture const * GAME::GraphicsMTRenderer::GetDepthTexture(void)const",
+  "name": "?GetDepthTexture@GraphicsMTRenderer@GAME@@QEBAPEBVRenderTexture@2@XZ",
+  "proto": "const struct GAME::RenderTexture *__fastcall(GAME::GraphicsMTRenderer *__hidden this)",
+  "rva": 879088
+ },
+ {
+  "demangled": "public: void GAME::GraphicsPrimitiveDrawer::SetTexture(unsigned int, class GAME::Name const &, class GAME::RenderTexture const *)",
+  "name": "?SetTexture@GraphicsPrimitiveDrawer@GAME@@QEAAXIAEBVName@2@PEBVRenderTexture@2@@Z",
+  "proto": "void __fastcall(GAME::GraphicsPrimitiveDrawer *__hidden this, unsigned int, const struct GAME::Name *, const struct GAME::RenderTexture *)",
+  "rva": 910752
+ },
+ {
+  "demangled": "public: void GAME::GraphicsPrimitiveDrawer::SetTexture0(class GAME::RenderTexture const *)",
+  "name": "?SetTexture0@GraphicsPrimitiveDrawer@GAME@@QEAAXPEBVRenderTexture@2@@Z",
+  "proto": "void __fastcall(GAME::GraphicsPrimitiveDrawer *__hidden this, const struct GAME::RenderTexture *)",
+  "rva": 910880
+ },
+ {
+  "demangled": "public: void GAME::GraphicsPrimitiveDrawer::SetTexture1(class GAME::RenderTexture const *)",
+  "name": "?SetTexture1@GraphicsPrimitiveDrawer@GAME@@QEAAXPEBVRenderTexture@2@@Z",
+  "proto": "void __fastcall(GAME::GraphicsPrimitiveDrawer *__hidden this, const struct GAME::RenderTexture *)",
+  "rva": 911056
+ },
+ {
+  "demangled": "public: bool GAME::GraphicsShader2::SetTexture(class GAME::Name const &, unsigned int, class GAME::RenderTexture const *)const",
+  "name": "?SetTexture@GraphicsShader2@GAME@@QEBA_NAEBVName@2@IPEBVRenderTexture@2@@Z",
+  "proto": "bool __fastcall(GAME::GraphicsShader2 *__hidden this, const struct GAME::Name *, unsigned int, const struct GAME::RenderTexture *)",
+  "rva": 946720
+ },
+ {
+  "demangled": "public: virtual GAME::GraphicsTexture::~GraphicsTexture(void)",
+  "name": "??1GraphicsTexture@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::GraphicsTexture *__hidden this)",
+  "rva": 963008
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::GraphicsTexture::GetDataLength(class GAME::File *)",
+  "name": "?GetDataLength@GraphicsTexture@GAME@@UEAAIPEAVFile@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::GraphicsTexture *__hidden this, struct GAME::File *)",
+  "rva": 963120
+ },
+ {
+  "demangled": "public: virtual enum GAME::Resource::InitResult GAME::GraphicsTexture::Initialize(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, void const *, int)",
+  "name": "?Initialize@GraphicsTexture@GAME@@UEAA?AW4InitResult@Resource@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBXH@Z",
+  "rva": 963536
+ },
+ {
+  "demangled": "public: virtual void GAME::GraphicsTexture::InitializeDefault(void)",
+  "name": "?InitializeDefault@GraphicsTexture@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::GraphicsTexture *__hidden this)",
+  "rva": 964192
+ },
+ {
+  "demangled": "public: virtual void GAME::GraphicsTexture::Destroy(void)",
+  "name": "?Destroy@GraphicsTexture@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::GraphicsTexture *__hidden this)",
+  "rva": 964416
+ },
+ {
+  "demangled": "public: bool GAME::GraphicsTexture::GetIsReadyToUse(void)const",
+  "name": "?GetIsReadyToUse@GraphicsTexture@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::GraphicsTexture *__hidden this)",
+  "rva": 964592
+ },
+ {
+  "demangled": "public: int GAME::GraphicsTexture::GetWidth(void)const",
+  "name": "?GetWidth@GraphicsTexture@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::GraphicsTexture *__hidden this)",
+  "rva": 964624
+ },
+ {
+  "demangled": "public: int GAME::GraphicsTexture::GetHeight(void)const",
+  "name": "?GetHeight@GraphicsTexture@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::GraphicsTexture *__hidden this)",
+  "rva": 964656
+ },
+ {
+  "demangled": "public: class GAME::Rect GAME::GraphicsTexture::GetRect(void)const",
+  "name": "?GetRect@GraphicsTexture@GAME@@QEBA?AVRect@2@XZ",
+  "rva": 964704
+ },
+ {
+  "demangled": "public: int GAME::GraphicsTexture::GetNumFrames(void)const",
+  "name": "?GetNumFrames@GraphicsTexture@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::GraphicsTexture *__hidden this)",
+  "rva": 964832
+ },
+ {
+  "demangled": "public: float GAME::GraphicsTexture::GetFrameRate(void)const",
+  "name": "?GetFrameRate@GraphicsTexture@GAME@@QEBAMXZ",
+  "proto": "float __fastcall(GAME::GraphicsTexture *__hidden this)",
+  "rva": 964880
+ },
+ {
+  "demangled": "public: class GAME::RenderTexture const * GAME::GraphicsTexture::GetTexture(void)const",
+  "name": "?GetTexture@GraphicsTexture@GAME@@QEBAPEBVRenderTexture@2@XZ",
+  "proto": "const struct GAME::RenderTexture *__fastcall(GAME::GraphicsTexture *__hidden this)",
+  "rva": 964912
+ },
+ {
+  "demangled": "public: class GAME::RenderTexture const * GAME::GraphicsTexture::GetTexture(int)const",
+  "name": "?GetTexture@GraphicsTexture@GAME@@QEBAPEBVRenderTexture@2@H@Z",
+  "proto": "const struct GAME::RenderTexture *__fastcall(GAME::GraphicsTexture *__hidden this, int)",
+  "rva": 965056
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::GraphicsTexture::GetSystemMemoryUsage(void)const",
+  "name": "?GetSystemMemoryUsage@GraphicsTexture@GAME@@UEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::GraphicsTexture *__hidden this)",
+  "rva": 965136
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::GraphicsTexture::GetVideoMemoryUsage(void)const",
+  "name": "?GetVideoMemoryUsage@GraphicsTexture@GAME@@UEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::GraphicsTexture *__hidden this)",
+  "rva": 965264
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::GraphicsTexture::GetDebugInfo(void)const",
+  "name": "?GetDebugInfo@GraphicsTexture@GAME@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 965424
+ },
+ {
+  "demangled": "public: enum GAME::PhysicsSurface GAME::PhysicsObject2::PhysicsGetSurfaceType(int)",
+  "name": "?PhysicsGetSurfaceType@PhysicsObject2@GAME@@QEAA?AW4PhysicsSurface@2@H@Z",
+  "rva": 1061008
+ },
+ {
+  "demangled": "public: virtual void GAME::PointDisturbance::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface, bool)const",
+  "name": "?GetIntersection@PointDisturbance@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "rva": 1113584
+ },
+ {
+  "demangled": "public: virtual void GAME::GridRegion::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface, float)const",
+  "name": "?GetIntersection@GridRegion@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@M@Z",
+  "rva": 1135424
+ },
+ {
+  "demangled": "public: bool GAME::GridSystem::GetFeatureTexturesOverriden(unsigned int)const",
+  "name": "?GetFeatureTexturesOverriden@GridSystem@GAME@@QEBA_NI@Z",
+  "proto": "bool __fastcall(GAME::GridSystem *__hidden this, unsigned int)",
+  "rva": 1168560
+ },
+ {
+  "demangled": "public: GAME::Image::Image(void)",
+  "name": "??0Image@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::Image *__hidden this)",
+  "rva": 1169360
+ },
+ {
+  "demangled": "public: class GAME::Image & GAME::Image::operator=(class GAME::Image const &)",
+  "name": "??4Image@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 1169392
+ },
+ {
+  "demangled": "public: void GAME::Image::Create(unsigned int, unsigned int, enum GAME::Image::Format, void const *)",
+  "name": "?Create@Image@GAME@@QEAAXIIW4Format@12@PEBX@Z",
+  "rva": 1169440
+ },
+ {
+  "demangled": "public: void GAME::Image::Destroy(void)",
+  "name": "?Destroy@Image@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Image *__hidden this)",
+  "rva": 1169616
+ },
+ {
+  "demangled": "public: enum GAME::Image::Error GAME::Image::Load(char const *, enum GAME::Image::Format)",
+  "name": "?Load@Image@GAME@@QEAA?AW4Error@12@PEBDW4Format@12@@Z",
+  "rva": 1169648
+ },
+ {
+  "demangled": "public: enum GAME::Image::Error GAME::Image::Load(void const *, unsigned int, enum GAME::Image::Format)",
+  "name": "?Load@Image@GAME@@QEAA?AW4Error@12@PEBXIW4Format@12@@Z",
+  "rva": 1170080
+ },
+ {
+  "demangled": "public: enum GAME::Image::Error GAME::Image::Save(char const *, enum GAME::Image::FileFormat)",
+  "name": "?Save@Image@GAME@@QEAA?AW4Error@12@PEBDW4FileFormat@12@@Z",
+  "rva": 1170496
+ },
+ {
+  "demangled": "public: bool GAME::Image::WriteTGA(class GAME::BinaryWriter &)const",
+  "name": "?WriteTGA@Image@GAME@@QEBA_NAEAVBinaryWriter@2@@Z",
+  "proto": "bool __fastcall(GAME::Image *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 1170816
+ },
+ {
+  "demangled": "public: void GAME::Image::FlipHorizontally(void)",
+  "name": "?FlipHorizontally@Image@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Image *__hidden this)",
+  "rva": 1173120
+ },
+ {
+  "demangled": "public: void GAME::Image::FlipVertically(void)",
+  "name": "?FlipVertically@Image@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Image *__hidden this)",
+  "rva": 1173312
+ },
+ {
+  "demangled": "public: void GAME::Image::FlipDiagonally(void)",
+  "name": "?FlipDiagonally@Image@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Image *__hidden this)",
+  "rva": 1173504
+ },
+ {
+  "demangled": "public: unsigned int GAME::Image::GetPitch(void)const",
+  "name": "?GetPitch@Image@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Image *__hidden this)",
+  "rva": 1173680
+ },
+ {
+  "demangled": "public: bool GAME::Image::ChangeFormat(enum GAME::Image::Format)",
+  "name": "?ChangeFormat@Image@GAME@@QEAA_NW4Format@12@@Z",
+  "rva": 1173696
+ },
+ {
+  "demangled": "public: virtual GAME::Image::~Image(void)",
+  "name": "??1Image@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::Image *__hidden this)",
+  "rva": 1174416
+ },
+ {
+  "demangled": "public: virtual GAME::ImageResource::~ImageResource(void)",
+  "name": "??1ImageResource@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ImageResource *__hidden this)",
+  "rva": 1174704
+ },
+ {
+  "demangled": "public: virtual enum GAME::Resource::InitResult GAME::ImageResource::Initialize(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, void const *, int)",
+  "name": "?Initialize@ImageResource@GAME@@UEAA?AW4InitResult@Resource@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBXH@Z",
+  "rva": 1174784
+ },
+ {
+  "demangled": "public: virtual void GAME::ImageResource::Destroy(void)",
+  "name": "?Destroy@ImageResource@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ImageResource *__hidden this)",
+  "rva": 1174848
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::ImageResource::GetSystemMemoryUsage(void)const",
+  "name": "?GetSystemMemoryUsage@ImageResource@GAME@@UEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::ImageResource *__hidden this)",
+  "rva": 1174912
+ },
+ {
+  "demangled": "public: int GAME::ImageResource::GetChannels(void)const",
+  "name": "?GetChannels@ImageResource@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::ImageResource *__hidden this)",
+  "rva": 1174944
+ },
+ {
+  "demangled": "public: void GAME::Level::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface, class GAME::Entity * *, float, class GAME::Entity const *, bool)const",
+  "name": "?GetIntersection@Level@GAME@@QEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@PEAPEAVEntity@2@MPEBV62@_N@Z",
+  "rva": 1239328
+ },
+ {
+  "demangled": "public: virtual void GAME::Light::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface, bool)const",
+  "name": "?GetIntersection@Light@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "rva": 1263536
+ },
+ {
+  "demangled": "public: void GAME::LineEffect::SetTexture(char const *)",
+  "name": "?SetTexture@LineEffect@GAME@@QEAAXPEBD@Z",
+  "proto": "void(GAME::LineEffect *__hidden this, const char *)",
+  "rva": 1279024
+ },
+ {
+  "demangled": "public: virtual enum GAME::PhysicsSurface GAME::WaterLayer::PhysicsGetSurfaceType(int)",
+  "name": "?PhysicsGetSurfaceType@WaterLayer@GAME@@UEAA?AW4PhysicsSurface@2@H@Z",
+  "rva": 1315184
+ },
+ {
+  "demangled": "public: unsigned short const * GAME::LocalizationManager::GetFlagTextureName(int)const",
+  "name": "?GetFlagTextureName@LocalizationManager@GAME@@QEBAPEBGH@Z",
+  "proto": "const unsigned __int16 *__fastcall(GAME::LocalizationManager *__hidden this, int)",
+  "rva": 1317584
+ },
+ {
+  "demangled": "public: GAME::NoiseTexture::NoiseTexture(void)",
+  "name": "??0NoiseTexture@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::NoiseTexture *__hidden this)",
+  "rva": 1552640
+ },
+ {
+  "demangled": "public: virtual GAME::NoiseTexture::~NoiseTexture(void)",
+  "name": "??1NoiseTexture@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::NoiseTexture *__hidden this)",
+  "rva": 1552720
+ },
+ {
+  "demangled": "public: void GAME::NoiseTexture::ReleaseRenderSurface(void)",
+  "name": "?ReleaseRenderSurface@NoiseTexture@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::NoiseTexture *__hidden this)",
+  "rva": 1553072
+ },
+ {
+  "demangled": "public: void GAME::NoiseTexture::InitalizeSurface(void)",
+  "name": "?InitalizeSurface@NoiseTexture@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::NoiseTexture *__hidden this)",
+  "rva": 1553120
+ },
+ {
+  "demangled": "public: void GAME::NoiseTexture::UpdateLayers(unsigned int)",
+  "name": "?UpdateLayers@NoiseTexture@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::NoiseTexture *__hidden this, unsigned int)",
+  "rva": 1553232
+ },
+ {
+  "demangled": "public: void GAME::NoiseTexture::SetShaderParams(class GAME::GraphicsShader2 const *, class GAME::RenderTexture * *, int)const",
+  "name": "?SetShaderParams@NoiseTexture@GAME@@QEBAXPEBVGraphicsShader2@2@PEAPEAVRenderTexture@2@H@Z",
+  "proto": "void(GAME::NoiseTexture *__hidden this, const struct GAME::GraphicsShader2 *, struct GAME::RenderTexture **, int)",
+  "rva": 1553440
+ },
+ {
+  "demangled": "public: bool GAME::NoiseTexture::IsNormalMap(void)const",
+  "name": "?IsNormalMap@NoiseTexture@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::NoiseTexture *__hidden this)",
+  "rva": 1556192
+ },
+ {
+  "demangled": "public: class GAME::RenderTexture const * GAME::NoiseTexture::GetTexture(void)const",
+  "name": "?GetTexture@NoiseTexture@GAME@@QEBAPEBVRenderTexture@2@XZ",
+  "proto": "const struct GAME::RenderTexture *__fastcall(GAME::NoiseTexture *__hidden this)",
+  "rva": 1556208
+ },
+ {
+  "demangled": "public: bool GAME::NoiseTexture::GetNeedsUpdate(void)const",
+  "name": "?GetNeedsUpdate@NoiseTexture@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::NoiseTexture *__hidden this)",
+  "rva": 1556240
+ },
+ {
+  "demangled": "public: void GAME::NoiseTexture::SetNeedsUpdate(bool)const",
+  "name": "?SetNeedsUpdate@NoiseTexture@GAME@@QEBAX_N@Z",
+  "proto": "void __fastcall(GAME::NoiseTexture *__hidden this, bool)",
+  "rva": 1556256
+ },
+ {
+  "demangled": "public: class GAME::RenderTexture * GAME::Region::GetMinimapImage(bool)",
+  "name": "?GetMinimapImage@Region@GAME@@QEAAPEAVRenderTexture@2@_N@Z",
+  "proto": "struct GAME::RenderTexture *__fastcall(GAME::Region *__hidden this, bool)",
+  "rva": 1639472
+ },
+ {
+  "demangled": "public: void GAME::Region::ReleaseMinimapImage(void)",
+  "name": "?ReleaseMinimapImage@Region@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Region *__hidden this)",
+  "rva": 1640016
+ },
+ {
+  "demangled": "public: virtual GAME::RenderSurface::~RenderSurface(void)",
+  "name": "??1RenderSurface@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::RenderSurface *__hidden this)",
+  "rva": 1669872
+ },
+ {
+  "demangled": "public: virtual GAME::RenderTexture::~RenderTexture(void)",
+  "name": "??1RenderTexture@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::RenderTexture *__hidden this)",
+  "rva": 1670096
+ },
+ {
+  "demangled": "public: void const * GAME::SoundResource::GetSoundImage(bool)const",
+  "name": "?GetSoundImage@SoundResource@GAME@@QEBAPEBX_N@Z",
+  "proto": "const void *__fastcall(GAME::SoundResource *__hidden this, bool)",
+  "rva": 1806880
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::Terrain::GetNumTextureLayers(void)const",
+  "name": "?GetNumTextureLayers@Terrain@GAME@@UEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Terrain *__hidden this)",
+  "rva": 1844016
+ },
+ {
+  "demangled": "public: virtual class GAME::RenderTexture const * GAME::Terrain::GetLayerOpacityTexture(unsigned int)const",
+  "name": "?GetLayerOpacityTexture@Terrain@GAME@@UEBAPEBVRenderTexture@2@I@Z",
+  "proto": "const struct GAME::RenderTexture *__fastcall(GAME::Terrain *__hidden this, unsigned int)",
+  "rva": 1844096
+ },
+ {
+  "demangled": "public: void GAME::TerrainBase::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface, float)const",
+  "name": "?GetIntersection@TerrainBase@GAME@@QEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@M@Z",
+  "rva": 1856896
+ },
+ {
+  "demangled": "public: enum GAME::PhysicsSurface GAME::TerrainType::GetSurface(void)const",
+  "name": "?GetSurface@TerrainType@GAME@@QEBA?AW4PhysicsSurface@2@XZ",
+  "rva": 1928080
+ },
+ {
+  "demangled": "public: void GAME::TerrainType::LoadTextures(void)",
+  "name": "?LoadTextures@TerrainType@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::TerrainType *__hidden this)",
+  "rva": 1930368
+ },
+ {
+  "demangled": "public: unsigned int GAME::TerrainType::GetNumTextures(void)const",
+  "name": "?GetNumTextures@TerrainType@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::TerrainType *__hidden this)",
+  "rva": 1931312
+ },
+ {
+  "demangled": "public: class GAME::GraphicsTexture const * GAME::TerrainType::GetTexture(unsigned int)const",
+  "name": "?GetTexture@TerrainType@GAME@@QEBAPEBVGraphicsTexture@2@I@Z",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::TerrainType *__hidden this, unsigned int)",
+  "rva": 1931344
+ },
+ {
+  "demangled": "public: class GAME::GraphicsTexture const * GAME::TerrainType::GetBumpMapTexture(unsigned int)const",
+  "name": "?GetBumpMapTexture@TerrainType@GAME@@QEBAPEBVGraphicsTexture@2@I@Z",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::TerrainType *__hidden this, unsigned int)",
+  "rva": 1931376
+ },
+ {
+  "demangled": "public: class GAME::GraphicsTexture const * GAME::TerrainType::GetHeightMapTexture(void)const",
+  "name": "?GetHeightMapTexture@TerrainType@GAME@@QEBAPEBVGraphicsTexture@2@XZ",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::TerrainType *__hidden this)",
+  "rva": 1931408
+ },
+ {
+  "demangled": "public: int GAME::TerrainType::GetRandomTexture(int)",
+  "name": "?GetRandomTexture@TerrainType@GAME@@QEAAHH@Z",
+  "proto": "__int64 __fastcall(GAME::TerrainType *__hidden this, int)",
+  "rva": 1931984
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::TrailEffect::GetTexture(int, class GAME::Name const &)const",
+  "name": "?GetTexture@TrailEffect@GAME@@UEBAPEBVGraphicsTexture@2@HAEBVName@2@@Z",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::TrailEffect *__hidden this, int, const struct GAME::Name *)",
+  "rva": 1981040
+ },
+ {
+  "demangled": "public: bool GAME::Water::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface, float)const",
+  "name": "?GetIntersection@Water@GAME@@QEBA_NAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@M@Z",
+  "proto": "bool __high(const struct GAME::Ray *, struct GAME::Intersection *, enum GAME::PhysicsSurface, float)",
+  "rva": 2023968
+ },
+ {
+  "demangled": "public: void GAME::WaterLayer::CalcSurfaceVelocity(class GAME::Vec3 &)const",
+  "name": "?CalcSurfaceVelocity@WaterLayer@GAME@@QEBAXAEAVVec3@2@@Z",
+  "proto": "void __fastcall(GAME::WaterLayer *__hidden this, struct GAME::Vec3 *)",
+  "rva": 2048176
+ },
+ {
+  "demangled": "public: void GAME::WaterObject::ResetReflectionSurface(void)",
+  "name": "?ResetReflectionSurface@WaterObject@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::WaterObject *__hidden this)",
+  "rva": 2050720
+ },
+ {
+  "demangled": "public: void GAME::WaterPath::CalcSurfaceVelocity(unsigned int, float, class GAME::Vec3 &)const",
+  "name": "?CalcSurfaceVelocity@WaterPath@GAME@@QEBAXIMAEAVVec3@2@@Z",
+  "proto": "void __fastcall(GAME::WaterPath *__hidden this, unsigned int, float, struct GAME::Vec3 *)",
+  "rva": 2055088
+ },
+ {
+  "demangled": "public: class GAME::RenderTexture const * GAME::WaterRenderInterface::GetDefaultReflectionTexture(void)const",
+  "name": "?GetDefaultReflectionTexture@WaterRenderInterface@GAME@@QEBAPEBVRenderTexture@2@XZ",
+  "proto": "const struct GAME::RenderTexture *__fastcall(GAME::WaterRenderInterface *__hidden this)",
+  "rva": 2063776
+ },
+ {
+  "demangled": "public: void GAME::WaterType::ReloadTextures(void)",
+  "name": "?ReloadTextures@WaterType@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::WaterType *__hidden this)",
+  "rva": 2085696
+ },
+ {
+  "demangled": "public: unsigned int GAME::WaterType::GetNumTextures(void)const",
+  "name": "?GetNumTextures@WaterType@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::WaterType *__hidden this)",
+  "rva": 2088784
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::WaterType::GetTextureName(unsigned int)const",
+  "name": "?GetTextureName@WaterType@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 2088816
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::WaterType::GetTextureFile(unsigned int)const",
+  "name": "?GetTextureFile@WaterType@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 2088832
+ },
+ {
+  "demangled": "public: void GAME::WaterType::AddTexture(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?AddTexture@WaterType@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0@Z",
+  "rva": 2088864
+ },
+ {
+  "demangled": "public: void GAME::WaterType::RemoveTexture(unsigned int)",
+  "name": "?RemoveTexture@WaterType@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::WaterType *__hidden this, unsigned int)",
+  "rva": 2089232
+ },
+ {
+  "demangled": "public: void GAME::WaterType::ClearTextures(void)",
+  "name": "?ClearTextures@WaterType@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::WaterType *__hidden this)",
+  "rva": 2089344
+ },
+ {
+  "demangled": "public: void GAME::WaterType::SetTexture(unsigned int, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?SetTexture@WaterType@GAME@@QEAAXIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0@Z",
+  "rva": 2089360
+ },
+ {
+  "demangled": "public: class GAME::GraphicsTexture const * GAME::WaterType::GetSplashTexture(int)const",
+  "name": "?GetSplashTexture@WaterType@GAME@@QEBAPEBVGraphicsTexture@2@H@Z",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::WaterType *__hidden this, int)",
+  "rva": 2089472
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::WaterType::BodySplashTexture(void)const",
+  "name": "?BodySplashTexture@WaterType@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2089488
+ },
+ {
+  "demangled": "public: class GAME::GraphicsTexture const * GAME::WeatherManager::GetTexture(int)const",
+  "name": "?GetTexture@WeatherManager@GAME@@QEBAPEBVGraphicsTexture@2@H@Z",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::WeatherManager *__hidden this, int)",
+  "rva": 2120432
+ },
+ {
+  "demangled": "public: void GAME::World::ReleaseMinimapImages(void)",
+  "name": "?ReleaseMinimapImages@World@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::World *__hidden this)",
+  "rva": 2174096
+ },
+ {
+  "demangled": "public: enum GAME::PhysicsSurface GAME::World::GetSurfaceTypeBelow(class GAME::Entity *)const",
+  "name": "?GetSurfaceTypeBelow@World@GAME@@QEBA?AW4PhysicsSurface@2@PEAVEntity@2@@Z",
+  "rva": 2180768
+ },
+ {
+  "demangled": "public: void GAME::World::GetIntersection(class GAME::WorldRay const &, class GAME::WorldIntersection &, enum GAME::PhysicsSurface, bool, float, bool)const",
+  "name": "?GetIntersection@World@GAME@@QEBAXAEBVWorldRay@2@AEAVWorldIntersection@2@W4PhysicsSurface@2@_NM3@Z",
+  "rva": 2180912
+ },
+ {
+  "demangled": "protected: void GAME::World::GetIntersectionThroughPortals(class GAME::Region *, class GAME::Ray const &, class GAME::WorldIntersection &, enum GAME::PhysicsSurface, bool)const",
+  "name": "?GetIntersectionThroughPortals@World@GAME@@IEBAXPEAVRegion@2@AEBVRay@2@AEAVWorldIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "proto": "void __high(struct GAME::Region *, const struct GAME::Ray *, struct GAME::WorldIntersection *, enum GAME::PhysicsSurface, bool)",
+  "rva": 2182096
+ },
+ {
+  "demangled": "public: class GAME::WorldVec3 GAME::WorldCamera::GetImagePoint(class GAME::Vec2 const &, class GAME::Viewport const &)const",
+  "name": "?GetImagePoint@WorldCamera@GAME@@QEBA?AVWorldVec3@2@AEBVVec2@2@AEBVViewport@2@@Z",
+  "rva": 2215824
+ },
+ {
+  "demangled": "public: class GAME::WorldRay GAME::WorldCamera::GetRayThroughImagePoint(class GAME::Vec2 const &, class GAME::Viewport const &)const",
+  "name": "?GetRayThroughImagePoint@WorldCamera@GAME@@QEBA?AVWorldRay@2@AEBVVec2@2@AEBVViewport@2@@Z",
+  "rva": 2217392
+ }
+]

@@ -1,0 +1,484 @@
+[
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::SkillProfile::GetUpBitmapName(void)const",
+  "name": "?GetUpBitmapName@SkillProfile@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 83856
+ },
+ {
+  "demangled": "public: virtual char const * GAME::HotSlotOption::GetRoundBitmapNameUp(void)",
+  "name": "?GetRoundBitmapNameUp@HotSlotOption@GAME@@UEAAPEBDXZ",
+  "proto": "const char *__fastcall(GAME::HotSlotOption *__hidden this)",
+  "rva": 88224
+ },
+ {
+  "demangled": "public: void GAME::AmbientShadow::SetTexture(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?SetTexture@AmbientShadow@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 116608
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::AmbientShadow::GetTexture(int, class GAME::Name const &)const",
+  "name": "?GetTexture@AmbientShadow@GAME@@UEBAPEBVGraphicsTexture@2@HAEBVName@2@@Z",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::AmbientShadow *__hidden this, int, const struct GAME::Name *)",
+  "rva": 116848
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::Armor::GetGenderBaseTexture(enum GAME::Character_Gender)const",
+  "name": "?GetGenderBaseTexture@Armor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@W4Character_Gender@2@@Z",
+  "rva": 169040
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::Armor::GetGenderBumpTexture(enum GAME::Character_Gender)const",
+  "name": "?GetGenderBumpTexture@Armor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@W4Character_Gender@2@@Z",
+  "rva": 169168
+ },
+ {
+  "demangled": "protected: virtual bool GAME::Armor::HasMatchingBaseTexture(unsigned int)const",
+  "name": "?HasMatchingBaseTexture@Armor@GAME@@MEBA_NI@Z",
+  "proto": "bool __fastcall(GAME::Armor *__hidden this, unsigned int)",
+  "rva": 169712
+ },
+ {
+  "demangled": "protected: virtual bool GAME::Armor::HasMatchingBumpTexture(unsigned int)const",
+  "name": "?HasMatchingBumpTexture@Armor@GAME@@MEBA_NI@Z",
+  "proto": "bool __fastcall(GAME::Armor *__hidden this, unsigned int)",
+  "rva": 170384
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::ArmorJewelry::GetUIBitmapOverlay(void)const",
+  "name": "?GetUIBitmapOverlay@ArmorJewelry@GAME@@UEBAPEBVGraphicsTexture@2@XZ",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::ArmorJewelry *__hidden this)",
+  "rva": 178960
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::Character::GetDissolveTexture(void)const",
+  "name": "?GetDissolveTexture@Character@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 318352
+ },
+ {
+  "demangled": "public: void GAME::Character::PlayBodyFallSound(enum GAME::PhysicsSurface)",
+  "name": "?PlayBodyFallSound@Character@GAME@@QEAAXW4PhysicsSurface@2@@Z",
+  "rva": 321808
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::Monster::GetAmbushDissolveTexture(void)const",
+  "name": "?GetAmbushDissolveTexture@Monster@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 1066752
+ },
+ {
+  "demangled": "public: void GAME::OrmenosDropZone::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface)const",
+  "name": "?GetIntersection@OrmenosDropZone@GAME@@QEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@@Z",
+  "rva": 1189216
+ },
+ {
+  "demangled": "protected: virtual void GAME::CursorHandlerTransmute::CreateBitmap(void)",
+  "name": "?CreateBitmap@CursorHandlerTransmute@GAME@@MEAAXXZ",
+  "proto": "void __fastcall(GAME::CursorHandlerTransmute *__hidden this)",
+  "rva": 1338336
+ },
+ {
+  "demangled": "public: virtual void GAME::Destructible::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface, bool)const",
+  "name": "?GetIntersection@Destructible@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "rva": 1902128
+ },
+ {
+  "demangled": "protected: void GAME::Destructible::PlayBodyFallSound(enum GAME::PhysicsSurface)",
+  "name": "?PlayBodyFallSound@Destructible@GAME@@IEAAXW4PhysicsSurface@2@@Z",
+  "rva": 1903472
+ },
+ {
+  "demangled": "public: virtual void GAME::Fx::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface, bool)const",
+  "name": "?GetIntersection@Fx@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "rva": 2232512
+ },
+ {
+  "demangled": "public: class GAME::GraphicsTexture const * GAME::GameEngine::GetAffinityBitmap(enum GAME::AffinityType)const",
+  "name": "?GetAffinityBitmap@GameEngine@GAME@@QEBAPEBVGraphicsTexture@2@W4AffinityType@2@@Z",
+  "rva": 2427904
+ },
+ {
+  "demangled": "public: GAME::GameTextLine::GameTextLine(enum GAME::GameTextClass, class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &, bool, class GAME::GraphicsTexture const *, float)",
+  "name": "??0GameTextLine@GAME@@QEAA@W4GameTextClass@1@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_NPEBVGraphicsTexture@1@M@Z",
+  "rva": 2531792
+ },
+ {
+  "demangled": "public: GAME::GameTextLine::GameTextLine(enum GAME::GameTextClass, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class GAME::GraphicsTexture const *, float)",
+  "name": "??0GameTextLine@GAME@@QEAA@W4GameTextClass@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBVGraphicsTexture@1@M@Z",
+  "rva": 2531888
+ },
+ {
+  "demangled": "public: GAME::GameTextString::GameTextString(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &, bool, int, class GAME::GraphicsTexture const *, float)",
+  "name": "??0GameTextString@GAME@@QEAA@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@3@_NHPEBVGraphicsTexture@1@M@Z",
+  "proto": "__int64 __usercall@<rax>(GAME::GameTextString *this@<rcx>, int, __int64, int)",
+  "rva": 2546480
+ },
+ {
+  "demangled": "public: virtual char const * GAME::HotSlotOptionPotion::GetBitmapNameUp(void)",
+  "name": "?GetBitmapNameUp@HotSlotOptionPotion@GAME@@UEAAPEBDXZ",
+  "proto": "const char *__fastcall(GAME::HotSlotOptionPotion *__hidden this)",
+  "rva": 2561920
+ },
+ {
+  "demangled": "public: virtual char const * GAME::HotSlotOptionPotion::GetBitmapNameDown(void)",
+  "name": "?GetBitmapNameDown@HotSlotOptionPotion@GAME@@UEAAPEBDXZ",
+  "proto": "const char *__fastcall(GAME::HotSlotOptionPotion *__hidden this)",
+  "rva": 2561984
+ },
+ {
+  "demangled": "public: virtual char const * GAME::HotSlotOptionScroll::GetBitmapNameUp(void)",
+  "name": "?GetBitmapNameUp@HotSlotOptionScroll@GAME@@UEAAPEBDXZ",
+  "proto": "const char *__fastcall(GAME::HotSlotOptionScroll *__hidden this)",
+  "rva": 2565296
+ },
+ {
+  "demangled": "public: virtual char const * GAME::HotSlotOptionScroll::GetBitmapNameDown(void)",
+  "name": "?GetBitmapNameDown@HotSlotOptionScroll@GAME@@UEAAPEBDXZ",
+  "proto": "const char *__fastcall(GAME::HotSlotOptionScroll *__hidden this)",
+  "rva": 2565312
+ },
+ {
+  "demangled": "public: virtual char const * GAME::HotSlotOptionSkill::GetBitmapNameUp(void)",
+  "name": "?GetBitmapNameUp@HotSlotOptionSkill@GAME@@UEAAPEBDXZ",
+  "proto": "const char *__fastcall(GAME::HotSlotOptionSkill *__hidden this)",
+  "rva": 2568704
+ },
+ {
+  "demangled": "public: virtual char const * GAME::HotSlotOptionSkill::GetBitmapNameDown(void)",
+  "name": "?GetBitmapNameDown@HotSlotOptionSkill@GAME@@UEAAPEBDXZ",
+  "proto": "const char *__fastcall(GAME::HotSlotOptionSkill *__hidden this)",
+  "rva": 2568832
+ },
+ {
+  "demangled": "public: virtual char const * GAME::HotSlotOptionSkill::GetRoundBitmapNameUp(void)",
+  "name": "?GetRoundBitmapNameUp@HotSlotOptionSkill@GAME@@UEAAPEBDXZ",
+  "proto": "const char *__fastcall(GAME::HotSlotOptionSkill *__hidden this)",
+  "rva": 2568960
+ },
+ {
+  "demangled": "public: virtual char const * GAME::HotSlotOptionSkill::GetRoundBitmapNameDown(void)",
+  "name": "?GetRoundBitmapNameDown@HotSlotOptionSkill@GAME@@UEAAPEBDXZ",
+  "proto": "const char *__fastcall(GAME::HotSlotOptionSkill *__hidden this)",
+  "rva": 2569088
+ },
+ {
+  "demangled": "public: virtual void GAME::Item::PlayDropSoundWorld(enum GAME::PhysicsSurface)",
+  "name": "?PlayDropSoundWorld@Item@GAME@@UEAAXW4PhysicsSurface@2@@Z",
+  "rva": 2605232
+ },
+ {
+  "demangled": "public: virtual void GAME::Item::GetUIBitmapText(class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> &)const",
+  "name": "?GetUIBitmapText@Item@GAME@@UEBAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 2605424
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::Item::GetSymbolBitmapName(void)const",
+  "name": "?GetSymbolBitmapName@Item@GAME@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2605536
+ },
+ {
+  "demangled": "protected: virtual bool GAME::Item::HasMatchingBaseTexture(unsigned int)const",
+  "name": "?HasMatchingBaseTexture@Item@GAME@@MEBA_NI@Z",
+  "proto": "bool __fastcall(GAME::Item *__hidden this, unsigned int)",
+  "rva": 2617568
+ },
+ {
+  "demangled": "protected: virtual bool GAME::Item::HasMatchingBumpTexture(unsigned int)const",
+  "name": "?HasMatchingBumpTexture@Item@GAME@@MEBA_NI@Z",
+  "proto": "bool __fastcall(GAME::Item *__hidden this, unsigned int)",
+  "rva": 2617840
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::OneShot::GetBitmap(void)const",
+  "name": "?GetBitmap@OneShot@GAME@@UEBAPEBVGraphicsTexture@2@XZ",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::OneShot *__hidden this)",
+  "rva": 2622816
+ },
+ {
+  "demangled": "public: virtual void GAME::OneShot::GetBitmapName(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &)const",
+  "name": "?GetBitmapName@OneShot@GAME@@UEBAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2622832
+ },
+ {
+  "demangled": "protected: virtual class GAME::GraphicsTexture const * GAME::ItemArtifactFormula::GetBitmap(void)const",
+  "name": "?GetBitmap@ItemArtifactFormula@GAME@@MEBAPEBVGraphicsTexture@2@XZ",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::ItemArtifactFormula *__hidden this)",
+  "rva": 2637680
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::ItemArtifactFormula::GetReagentBaseBitmapName(void)const",
+  "name": "?GetReagentBaseBitmapName@ItemArtifactFormula@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2646544
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::ItemArtifactFormula::GetReagent1BitmapName(void)const",
+  "name": "?GetReagent1BitmapName@ItemArtifactFormula@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2646608
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::ItemArtifactFormula::GetReagent2BitmapName(void)const",
+  "name": "?GetReagent2BitmapName@ItemArtifactFormula@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2646672
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::ItemArtifactFormula::GetReagent3BitmapName(void)const",
+  "name": "?GetReagent3BitmapName@ItemArtifactFormula@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2646736
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::ItemArtifactFormula::GetReagent4BitmapName(void)const",
+  "name": "?GetReagent4BitmapName@ItemArtifactFormula@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2646800
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::ItemArtifactFormula::GetReagent5BitmapName(void)const",
+  "name": "?GetReagent5BitmapName@ItemArtifactFormula@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2646864
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::ItemArtifactFormula::GetReagent6BitmapName(void)const",
+  "name": "?GetReagent6BitmapName@ItemArtifactFormula@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2646928
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::ItemTransmuterSet::GetBitmap(void)const",
+  "name": "?GetBitmap@ItemTransmuterSet@GAME@@UEBAPEBVGraphicsTexture@2@XZ",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::ItemTransmuterSet *__hidden this)",
+  "rva": 2662976
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::ItemDifficultyUnlock::GetBitmap(void)const",
+  "name": "?GetBitmap@ItemDifficultyUnlock@GAME@@UEBAPEBVGraphicsTexture@2@XZ",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::ItemDifficultyUnlock *__hidden this)",
+  "rva": 2670192
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemDifficultyUnlock::GetBitmapName(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &)const",
+  "name": "?GetBitmapName@ItemDifficultyUnlock@GAME@@UEBAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2670208
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::ItemEnchantment::GetBitmap(void)const",
+  "name": "?GetBitmap@ItemEnchantment@GAME@@UEBAPEBVGraphicsTexture@2@XZ",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::ItemEnchantment *__hidden this)",
+  "rva": 2679008
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemEnchantment::GetBitmapName(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &)const",
+  "name": "?GetBitmapName@ItemEnchantment@GAME@@UEBAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2679024
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::ItemEquipment::GetBitmap(void)const",
+  "name": "?GetBitmap@ItemEquipment@GAME@@UEBAPEBVGraphicsTexture@2@XZ",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::ItemEquipment *__hidden this)",
+  "rva": 2692992
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemEquipment::GetBitmapName(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &)const",
+  "name": "?GetBitmapName@ItemEquipment@GAME@@UEBAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2693040
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::ItemEquipment::GetUIBitmapOverlay(void)const",
+  "name": "?GetUIBitmapOverlay@ItemEquipment@GAME@@UEBAPEBVGraphicsTexture@2@XZ",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::ItemEquipment *__hidden this)",
+  "rva": 2693104
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::ItemFactionBooster::GetBitmap(void)const",
+  "name": "?GetBitmap@ItemFactionBooster@GAME@@UEBAPEBVGraphicsTexture@2@XZ",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::ItemFactionBooster *__hidden this)",
+  "rva": 2721392
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemFactionBooster::GetBitmapName(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &)const",
+  "name": "?GetBitmapName@ItemFactionBooster@GAME@@UEBAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2721408
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::ItemRelic::GetBitmap(void)const",
+  "name": "?GetBitmap@ItemRelic@GAME@@UEBAPEBVGraphicsTexture@2@XZ",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::ItemRelic *__hidden this)",
+  "rva": 2732224
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemRelic::GetBitmapName(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &)const",
+  "name": "?GetBitmapName@ItemRelic@GAME@@UEBAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2732256
+ },
+ {
+  "demangled": "protected: void GAME::ItemRelic::ReloadOverlayBitmap(bool)const",
+  "name": "?ReloadOverlayBitmap@ItemRelic@GAME@@IEBAX_N@Z",
+  "proto": "void __fastcall(GAME::ItemRelic *__hidden this, bool)",
+  "rva": 2732288
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::ItemRelic::GetRelicOverlayBitmap(bool)const",
+  "name": "?GetRelicOverlayBitmap@ItemRelic@GAME@@UEBAPEBVGraphicsTexture@2@_N@Z",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::ItemRelic *__hidden this, bool)",
+  "rva": 2732448
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::ItemTransmuter::GetBitmap(void)const",
+  "name": "?GetBitmap@ItemTransmuter@GAME@@UEBAPEBVGraphicsTexture@2@XZ",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::ItemTransmuter *__hidden this)",
+  "rva": 2772272
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemTransmuter::GetBitmapName(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &)const",
+  "name": "?GetBitmapName@ItemTransmuter@GAME@@UEBAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2772304
+ },
+ {
+  "demangled": "public: virtual void GAME::ItemTransmuterSet::GetBitmapName(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &)const",
+  "name": "?GetBitmapName@ItemTransmuterSet@GAME@@UEBAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2775728
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::NpcCrafter::GetCrafterBitmapName(void)const",
+  "name": "?GetCrafterBitmapName@NpcCrafter@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 3179968
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::OneShot::GetButtonUpBitmapName(void)const",
+  "name": "?GetButtonUpBitmapName@OneShot@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 3189296
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::OneShot::GetButtonDownBitmapName(void)const",
+  "name": "?GetButtonDownBitmapName@OneShot@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 3189312
+ },
+ {
+  "demangled": "public: void GAME::Player::SetPlayerTexture(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool)",
+  "name": "?SetPlayerTexture@Player@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 3326192
+ },
+ {
+  "demangled": "protected: void GAME::Player::ResetPlayerTexture(void)",
+  "name": "?ResetPlayerTexture@Player@GAME@@IEAAXXZ",
+  "proto": "void __fastcall(GAME::Player *__hidden this)",
+  "rva": 3327456
+ },
+ {
+  "demangled": "public: void GAME::Player::PickNewTexture(unsigned int)",
+  "name": "?PickNewTexture@Player@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::Player *__hidden this, unsigned int)",
+  "rva": 3327488
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::PlayerInventoryCtrl::GetButtonUpBitmapName(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)const",
+  "name": "?GetButtonUpBitmapName@PlayerInventoryCtrl@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV34@@Z",
+  "rva": 3393664
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::PlayerInventoryCtrl::GetButtonDownBitmapName(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)const",
+  "name": "?GetButtonDownBitmapName@PlayerInventoryCtrl@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV34@@Z",
+  "rva": 3393760
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::QuestItem::GetBitmap(void)const",
+  "name": "?GetBitmap@QuestItem@GAME@@UEBAPEBVGraphicsTexture@2@XZ",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::QuestItem *__hidden this)",
+  "rva": 3602272
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptEntity::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface, bool)const",
+  "name": "?GetIntersection@ScriptEntity@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "rva": 3828224
+ },
+ {
+  "demangled": "public: virtual void GAME::SetPiece::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface, bool)const",
+  "name": "?GetIntersection@SetPiece@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "rva": 3855440
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::SkillProfile::GetUpRoundBitmapName(void)const",
+  "name": "?GetUpRoundBitmapName@SkillProfile@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 3963152
+ },
+ {
+  "demangled": "protected: float GAME::Skill_AttackSpellCone::GetMaxConeLength(struct GAME::Skill_AttackSpellCone::ConeInfo &, enum GAME::PhysicsSurface &)",
+  "name": "?GetMaxConeLength@Skill_AttackSpellCone@GAME@@IEAAMAEAUConeInfo@12@AEAW4PhysicsSurface@2@@Z",
+  "proto": "float __fastcall(GAME::Skill_AttackSpellCone *__hidden this, struct GAME::Skill_AttackSpellCone::ConeInfo *, enum GAME::PhysicsSurface *)",
+  "rva": 4097840
+ },
+ {
+  "demangled": "protected: float GAME::Skill_AttackSpellBeam::GetMaxBeamLength(class GAME::Vec3 const &, enum GAME::PhysicsSurface &)",
+  "name": "?GetMaxBeamLength@Skill_AttackSpellBeam@GAME@@IEAAMAEBVVec3@2@AEAW4PhysicsSurface@2@@Z",
+  "proto": "float __fastcall(GAME::Skill_AttackSpellBeam *__hidden this, const struct GAME::Vec3 *, enum GAME::PhysicsSurface *)",
+  "rva": 4148096
+ },
+ {
+  "demangled": "public: void GAME::Skill_AttackSpellBeam::StartEndEffects(struct GAME::Skill_AttackSpellBeam::BeamInfo &, unsigned int, enum GAME::PhysicsSurface, bool)",
+  "name": "?StartEndEffects@Skill_AttackSpellBeam@GAME@@QEAAXAEAUBeamInfo@12@IW4PhysicsSurface@2@_N@Z",
+  "rva": 4158192
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::SkillProfile::GetDownRoundBitmapName(void)const",
+  "name": "?GetDownRoundBitmapName@SkillProfile@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 4534928
+ },
+ {
+  "demangled": "public: bool const GAME::SkillProfile::IsBitmapRound(void)const",
+  "name": "?IsBitmapRound@SkillProfile@GAME@@QEBA?B_NXZ",
+  "proto": "bool __fastcall(GAME::SkillProfile *__hidden this)",
+  "rva": 4534944
+ },
+ {
+  "demangled": "protected: void GAME::SpecialCharHandler_IcyCharacter::StoreOverriddenTexture(unsigned int, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>)",
+  "name": "?StoreOverriddenTexture@SpecialCharHandler_IcyCharacter@GAME@@IEAAXIV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 4639568
+ },
+ {
+  "demangled": "protected: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::SpecialCharHandler_IcyCharacter::GetOverriddenTexture(unsigned int)const",
+  "name": "?GetOverriddenTexture@SpecialCharHandler_IcyCharacter@GAME@@IEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 4639840
+ },
+ {
+  "demangled": "public: virtual void GAME::StaticTeleporter::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface, bool)const",
+  "name": "?GetIntersection@StaticTeleporter@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "rva": 4668480
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface, bool)const",
+  "name": "?GetIntersection@Actor@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "rva": 5114454
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::GetIntersection(class GAME::Ray const &, float, class GAME::Intersection &, enum GAME::PhysicsSurface)const",
+  "name": "?GetIntersection@Entity@GAME@@UEBAXAEBVRay@2@MAEAVIntersection@2@W4PhysicsSurface@2@@Z",
+  "rva": 5114460
+ },
+ {
+  "demangled": "public: virtual enum GAME::PhysicsSurface GAME::IPhysics2::PhysicsGetSurfaceType(int)",
+  "name": "?PhysicsGetSurfaceType@IPhysics2@GAME@@UEAA?AW4PhysicsSurface@2@H@Z",
+  "rva": 5114850
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface, bool)const",
+  "name": "?GetIntersection@Entity@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "rva": 5115234
+ },
+ {
+  "demangled": "public: virtual void GAME::Light::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface, bool)const",
+  "name": "?GetIntersection@Light@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "rva": 5115426
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::LineEffect2::GetTexture(int, class GAME::Name const &)const",
+  "name": "?GetTexture@LineEffect2@GAME@@UEBAPEBVGraphicsTexture@2@HAEBVName@2@@Z",
+  "proto": "const struct GAME::GraphicsTexture *(GAME::LineEffect2 *__hidden this, int, const struct GAME::Name *)",
+  "rva": 5115594
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsTexture const * GAME::LineEffect::GetTexture(int, class GAME::Name const &)const",
+  "name": "?GetTexture@LineEffect@GAME@@UEBAPEBVGraphicsTexture@2@HAEBVName@2@@Z",
+  "proto": "const struct GAME::GraphicsTexture *(GAME::LineEffect *__hidden this, int, const struct GAME::Name *)",
+  "rva": 5115696
+ },
+ {
+  "demangled": "public: virtual void GAME::EffectEntity::GetIntersection(class GAME::Ray const &, class GAME::Intersection &, enum GAME::PhysicsSurface, bool)const",
+  "name": "?GetIntersection@EffectEntity@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "rva": 5115738
+ }
+]

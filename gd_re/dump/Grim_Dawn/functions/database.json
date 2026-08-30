@@ -1,0 +1,118 @@
+[
+ {
+  "demangled": "public: virtual void GAME::ItemSet::LoadFromDatabase(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadFromDatabase@ItemSet@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2569392
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::LoadFromDatabase(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int, bool, unsigned int)",
+  "name": "?LoadFromDatabase@AttributePak@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I_NI@Z",
+  "rva": 2569398
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::LoadFromTable(class GAME::LoadTable const &, float, unsigned int)",
+  "name": "?LoadFromTable@AttributePak@GAME@@UEAAXAEBVLoadTable@2@MI@Z",
+  "proto": "void(GAME::AttributePak *__hidden this, const struct GAME::LoadTable *, float, unsigned int)",
+  "rva": 2569404
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::SetRandomGen(class GAME::RandomUniform *)",
+  "name": "?SetRandomGen@AttributePak@GAME@@UEAAXPEAVRandomUniform@2@@Z",
+  "proto": "void(GAME::AttributePak *__hidden this, struct GAME::RandomUniform *)",
+  "rva": 2569410
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::GetCharAttributes(class GAME::CharAttributeAccumulator &, unsigned int)const",
+  "name": "?GetCharAttributes@AttributePak@GAME@@UEBAXAEAVCharAttributeAccumulator@2@I@Z",
+  "proto": "void(GAME::AttributePak *__hidden this, struct GAME::CharAttributeAccumulator *, unsigned int)",
+  "rva": 2569416
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::GetSkillAttributes(class GAME::SkillAttributeAccumulator &, unsigned int)const",
+  "name": "?GetSkillAttributes@AttributePak@GAME@@UEBAXAEAVSkillAttributeAccumulator@2@I@Z",
+  "proto": "void(GAME::AttributePak *__hidden this, struct GAME::SkillAttributeAccumulator *, unsigned int)",
+  "rva": 2569422
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::GetOffensiveDamageAttributes(unsigned int, class GAME::CombatAttributeAccumulator &, unsigned int, float)const",
+  "name": "?GetOffensiveDamageAttributes@AttributePak@GAME@@UEBAXIAEAVCombatAttributeAccumulator@2@IM@Z",
+  "proto": "void(GAME::AttributePak *__hidden this, unsigned int, struct GAME::CombatAttributeAccumulator *, unsigned int, float)",
+  "rva": 2569428
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::GetOffensiveModifierAttributes(class GAME::CombatAttributeAccumulator &, unsigned int)const",
+  "name": "?GetOffensiveModifierAttributes@AttributePak@GAME@@UEBAXAEAVCombatAttributeAccumulator@2@I@Z",
+  "proto": "void(GAME::AttributePak *__hidden this, struct GAME::CombatAttributeAccumulator *, unsigned int)",
+  "rva": 2569434
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::GetRetaliationAttributes(unsigned int, class GAME::CombatAttributeAccumulator &, unsigned int, float)const",
+  "name": "?GetRetaliationAttributes@AttributePak@GAME@@UEBAXIAEAVCombatAttributeAccumulator@2@IM@Z",
+  "proto": "void(GAME::AttributePak *__hidden this, unsigned int, struct GAME::CombatAttributeAccumulator *, unsigned int, float)",
+  "rva": 2569440
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::GetRetaliationModifierAttributes(class GAME::CombatAttributeAccumulator &, unsigned int)const",
+  "name": "?GetRetaliationModifierAttributes@AttributePak@GAME@@UEBAXAEAVCombatAttributeAccumulator@2@I@Z",
+  "proto": "void(GAME::AttributePak *__hidden this, struct GAME::CombatAttributeAccumulator *, unsigned int)",
+  "rva": 2569446
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::GetDefenseAttributes(class GAME::CombatAttributeAccumulator &, unsigned int)const",
+  "name": "?GetDefenseAttributes@AttributePak@GAME@@UEBAXAEAVCombatAttributeAccumulator@2@I@Z",
+  "proto": "void(GAME::AttributePak *__hidden this, struct GAME::CombatAttributeAccumulator *, unsigned int)",
+  "rva": 2569452
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::GetConversionAttributes(class GAME::ConversionAttributeAccumulator &, unsigned int)const",
+  "name": "?GetConversionAttributes@AttributePak@GAME@@UEBAXAEAVConversionAttributeAccumulator@2@I@Z",
+  "proto": "void(GAME::AttributePak *__hidden this, struct GAME::ConversionAttributeAccumulator *, unsigned int)",
+  "rva": 2569458
+ },
+ {
+  "demangled": "public: virtual bool GAME::AttributePak::IsDamageTypePresent(enum GAME::CombatAttributeType)const",
+  "name": "?IsDamageTypePresent@AttributePak@GAME@@UEBA_NW4CombatAttributeType@2@@Z",
+  "rva": 2569464
+ },
+ {
+  "demangled": "public: virtual bool GAME::AttributePak::IsRetaliationTypePresent(enum GAME::CombatAttributeType)const",
+  "name": "?IsRetaliationTypePresent@AttributePak@GAME@@UEBA_NW4CombatAttributeType@2@@Z",
+  "rva": 2569470
+ },
+ {
+  "demangled": "public: virtual bool GAME::AttributePak::IsRetaliationPresent(void)const",
+  "name": "?IsRetaliationPresent@AttributePak@GAME@@UEBA_NXZ",
+  "proto": "bool(GAME::AttributePak *__hidden this)",
+  "rva": 2569476
+ },
+ {
+  "demangled": "public: virtual bool GAME::AttributePak::IsDefenseTypePresent(enum GAME::CombatAttributeType)const",
+  "name": "?IsDefenseTypePresent@AttributePak@GAME@@UEBA_NW4CombatAttributeType@2@@Z",
+  "rva": 2569482
+ },
+ {
+  "demangled": "public: virtual bool GAME::AttributePak::IsCharacterAttributePresent(enum GAME::CharAttributeType)const",
+  "name": "?IsCharacterAttributePresent@AttributePak@GAME@@UEBA_NW4CharAttributeType@2@@Z",
+  "rva": 2569488
+ },
+ {
+  "demangled": "public: virtual bool GAME::AttributePak::IsSkillAttributePresent(enum GAME::SkillAttributeType)const",
+  "name": "?IsSkillAttributePresent@AttributePak@GAME@@UEBA_NW4SkillAttributeType@2@@Z",
+  "rva": 2569494
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::SetDefensiveCombatRegion(enum GAME::CombatAttributeRegion)const",
+  "name": "?SetDefensiveCombatRegion@AttributePak@GAME@@UEBAXW4CombatAttributeRegion@2@@Z",
+  "rva": 2569500
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::GetUIDisplayText(unsigned int, enum GAME::GameTextClass, class mem::vector<struct GAME::GameTextLine> &, bool, bool)const",
+  "name": "?GetUIDisplayText@AttributePak@GAME@@UEBAXIW4GameTextClass@2@AEAV?$vector@UGameTextLine@GAME@@@mem@@_N2@Z",
+  "rva": 2569506
+ },
+ {
+  "demangled": "public: virtual void GAME::AttributePak::GetUIDisplayNextText(unsigned int, unsigned int, enum GAME::GameTextClass, class mem::vector<struct GAME::GameTextLine> &)const",
+  "name": "?GetUIDisplayNextText@AttributePak@GAME@@UEBAXIIW4GameTextClass@2@AEAV?$vector@UGameTextLine@GAME@@@mem@@@Z",
+  "rva": 2569512
+ }
+]

@@ -1,0 +1,1166 @@
+[
+ {
+  "demangled": "public: virtual enum GAME::CharacterActionPermission GAME::CharacterAction::QueryActionPermission(class GAME::CharacterAction *, class GAME::CharacterAction *)const",
+  "name": "?QueryActionPermission@CharacterAction@GAME@@UEBA?AW4CharacterActionPermission@2@PEAV12@0@Z",
+  "rva": 33408
+ },
+ {
+  "demangled": "public: GAME::CharacterAction::CharacterAction(unsigned int)",
+  "name": "??0CharacterAction@GAME@@QEAA@I@Z",
+  "proto": "__int64 __fastcall(GAME::CharacterAction *__hidden this, unsigned int)",
+  "rva": 33424
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::WriteSimulationInformation(void)const",
+  "name": "?WriteSimulationInformation@Entity@GAME@@UEBAXXZ",
+  "proto": "void __fastcall(GAME::Entity *__hidden this)",
+  "rva": 52288
+ },
+ {
+  "demangled": "public: static class GAME::RTTI_ClassInfo const & GAME::Entity::GetStaticClassInfo(void)",
+  "name": "?GetStaticClassInfo@Entity@GAME@@SAAEBVRTTI_ClassInfo@2@XZ",
+  "proto": "const struct GAME::RTTI_ClassInfo *(void)",
+  "rva": 52592
+ },
+ {
+  "demangled": "public: bool GAME::Entity::HasDoneInitialUpdate(void)const",
+  "name": "?HasDoneInitialUpdate@Entity@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Entity *__hidden this)",
+  "rva": 52608
+ },
+ {
+  "demangled": "public: bool GAME::Entity::IsInSpace(void)",
+  "name": "?IsInSpace@Entity@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::Entity *__hidden this)",
+  "rva": 52624
+ },
+ {
+  "demangled": "public: unsigned int GAME::Entity::GetNumUpdates(void)const",
+  "name": "?GetNumUpdates@Entity@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Entity *__hidden this)",
+  "rva": 52640
+ },
+ {
+  "demangled": "public: void GAME::Entity::SetNumUpdates(unsigned int)",
+  "name": "?SetNumUpdates@Entity@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, unsigned int)",
+  "rva": 52656
+ },
+ {
+  "demangled": "public: virtual bool GAME::Entity::UseExistingObjectForRestore(void)const",
+  "name": "?UseExistingObjectForRestore@Entity@GAME@@UEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Entity *__hidden this)",
+  "rva": 52704
+ },
+ {
+  "demangled": "public: void GAME::Entity::SetStationaryAttachment(bool)",
+  "name": "?SetStationaryAttachment@Entity@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, bool)",
+  "rva": 52720
+ },
+ {
+  "demangled": "public: bool GAME::Entity::IsStationaryAttachment(void)const",
+  "name": "?IsStationaryAttachment@Entity@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Entity *__hidden this)",
+  "rva": 52736
+ },
+ {
+  "demangled": "public: bool GAME::Entity::CanTriggerBoundingVolumes(void)const",
+  "name": "?CanTriggerBoundingVolumes@Entity@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Entity *__hidden this)",
+  "rva": 52752
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::FastUpdate(int)",
+  "name": "?FastUpdate@Entity@GAME@@UEAAXH@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, int)",
+  "rva": 52768
+ },
+ {
+  "demangled": "public: GAME::SmartObjectId::SmartObjectId(class GAME::SmartObjectId const &)",
+  "name": "??0SmartObjectId@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::SmartObjectId *__hidden this, const struct GAME::SmartObjectId *)",
+  "rva": 56064
+ },
+ {
+  "demangled": "public: class GAME::SmartObjectIdNullable & GAME::SmartObjectIdNullable::operator=(class GAME::SmartObjectIdNullable const &)",
+  "name": "??4SmartObjectIdNullable@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 56176
+ },
+ {
+  "demangled": "public: virtual GAME::SmartObjectIdNullable::~SmartObjectIdNullable(void)",
+  "name": "??1SmartObjectIdNullable@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::SmartObjectIdNullable *__hidden this)",
+  "rva": 56416
+ },
+ {
+  "demangled": "public: GAME::SmartObjectIdNullable::SmartObjectIdNullable(class GAME::SmartObjectIdNullable const &)",
+  "name": "??0SmartObjectIdNullable@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::SmartObjectIdNullable *__hidden this, const struct GAME::SmartObjectIdNullable *)",
+  "rva": 56432
+ },
+ {
+  "demangled": "public: GAME::SmartObjectIdList::SmartObjectIdList(class GAME::SmartObjectIdList const &)",
+  "name": "??0SmartObjectIdList@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::SmartObjectIdList *__hidden this, const struct GAME::SmartObjectIdList *)",
+  "rva": 56544
+ },
+ {
+  "demangled": "public: class GAME::SmartObjectIdListNullable & GAME::SmartObjectIdListNullable::operator=(class GAME::SmartObjectIdListNullable const &)",
+  "name": "??4SmartObjectIdListNullable@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 56608
+ },
+ {
+  "demangled": "public: virtual GAME::SmartObjectIdListNullable::~SmartObjectIdListNullable(void)",
+  "name": "??1SmartObjectIdListNullable@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::SmartObjectIdListNullable *__hidden this)",
+  "rva": 56800
+ },
+ {
+  "demangled": "public: GAME::SmartObjectIdListNullable::SmartObjectIdListNullable(class GAME::SmartObjectIdListNullable const &)",
+  "name": "??0SmartObjectIdListNullable@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::SmartObjectIdListNullable *__hidden this, const struct GAME::SmartObjectIdListNullable *)",
+  "rva": 56816
+ },
+ {
+  "demangled": "public: static class GAME::RTTI_ClassInfo const & GAME::Actor::GetStaticClassInfo(void)",
+  "name": "?GetStaticClassInfo@Actor@GAME@@SAAEBVRTTI_ClassInfo@2@XZ",
+  "proto": "const struct GAME::RTTI_ClassInfo *(void)",
+  "rva": 61632
+ },
+ {
+  "demangled": "public: static bool GAME::Singleton<class GAME::ObjectManager>::HasInstantiated(void)",
+  "name": "?HasInstantiated@?$Singleton@VObjectManager@GAME@@@GAME@@SA_NXZ",
+  "rva": 95904
+ },
+ {
+  "demangled": "public: static class GAME::ObjectManager * GAME::Singleton<class GAME::ObjectManager>::Get(void)",
+  "name": "?Get@?$Singleton@VObjectManager@GAME@@@GAME@@SAPEAVObjectManager@2@XZ",
+  "rva": 116928
+ },
+ {
+  "demangled": "public: static void GAME::Singleton<class GAME::ObjectManager>::Destroy(void)",
+  "name": "?Destroy@?$Singleton@VObjectManager@GAME@@@GAME@@SAXXZ",
+  "rva": 117136
+ },
+ {
+  "demangled": "public: GAME::ActorConfigCommand::ActorConfigCommand(class GAME::ActorConfigCommand const &)",
+  "name": "??0ActorConfigCommand@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ActorConfigCommand *__hidden this, const struct GAME::ActorConfigCommand *)",
+  "rva": 156880
+ },
+ {
+  "demangled": "public: class GAME::ActorConfigCommand & GAME::ActorConfigCommand::operator=(class GAME::ActorConfigCommand const &)",
+  "name": "??4ActorConfigCommand@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 156912
+ },
+ {
+  "demangled": "public: GAME::Actor::Actor(void)",
+  "name": "??0Actor@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::Actor *__hidden this)",
+  "rva": 158784
+ },
+ {
+  "demangled": "public: virtual GAME::Actor::~Actor(void)",
+  "name": "??1Actor@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::Actor *__hidden this)",
+  "rva": 159696
+ },
+ {
+  "demangled": "public: bool GAME::Actor::GetIsDissolved(void)const",
+  "name": "?GetIsDissolved@Actor@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Actor *__hidden this)",
+  "rva": 160800
+ },
+ {
+  "demangled": "public: virtual bool GAME::Actor::PreLoad(bool)",
+  "name": "?PreLoad@Actor@GAME@@UEAA_N_N@Z",
+  "proto": "bool __fastcall(GAME::Actor *__hidden this, bool)",
+  "rva": 160848
+ },
+ {
+  "demangled": "public: virtual float GAME::Actor::GetExtents(void)const",
+  "name": "?GetExtents@Actor@GAME@@UEBAMXZ",
+  "proto": "float __fastcall(GAME::Actor *__hidden this)",
+  "rva": 161824
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::Actor::GetNumHitBoxes(void)const",
+  "name": "?GetNumHitBoxes@Actor@GAME@@UEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Actor *__hidden this)",
+  "rva": 161840
+ },
+ {
+  "demangled": "public: virtual class GAME::OBBox GAME::Actor::GetHitBox(int)const",
+  "name": "?GetHitBox@Actor@GAME@@UEBA?AVOBBox@2@H@Z",
+  "rva": 161904
+ },
+ {
+  "demangled": "public: virtual class GAME::Vec3 GAME::Actor::GetCenterOfMass(void)const",
+  "name": "?GetCenterOfMass@Actor@GAME@@UEBA?AVVec3@2@XZ",
+  "rva": 164608
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::SetVisibility(bool)",
+  "name": "?SetVisibility@Entity@GAME@@UEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, bool)",
+  "rva": 164688
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::SetVisibility(enum GAME::Visibility)",
+  "name": "?SetVisibility@Entity@GAME@@UEAAXW4Visibility@2@@Z",
+  "rva": 164720
+ },
+ {
+  "demangled": "public: virtual enum GAME::Visibility GAME::Actor::GetVisibility(void)const",
+  "name": "?GetVisibility@Actor@GAME@@UEBA?AW4Visibility@2@XZ",
+  "rva": 164736
+ },
+ {
+  "demangled": "public: virtual class GAME::WorldCoords GAME::Actor::GetAttachedCoords(class GAME::Name const &)const",
+  "name": "?GetAttachedCoords@Actor@GAME@@UEBA?AVWorldCoords@2@AEBVName@2@@Z",
+  "rva": 165200
+ },
+ {
+  "demangled": "public: bool GAME::Actor::HasAttachPoint(class GAME::Name const &)const",
+  "name": "?HasAttachPoint@Actor@GAME@@QEBA_NAEBVName@2@@Z",
+  "proto": "bool __fastcall(GAME::Actor *__hidden this, const struct GAME::Name *)",
+  "rva": 167728
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::SetScale(float)",
+  "name": "?SetScale@Actor@GAME@@UEAAXM@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, float)",
+  "rva": 170048
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::SetScale(class GAME::Vec3 const &)",
+  "name": "?SetScale@Actor@GAME@@UEAAXAEBVVec3@2@@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, const struct GAME::Vec3 *)",
+  "rva": 170144
+ },
+ {
+  "demangled": "public: class GAME::Vec3 const & GAME::Actor::GetCurrentScale(void)const",
+  "name": "?GetCurrentScale@Actor@GAME@@QEBAAEBVVec3@2@XZ",
+  "proto": "const struct GAME::Vec3 *__fastcall(GAME::Actor *__hidden this)",
+  "rva": 170224
+ },
+ {
+  "demangled": "public: class GAME::Vec3 const & GAME::Actor::GetBaseScale(void)const",
+  "name": "?GetBaseScale@Actor@GAME@@QEBAAEBVVec3@2@XZ",
+  "proto": "const struct GAME::Vec3 *__fastcall(GAME::Actor *__hidden this)",
+  "rva": 170240
+ },
+ {
+  "demangled": "public: void GAME::Actor::SetTintColor(class GAME::Color const &)",
+  "name": "?SetTintColor@Actor@GAME@@QEAAXAEBVColor@2@@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, const struct GAME::Color *)",
+  "rva": 170256
+ },
+ {
+  "demangled": "public: class GAME::Color const & GAME::Actor::GetTintColor(void)const",
+  "name": "?GetTintColor@Actor@GAME@@QEBAAEBVColor@2@XZ",
+  "proto": "const struct GAME::Color *__fastcall(GAME::Actor *__hidden this)",
+  "rva": 170272
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::SetHighlight(bool)",
+  "name": "?SetHighlight@Actor@GAME@@UEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, bool)",
+  "rva": 170288
+ },
+ {
+  "demangled": "public: bool GAME::Actor::GetHighlight(void)const",
+  "name": "?GetHighlight@Actor@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Actor *__hidden this)",
+  "rva": 170496
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::SaveState(class GAME::BinaryWriter &)const",
+  "name": "?SaveState@Actor@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void(GAME::Actor *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 174288
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::RestoreState(class GAME::BinaryReader &, enum GAME::Entity::Restoration)",
+  "name": "?RestoreState@Actor@GAME@@UEAAXAEAVBinaryReader@2@W4Restoration@Entity@2@@Z",
+  "proto": "void __high(struct GAME::BinaryReader *, enum GAME::Entity::Restoration)",
+  "rva": 174592
+ },
+ {
+  "demangled": "private: class GAME::Actor const * GAME::Actor::GetParentActor(void)const",
+  "name": "?GetParentActor@Actor@GAME@@AEBAPEBV12@XZ",
+  "proto": "const struct GAME::Actor *__fastcall(GAME::Actor *__hidden this)",
+  "rva": 175088
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::InitialUpdate(void)",
+  "name": "?InitialUpdate@Actor@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::Actor *__hidden this)",
+  "rva": 175264
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::FastUpdate(int)",
+  "name": "?FastUpdate@Actor@GAME@@UEAAXH@Z",
+  "proto": "void(GAME::Actor *__hidden this, int)",
+  "rva": 175376
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::UpdateSelf(int)",
+  "name": "?UpdateSelf@Actor@GAME@@UEAAXH@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, int)",
+  "rva": 176160
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::OnDestroy(void)",
+  "name": "?OnDestroy@Actor@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::Actor *__hidden this)",
+  "rva": 177136
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::AppendDetailMapData(class mem::vector<struct GAME::MinimapGameNugget> &)",
+  "name": "?AppendDetailMapData@Actor@GAME@@UEAAXAEAV?$vector@UMinimapGameNugget@GAME@@@mem@@@Z",
+  "rva": 177392
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::SetTransparent(void)",
+  "name": "?SetTransparent@Actor@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::Actor *__hidden this)",
+  "rva": 180352
+ },
+ {
+  "demangled": "public: void GAME::Actor::SetTransparency(float)",
+  "name": "?SetTransparency@Actor@GAME@@QEAAXM@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, float)",
+  "rva": 180448
+ },
+ {
+  "demangled": "public: float GAME::Actor::GetTransparency(void)const",
+  "name": "?GetTransparency@Actor@GAME@@QEBAMXZ",
+  "proto": "float __fastcall(GAME::Actor *__hidden this)",
+  "rva": 180656
+ },
+ {
+  "demangled": "public: virtual float GAME::Actor::GetRadius(void)const",
+  "name": "?GetRadius@Actor@GAME@@UEBAMXZ",
+  "proto": "float __fastcall(GAME::Actor *__hidden this)",
+  "rva": 180672
+ },
+ {
+  "demangled": "public: float GAME::Actor::GetHeight(void)const",
+  "name": "?GetHeight@Actor@GAME@@QEBAMXZ",
+  "proto": "float __fastcall(GAME::Actor *__hidden this)",
+  "rva": 180752
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::EnableOutline(bool)",
+  "name": "?EnableOutline@Actor@GAME@@UEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, bool)",
+  "rva": 180784
+ },
+ {
+  "demangled": "public: void GAME::Actor::SetOutlineColor(class GAME::Color const &)",
+  "name": "?SetOutlineColor@Actor@GAME@@QEAAXAEBVColor@2@@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, const struct GAME::Color *)",
+  "rva": 181024
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::GetNormal(class GAME::Ray const &, class GAME::Vec3 &)const",
+  "name": "?GetNormal@Actor@GAME@@UEBAXAEBVRay@2@AEAVVec3@2@@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, const struct GAME::Ray *, struct GAME::Vec3 *)",
+  "rva": 181248
+ },
+ {
+  "demangled": "public: virtual bool GAME::Actor::CheckLOS(class GAME::Ray const &, float)const",
+  "name": "?CheckLOS@Actor@GAME@@UEBA_NAEBVRay@2@M@Z",
+  "proto": "bool __fastcall(GAME::Actor *__hidden this, const struct GAME::Ray *, float)",
+  "rva": 182832
+ },
+ {
+  "demangled": "public: char const * GAME::Actor::GetDescriptionTag(void)const",
+  "name": "?GetDescriptionTag@Actor@GAME@@QEBAPEBDXZ",
+  "proto": "const char *__fastcall(GAME::Actor *__hidden this)",
+  "rva": 183440
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> GAME::Actor::GetGameDescription(bool, bool)const",
+  "name": "?GetGameDescription@Actor@GAME@@UEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N0@Z",
+  "rva": 183472
+ },
+ {
+  "demangled": "public: virtual bool GAME::Actor::IsDescriptionVisible(void)const",
+  "name": "?IsDescriptionVisible@Actor@GAME@@UEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Actor *__hidden this)",
+  "rva": 183616
+ },
+ {
+  "demangled": "public: void GAME::Actor::SetDescriptionVisible(bool)",
+  "name": "?SetDescriptionVisible@Actor@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, bool)",
+  "rva": 183632
+ },
+ {
+  "demangled": "public: virtual bool GAME::Actor::Enqueue(class GAME::ActorConfigCommand *)",
+  "name": "?Enqueue@Actor@GAME@@UEAA_NPEAVActorConfigCommand@2@@Z",
+  "proto": "bool __fastcall(GAME::Actor *__hidden this, struct GAME::ActorConfigCommand *)",
+  "rva": 183648
+ },
+ {
+  "demangled": "public: virtual bool GAME::Actor::LocalEnqueue(class GAME::ActorConfigCommand *)",
+  "name": "?LocalEnqueue@Actor@GAME@@UEAA_NPEAVActorConfigCommand@2@@Z",
+  "proto": "bool __fastcall(GAME::Actor *__hidden this, struct GAME::ActorConfigCommand *)",
+  "rva": 183744
+ },
+ {
+  "demangled": "public: bool GAME::Actor::GetCastsShadows(void)const",
+  "name": "?GetCastsShadows@Actor@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Actor *__hidden this)",
+  "rva": 186112
+ },
+ {
+  "demangled": "public: void GAME::Actor::SetCastsShadows(bool)",
+  "name": "?SetCastsShadows@Actor@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, bool)",
+  "rva": 186128
+ },
+ {
+  "demangled": "protected: void GAME::Actor::DisableCreateAttachements(void)",
+  "name": "?DisableCreateAttachements@Actor@GAME@@IEAAXXZ",
+  "proto": "void __fastcall(GAME::Actor *__hidden this)",
+  "rva": 186144
+ },
+ {
+  "demangled": "public: void GAME::Actor::ResetCreateAttachments(void)",
+  "name": "?ResetCreateAttachments@Actor@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Actor *__hidden this)",
+  "rva": 186160
+ },
+ {
+  "demangled": "public: virtual float GAME::Actor::GetAmbientHighlight(void)const",
+  "name": "?GetAmbientHighlight@Actor@GAME@@UEBAMXZ",
+  "proto": "float __fastcall(GAME::Actor *__hidden this)",
+  "rva": 186176
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::Actor::CalculateMemoryUsage(void)const",
+  "name": "?CalculateMemoryUsage@Actor@GAME@@MEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Actor *__hidden this)",
+  "rva": 186272
+ },
+ {
+  "demangled": "protected: virtual unsigned int GAME::Actor::CalculateAllocatedMemory(void)const",
+  "name": "?CalculateAllocatedMemory@Actor@GAME@@MEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Actor *__hidden this)",
+  "rva": 186304
+ },
+ {
+  "demangled": "protected: virtual void GAME::Actor::CreatePathObstacles(void)",
+  "name": "?CreatePathObstacles@Actor@GAME@@MEAAXXZ",
+  "proto": "void __fastcall(GAME::Actor *__hidden this)",
+  "rva": 186592
+ },
+ {
+  "demangled": "protected: virtual void GAME::Actor::RemovePathObstacles(void)",
+  "name": "?RemovePathObstacles@Actor@GAME@@MEAAXXZ",
+  "proto": "void __fastcall(GAME::Actor *__hidden this)",
+  "rva": 187072
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::Read(class GAME::BinaryReader &)",
+  "name": "?Read@Actor@GAME@@UEAAXAEAVBinaryReader@2@@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, struct GAME::BinaryReader *)",
+  "rva": 187568
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::Write(class GAME::BinaryWriter &)const",
+  "name": "?Write@Actor@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 187648
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::Attach(class GAME::Entity *, class GAME::Coords const &, char const *, bool, bool, bool)",
+  "name": "?Attach@Entity@GAME@@UEAAXPEAV12@AEBVCoords@2@PEBD_N33@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, struct GAME::Entity *, const struct GAME::Coords *, const char *, bool, bool, bool)",
+  "rva": 187680
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::Attach(class GAME::Entity *, class GAME::Coords const &, class GAME::Name const &, bool, bool, bool)",
+  "name": "?Attach@Actor@GAME@@UEAAXPEAVEntity@2@AEBVCoords@2@AEBVName@2@_N33@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, struct GAME::Entity *, const struct GAME::Coords *, const struct GAME::Name *, bool, bool, bool)",
+  "rva": 187808
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::Detach(class GAME::Entity *)",
+  "name": "?Detach@Actor@GAME@@UEAAXPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, struct GAME::Entity *)",
+  "rva": 187968
+ },
+ {
+  "demangled": "public: bool GAME::Actor::GetFellFaceDown(void)const",
+  "name": "?GetFellFaceDown@Actor@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Actor *__hidden this)",
+  "rva": 188160
+ },
+ {
+  "demangled": "public: void GAME::Actor::SetFellFaceDown(bool)",
+  "name": "?SetFellFaceDown@Actor@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, bool)",
+  "rva": 188176
+ },
+ {
+  "demangled": "public: int GAME::Actor::GetIconPosition(void)const",
+  "name": "?GetIconPosition@Actor@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::Actor *__hidden this)",
+  "rva": 188208
+ },
+ {
+  "demangled": "public: GAME::ActorConfigCommand::ActorConfigCommand(unsigned int)",
+  "name": "??0ActorConfigCommand@GAME@@QEAA@I@Z",
+  "proto": "__int64 __fastcall(GAME::ActorConfigCommand *__hidden this, unsigned int)",
+  "rva": 197600
+ },
+ {
+  "demangled": "public: virtual GAME::ActorConfigCommand::~ActorConfigCommand(void)",
+  "name": "??1ActorConfigCommand@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ActorConfigCommand *__hidden this)",
+  "rva": 197632
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::InitialUpdate(void)",
+  "name": "?InitialUpdate@Entity@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::Entity *__hidden this)",
+  "rva": 254480
+ },
+ {
+  "demangled": "char const * GAME::CharacterActionTypeToString(enum GAME::CharacterActionType)",
+  "name": "?CharacterActionTypeToString@GAME@@YAPEBDW4CharacterActionType@1@@Z",
+  "rva": 296272
+ },
+ {
+  "demangled": "char const * GAME::CharacterActionPermissionToString(enum GAME::CharacterActionPermission)",
+  "name": "?CharacterActionPermissionToString@GAME@@YAPEBDW4CharacterActionPermission@1@@Z",
+  "rva": 296608
+ },
+ {
+  "demangled": "public: virtual GAME::CharacterAction::~CharacterAction(void)",
+  "name": "??1CharacterAction@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::CharacterAction *__hidden this)",
+  "rva": 296688
+ },
+ {
+  "demangled": "protected: static void * GAME::Actor::RTTI_new(void)",
+  "name": "?RTTI_new@Actor@GAME@@KAPEAXXZ",
+  "proto": "void *(void)",
+  "rva": 301152
+ },
+ {
+  "demangled": "protected: static void * GAME::Entity::RTTI_new(void)",
+  "name": "?RTTI_new@Entity@GAME@@KAPEAXXZ",
+  "proto": "void *(void)",
+  "rva": 301536
+ },
+ {
+  "demangled": "public: void GAME::Engine::SetRunningCharacterImport(bool)",
+  "name": "?SetRunningCharacterImport@Engine@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Engine *__hidden this, bool)",
+  "rva": 468528
+ },
+ {
+  "demangled": "public: bool GAME::Engine::IsRunningCharacterImport(void)const",
+  "name": "?IsRunningCharacterImport@Engine@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Engine *__hidden this)",
+  "rva": 468544
+ },
+ {
+  "demangled": "public: void GAME::Engine::DisableCharacterProcessing(void)",
+  "name": "?DisableCharacterProcessing@Engine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Engine *__hidden this)",
+  "rva": 485024
+ },
+ {
+  "demangled": "public: void GAME::Engine::EnableCharacterProcessing(void)",
+  "name": "?EnableCharacterProcessing@Engine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Engine *__hidden this)",
+  "rva": 485040
+ },
+ {
+  "demangled": "public: bool GAME::Engine::DoCharacterProcessing(void)const",
+  "name": "?DoCharacterProcessing@Engine@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Engine *__hidden this)",
+  "rva": 485056
+ },
+ {
+  "demangled": "public: void GAME::Engine::DumpCharacterStatsToFile(char const *)",
+  "name": "?DumpCharacterStatsToFile@Engine@GAME@@QEAAXPEBD@Z",
+  "proto": "void __fastcall(GAME::Engine *__hidden this, const char *)",
+  "rva": 488544
+ },
+ {
+  "demangled": "public: bool GAME::Engine::IsCharacterCommandLogEnabled(void)",
+  "name": "?IsCharacterCommandLogEnabled@Engine@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::Engine *__hidden this)",
+  "rva": 488640
+ },
+ {
+  "demangled": "public: void GAME::Engine::CharacterDataLogEnable(bool)",
+  "name": "?CharacterDataLogEnable@Engine@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Engine *__hidden this, bool)",
+  "rva": 488656
+ },
+ {
+  "demangled": "public: bool GAME::Engine::IsCharacterDataLogEnabled(void)",
+  "name": "?IsCharacterDataLogEnabled@Engine@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::Engine *__hidden this)",
+  "rva": 488672
+ },
+ {
+  "demangled": "public: GAME::Entity::Entity(void)",
+  "name": "??0Entity@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::Entity *__hidden this)",
+  "rva": 506592
+ },
+ {
+  "demangled": "public: virtual GAME::Entity::~Entity(void)",
+  "name": "??1Entity@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::Entity *__hidden this)",
+  "rva": 507136
+ },
+ {
+  "demangled": "public: int GAME::Entity::GetNumAttachedEntities(void)",
+  "name": "?GetNumAttachedEntities@Entity@GAME@@QEAAHXZ",
+  "proto": "__int64 __fastcall(GAME::Entity *__hidden this)",
+  "rva": 507504
+ },
+ {
+  "demangled": "public: class GAME::Entity * GAME::Entity::GetAttachedEntity(int)",
+  "name": "?GetAttachedEntity@Entity@GAME@@QEAAPEAV12@H@Z",
+  "proto": "struct GAME::Entity *__fastcall(GAME::Entity *__hidden this, int)",
+  "rva": 507520
+ },
+ {
+  "demangled": "public: class GAME::UniqueId const & GAME::Entity::GetUniqueID(void)",
+  "name": "?GetUniqueID@Entity@GAME@@QEAAAEBVUniqueId@2@XZ",
+  "proto": "const struct GAME::UniqueId *__fastcall(GAME::Entity *__hidden this)",
+  "rva": 507568
+ },
+ {
+  "demangled": "public: void GAME::Entity::SetUniqueID(class GAME::UniqueId const &, bool)",
+  "name": "?SetUniqueID@Entity@GAME@@QEAAXAEBVUniqueId@2@_N@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, const struct GAME::UniqueId *, bool)",
+  "rva": 507728
+ },
+ {
+  "demangled": "public: void GAME::Entity::EnsureUniqueID(bool)",
+  "name": "?EnsureUniqueID@Entity@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, bool)",
+  "rva": 507936
+ },
+ {
+  "demangled": "public: bool GAME::Entity::HasUniqueID(void)const",
+  "name": "?HasUniqueID@Entity@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Entity *__hidden this)",
+  "rva": 508096
+ },
+ {
+  "demangled": "public: void GAME::Entity::RemoveUniqueID(void)",
+  "name": "?RemoveUniqueID@Entity@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Entity *__hidden this)",
+  "rva": 508112
+ },
+ {
+  "demangled": "public: virtual bool GAME::Entity::PreLoad(bool)",
+  "name": "?PreLoad@Entity@GAME@@UEAA_N_N@Z",
+  "proto": "bool __fastcall(GAME::Entity *__hidden this, bool)",
+  "rva": 508544
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::SetDynamicObstacle(bool)",
+  "name": "?SetDynamicObstacle@Entity@GAME@@UEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, bool)",
+  "rva": 508784
+ },
+ {
+  "demangled": "public: virtual class GAME::OBBox GAME::Entity::GetHitBox(int)const",
+  "name": "?GetHitBox@Entity@GAME@@UEBA?AVOBBox@2@H@Z",
+  "rva": 509104
+ },
+ {
+  "demangled": "public: virtual class GAME::Vec3 GAME::Entity::GetCenterOfMass(void)const",
+  "name": "?GetCenterOfMass@Entity@GAME@@UEBA?AVVec3@2@XZ",
+  "rva": 509120
+ },
+ {
+  "demangled": "public: void GAME::Entity::Update(int)",
+  "name": "?Update@Entity@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, int)",
+  "rva": 511616
+ },
+ {
+  "demangled": "protected: virtual void GAME::Entity::UpdateSelf(int)",
+  "name": "?UpdateSelf@Entity@GAME@@MEAAXH@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, int)",
+  "rva": 511792
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::OnUnload(void)",
+  "name": "?OnUnload@Entity@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::Entity *__hidden this)",
+  "rva": 511888
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::OnDestroy(void)",
+  "name": "?OnDestroy@Entity@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::Entity *__hidden this)",
+  "rva": 512208
+ },
+ {
+  "demangled": "public: unsigned int GAME::Entity::GetLastFrameUpdated(void)const",
+  "name": "?GetLastFrameUpdated@Entity@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Entity *__hidden this)",
+  "rva": 512304
+ },
+ {
+  "demangled": "protected: void GAME::Entity::UpdateAttachedEntities(int)",
+  "name": "?UpdateAttachedEntities@Entity@GAME@@IEAAXH@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, int)",
+  "rva": 512384
+ },
+ {
+  "demangled": "public: bool GAME::Entity::Owns(class GAME::Entity const *)",
+  "name": "?Owns@Entity@GAME@@QEAA_NPEBV12@@Z",
+  "proto": "bool __fastcall(GAME::Entity *__hidden this, const struct GAME::Entity *)",
+  "rva": 513088
+ },
+ {
+  "demangled": "public: void GAME::Entity::SetOwner(unsigned int)",
+  "name": "?SetOwner@Entity@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, unsigned int)",
+  "rva": 513104
+ },
+ {
+  "demangled": "public: unsigned int GAME::Entity::GetOwner(void)const",
+  "name": "?GetOwner@Entity@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Entity *__hidden this)",
+  "rva": 513120
+ },
+ {
+  "demangled": "public: void GAME::Entity::SetMotion(class GAME::Vec3 const &)",
+  "name": "?SetMotion@Entity@GAME@@QEAAXAEBVVec3@2@@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, const struct GAME::Vec3 *)",
+  "rva": 513136
+ },
+ {
+  "demangled": "public: class GAME::Vec3 const & GAME::Entity::GetMotion(void)const",
+  "name": "?GetMotion@Entity@GAME@@QEBAAEBVVec3@2@XZ",
+  "proto": "const struct GAME::Vec3 *__fastcall(GAME::Entity *__hidden this)",
+  "rva": 513168
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::Attach(class GAME::Entity *, class GAME::Coords const &, class GAME::Name const &, bool, bool, bool)",
+  "name": "?Attach@Entity@GAME@@UEAAXPEAV12@AEBVCoords@2@AEBVName@2@_N33@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, struct GAME::Entity *, const struct GAME::Coords *, const struct GAME::Name *, bool, bool, bool)",
+  "rva": 513568
+ },
+ {
+  "demangled": "public: void GAME::Entity::Detach(class GAME::Entity *)",
+  "name": "?Detach@Entity@GAME@@QEAAXPEAV12@@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, struct GAME::Entity *)",
+  "rva": 513920
+ },
+ {
+  "demangled": "public: void GAME::Entity::SetAttachOffset(class GAME::Coords const &)",
+  "name": "?SetAttachOffset@Entity@GAME@@QEAAXAEBVCoords@2@@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, const struct GAME::Coords *)",
+  "rva": 514096
+ },
+ {
+  "demangled": "public: class GAME::Entity * GAME::Entity::GetParent(void)const",
+  "name": "?GetParent@Entity@GAME@@QEBAPEAV12@XZ",
+  "proto": "struct GAME::Entity *__fastcall(GAME::Entity *__hidden this)",
+  "rva": 514176
+ },
+ {
+  "demangled": "public: class GAME::WorldCoords GAME::Entity::GetCoords(void)const",
+  "name": "?GetCoords@Entity@GAME@@QEBA?AVWorldCoords@2@XZ",
+  "rva": 514288
+ },
+ {
+  "demangled": "public: virtual bool GAME::Entity::ShouldSaveState(void)const",
+  "name": "?ShouldSaveState@Entity@GAME@@UEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Entity *__hidden this)",
+  "rva": 514544
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::SetSaveState(bool)",
+  "name": "?SetSaveState@Entity@GAME@@UEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, bool)",
+  "rva": 514560
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::SaveState(class GAME::BinaryWriter &)const",
+  "name": "?SaveState@Entity@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 514576
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::RestoreState(class GAME::BinaryReader &, enum GAME::Entity::Restoration)",
+  "name": "?RestoreState@Entity@GAME@@UEAAXAEAVBinaryReader@2@W4Restoration@12@@Z",
+  "rva": 515072
+ },
+ {
+  "demangled": "public: class GAME::Entity * GAME::Entity::CreateAttachedEntity(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?CreateAttachedEntity@Entity@GAME@@QEAAPEAV12@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0@Z",
+  "rva": 515344
+ },
+ {
+  "demangled": "public: virtual enum GAME::Visibility GAME::Entity::GetVisibility(void)const",
+  "name": "?GetVisibility@Entity@GAME@@UEBA?AW4Visibility@2@XZ",
+  "rva": 515504
+ },
+ {
+  "demangled": "public: bool GAME::Entity::IsVisible(void)const",
+  "name": "?IsVisible@Entity@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Entity *__hidden this)",
+  "rva": 515520
+ },
+ {
+  "demangled": "public: void GAME::Entity::SetRestored(bool)",
+  "name": "?SetRestored@Entity@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, bool)",
+  "rva": 515552
+ },
+ {
+  "demangled": "public: bool GAME::Entity::IsRestored(void)const",
+  "name": "?IsRestored@Entity@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Entity *__hidden this)",
+  "rva": 515568
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::LogInfo(void)const",
+  "name": "?LogInfo@Entity@GAME@@UEBAXXZ",
+  "proto": "void __fastcall(GAME::Entity *__hidden this)",
+  "rva": 515584
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::ApplyReplicationData(void)",
+  "name": "?ApplyReplicationData@Entity@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::Entity *__hidden this)",
+  "rva": 516272
+ },
+ {
+  "demangled": "public: void GAME::Entity::Activate(bool)",
+  "name": "?Activate@Entity@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, bool)",
+  "rva": 516352
+ },
+ {
+  "demangled": "public: bool GAME::Entity::IsActivated(void)",
+  "name": "?IsActivated@Entity@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::Entity *__hidden this)",
+  "rva": 516368
+ },
+ {
+  "demangled": "public: void GAME::Entity::AttachIllumination(char const *, class GAME::Vec3 const &)",
+  "name": "?AttachIllumination@Entity@GAME@@QEAAXPEBDAEBVVec3@2@@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, const char *, const struct GAME::Vec3 *)",
+  "rva": 516384
+ },
+ {
+  "demangled": "public: void GAME::Entity::DetachIllumination(void)",
+  "name": "?DetachIllumination@Entity@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Entity *__hidden this)",
+  "rva": 516800
+ },
+ {
+  "demangled": "public: void GAME::Entity::AttachPunctuation(char const *)",
+  "name": "?AttachPunctuation@Entity@GAME@@QEAAXPEBD@Z",
+  "proto": "void(GAME::Entity *__hidden this, const char *)",
+  "rva": 516944
+ },
+ {
+  "demangled": "public: void GAME::Entity::DetachPunctuation(void)",
+  "name": "?DetachPunctuation@Entity@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Entity *__hidden this)",
+  "rva": 517408
+ },
+ {
+  "demangled": "public: bool GAME::Entity::IsQuestRelated(void)const",
+  "name": "?IsQuestRelated@Entity@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Entity *__hidden this)",
+  "rva": 517504
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::Entity::CalculateMemoryUsage(void)const",
+  "name": "?CalculateMemoryUsage@Entity@GAME@@UEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Entity *__hidden this)",
+  "rva": 517536
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::Entity::CalculateAllocatedMemory(void)const",
+  "name": "?CalculateAllocatedMemory@Entity@GAME@@UEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Entity *__hidden this)",
+  "rva": 517568
+ },
+ {
+  "demangled": "public: unsigned int GAME::ObjectManager::GetNumObjects(void)const",
+  "name": "?GetNumObjects@ObjectManager@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::ObjectManager *__hidden this)",
+  "rva": 530064
+ },
+ {
+  "demangled": "public: void GAME::ImpassableData::RemoveEntity(class GAME::Entity *)",
+  "name": "?RemoveEntity@ImpassableData@GAME@@QEAAXPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::ImpassableData *__hidden this, struct GAME::Entity *)",
+  "rva": 1183088
+ },
+ {
+  "demangled": "public: virtual bool GAME::DetailMapFilterFunction::operator()(class GAME::Entity const *)const",
+  "name": "??RDetailMapFilterFunction@GAME@@UEBA_NPEBVEntity@1@@Z",
+  "rva": 1361712
+ },
+ {
+  "demangled": "public: unsigned int const GAME::SmartObjectIdList::Size(void)const",
+  "name": "?Size@SmartObjectIdList@GAME@@QEBA?BIXZ",
+  "proto": "unsigned int __fastcall(GAME::SmartObjectIdList *__hidden this)",
+  "rva": 1506976
+ },
+ {
+  "demangled": "private: GAME::ObjectManager::ObjectManager(void)",
+  "name": "??0ObjectManager@GAME@@AEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ObjectManager *__hidden this)",
+  "rva": 1556272
+ },
+ {
+  "demangled": "private: GAME::ObjectManager::~ObjectManager(void)",
+  "name": "??1ObjectManager@GAME@@AEAA@XZ",
+  "proto": "void __fastcall(GAME::ObjectManager *__hidden this)",
+  "rva": 1556640
+ },
+ {
+  "demangled": "public: class GAME::Object * GAME::ObjectManager::CreateObjectFromFile(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int, bool)",
+  "name": "?CreateObjectFromFile@ObjectManager@GAME@@QEAAPEAVObject@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I_N@Z",
+  "proto": "__int64 __fastcall(GAME::ObjectManager *this)",
+  "rva": 1556960
+ },
+ {
+  "demangled": "public: class GAME::Object * GAME::ObjectManager::CreateObjectFromFilePartial(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?CreateObjectFromFilePartial@ObjectManager@GAME@@QEAAPEAVObject@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1557680
+ },
+ {
+  "demangled": "public: void GAME::ObjectManager::FinishCreateObjectFromFilePartial(class GAME::Object *, unsigned int)",
+  "name": "?FinishCreateObjectFromFilePartial@ObjectManager@GAME@@QEAAXPEAVObject@2@I@Z",
+  "proto": "void __fastcall(GAME::ObjectManager *__hidden this, struct GAME::Object *, unsigned int)",
+  "rva": 1557872
+ },
+ {
+  "demangled": "public: bool GAME::ObjectManager::LoadObjectData(class GAME::Object *)",
+  "name": "?LoadObjectData@ObjectManager@GAME@@QEAA_NPEAVObject@2@@Z",
+  "proto": "bool __fastcall(GAME::ObjectManager *__hidden this, struct GAME::Object *)",
+  "rva": 1558288
+ },
+ {
+  "demangled": "public: unsigned int GAME::ObjectManager::CreateObjectID(void)",
+  "name": "?CreateObjectID@ObjectManager@GAME@@QEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::ObjectManager *__hidden this)",
+  "rva": 1558512
+ },
+ {
+  "demangled": "public: void GAME::ObjectManager::DestroyObjectEx(class GAME::Object *, char const *, int)",
+  "name": "?DestroyObjectEx@ObjectManager@GAME@@QEAAXPEAVObject@2@PEBDH@Z",
+  "proto": "void __fastcall(GAME::ObjectManager *__hidden this, struct GAME::Object *, const char *, int)",
+  "rva": 1558928
+ },
+ {
+  "demangled": "public: void GAME::ObjectManager::DestroyPendingObjects(unsigned int)",
+  "name": "?DestroyPendingObjects@ObjectManager@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::ObjectManager *__hidden this, unsigned int)",
+  "rva": 1559952
+ },
+ {
+  "demangled": "public: void GAME::ObjectManager::TableDepotDumpStats(void)",
+  "name": "?TableDepotDumpStats@ObjectManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ObjectManager *__hidden this)",
+  "rva": 1561056
+ },
+ {
+  "demangled": "public: void GAME::ObjectManager::LogLeakedObjects(void)",
+  "name": "?LogLeakedObjects@ObjectManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ObjectManager *__hidden this)",
+  "rva": 1561072
+ },
+ {
+  "demangled": "public: void GAME::ObjectManager::EnableDebugging(bool)",
+  "name": "?EnableDebugging@ObjectManager@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::ObjectManager *__hidden this, bool)",
+  "rva": 1561712
+ },
+ {
+  "demangled": "public: void GAME::ObjectManager::ClearRecordData(void)",
+  "name": "?ClearRecordData@ObjectManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ObjectManager *__hidden this)",
+  "rva": 1561728
+ },
+ {
+  "demangled": "public: bool GAME::ObjectManager::IsObjectOnDeletedList(class GAME::Object *)",
+  "name": "?IsObjectOnDeletedList@ObjectManager@GAME@@QEAA_NPEAVObject@2@@Z",
+  "proto": "bool __fastcall(GAME::ObjectManager *__hidden this, struct GAME::Object *)",
+  "rva": 1561744
+ },
+ {
+  "demangled": "public: bool GAME::ObjectManager::IsObjectIdOnDeletedList(unsigned int)",
+  "name": "?IsObjectIdOnDeletedList@ObjectManager@GAME@@QEAA_NI@Z",
+  "proto": "bool __fastcall(GAME::ObjectManager *__hidden this, unsigned int)",
+  "rva": 1561904
+ },
+ {
+  "demangled": "public: unsigned int GAME::ObjectManager::GetNumDeletedObjects(void)const",
+  "name": "?GetNumDeletedObjects@ObjectManager@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::ObjectManager *__hidden this)",
+  "rva": 1562096
+ },
+ {
+  "demangled": "public: void GAME::ObjectManager::GetObjectList(class mem::vector<class GAME::Object const *> &)const",
+  "name": "?GetObjectList@ObjectManager@GAME@@QEBAXAEAV?$vector@PEBVObject@GAME@@@mem@@@Z",
+  "rva": 1562144
+ },
+ {
+  "demangled": "public: void GAME::ObjectManager::DumpObjectList(void)",
+  "name": "?DumpObjectList@ObjectManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ObjectManager *__hidden this)",
+  "rva": 1562432
+ },
+ {
+  "demangled": "public: void GAME::ObjectManager::DumpDetailedObjectList(void)",
+  "name": "?DumpDetailedObjectList@ObjectManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ObjectManager *__hidden this)",
+  "rva": 1563392
+ },
+ {
+  "demangled": "public: class GAME::Object * GAME::ObjectManager::CacheObjectEx(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, char const *, int)",
+  "name": "?CacheObjectEx@ObjectManager@GAME@@QEAAPEAVObject@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBDH@Z",
+  "rva": 1563936
+ },
+ {
+  "demangled": "public: void GAME::ObjectManager::Release(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?Release@ObjectManager@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "proto": "__int64 __fastcall(GAME::ObjectManager *this)",
+  "rva": 1564432
+ },
+ {
+  "demangled": "public: void GAME::ObjectManager::SetPanicThresholdAndRate(unsigned int, unsigned int)",
+  "name": "?SetPanicThresholdAndRate@ObjectManager@GAME@@QEAAXII@Z",
+  "proto": "void __fastcall(GAME::ObjectManager *__hidden this, unsigned int, unsigned int)",
+  "rva": 1564624
+ },
+ {
+  "demangled": "public: unsigned int & GAME::SmartObjectIdNullable::operator=(unsigned int const &)",
+  "name": "??4SmartObjectIdNullable@GAME@@QEAAAEAIAEBI@Z",
+  "rva": 1768160
+ },
+ {
+  "demangled": "public: void GAME::SmartObjectId::MarkForReplication(bool)",
+  "name": "?MarkForReplication@SmartObjectId@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::SmartObjectId *__hidden this, bool)",
+  "rva": 1768176
+ },
+ {
+  "demangled": "public: bool GAME::SmartObjectId::ShouldReplicate(void)const",
+  "name": "?ShouldReplicate@SmartObjectId@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::SmartObjectId *__hidden this)",
+  "rva": 1768192
+ },
+ {
+  "demangled": "public: void GAME::SmartObjectId::SetReplicationResult(bool)",
+  "name": "?SetReplicationResult@SmartObjectId@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::SmartObjectId *__hidden this, bool)",
+  "rva": 1768208
+ },
+ {
+  "demangled": "public: bool GAME::SmartObjectId::GetReplicationResult(void)",
+  "name": "?GetReplicationResult@SmartObjectId@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::SmartObjectId *__hidden this)",
+  "rva": 1768224
+ },
+ {
+  "demangled": "public: void GAME::SmartObjectId::FinishReplication(void)",
+  "name": "?FinishReplication@SmartObjectId@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SmartObjectId *__hidden this)",
+  "rva": 1768240
+ },
+ {
+  "demangled": "public: virtual GAME::SmartObjectIdList::~SmartObjectIdList(void)",
+  "name": "??1SmartObjectIdList@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::SmartObjectIdList *__hidden this)",
+  "rva": 1769136
+ },
+ {
+  "demangled": "public: void GAME::SmartObjectIdList::AddId(unsigned int)",
+  "name": "?AddId@SmartObjectIdList@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::SmartObjectIdList *__hidden this, unsigned int)",
+  "rva": 1769408
+ },
+ {
+  "demangled": "public: void GAME::SmartObjectIdList::AddId(class GAME::SmartObjectId *)",
+  "name": "?AddId@SmartObjectIdList@GAME@@QEAAXPEAVSmartObjectId@2@@Z",
+  "proto": "void __fastcall(GAME::SmartObjectIdList *__hidden this, struct GAME::SmartObjectId *)",
+  "rva": 1769584
+ },
+ {
+  "demangled": "public: void GAME::SmartObjectIdList::AddIdList(class mem::vector<unsigned int> const &)",
+  "name": "?AddIdList@SmartObjectIdList@GAME@@QEAAXAEBV?$vector@I@mem@@@Z",
+  "proto": "__int64 __fastcall(GAME::SmartObjectIdList *this)",
+  "rva": 1769616
+ },
+ {
+  "demangled": "public: class mem::vector<unsigned int> const & GAME::SmartObjectIdListNullable::operator=(class mem::vector<unsigned int> const &)",
+  "name": "??4SmartObjectIdListNullable@GAME@@QEAAAEBV?$vector@I@mem@@AEBV23@@Z",
+  "rva": 1769728
+ },
+ {
+  "demangled": "public: class mem::vector<unsigned int> GAME::SmartObjectIdList::GetIdList(void)",
+  "name": "?GetIdList@SmartObjectIdList@GAME@@QEAA?AV?$vector@I@mem@@XZ",
+  "rva": 1769760
+ },
+ {
+  "demangled": "public: class GAME::SmartObjectId * GAME::SmartObjectIdList::operator[](unsigned int)const",
+  "name": "??ASmartObjectIdList@GAME@@QEBAPEAVSmartObjectId@1@I@Z",
+  "rva": 1770016
+ },
+ {
+  "demangled": "public: virtual class GAME::SmartObjectId * GAME::SmartObjectIdList::CreateId(void)",
+  "name": "?CreateId@SmartObjectIdList@GAME@@UEAAPEAVSmartObjectId@2@XZ",
+  "proto": "struct GAME::SmartObjectId *__fastcall(GAME::SmartObjectIdList *__hidden this)",
+  "rva": 1770048
+ },
+ {
+  "demangled": "public: virtual class GAME::SmartObjectId * GAME::SmartObjectIdListNullable::CreateId(void)",
+  "name": "?CreateId@SmartObjectIdListNullable@GAME@@UEAAPEAVSmartObjectId@2@XZ",
+  "proto": "struct GAME::SmartObjectId *__fastcall(GAME::SmartObjectIdListNullable *__hidden this)",
+  "rva": 1770192
+ },
+ {
+  "demangled": "public: void GAME::UniqueIdMap::AddEntity(class GAME::UniqueId const &, class GAME::Entity *)",
+  "name": "?AddEntity@UniqueIdMap@GAME@@QEAAXAEBVUniqueId@2@PEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::UniqueIdMap *__hidden this, const struct GAME::UniqueId *, struct GAME::Entity *)",
+  "rva": 2008352
+ },
+ {
+  "demangled": "public: void GAME::UniqueIdMap::RemoveEntity(class GAME::UniqueId const &)",
+  "name": "?RemoveEntity@UniqueIdMap@GAME@@QEAAXAEBVUniqueId@2@@Z",
+  "proto": "void __fastcall(GAME::UniqueIdMap *__hidden this, const struct GAME::UniqueId *)",
+  "rva": 2008512
+ },
+ {
+  "demangled": "public: class GAME::Entity * GAME::UniqueIdMap::GetEntity(class GAME::UniqueId const &)const",
+  "name": "?GetEntity@UniqueIdMap@GAME@@QEBAPEAVEntity@2@AEBVUniqueId@2@@Z",
+  "proto": "struct GAME::Entity *__fastcall(GAME::UniqueIdMap *__hidden this, const struct GAME::UniqueId *)",
+  "rva": 2008704
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::WriteSimulationInformation(void)const",
+  "name": "j_?WriteSimulationInformation@Entity@GAME@@UEBAXXZ",
+  "proto": "void __fastcall(GAME::Entity *__hidden this)",
+  "rva": 2982516
+ }
+]

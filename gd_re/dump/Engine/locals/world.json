@@ -1,0 +1,698 @@
+[
+ {
+  "lvars": [],
+  "name": "?Write@FogOfWar@GAME@@QEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 565712,
+  "stkvars": [
+   {
+    "name": "Stream",
+    "off": 48
+   },
+   {
+    "name": "Block",
+    "off": 56
+   },
+   {
+    "name": "Buffer",
+    "off": 1224
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Write@FOWManager@GAME@@QEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 568896,
+  "stkvars": [
+   {
+    "name": "Stream",
+    "off": 56
+   },
+   {
+    "name": "Block",
+    "off": 88
+   },
+   {
+    "name": "Buffer",
+    "off": 1232
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateUnique@RegionId@GAME@@QEAAXXZ",
+  "rva": 1066144,
+  "stkvars": [
+   {
+    "name": "pguid",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Write@RegionId@GAME@@QEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1066384,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1088
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Save@GridRegion@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1132480,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 96
+   },
+   {
+    "name": "Buffer",
+    "off": 1216
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Save@GridRegionRandom@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1157712,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CalcCenter@InstanceGroup@GAME@@AEAAXXZ",
+  "rva": 1192560,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@InstanceGroup@GAME@@QEAAXAEAVBinaryReader@2@@Z",
+  "rva": 1196832,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?UpdateEntityData@InstanceGroupManager@GAME@@QEAAXPEAVEntity@2@@Z",
+  "rva": 1201008,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetKeyIndex@InstanceGroupManager@GAME@@QEAAHPEBD@Z",
+  "rva": 1204496,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?PostDeviceReset@Level@GAME@@QEAAXXZ",
+  "rva": 1223456,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@Level@GAME@@QEAA_NPEBXH_N1@Z",
+  "rva": 1224544,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Save@Level@GAME@@QEAA_NPEBD_N@Z",
+  "rva": 1227952,
+  "stkvars": [
+   {
+    "name": "Stream",
+    "off": 48
+   },
+   {
+    "name": "Block",
+    "off": 56
+   },
+   {
+    "name": "Src",
+    "off": 200
+   },
+   {
+    "name": "Buffer",
+    "off": 1592
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?HasEntity@Level@GAME@@QEBA_NAEBVEntity@2@@Z",
+  "rva": 1243232,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@Level@GAME@@QEAA_NPEAVBinaryWriter@2@@Z",
+  "rva": 1244208,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 224
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?RestoreState@Level@GAME@@QEAA_NPEBXI@Z",
+  "rva": 1245232,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 48
+   },
+   {
+    "name": "Src",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddEntityToNetworkList@Level@GAME@@QEAAXPEAVEntity@2@@Z",
+  "rva": 1250336,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FillPointSet@NavManager@GAME@@QEAA_NAEAV?$vector@VWorldVec3@GAME@@@mem@@AEBVWorldVec3@2@MAEBV?$vector@M@4@_N3@Z",
+  "rva": 1371376,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Update@NavManager@GAME@@QEAAXH@Z",
+  "rva": 1374240,
+  "stkvars": [
+   {
+    "name": "PerformanceCount",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAVWorldVec3@2@H@Z",
+  "rva": 1495904,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?RebuildMapData@Region@GAME@@QEAA_NXZ",
+  "rva": 1640080,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 456
+   },
+   {
+    "name": "Src",
+    "off": 496
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Save@SectorLayers@GAME@@QEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1685024,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WriteSectorData@SectorDataManager@GAME@@AEBAXPEBVSectorData@2@AEAVBinaryWriter@2@@Z",
+  "rva": 1691776,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WriteFogData@SectorDataManager@GAME@@AEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1692576,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1088
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WriteNameData@SectorDataManager@GAME@@AEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1696192,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1104
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WriteAmbientData@SectorDataManager@GAME@@AEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1697168,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1104
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WriteBossData@SectorDataManager@GAME@@AEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1698416,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WriteDayNightCycleData@SectorDataManager@GAME@@AEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1698720,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WriteBloomData@SectorDataManager@GAME@@AEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1699040,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1240
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WriteClimateData@SectorDataManager@GAME@@AEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1700128,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1256
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WriteDamageData@SectorDataManager@GAME@@AEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1701040,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1256
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WriteAdjustmentData@SectorDataManager@GAME@@AEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1702256,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1224
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WriteLevelLimitData@SectorDataManager@GAME@@AEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1703616,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1240
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WriteRiftgateData@SectorDataManager@GAME@@AEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1705376,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WriteViewDistanceData@SectorDataManager@GAME@@AEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1705696,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1088
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WritePvpData@SectorDataManager@GAME@@AEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1706192,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WriteChallengeData@SectorDataManager@GAME@@AEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1706512,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1256
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Save@SectorDataManager@GAME@@QEAA_NPEBD@Z",
+  "rva": 1713536,
+  "stkvars": [
+   {
+    "name": "lpCaption",
+    "off": 40
+   },
+   {
+    "name": "lpText",
+    "off": 72
+   },
+   {
+    "name": "Stream",
+    "off": 112
+   },
+   {
+    "name": "Block",
+    "off": 120
+   },
+   {
+    "name": "Buffer",
+    "off": 200
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Save@SectorDataManager@GAME@@QEAAXAEAVBinaryWriter@2@@Z",
+  "rva": 1714320,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@SectorDataManager@GAME@@QEAA_NPEBD@Z",
+  "rva": 1714864,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Save@Terrain@GAME@@QEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1824976,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   },
+   {
+    "name": "Buffer",
+    "off": 1168
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveRunTimeFormat@Terrain@GAME@@QEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1827104,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 72
+   },
+   {
+    "name": "Src",
+    "off": 160
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?InternalAddLayer@Terrain@GAME@@AEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBE@Z",
+  "rva": 1841008,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 88
+   },
+   {
+    "name": "Size",
+    "off": 104
+   },
+   {
+    "name": "Src",
+    "off": 120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Write@TerrainPatch@GAME@@QEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1871520,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1088
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FixLayers@TerrainPatch@GAME@@IEAAXXZ",
+  "rva": 1878096,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?PostLoadPass@World@GAME@@QEAAXXZ",
+  "rva": 2150144,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AreRegionsConnected@World@GAME@@QEBA_NPEBVRegion@2@0H@Z",
+  "rva": 2152848,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddFOWVisibility@World@GAME@@QEAAXAEBVWorldVec3@2@H@Z",
+  "rva": 2155088,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@World@GAME@@QEAA_NPEBD_N1@Z",
+  "rva": 2156528,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 192
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Save@World@GAME@@QEAA_NXZ",
+  "rva": 2158800,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 280
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetRegionsInSphere@World@GAME@@QEBAXAEAV?$vector@PEAVRegion@GAME@@@mem@@AEBVSphere@2@@Z",
+  "rva": 2166256,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetRegionContainingPoint@World@GAME@@QEBAPEAVRegion@2@PEAV32@AEBVVec3@2@@Z",
+  "rva": 2167056,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetRegionContainingXZ@World@GAME@@QEBAPEAVRegion@2@PEAV32@MM@Z",
+  "rva": 2167952,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetEntitiesInCone@World@GAME@@QEAAXAEAV?$vector@PEAVEntity@GAME@@@mem@@AEBVWorldVec3@2@AEBVVec3@2@MM_NW4EntityListType@2@@Z",
+  "rva": 2174288,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadMap@World@GAME@@IEAA_NXZ",
+  "rva": 2191408,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetActFromRegion@ZoneManager@GAME@@QEBA?AW4ZonePage@2@PEBVRegion@2@@Z",
+  "rva": 2233584,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 32
+   },
+   {
+    "name": "Size",
+    "off": 48
+   }
+  ]
+ }
+]

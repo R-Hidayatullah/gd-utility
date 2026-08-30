@@ -1,0 +1,32 @@
+[
+ {
+  "lvars": [],
+  "name": "?Initialize@ConversationResource@GAME@@UEAA?AW4InitResult@Resource@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBXH@Z",
+  "rva": 318800,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 192
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "DialogFunc",
+  "rva": 2517520,
+  "stkvars": [
+   {
+    "name": "Filename",
+    "off": 64
+   },
+   {
+    "name": "String",
+    "off": 336
+   },
+   {
+    "name": "Buffer",
+    "off": 624
+   }
+  ]
+ }
+]

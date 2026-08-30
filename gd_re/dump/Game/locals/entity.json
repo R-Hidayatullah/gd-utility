@@ -1,0 +1,571 @@
+[
+ {
+  "lvars": [],
+  "name": "??0Character@GAME@@QEAA@XZ",
+  "rva": 279120,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@Character@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 304000,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DoDistressCall@Character@GAME@@MEAAXI@Z",
+  "rva": 312832,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?TakeItemFromCharacter@Character@GAME@@QEAAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H_N111@Z",
+  "rva": 336848,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddItemToSet@Character@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0@Z",
+  "rva": 374416,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindAlliesInSight@?$ControllerAIStateT@VControllerNpcHerder@GAME@@VCharacter@2@@GAME@@IEBAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@@Z",
+  "rva": 425968,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindAlliesOfType@?$ControllerAIStateT@VControllerNpcHerder@GAME@@VCharacter@2@@GAME@@IEAAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 426752,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   },
+   {
+    "name": "Buf2",
+    "off": 72
+   },
+   {
+    "name": "Block",
+    "off": 120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindEnemiesInSight@?$ControllerAIStateT@VControllerNpcHerder@GAME@@VCharacter@2@@GAME@@IEAAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@@Z",
+  "rva": 427840,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindAlliesInSight@?$ControllerAIStateT@VControllerTyphonChained@GAME@@VMonster@2@@GAME@@IEBAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@@Z",
+  "rva": 870224,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindAlliesOfType@?$ControllerAIStateT@VControllerTyphonChained@GAME@@VMonster@2@@GAME@@IEAAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 871024,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   },
+   {
+    "name": "Buf2",
+    "off": 72
+   },
+   {
+    "name": "Block",
+    "off": 120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindEnemiesInSight@?$ControllerAIStateT@VControllerTyphonChained@GAME@@VMonster@2@@GAME@@IEAAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@@Z",
+  "rva": 872112,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindAlliesInSight@?$ControllerAIStateT@VControllerCerberus@GAME@@VCerberus@2@@GAME@@IEBAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@@Z",
+  "rva": 983248,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindAlliesOfType@?$ControllerAIStateT@VControllerCerberus@GAME@@VCerberus@2@@GAME@@IEAAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 984048,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   },
+   {
+    "name": "Buf2",
+    "off": 72
+   },
+   {
+    "name": "Block",
+    "off": 120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindEnemiesInSight@?$ControllerAIStateT@VControllerCerberus@GAME@@VCerberus@2@@GAME@@IEAAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@@Z",
+  "rva": 985136,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindAlliesInSight@?$ControllerAIStateT@VControllerMegalesios@GAME@@VMegalesios@2@@GAME@@IEBAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@@Z",
+  "rva": 1014368,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindAlliesOfType@?$ControllerAIStateT@VControllerMegalesios@GAME@@VMegalesios@2@@GAME@@IEAAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1015168,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   },
+   {
+    "name": "Buf2",
+    "off": 72
+   },
+   {
+    "name": "Block",
+    "off": 120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindEnemiesInSight@?$ControllerAIStateT@VControllerMegalesios@GAME@@VMegalesios@2@@GAME@@IEAAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@@Z",
+  "rva": 1016256,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CharacterIsDying@Ormenos@GAME@@UEAAXXZ",
+  "rva": 1189824,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindAlliesInSight@?$ControllerAIStateT@VControllerPlayer@GAME@@VPlayer@2@@GAME@@IEBAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@@Z",
+  "rva": 1207600,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindAlliesOfType@?$ControllerAIStateT@VControllerPlayer@GAME@@VPlayer@2@@GAME@@IEAAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1208400,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   },
+   {
+    "name": "Buf2",
+    "off": 72
+   },
+   {
+    "name": "Block",
+    "off": 120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindEnemiesInSight@?$ControllerAIStateT@VControllerPlayer@GAME@@VPlayer@2@@GAME@@IEAAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@@Z",
+  "rva": 1209488,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindAlliesInSight@?$ControllerAIStateT@VControllerSpiritHost@GAME@@VSpiritHost@2@@GAME@@IEBAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@@Z",
+  "rva": 1259104,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindAlliesOfType@?$ControllerAIStateT@VControllerSpiritHost@GAME@@VSpiritHost@2@@GAME@@IEAAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1259904,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   },
+   {
+    "name": "Buf2",
+    "off": 72
+   },
+   {
+    "name": "Block",
+    "off": 120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindEnemiesInSight@?$ControllerAIStateT@VControllerSpiritHost@GAME@@VSpiritHost@2@@GAME@@IEAAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@@Z",
+  "rva": 1260992,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?IncrementNemesisSpawnCounter@FactionPack@GAME@@QEAAXIW4MonsterClassification@2@@Z",
+  "rva": 2150640,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?RestoreState@FixedDoor@GAME@@UEAAXAEAVBinaryReader@2@W4Restoration@Entity@2@@Z",
+  "rva": 2159104,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?IsUniqueEntitySelected@GameEngine@GAME@@QEAA_NPEAVEntity@2@_N@Z",
+  "rva": 2384640,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 80
+   },
+   {
+    "name": "Size",
+    "off": 96
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetEntityUnificationIndex@GameEngine@GAME@@QEAA_NPEAVEntity@2@AEAI@Z",
+  "rva": 2386720,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 80
+   },
+   {
+    "name": "Size",
+    "off": 96
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetUIDisplayText@ItemArtifactFormula@GAME@@UEBAXPEBVCharacter@2@AEAV?$vector@UGameTextLine@GAME@@@mem@@_N@Z",
+  "rva": 2637696,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 272
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Use@ItemArtifactFormula@GAME@@UEAAXPEAVCharacter@2@@Z",
+  "rva": 2656976,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 200
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetNearSpawnCoords@Player@GAME@@QEBA?AVWorldCoords@2@XZ",
+  "rva": 3290208,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 96
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WarmUpEnd@Skill_AttackPathCharge@GAME@@UEAAXAEAVCharacter@2@I@Z",
+  "rva": 4040240,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 56
+   },
+   {
+    "name": "Size",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Update@Skill_AttackRadius@GAME@@UEAAXAEAVCharacter@2@H@Z",
+  "rva": 4074240,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Update@Skill_AttackWave@GAME@@UEAAXAEAVCharacter@2@H@Z",
+  "rva": 4181232,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?TargetResult@Skill_AttackWave@GAME@@UEAAXAEAVCharacter@2@AEBV?$vector@I@mem@@AEBUAttackInfo@2@@Z",
+  "rva": 4187104,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 176
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?TargetResult@Skill_BuffOther@GAME@@UEAAXAEAVCharacter@2@AEBV?$vector@I@mem@@AEBUAttackInfo@2@@Z",
+  "rva": 4207760,
+  "stkvars": [
+   {
+    "name": "Size",
+    "off": 104
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DoSpecialProjectileGo@Skill_DropProjectileTelekinesis@GAME@@MEAA_NAEAVCharacter@2@PEAVProjectileBase@2@@Z",
+  "rva": 4251856,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SetAvailability@Skill_PetAttack@GAME@@UEAA_NAEAVCharacter@2@_N1@Z",
+  "rva": 4301024,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Update@Skill_WPAttack_AttackWave@GAME@@UEAAXAEAVCharacter@2@H@Z",
+  "rva": 4351952,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "??0SkillAutoCastController@GAME@@QEAA@PEAVCharacter@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@II@Z",
+  "rva": 4406304,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 48
+   },
+   {
+    "name": "Size",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Update@SkillSecondary_AttackRadius@GAME@@UEAAXAEAVCharacter@2@H@Z",
+  "rva": 4562720,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateHandler@SpecialCharHandler@GAME@@SAPEAV12@PEAVCharacter@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 4634272,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?End@SpecialCharHandler_IcyCharacter@GAME@@IEAAX_N0@Z",
+  "rva": 4637072,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 48
+   },
+   {
+    "name": "Size",
+    "off": 64
+   }
+  ]
+ }
+]

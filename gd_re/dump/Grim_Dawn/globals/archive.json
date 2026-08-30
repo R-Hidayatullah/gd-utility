@@ -1,0 +1,194 @@
+[
+ {
+  "name": "?GetDatabaseArchive@Engine@GAME@@QEAAPEAVDatabaseArchive@2@XZ",
+  "rva": 2703456
+ },
+ {
+  "name": "??0FileSystem@GAME@@QEAA@XZ",
+  "rva": 2704384
+ },
+ {
+  "name": "??1FileSystem@GAME@@UEAA@XZ",
+  "rva": 2704392
+ },
+ {
+  "name": "?AddSource@FileSystem@GAME@@QEAA_NW4Partition@12@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBD_N33@Z",
+  "rva": 2704504
+ },
+ {
+  "name": "?SetFileSystem@Engine@GAME@@QEAAXPEAVFileSystem@2@@Z",
+  "rva": 2704512
+ },
+ {
+  "name": "?IsValid@IOStreamRead@GAME@@UEBA_NXZ",
+  "rva": 2705544
+ },
+ {
+  "name": "?StreamPropertyEx@IOStreamRead@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAH@Z",
+  "rva": 2705552
+ },
+ {
+  "name": "?StreamPropertyEx@IOStreamRead@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV34@@Z",
+  "rva": 2705560
+ },
+ {
+  "name": "??1IOStreamRead@GAME@@UEAA@XZ",
+  "rva": 2705568
+ },
+ {
+  "name": "??0IOStreamWrite@GAME@@QEAA@PEBDW4IOStreamType@IOStream@1@H@Z",
+  "rva": 2705616
+ },
+ {
+  "name": "??1IOStreamWrite@GAME@@UEAA@XZ",
+  "rva": 2705624
+ },
+ {
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAH@Z",
+  "rva": 2705632
+ },
+ {
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV34@@Z",
+  "rva": 2705640
+ },
+ {
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEA_N@Z",
+  "rva": 2705648
+ },
+ {
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAVWorldCoords@2@@Z",
+  "rva": 2705656
+ },
+ {
+  "name": "?GetFileLength@IOStreamWrite@GAME@@QEBAIXZ",
+  "rva": 2705672
+ },
+ {
+  "name": "?GetFileBuffer@IOStreamWrite@GAME@@QEBAPEBDXZ",
+  "rva": 2705680
+ },
+ {
+  "name": "?Shutdown@IOStreamWrite@GAME@@UEAA_NXZ",
+  "rva": 2705688
+ },
+ {
+  "name": "??0IOStreamRead@GAME@@QEAA@PEBXI@Z",
+  "rva": 2705728
+ },
+ {
+  "name": "?StreamPropertyEx@IOStreamRead@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEA_N@Z",
+  "rva": 2705736
+ },
+ {
+  "name": "?StreamPropertyEx@IOStreamRead@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAVWorldCoords@2@@Z",
+  "rva": 2705768
+ },
+ {
+  "name": "?Shutdown@IOStreamRead@GAME@@UEAA_NXZ",
+  "rva": 2705784
+ },
+ {
+  "name": "?EnqueueResource@ResourceLoader@GAME@@QEAAXPEBVResource@2@W4ResourcePriority@2@_N2@Z",
+  "rva": 2706000
+ },
+ {
+  "name": "?GetResourceLoader@Engine@GAME@@QEAAPEAVResourceLoader@2@XZ",
+  "rva": 2706008
+ },
+ {
+  "name": "?GetSoundResourceManager@SoundManager@GAME@@QEAAPEAVBaseResourceManager@2@XZ",
+  "rva": 2706032
+ },
+ {
+  "name": "?UnloadResource@BaseResourceManager@GAME@@QEAAXPEBVResource@2@@Z",
+  "rva": 2706064
+ },
+ {
+  "name": "__imp_?Initialize@Engine@GAME@@UEAAXPEAVEWindow@2@AEBVGraphicsEngineSettings@2@_NPEAVFileSystem@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N54555@Z",
+  "rva": 2707736
+ },
+ {
+  "name": "?GetFileSystem@Engine@GAME@@QEAAPEAVFileSystem@2@XZ",
+  "rva": 2708504
+ },
+ {
+  "name": "??0RegionLoader@GAME@@QEAA@PEAVResourceLoader@1@AEBV?$vector@PEAVRegion@GAME@@@mem@@_N@Z",
+  "rva": 2708640
+ },
+ {
+  "name": "?GetMatchingFiles@FileSystem@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0_NAEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@1@Z",
+  "rva": 2708880
+ },
+ {
+  "name": "?OpenFile@FileSystem@GAME@@UEAAPEAVFile@2@PEBDW4FileMode@2@@Z",
+  "rva": 2708904
+ },
+ {
+  "name": "__imp_?StreamProperties@HotSlotOptionEvade@GAME@@UEAAXPEAVIOStream@2@@Z",
+  "rva": 2711360
+ },
+ {
+  "name": "__imp_?StreamProperties@HotSlotOptionPotionSkill@GAME@@UEAAXPEAVIOStream@2@@Z",
+  "rva": 2711400
+ },
+ {
+  "name": "__imp_?StreamProperties@HotSlotOptionSkill@GAME@@UEAAXPEAVIOStream@2@@Z",
+  "rva": 2730592
+ },
+ {
+  "name": "__imp_?StreamProperties@HotSlotOptionScroll@GAME@@UEAAXPEAVIOStream@2@@Z",
+  "rva": 2730792
+ },
+ {
+  "name": "aLz4Compressbou",
+  "rva": 3357583
+ },
+ {
+  "name": "aLz4CompressDef",
+  "rva": 3357601
+ },
+ {
+  "name": "aLz4CompressDes",
+  "rva": 3357622
+ },
+ {
+  "name": "aLz4CompressFas",
+  "rva": 3357644
+ },
+ {
+  "name": "aLz4CompressFas_0",
+  "rva": 3357662
+ },
+ {
+  "name": "aLz4CompressFas_1",
+  "rva": 3357689
+ },
+ {
+  "name": "aLz4DecompressF",
+  "rva": 3357756
+ },
+ {
+  "name": "aLz4DecompressF_0",
+  "rva": 3357776
+ },
+ {
+  "name": "aLz4DecompressF_1",
+  "rva": 3357805
+ },
+ {
+  "name": "aLz4DecompressS",
+  "rva": 3357835
+ },
+ {
+  "name": "aLz4DecompressS_0",
+  "rva": 3357855
+ },
+ {
+  "name": "aLz4DecompressS_1",
+  "rva": 3357884
+ },
+ {
+  "name": "aLz4DecompressS_2",
+  "rva": 3357912
+ }
+]

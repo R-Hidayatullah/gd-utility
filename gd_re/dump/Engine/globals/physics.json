@@ -1,0 +1,1060 @@
+[
+ {
+  "name": "??_7Result@btDiscreteCollisionDetectorInterface@@6B@",
+  "rva": 3139040
+ },
+ {
+  "name": "??_7btCollisionDispatcher@@6B@",
+  "rva": 3139120
+ },
+ {
+  "name": "??_7btCollisionPairCallback@@6B@",
+  "rva": 3139272
+ },
+ {
+  "name": "??_7btCollisionObject@@6B@",
+  "rva": 3139584
+ },
+ {
+  "name": "??_7btCollisionShape@@6B@",
+  "rva": 3139752
+ },
+ {
+  "name": "??_7btCollisionConfiguration@@6B@",
+  "rva": 3144408
+ },
+ {
+  "name": "??_7btDefaultCollisionConfiguration@@6B@",
+  "rva": 3144448
+ },
+ {
+  "name": "??_7btCollisionAlgorithmCreateFunc@@6B@",
+  "rva": 3144496
+ },
+ {
+  "name": "??_7CreateFunc@btConvexConcaveCollisionAlgorithm@@6B@",
+  "rva": 3144544
+ },
+ {
+  "name": "??_7SwappedCreateFunc@btConvexConcaveCollisionAlgorithm@@6B@",
+  "rva": 3144568
+ },
+ {
+  "name": "??_7CreateFunc@btCompoundCollisionAlgorithm@@6B@",
+  "rva": 3144592
+ },
+ {
+  "name": "??_7SwappedCreateFunc@btCompoundCollisionAlgorithm@@6B@",
+  "rva": 3144616
+ },
+ {
+  "name": "??_7CreateFunc@btCompoundCompoundCollisionAlgorithm@@6B@",
+  "rva": 3144640
+ },
+ {
+  "name": "??_7CreateFunc@btConvexPlaneCollisionAlgorithm@@6B@",
+  "rva": 3144664
+ },
+ {
+  "name": "??_7CreateFunc@btBoxBoxCollisionAlgorithm@@6B@",
+  "rva": 3144688
+ },
+ {
+  "name": "??_7CreateFunc@btSphereSphereCollisionAlgorithm@@6B@",
+  "rva": 3144712
+ },
+ {
+  "name": "??_7CreateFunc@btSphereTriangleCollisionAlgorithm@@6B@",
+  "rva": 3144736
+ },
+ {
+  "name": "??_7btDiscreteCollisionDetectorInterface@@6B@",
+  "rva": 3146824
+ },
+ {
+  "name": "??_7btPerturbedContactResult@@6B@",
+  "rva": 3147136
+ },
+ {
+  "name": "??_7btDummyResult@?BA@??processCollision@btConvexConvexAlgorithm@@UEAAXPEBUbtCollisionObjectWrapper@@0AEBUbtDispatcherInfo@@PEAVbtManifoldResult@@@Z@6B@",
+  "rva": 3147176
+ },
+ {
+  "name": "??_7btWithoutMarginResult@?BA@??processCollision@btConvexConvexAlgorithm@@UEAAXPEBUbtCollisionObjectWrapper@@0AEBUbtDispatcherInfo@@PEAVbtManifoldResult@@@Z@6B@",
+  "rva": 3147216
+ },
+ {
+  "name": "??_7btCollisionAlgorithm@@6B@",
+  "rva": 3147264
+ },
+ {
+  "name": "??_7btConvexConcaveCollisionAlgorithm@@6B@",
+  "rva": 3147688
+ },
+ {
+  "name": "??_7LocalTriangleSphereCastCallback@?1??calculateTimeOfImpact@btConvexConcaveCollisionAlgorithm@@UEAAMPEAVbtCollisionObject@@0AEBUbtDispatcherInfo@@PEAVbtManifoldResult@@@Z@6B@",
+  "rva": 3148000
+ },
+ {
+  "name": "??_7btCompoundCollisionAlgorithm@@6B@",
+  "rva": 3148224
+ },
+ {
+  "name": "??_7btCompoundCompoundCollisionAlgorithm@@6B@",
+  "rva": 3148504
+ },
+ {
+  "name": "??_7btConvexPlaneCollisionAlgorithm@@6B@",
+  "rva": 3148624
+ },
+ {
+  "name": "??_7btBoxBoxCollisionAlgorithm@@6B@",
+  "rva": 3148784
+ },
+ {
+  "name": "??_7btSphereSphereCollisionAlgorithm@@6B@",
+  "rva": 3148904
+ },
+ {
+  "name": "??_7btSphereTriangleCollisionAlgorithm@@6B@",
+  "rva": 3149064
+ },
+ {
+  "name": "??_7btActivatingCollisionAlgorithm@@6B@",
+  "rva": 3150600
+ },
+ {
+  "name": "??_7btRigidBody@@6B@",
+  "rva": 3151392
+ },
+ {
+  "name": "??_7btContinuousConvexCollision@@6B@",
+  "rva": 3169608
+ },
+ {
+  "name": "aCollisionshape",
+  "rva": 3171648
+ },
+ {
+  "name": "aPhysicsmass",
+  "rva": 3171664
+ },
+ {
+  "name": "aPhysicsfrictio",
+  "rva": 3171680
+ },
+ {
+  "name": "aPhysicsrestitu",
+  "rva": 3171696
+ },
+ {
+  "name": "aRigidbodydescr",
+  "rva": 3203832
+ },
+ {
+  "name": "aRigidbody0",
+  "rva": 3204280
+ },
+ {
+  "name": "aRigidbody1",
+  "rva": 3204296
+ },
+ {
+  "name": "aPhysicsmeshP",
+  "rva": 3205160
+ },
+ {
+  "name": "?kGravity@PhysicsEngine2@GAME@@2MB",
+  "rva": 3213244
+ },
+ {
+  "name": "aPhysicsengine2",
+  "rva": 3214976
+ },
+ {
+  "name": "aPhysicsengine2_0",
+  "rva": 3215008
+ },
+ {
+  "name": "aPhysicsengine2_1",
+  "rva": 3215168
+ },
+ {
+  "name": "aPhysicsthread",
+  "rva": 3215248
+ },
+ {
+  "name": "aINewCollisions",
+  "rva": 3215288,
+  "type": "const char[]"
+ },
+ {
+  "name": "aITotalContacts",
+  "rva": 3215320,
+  "type": "const char[]"
+ },
+ {
+  "name": "aPhysicsmeshman",
+  "rva": 3217560
+ },
+ {
+  "name": "aPhysicsmeshman_0",
+  "rva": 3217632
+ },
+ {
+  "name": "aPhysicsmeshman_1",
+  "rva": 3217672
+ },
+ {
+  "name": "aPhysicsmeshman_2",
+  "rva": 3217712
+ },
+ {
+  "name": "??_7PhysicsObject2@GAME@@6B@",
+  "rva": 3365896
+ },
+ {
+  "name": "??_7IPhysics2@GAME@@6B@",
+  "rva": 3365904
+ },
+ {
+  "name": "??_7PhysicsSystem2@GAME@@6B@",
+  "rva": 3365968
+ },
+ {
+  "name": "??_7PhysicsRigidBody2@GAME@@6B@",
+  "rva": 3366104
+ },
+ {
+  "name": "??_7Actor@GAME@@6BIPhysics2@1@@",
+  "rva": 3367296
+ },
+ {
+  "name": "??_7WeaponTrail@GAME@@6BIPhysics2@1@@",
+  "rva": 3397616
+ },
+ {
+  "name": "??_7WaterLayer@GAME@@6BIPhysics2@1@@",
+  "rva": 3406448
+ },
+ {
+  "name": "??_7WaterPath@GAME@@6BIPhysics2@1@@",
+  "rva": 3406608
+ },
+ {
+  "name": "??_R4Result@btDiscreteCollisionDetectorInterface@@6B@",
+  "rva": 3502888
+ },
+ {
+  "name": "??_R3Result@btDiscreteCollisionDetectorInterface@@8",
+  "rva": 3502928
+ },
+ {
+  "name": "??_R2Result@btDiscreteCollisionDetectorInterface@@8",
+  "rva": 3502952
+ },
+ {
+  "name": "??_R1A@?0A@EA@Result@btDiscreteCollisionDetectorInterface@@8",
+  "rva": 3502968
+ },
+ {
+  "name": "??_R4btCollisionDispatcher@@6B@",
+  "rva": 3503136
+ },
+ {
+  "name": "??_R3btCollisionDispatcher@@8",
+  "rva": 3503176
+ },
+ {
+  "name": "??_R2btCollisionDispatcher@@8",
+  "rva": 3503200
+ },
+ {
+  "name": "??_R1A@?0A@EA@btCollisionDispatcher@@8",
+  "rva": 3503224
+ },
+ {
+  "name": "??_R4btCollisionPairCallback@@6B@",
+  "rva": 3503384
+ },
+ {
+  "name": "??_R3btCollisionPairCallback@@8",
+  "rva": 3503424
+ },
+ {
+  "name": "??_R2btCollisionPairCallback@@8",
+  "rva": 3503448
+ },
+ {
+  "name": "??_R1A@?0A@EA@btCollisionPairCallback@@8",
+  "rva": 3503472
+ },
+ {
+  "name": "??_R3btCollisionShape@@8",
+  "rva": 3503512
+ },
+ {
+  "name": "??_R2btCollisionShape@@8",
+  "rva": 3503536
+ },
+ {
+  "name": "??_R1A@?0A@EA@btCollisionShape@@8",
+  "rva": 3503552
+ },
+ {
+  "name": "??_R4btCollisionObject@@6B@",
+  "rva": 3503816
+ },
+ {
+  "name": "??_R3btCollisionObject@@8",
+  "rva": 3503856
+ },
+ {
+  "name": "??_R2btCollisionObject@@8",
+  "rva": 3503880
+ },
+ {
+  "name": "??_R1A@?0A@EA@btCollisionObject@@8",
+  "rva": 3503896
+ },
+ {
+  "name": "??_R4btCollisionShape@@6B@",
+  "rva": 3503936
+ },
+ {
+  "name": "??_R4btCollisionAlgorithmCreateFunc@@6B@",
+  "rva": 3506088
+ },
+ {
+  "name": "??_R3btCollisionAlgorithmCreateFunc@@8",
+  "rva": 3506128
+ },
+ {
+  "name": "??_R2btCollisionAlgorithmCreateFunc@@8",
+  "rva": 3506152
+ },
+ {
+  "name": "??_R1A@?0A@EA@btCollisionAlgorithmCreateFunc@@8",
+  "rva": 3506168
+ },
+ {
+  "name": "??_R4btCollisionConfiguration@@6B@",
+  "rva": 3506208
+ },
+ {
+  "name": "??_R3btCollisionConfiguration@@8",
+  "rva": 3506248
+ },
+ {
+  "name": "??_R2btCollisionConfiguration@@8",
+  "rva": 3506272
+ },
+ {
+  "name": "??_R1A@?0A@EA@btCollisionConfiguration@@8",
+  "rva": 3506288
+ },
+ {
+  "name": "??_R4btDefaultCollisionConfiguration@@6B@",
+  "rva": 3506448
+ },
+ {
+  "name": "??_R3btDefaultCollisionConfiguration@@8",
+  "rva": 3506488
+ },
+ {
+  "name": "??_R2btDefaultCollisionConfiguration@@8",
+  "rva": 3506512
+ },
+ {
+  "name": "??_R1A@?0A@EA@btDefaultCollisionConfiguration@@8",
+  "rva": 3506536
+ },
+ {
+  "name": "??_R4CreateFunc@btConvexConcaveCollisionAlgorithm@@6B@",
+  "rva": 3506704
+ },
+ {
+  "name": "??_R3CreateFunc@btConvexConcaveCollisionAlgorithm@@8",
+  "rva": 3506744
+ },
+ {
+  "name": "??_R2CreateFunc@btConvexConcaveCollisionAlgorithm@@8",
+  "rva": 3506768
+ },
+ {
+  "name": "??_R1A@?0A@EA@CreateFunc@btConvexConcaveCollisionAlgorithm@@8",
+  "rva": 3506792
+ },
+ {
+  "name": "??_R4SwappedCreateFunc@btConvexConcaveCollisionAlgorithm@@6B@",
+  "rva": 3506832
+ },
+ {
+  "name": "??_R3SwappedCreateFunc@btConvexConcaveCollisionAlgorithm@@8",
+  "rva": 3506872
+ },
+ {
+  "name": "??_R2SwappedCreateFunc@btConvexConcaveCollisionAlgorithm@@8",
+  "rva": 3506896
+ },
+ {
+  "name": "??_R1A@?0A@EA@SwappedCreateFunc@btConvexConcaveCollisionAlgorithm@@8",
+  "rva": 3506920
+ },
+ {
+  "name": "??_R4CreateFunc@btCompoundCollisionAlgorithm@@6B@",
+  "rva": 3506960
+ },
+ {
+  "name": "??_R3CreateFunc@btCompoundCollisionAlgorithm@@8",
+  "rva": 3507000
+ },
+ {
+  "name": "??_R2CreateFunc@btCompoundCollisionAlgorithm@@8",
+  "rva": 3507024
+ },
+ {
+  "name": "??_R1A@?0A@EA@CreateFunc@btCompoundCollisionAlgorithm@@8",
+  "rva": 3507048
+ },
+ {
+  "name": "??_R4SwappedCreateFunc@btCompoundCollisionAlgorithm@@6B@",
+  "rva": 3507088
+ },
+ {
+  "name": "??_R3SwappedCreateFunc@btCompoundCollisionAlgorithm@@8",
+  "rva": 3507128
+ },
+ {
+  "name": "??_R2SwappedCreateFunc@btCompoundCollisionAlgorithm@@8",
+  "rva": 3507152
+ },
+ {
+  "name": "??_R1A@?0A@EA@SwappedCreateFunc@btCompoundCollisionAlgorithm@@8",
+  "rva": 3507176
+ },
+ {
+  "name": "??_R4CreateFunc@btCompoundCompoundCollisionAlgorithm@@6B@",
+  "rva": 3507216
+ },
+ {
+  "name": "??_R3CreateFunc@btCompoundCompoundCollisionAlgorithm@@8",
+  "rva": 3507256
+ },
+ {
+  "name": "??_R2CreateFunc@btCompoundCompoundCollisionAlgorithm@@8",
+  "rva": 3507280
+ },
+ {
+  "name": "??_R1A@?0A@EA@CreateFunc@btCompoundCompoundCollisionAlgorithm@@8",
+  "rva": 3507304
+ },
+ {
+  "name": "??_R4CreateFunc@btConvexPlaneCollisionAlgorithm@@6B@",
+  "rva": 3507344
+ },
+ {
+  "name": "??_R3CreateFunc@btConvexPlaneCollisionAlgorithm@@8",
+  "rva": 3507384
+ },
+ {
+  "name": "??_R2CreateFunc@btConvexPlaneCollisionAlgorithm@@8",
+  "rva": 3507408
+ },
+ {
+  "name": "??_R1A@?0A@EA@CreateFunc@btConvexPlaneCollisionAlgorithm@@8",
+  "rva": 3507432
+ },
+ {
+  "name": "??_R4CreateFunc@btBoxBoxCollisionAlgorithm@@6B@",
+  "rva": 3507472
+ },
+ {
+  "name": "??_R3CreateFunc@btBoxBoxCollisionAlgorithm@@8",
+  "rva": 3507512
+ },
+ {
+  "name": "??_R2CreateFunc@btBoxBoxCollisionAlgorithm@@8",
+  "rva": 3507536
+ },
+ {
+  "name": "??_R1A@?0A@EA@CreateFunc@btBoxBoxCollisionAlgorithm@@8",
+  "rva": 3507560
+ },
+ {
+  "name": "??_R4CreateFunc@btSphereSphereCollisionAlgorithm@@6B@",
+  "rva": 3507600
+ },
+ {
+  "name": "??_R3CreateFunc@btSphereSphereCollisionAlgorithm@@8",
+  "rva": 3507640
+ },
+ {
+  "name": "??_R2CreateFunc@btSphereSphereCollisionAlgorithm@@8",
+  "rva": 3507664
+ },
+ {
+  "name": "??_R1A@?0A@EA@CreateFunc@btSphereSphereCollisionAlgorithm@@8",
+  "rva": 3507688
+ },
+ {
+  "name": "??_R4CreateFunc@btSphereTriangleCollisionAlgorithm@@6B@",
+  "rva": 3507728
+ },
+ {
+  "name": "??_R3CreateFunc@btSphereTriangleCollisionAlgorithm@@8",
+  "rva": 3507768
+ },
+ {
+  "name": "??_R2CreateFunc@btSphereTriangleCollisionAlgorithm@@8",
+  "rva": 3507792
+ },
+ {
+  "name": "??_R1A@?0A@EA@CreateFunc@btSphereTriangleCollisionAlgorithm@@8",
+  "rva": 3507816
+ },
+ {
+  "name": "??_R3btCollisionAlgorithm@@8",
+  "rva": 3509632
+ },
+ {
+  "name": "??_R2btCollisionAlgorithm@@8",
+  "rva": 3509656
+ },
+ {
+  "name": "??_R1A@?0A@EA@btCollisionAlgorithm@@8",
+  "rva": 3509672
+ },
+ {
+  "name": "??_R4btDiscreteCollisionDetectorInterface@@6B@",
+  "rva": 3509712
+ },
+ {
+  "name": "??_R3btDiscreteCollisionDetectorInterface@@8",
+  "rva": 3509752
+ },
+ {
+  "name": "??_R2btDiscreteCollisionDetectorInterface@@8",
+  "rva": 3509776
+ },
+ {
+  "name": "??_R1A@?0A@EA@btDiscreteCollisionDetectorInterface@@8",
+  "rva": 3509792
+ },
+ {
+  "name": "??_R1A@?0A@EA@btActivatingCollisionAlgorithm@@8",
+  "rva": 3509968
+ },
+ {
+  "name": "??_R3btActivatingCollisionAlgorithm@@8",
+  "rva": 3510008
+ },
+ {
+  "name": "??_R2btActivatingCollisionAlgorithm@@8",
+  "rva": 3510032
+ },
+ {
+  "name": "??_R4btPerturbedContactResult@@6B@",
+  "rva": 3510448
+ },
+ {
+  "name": "??_R3btPerturbedContactResult@@8",
+  "rva": 3510488
+ },
+ {
+  "name": "??_R2btPerturbedContactResult@@8",
+  "rva": 3510512
+ },
+ {
+  "name": "??_R1A@?0A@EA@btPerturbedContactResult@@8",
+  "rva": 3510544
+ },
+ {
+  "name": "??_R4btDummyResult@?BA@??processCollision@btConvexConvexAlgorithm@@UEAAXPEBUbtCollisionObjectWrapper@@0AEBUbtDispatcherInfo@@PEAVbtManifoldResult@@@Z@6B@",
+  "rva": 3510584
+ },
+ {
+  "name": "??_R3btDummyResult@?BA@??processCollision@btConvexConvexAlgorithm@@UEAAXPEBUbtCollisionObjectWrapper@@0AEBUbtDispatcherInfo@@PEAVbtManifoldResult@@@Z@8",
+  "rva": 3510624
+ },
+ {
+  "name": "??_R2btDummyResult@?BA@??processCollision@btConvexConvexAlgorithm@@UEAAXPEBUbtCollisionObjectWrapper@@0AEBUbtDispatcherInfo@@PEAVbtManifoldResult@@@Z@8",
+  "rva": 3510648
+ },
+ {
+  "name": "??_R1A@?0A@EA@btDummyResult@?BA@??processCollision@btConvexConvexAlgorithm@@UEAAXPEBUbtCollisionObjectWrapper@@0AEBUbtDispatcherInfo@@PEAVbtManifoldResult@@@Z@8",
+  "rva": 3510672
+ },
+ {
+  "name": "??_R4btWithoutMarginResult@?BA@??processCollision@btConvexConvexAlgorithm@@UEAAXPEBUbtCollisionObjectWrapper@@0AEBUbtDispatcherInfo@@PEAVbtManifoldResult@@@Z@6B@",
+  "rva": 3510712
+ },
+ {
+  "name": "??_R3btWithoutMarginResult@?BA@??processCollision@btConvexConvexAlgorithm@@UEAAXPEBUbtCollisionObjectWrapper@@0AEBUbtDispatcherInfo@@PEAVbtManifoldResult@@@Z@8",
+  "rva": 3510752
+ },
+ {
+  "name": "??_R2btWithoutMarginResult@?BA@??processCollision@btConvexConvexAlgorithm@@UEAAXPEBUbtCollisionObjectWrapper@@0AEBUbtDispatcherInfo@@PEAVbtManifoldResult@@@Z@8",
+  "rva": 3510776
+ },
+ {
+  "name": "??_R1A@?0A@EA@btWithoutMarginResult@?BA@??processCollision@btConvexConvexAlgorithm@@UEAAXPEBUbtCollisionObjectWrapper@@0AEBUbtDispatcherInfo@@PEAVbtManifoldResult@@@Z@8",
+  "rva": 3510800
+ },
+ {
+  "name": "??_R4btCollisionAlgorithm@@6B@",
+  "rva": 3510840
+ },
+ {
+  "name": "??_R4btConvexConcaveCollisionAlgorithm@@6B@",
+  "rva": 3511136
+ },
+ {
+  "name": "??_R3btConvexConcaveCollisionAlgorithm@@8",
+  "rva": 3511176
+ },
+ {
+  "name": "??_R2btConvexConcaveCollisionAlgorithm@@8",
+  "rva": 3511200
+ },
+ {
+  "name": "??_R1A@?0A@EA@btConvexConcaveCollisionAlgorithm@@8",
+  "rva": 3511232
+ },
+ {
+  "name": "??_R4LocalTriangleSphereCastCallback@?1??calculateTimeOfImpact@btConvexConcaveCollisionAlgorithm@@UEAAMPEAVbtCollisionObject@@0AEBUbtDispatcherInfo@@PEAVbtManifoldResult@@@Z@6B@",
+  "rva": 3511424
+ },
+ {
+  "name": "??_R3LocalTriangleSphereCastCallback@?1??calculateTimeOfImpact@btConvexConcaveCollisionAlgorithm@@UEAAMPEAVbtCollisionObject@@0AEBUbtDispatcherInfo@@PEAVbtManifoldResult@@@Z@8",
+  "rva": 3511464
+ },
+ {
+  "name": "??_R2LocalTriangleSphereCastCallback@?1??calculateTimeOfImpact@btConvexConcaveCollisionAlgorithm@@UEAAMPEAVbtCollisionObject@@0AEBUbtDispatcherInfo@@PEAVbtManifoldResult@@@Z@8",
+  "rva": 3511488
+ },
+ {
+  "name": "??_R1A@?0A@EA@LocalTriangleSphereCastCallback@?1??calculateTimeOfImpact@btConvexConcaveCollisionAlgorithm@@UEAAMPEAVbtCollisionObject@@0AEBUbtDispatcherInfo@@PEAVbtManifoldResult@@@Z@8",
+  "rva": 3511512
+ },
+ {
+  "name": "??_R4btCompoundCollisionAlgorithm@@6B@",
+  "rva": 3511552
+ },
+ {
+  "name": "??_R3btCompoundCollisionAlgorithm@@8",
+  "rva": 3511592
+ },
+ {
+  "name": "??_R2btCompoundCollisionAlgorithm@@8",
+  "rva": 3511616
+ },
+ {
+  "name": "??_R1A@?0A@EA@btCompoundCollisionAlgorithm@@8",
+  "rva": 3511648
+ },
+ {
+  "name": "??_R4btCompoundCompoundCollisionAlgorithm@@6B@",
+  "rva": 3511688
+ },
+ {
+  "name": "??_R3btCompoundCompoundCollisionAlgorithm@@8",
+  "rva": 3511728
+ },
+ {
+  "name": "??_R2btCompoundCompoundCollisionAlgorithm@@8",
+  "rva": 3511752
+ },
+ {
+  "name": "??_R1A@?0A@EA@btCompoundCompoundCollisionAlgorithm@@8",
+  "rva": 3511792
+ },
+ {
+  "name": "??_R4btConvexPlaneCollisionAlgorithm@@6B@",
+  "rva": 3511832
+ },
+ {
+  "name": "??_R3btConvexPlaneCollisionAlgorithm@@8",
+  "rva": 3511872
+ },
+ {
+  "name": "??_R2btConvexPlaneCollisionAlgorithm@@8",
+  "rva": 3511896
+ },
+ {
+  "name": "??_R1A@?0A@EA@btConvexPlaneCollisionAlgorithm@@8",
+  "rva": 3511920
+ },
+ {
+  "name": "??_R4btBoxBoxCollisionAlgorithm@@6B@",
+  "rva": 3511960
+ },
+ {
+  "name": "??_R3btBoxBoxCollisionAlgorithm@@8",
+  "rva": 3512000
+ },
+ {
+  "name": "??_R2btBoxBoxCollisionAlgorithm@@8",
+  "rva": 3512024
+ },
+ {
+  "name": "??_R1A@?0A@EA@btBoxBoxCollisionAlgorithm@@8",
+  "rva": 3512056
+ },
+ {
+  "name": "??_R4btSphereSphereCollisionAlgorithm@@6B@",
+  "rva": 3512096
+ },
+ {
+  "name": "??_R3btSphereSphereCollisionAlgorithm@@8",
+  "rva": 3512136
+ },
+ {
+  "name": "??_R2btSphereSphereCollisionAlgorithm@@8",
+  "rva": 3512160
+ },
+ {
+  "name": "??_R1A@?0A@EA@btSphereSphereCollisionAlgorithm@@8",
+  "rva": 3512192
+ },
+ {
+  "name": "??_R4btSphereTriangleCollisionAlgorithm@@6B@",
+  "rva": 3512232
+ },
+ {
+  "name": "??_R3btSphereTriangleCollisionAlgorithm@@8",
+  "rva": 3512272
+ },
+ {
+  "name": "??_R2btSphereTriangleCollisionAlgorithm@@8",
+  "rva": 3512296
+ },
+ {
+  "name": "??_R1A@?0A@EA@btSphereTriangleCollisionAlgorithm@@8",
+  "rva": 3512328
+ },
+ {
+  "name": "??_R4btActivatingCollisionAlgorithm@@6B@",
+  "rva": 3513896
+ },
+ {
+  "name": "??_R4btRigidBody@@6B@",
+  "rva": 3514944
+ },
+ {
+  "name": "??_R3btRigidBody@@8",
+  "rva": 3514984
+ },
+ {
+  "name": "??_R2btRigidBody@@8",
+  "rva": 3515008
+ },
+ {
+  "name": "??_R1A@?0A@EA@btRigidBody@@8",
+  "rva": 3515032
+ },
+ {
+  "name": "??_R4btContinuousConvexCollision@@6B@",
+  "rva": 3519584
+ },
+ {
+  "name": "??_R3btContinuousConvexCollision@@8",
+  "rva": 3519624
+ },
+ {
+  "name": "??_R2btContinuousConvexCollision@@8",
+  "rva": 3519648
+ },
+ {
+  "name": "??_R1A@?0A@EA@btContinuousConvexCollision@@8",
+  "rva": 3519672
+ },
+ {
+  "name": "aCollisioncallb",
+  "rva": 3970281
+ },
+ {
+  "name": "aCollisioncallb_0",
+  "rva": 3970340
+ },
+ {
+  "name": "aDetachPhysicso",
+  "rva": 3987975
+ },
+ {
+  "name": "aGetfacePhysics",
+  "rva": 4031825
+ },
+ {
+  "name": "aGetfacePhysics_0",
+  "rva": 4031887
+ },
+ {
+  "name": "aGetnamePhysics",
+  "rva": 4054379
+ },
+ {
+  "name": "aInitRigidbodyd",
+  "rva": 4103840
+ },
+ {
+  "name": "aPhysicscollisi",
+  "rva": 4133383
+ },
+ {
+  "name": "aPhysicscollisi_0",
+  "rva": 4133467
+ },
+ {
+  "name": "aPhysicscollisi_1",
+  "rva": 4133554
+ },
+ {
+  "name": "aPhysicsgetsurf",
+  "rva": 4133646
+ },
+ {
+  "name": "aPhysicsgetsurf_0",
+  "rva": 4133714
+ },
+ {
+  "name": "aPhysicsgetsurf_1",
+  "rva": 4133787
+ },
+ {
+  "name": "aPhysicsissimul",
+  "rva": 4133856
+ },
+ {
+  "name": "aPhysicspostAct",
+  "rva": 4133898
+ },
+ {
+  "name": "aPhysicspostEnt",
+  "rva": 4133952
+ },
+ {
+  "name": "aPhysicspostIph",
+  "rva": 4134007
+ },
+ {
+  "name": "aPhysicspostPhy",
+  "rva": 4134065
+ },
+ {
+  "name": "aPhysicsrespons",
+  "rva": 4134128
+ },
+ {
+  "name": "aPhysicsrespons_0",
+  "rva": 4134209
+ },
+ {
+  "name": "aPhysicsrespons_1",
+  "rva": 4134293
+ },
+ {
+  "name": "aPhysicsrespons_2",
+  "rva": 4134368
+ },
+ {
+  "name": "aPhysicssetupAc",
+  "rva": 4134453
+ },
+ {
+  "name": "aPhysicssetupEn",
+  "rva": 4134509
+ },
+ {
+  "name": "aPhysicssetupPh",
+  "rva": 4134566
+ },
+ {
+  "name": "aPhysicssetupTe",
+  "rva": 4134631
+ },
+ {
+  "name": "aPhysicssetupWa",
+  "rva": 4134693
+ },
+ {
+  "name": "aPhysicssetupWa_0",
+  "rva": 4134754
+ },
+ {
+  "name": "aPhysicssyncIph",
+  "rva": 4134814
+ },
+ {
+  "name": "aPhysicssyncPhy",
+  "rva": 4134872
+ },
+ {
+  "name": "aPhysicstestEnt",
+  "rva": 4134935
+ },
+ {
+  "name": "aPhysicstestIph",
+  "rva": 4135012
+ },
+ {
+  "name": "aPhysicstestPhy",
+  "rva": 4135092
+ },
+ {
+  "name": "aPhysicsupdateA",
+  "rva": 4135163
+ },
+ {
+  "name": "aPhysicsupdateE",
+  "rva": 4135219
+ },
+ {
+  "name": "aPhysicsupdateI",
+  "rva": 4135276
+ },
+ {
+  "name": "aPhysicsupdateP",
+  "rva": 4135336
+ },
+ {
+  "name": "aTotextPhysicsu",
+  "rva": 4216925
+ },
+ {
+  "name": "aTotextPhysicsu_0",
+  "rva": 4216974
+ },
+ {
+  "name": "??_R0?AUResult@btDiscreteCollisionDetectorInterface@@@8",
+  "rva": 4281312
+ },
+ {
+  "name": "??_R0?AVbtCollisionDispatcher@@@8",
+  "rva": 4281424
+ },
+ {
+  "name": "??_R0?AVbtCollisionPairCallback@@@8",
+  "rva": 4281512
+ },
+ {
+  "name": "??_R0?AVbtCollisionShape@@@8",
+  "rva": 4281560
+ },
+ {
+  "name": "??_R0?AVbtCollisionObject@@@8",
+  "rva": 4281688
+ },
+ {
+  "name": "??_R0?AUbtCollisionAlgorithmCreateFunc@@@8",
+  "rva": 4282408
+ },
+ {
+  "name": "??_R0?AVbtCollisionConfiguration@@@8",
+  "rva": 4282464
+ },
+ {
+  "name": "??_R0?AVbtDefaultCollisionConfiguration@@@8",
+  "rva": 4282568
+ },
+ {
+  "name": "??_R0?AUCreateFunc@btConvexConcaveCollisionAlgorithm@@@8",
+  "rva": 4282688
+ },
+ {
+  "name": "??_R0?AUSwappedCreateFunc@btConvexConcaveCollisionAlgorithm@@@8",
+  "rva": 4282768
+ },
+ {
+  "name": "??_R0?AUCreateFunc@btCompoundCollisionAlgorithm@@@8",
+  "rva": 4282848
+ },
+ {
+  "name": "??_R0?AUSwappedCreateFunc@btCompoundCollisionAlgorithm@@@8",
+  "rva": 4282912
+ },
+ {
+  "name": "??_R0?AUCreateFunc@btCompoundCompoundCollisionAlgorithm@@@8",
+  "rva": 4282992
+ },
+ {
+  "name": "??_R0?AUCreateFunc@btConvexPlaneCollisionAlgorithm@@@8",
+  "rva": 4283072
+ },
+ {
+  "name": "??_R0?AUCreateFunc@btBoxBoxCollisionAlgorithm@@@8",
+  "rva": 4283144
+ },
+ {
+  "name": "??_R0?AUCreateFunc@btSphereSphereCollisionAlgorithm@@@8",
+  "rva": 4283216
+ },
+ {
+  "name": "??_R0?AUCreateFunc@btSphereTriangleCollisionAlgorithm@@@8",
+  "rva": 4283296
+ },
+ {
+  "name": "??_R0?AVbtCollisionAlgorithm@@@8",
+  "rva": 4284360
+ },
+ {
+  "name": "??_R0?AUbtDiscreteCollisionDetectorInterface@@@8",
+  "rva": 4284408
+ },
+ {
+  "name": "??_R0?AVbtActivatingCollisionAlgorithm@@@8",
+  "rva": 4284520
+ },
+ {
+  "name": "??_R0?AUbtPerturbedContactResult@@@8",
+  "rva": 4284728
+ },
+ {
+  "name": "??_R0?AUbtDummyResult@?BA@??processCollision@btConvexConvexAlgorithm@@UEAAXPEBUbtCollisionObjectWrapper@@0AEBUbtDispatcherInfo@@PEAVbtManifoldResult@@@Z@@8",
+  "rva": 4284784
+ },
+ {
+  "name": "??_R0?AUbtWithoutMarginResult@?BA@??processCollision@btConvexConvexAlgorithm@@UEAAXPEBUbtCollisionObjectWrapper@@0AEBUbtDispatcherInfo@@PEAVbtManifoldResult@@@Z@@8",
+  "rva": 4284960
+ },
+ {
+  "name": "??_R0?AVbtConvexConcaveCollisionAlgorithm@@@8",
+  "rva": 4285224
+ },
+ {
+  "name": "??_R0?AULocalTriangleSphereCastCallback@?1??calculateTimeOfImpact@btConvexConcaveCollisionAlgorithm@@UEAAMPEAVbtCollisionObject@@0AEBUbtDispatcherInfo@@PEAVbtManifoldResult@@@Z@@8",
+  "rva": 4285328
+ },
+ {
+  "name": "??_R0?AVbtCompoundCollisionAlgorithm@@@8",
+  "rva": 4285520
+ },
+ {
+  "name": "??_R0?AVbtCompoundCompoundCollisionAlgorithm@@@8",
+  "rva": 4285576
+ },
+ {
+  "name": "??_R0?AVbtConvexPlaneCollisionAlgorithm@@@8",
+  "rva": 4285640
+ },
+ {
+  "name": "??_R0?AVbtBoxBoxCollisionAlgorithm@@@8",
+  "rva": 4285696
+ },
+ {
+  "name": "??_R0?AVbtSphereSphereCollisionAlgorithm@@@8",
+  "rva": 4285752
+ },
+ {
+  "name": "??_R0?AVbtSphereTriangleCollisionAlgorithm@@@8",
+  "rva": 4285808
+ },
+ {
+  "name": "??_R0?AVbtRigidBody@@@8",
+  "rva": 4287440
+ },
+ {
+  "name": "??_R0?AVbtContinuousConvexCollision@@@8",
+  "rva": 4289976
+ }
+]

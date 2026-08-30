@@ -1,0 +1,58 @@
+[
+ {
+  "lvars": [],
+  "name": "s_World_contains_no_spawn_points",
+  "rva": 86752,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   },
+   {
+    "name": "Src",
+    "off": 672
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "s_tagCharDetailsPlayerLevel",
+  "rva": 562160,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "s_itemLevel",
+  "rva": 1573584,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "s_personalPortalCurrent",
+  "rva": 2458496,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   },
+   {
+    "name": "Buffer",
+    "off": 112
+   }
+  ]
+ }
+]

@@ -1,0 +1,39 @@
+[
+ {
+  "lvars": [],
+  "name": "s_Network_Client_u_has_u_Entities",
+  "rva": 163136,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 416
+   },
+   {
+    "name": "Buffer",
+    "off": 2928
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "s_tagLobbyLocation",
+  "rva": 566160,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 136
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "s_tagLobbyUltimateDifficulty",
+  "rva": 856144,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ }
+]

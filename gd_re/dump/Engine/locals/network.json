@@ -1,0 +1,552 @@
+[
+ {
+  "lvars": [],
+  "name": "?UpdateClientEntities@Engine@GAME@@AEAAXH@Z",
+  "rva": 488688,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetClientWidth@WinWindow@GAME@@UEBAHXZ",
+  "rva": 968784,
+  "stkvars": [
+   {
+    "name": "Rect",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetClientHeight@WinWindow@GAME@@UEBAHXZ",
+  "rva": 968816,
+  "stkvars": [
+   {
+    "name": "Rect",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "??0IPVNetworkAddress@GAME@@QEAA@W4NetworkAddressType@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@G@Z",
+  "rva": 977136,
+  "stkvars": [
+   {
+    "name": "pHints",
+    "off": 32
+   },
+   {
+    "name": "ppResult",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ToString@IPVNetworkAddress@GAME@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 978128,
+  "stkvars": [
+   {
+    "name": "lpdwAddressStringLength",
+    "off": 32
+   },
+   {
+    "name": "szAddressString",
+    "off": 64
+   },
+   {
+    "name": "dwAddressStringLength",
+    "off": 160
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Initialize@RouterServices@GAME@@QEAAX_N@Z",
+  "rva": 1009824,
+  "stkvars": [
+   {
+    "name": "cp",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?IsMine@RouterServices@GAME@@AEAA_NAEBUPortMapping@UPnP@2@@Z",
+  "rva": 1012304,
+  "stkvars": [
+   {
+    "name": "cp",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LogMappingsToConsole@RouterServices@GAME@@QEAAXXZ",
+  "rva": 1012688,
+  "stkvars": [
+   {
+    "name": "WideCharStr",
+    "off": 312
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "??0ConnectionManager@GAME@@QEAA@XZ",
+  "rva": 1400992,
+  "stkvars": [
+   {
+    "name": "WSAData",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?UpdateFrameStats@ConnectionManager@GAME@@IEAAX_N@Z",
+  "rva": 1404080,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 128
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindLocalHostName@ConnectionManager@GAME@@QEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 1407504,
+  "stkvars": [
+   {
+    "name": "name",
+    "off": 96
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DisconnectHost@ConnectionManager@GAME@@UEAAXHPEBD@Z",
+  "rva": 1407792,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 248
+   },
+   {
+    "name": "Buf1",
+    "off": 296
+   },
+   {
+    "name": "Size",
+    "off": 312
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetNetworkAdapters@ConnectionManager@GAME@@SAAEBV?$vector@VNetworkAdapter@GAME@@@mem@@AEAH@Z",
+  "rva": 1409392,
+  "stkvars": [
+   {
+    "name": "SizePointer",
+    "off": 32
+   },
+   {
+    "name": "cbMultiByte",
+    "off": 40
+   },
+   {
+    "name": "lpDefaultChar",
+    "off": 48
+   },
+   {
+    "name": "lpUsedDefaultChar",
+    "off": 56
+   },
+   {
+    "name": "Buf2",
+    "off": 64
+   },
+   {
+    "name": "Buf1",
+    "off": 128
+   },
+   {
+    "name": "Size",
+    "off": 144
+   },
+   {
+    "name": "MultiByteStr",
+    "off": 544
+   },
+   {
+    "name": "Buffer",
+    "off": 1056
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetKeyHash@ConnectionManager@GAME@@QEAA?AV?$vector@I@mem@@XZ",
+  "rva": 1411136,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 288
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?InitializeControlSocket@ServerConnectionManager@GAME@@UEAAXXZ",
+  "rva": 1414720,
+  "stkvars": [
+   {
+    "name": "optlen",
+    "off": 40
+   },
+   {
+    "name": "optval",
+    "off": 536
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Update@ServerConnectionManager@GAME@@UEAAXH@Z",
+  "rva": 1419296,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?HandleControlSocketPacket@ServerConnectionManager@GAME@@AEAAXPEAVSocket@2@PEAVNetPacket@2@@Z",
+  "rva": 1421872,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 288
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DumpStats@ServerConnectionManager@GAME@@UEAAXXZ",
+  "rva": 1425824,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   },
+   {
+    "name": "Buffer",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DumpStatsToString@ServerConnectionManager@GAME@@UEAAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1426240,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   },
+   {
+    "name": "Buffer",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?InitializeControlSocket@ClientConnectionManager@GAME@@MEAAXXZ",
+  "rva": 1427648,
+  "stkvars": [
+   {
+    "name": "optlen",
+    "off": 40
+   },
+   {
+    "name": "optval",
+    "off": 536
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindLANServer@ClientConnectionManager@GAME@@UEAAXXZ",
+  "rva": 1433264,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 312
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?PingServer@ClientConnectionManager@GAME@@UEAAXAEBVIPVNetworkAddress@2@@Z",
+  "rva": 1434256,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 264
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DisconnectFromServer@ClientConnectionManager@GAME@@UEAAXXZ",
+  "rva": 1436592,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 264
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Update@ServerEntityList@GAME@@UEAAXH@Z",
+  "rva": 1467072,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DumpStats@NetworkLinkStats@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1476352,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LogSocketError@NetworkLinkStats@GAME@@QEAAXH@Z",
+  "rva": 1483152,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Remove@NetPacketInBuffer@GAME@@QEAAXPEAVSmartObjectId@2@@Z",
+  "rva": 1489680,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Remove@NetPacketInBuffer@GAME@@QEAAXAEAVSmartObjectIdList@2@@Z",
+  "rva": 1490288,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?InsertDescription@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0HH@Z",
+  "rva": 1492080,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 120
+   },
+   {
+    "name": "Value",
+    "off": 136
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXPEAVNetPacket@2@_N@Z",
+  "rva": 1499424,
+  "stkvars": [
+   {
+    "name": "Buf",
+    "off": 48
+   },
+   {
+    "name": "MaxCount",
+    "off": 64
+   },
+   {
+    "name": "String",
+    "off": 272
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Update@NetworkServerBrowser@GAME@@QEAAXH@Z",
+  "rva": 1504832,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DumpPacketStatsToFile@NetworkShim@GAME@@QEAAXPEBD@Z",
+  "rva": 1508944,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 40
+   },
+   {
+    "name": "ElementCount",
+    "off": 56
+   },
+   {
+    "name": "Src",
+    "off": 72
+   },
+   {
+    "name": "Value",
+    "off": 300
+   },
+   {
+    "name": "Stream",
+    "off": 552
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "??0NetworkSocket@GAME@@QEAA@W4Type@Socket@1@@Z",
+  "rva": 1513248,
+  "stkvars": [
+   {
+    "name": "WSAData",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Bind@NetworkSocket@GAME@@UEAA_NAEBVNetworkAddress@2@@Z",
+  "rva": 1513792,
+  "stkvars": [
+   {
+    "name": "name",
+    "off": 136
+   },
+   {
+    "name": "namelen",
+    "off": 280
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DumpInterfaceInfo@NetworkSocket@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1514480,
+  "stkvars": [
+   {
+    "name": "lpvOutBuffer",
+    "off": 32
+   },
+   {
+    "name": "cbOutBuffer",
+    "off": 40
+   },
+   {
+    "name": "lpcbBytesReturned",
+    "off": 48
+   },
+   {
+    "name": "lpOverlapped",
+    "off": 56
+   },
+   {
+    "name": "lpCompletionRoutine",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CopyInbound@ServerAnnouncePacket@GAME@@UEAAXPEAEH@Z",
+  "rva": 1518976,
+  "stkvars": [
+   {
+    "name": "WideCharStr",
+    "off": 96
+   },
+   {
+    "name": "Src",
+    "off": 128
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CopyInbound@ChatPacket@GAME@@UEAAXPEAEH@Z",
+  "rva": 1534688,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FormatNetworkErrorMessage@GAME@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H@Z",
+  "rva": 1544752,
+  "stkvars": [
+   {
+    "name": "lpBuffer",
+    "off": 32
+   },
+   {
+    "name": "nSize",
+    "off": 40
+   },
+   {
+    "name": "Arguments",
+    "off": 48
+   },
+   {
+    "name": "Buffer",
+    "off": 144
+   }
+  ]
+ }
+]

@@ -1,0 +1,13 @@
+[
+ {
+  "lvars": [],
+  "name": "?PhysicsSetup@Destructible@GAME@@UEAA_NPEAVPhysicsSystem2@2@@Z",
+  "rva": 1887568,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 328
+   }
+  ]
+ }
+]

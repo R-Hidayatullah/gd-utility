@@ -1,0 +1,249 @@
+[
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::ScriptableAction_PlayVideo::GetVideoPath(void)const",
+  "name": "?GetVideoPath@ScriptableAction_PlayVideo@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 945504
+ },
+ {
+  "demangled": "public: virtual GAME::ScriptableAction_PlayVideo::~ScriptableAction_PlayVideo(void)",
+  "name": "??1ScriptableAction_PlayVideo@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ScriptableAction_PlayVideo *__hidden this)",
+  "rva": 1300720
+ },
+ {
+  "demangled": "public: class GAME::StopVideoRequestPacket & GAME::StopVideoRequestPacket::operator=(class GAME::StopVideoRequestPacket const &)",
+  "name": "??4StopVideoRequestPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 2076640
+ },
+ {
+  "demangled": "public: class GAME::PlayVideoCommandPacket & GAME::PlayVideoCommandPacket::operator=(class GAME::PlayVideoCommandPacket const &)",
+  "name": "??4PlayVideoCommandPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 2116096
+ },
+ {
+  "demangled": "public: class GAME::PlayVideoRequestPacket & GAME::PlayVideoRequestPacket::operator=(class GAME::PlayVideoRequestPacket const &)",
+  "name": "??4PlayVideoRequestPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 2116208
+ },
+ {
+  "demangled": "public: GAME::StopVideoRequestPacket::StopVideoRequestPacket(class GAME::StopVideoRequestPacket const &)",
+  "name": "??0StopVideoRequestPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::StopVideoRequestPacket *__hidden this, const struct GAME::StopVideoRequestPacket *)",
+  "rva": 2124048
+ },
+ {
+  "demangled": "public: GAME::PlayVideoCommandPacket::PlayVideoCommandPacket(class GAME::PlayVideoCommandPacket const &)",
+  "name": "??0PlayVideoCommandPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::PlayVideoCommandPacket *__hidden this, const struct GAME::PlayVideoCommandPacket *)",
+  "rva": 2124256
+ },
+ {
+  "demangled": "public: GAME::PlayVideoRequestPacket::PlayVideoRequestPacket(class GAME::PlayVideoRequestPacket const &)",
+  "name": "??0PlayVideoRequestPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::PlayVideoRequestPacket *__hidden this, const struct GAME::PlayVideoRequestPacket *)",
+  "rva": 2124560
+ },
+ {
+  "demangled": "public: bool GAME::GameEngine::IsPlayingVideo(unsigned int)const",
+  "name": "?IsPlayingVideo@GameEngine@GAME@@QEBA_NI@Z",
+  "proto": "bool __fastcall(GAME::GameEngine *__hidden this, unsigned int)",
+  "rva": 2445968
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::PlayVideoRequest(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool)",
+  "name": "?PlayVideoRequest@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2446112
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::PlayVideo(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool)",
+  "name": "?PlayVideo@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2446272
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::PlayVideoCommand(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool, class mem::vector<unsigned int> const &)",
+  "name": "?PlayVideoCommand@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_NAEBV?$vector@I@mem@@@Z",
+  "rva": 2446384
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::AddPlayerToVideoList(unsigned int)",
+  "name": "?AddPlayerToVideoList@GameEngine@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this, unsigned int)",
+  "rva": 2446672
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::StopVideoRequest(void)",
+  "name": "?StopVideoRequest@GameEngine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2446784
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::StopVideo(unsigned int)",
+  "name": "?StopVideo@GameEngine@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this, unsigned int)",
+  "rva": 2446832
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::RemovePlayerFromVideoList(int)",
+  "name": "?RemovePlayerFromVideoList@GameEngine@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this, int)",
+  "rva": 2446848
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineOutboundInterface::PlayVideoRequest(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool)",
+  "name": "?PlayVideoRequest@GameEngineOutboundInterface@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2517632
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineOutboundInterface::PlayVideoCommand(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool, class mem::vector<unsigned int> const &)",
+  "name": "?PlayVideoCommand@GameEngineOutboundInterface@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_NAEBV?$vector@I@mem@@@Z",
+  "rva": 2517728
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineOutboundInterface::StopVideoRequest(unsigned int)",
+  "name": "?StopVideoRequest@GameEngineOutboundInterface@GAME@@UEAAXI@Z",
+  "proto": "void __fastcall(GAME::GameEngineOutboundInterface *__hidden this, unsigned int)",
+  "rva": 2517856
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineInboundInterface::PlayVideoRequest(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool)",
+  "name": "?PlayVideoRequest@GameEngineInboundInterface@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2528944
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineInboundInterface::PlayVideoCommand(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool, class mem::vector<unsigned int> const &)",
+  "name": "?PlayVideoCommand@GameEngineInboundInterface@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_NAEBV?$vector@I@mem@@@Z",
+  "rva": 2528960
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineInboundInterface::StopVideoRequest(unsigned int)",
+  "name": "?StopVideoRequest@GameEngineInboundInterface@GAME@@UEAAXI@Z",
+  "proto": "void __fastcall(GAME::GameEngineInboundInterface *__hidden this, unsigned int)",
+  "rva": 2528976
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::StopVideoRequestPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@StopVideoRequestPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::StopVideoRequestPacket *__hidden this)",
+  "rva": 3045312
+ },
+ {
+  "demangled": "public: virtual void GAME::StopVideoRequestPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@StopVideoRequestPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::StopVideoRequestPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 3045536
+ },
+ {
+  "demangled": "public: GAME::PlayVideoRequestPacket::PlayVideoRequestPacket(void)",
+  "name": "??0PlayVideoRequestPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::PlayVideoRequestPacket *__hidden this)",
+  "rva": 3137088
+ },
+ {
+  "demangled": "public: virtual GAME::PlayVideoRequestPacket::~PlayVideoRequestPacket(void)",
+  "name": "??1PlayVideoRequestPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::PlayVideoRequestPacket *__hidden this)",
+  "rva": 3137168
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::PlayVideoRequestPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@PlayVideoRequestPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::PlayVideoRequestPacket *__hidden this)",
+  "rva": 3137280
+ },
+ {
+  "demangled": "public: virtual void GAME::PlayVideoRequestPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@PlayVideoRequestPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::PlayVideoRequestPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 3137392
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::PlayVideoRequestPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@PlayVideoRequestPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 3137472
+ },
+ {
+  "demangled": "public: GAME::PlayVideoCommandPacket::PlayVideoCommandPacket(void)",
+  "name": "??0PlayVideoCommandPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::PlayVideoCommandPacket *__hidden this)",
+  "rva": 3137728
+ },
+ {
+  "demangled": "public: virtual GAME::PlayVideoCommandPacket::~PlayVideoCommandPacket(void)",
+  "name": "??1PlayVideoCommandPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::PlayVideoCommandPacket *__hidden this)",
+  "rva": 3137824
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::PlayVideoCommandPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@PlayVideoCommandPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::PlayVideoCommandPacket *__hidden this)",
+  "rva": 3138000
+ },
+ {
+  "demangled": "public: virtual void GAME::PlayVideoCommandPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@PlayVideoCommandPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::PlayVideoCommandPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 3138128
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::PlayVideoCommandPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@PlayVideoCommandPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 3138224
+ },
+ {
+  "demangled": "public: GAME::StopVideoRequestPacket::StopVideoRequestPacket(void)",
+  "name": "??0StopVideoRequestPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::StopVideoRequestPacket *__hidden this)",
+  "rva": 3138608
+ },
+ {
+  "demangled": "public: virtual GAME::StopVideoRequestPacket::~StopVideoRequestPacket(void)",
+  "name": "??1StopVideoRequestPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::StopVideoRequestPacket *__hidden this)",
+  "rva": 3138656
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::StopVideoRequestPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@StopVideoRequestPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 3138688
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_PlayVideo::ScriptableAction_PlayVideo(class GAME::ScriptableAction_PlayVideo const &)",
+  "name": "??0ScriptableAction_PlayVideo@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_PlayVideo *__hidden this, const struct GAME::ScriptableAction_PlayVideo *)",
+  "rva": 3777792
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_PlayVideo::ScriptableAction_PlayVideo(class GAME::ScriptableAction_PlayVideo &&)",
+  "name": "??0ScriptableAction_PlayVideo@GAME@@QEAA@$$QEAV01@@Z",
+  "rva": 3777936
+ },
+ {
+  "demangled": "public: class GAME::ScriptableAction_PlayVideo & GAME::ScriptableAction_PlayVideo::operator=(class GAME::ScriptableAction_PlayVideo const &)",
+  "name": "??4ScriptableAction_PlayVideo@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 3778048
+ },
+ {
+  "demangled": "public: class GAME::ScriptableAction_PlayVideo & GAME::ScriptableAction_PlayVideo::operator=(class GAME::ScriptableAction_PlayVideo &&)",
+  "name": "??4ScriptableAction_PlayVideo@GAME@@QEAAAEAV01@$$QEAV01@@Z",
+  "rva": 3778128
+ },
+ {
+  "demangled": "public: GAME::ScriptableAction_PlayVideo::ScriptableAction_PlayVideo(void)",
+  "name": "??0ScriptableAction_PlayVideo@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ScriptableAction_PlayVideo *__hidden this)",
+  "rva": 3801008
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_PlayVideo::Read(class GAME::BinaryReader &)",
+  "name": "?Read@ScriptableAction_PlayVideo@GAME@@UEAAXAEAVBinaryReader@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_PlayVideo *__hidden this, struct GAME::BinaryReader *)",
+  "rva": 3801056
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptableAction_PlayVideo::Execute(class GAME::Entity *)",
+  "name": "?Execute@ScriptableAction_PlayVideo@GAME@@UEAAXPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::ScriptableAction_PlayVideo *__hidden this, struct GAME::Entity *)",
+  "rva": 3801120
+ }
+]

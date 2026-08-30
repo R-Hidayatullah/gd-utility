@@ -1,0 +1,13 @@
+[
+ {
+  "lvars": [],
+  "name": "s_streamSpawnCoords",
+  "rva": 84656,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 104
+   }
+  ]
+ }
+]

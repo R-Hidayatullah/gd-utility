@@ -1,0 +1,942 @@
+[
+ {
+  "name": "?UnloadAllResources@GraphicsEngine@GAME@@QEAAXXZ",
+  "rva": 2703472
+ },
+ {
+  "name": "?GetFrustum@WorldCamera@GAME@@QEBA?AVWorldFrustum@2@AEBVViewport@2@M@Z",
+  "rva": 2703560
+ },
+ {
+  "name": "?IsUIScalingEnabled@GraphicsEngine@GAME@@QEBA_NXZ",
+  "rva": 2703568
+ },
+ {
+  "name": "?RenderVerticalGradient@GraphicsCanvas@GAME@@QEAAXAEBVRect@2@AEBVColor@2@1_N@Z",
+  "rva": 2703576
+ },
+ {
+  "name": "?RenderText2dParagraph@GraphicsCanvas@GAME@@QEAAXHHAEBVColor@2@0AEBV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@mem@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2703584
+ },
+ {
+  "name": "?RenderTriFan@GraphicsCanvas@GAME@@QEAAXAEBV?$vector@VVec2@GAME@@@mem@@AEBVColor@2@@Z",
+  "rva": 2703600
+ },
+ {
+  "name": "??1GraphicsLight@GAME@@QEAA@XZ",
+  "rva": 2703624
+ },
+ {
+  "name": "?AddLight@GraphicsScene@GAME@@QEAAXAEBVGraphicsLight@2@_N@Z",
+  "rva": 2703632
+ },
+ {
+  "name": "?SetBackgroundMode@GraphicsMTRenderer@GAME@@QEAAXW4BackgroundMode@12@AEBVColor@2@1@Z",
+  "rva": 2703640
+ },
+ {
+  "name": "?SetColor@GraphicsLight@GAME@@QEAAXAEBVColor@2@@Z",
+  "rva": 2703656
+ },
+ {
+  "name": "?UnloadCursor@GraphicsEngine@GAME@@QEAAXPEBVGraphicsCursor@2@@Z",
+  "rva": 2703664
+ },
+ {
+  "name": "?SetShadowPriority@GraphicsLight@GAME@@QEAAXH@Z",
+  "rva": 2703680
+ },
+ {
+  "name": "?SetType@GraphicsLight@GAME@@QEAAXW4Type@12@@Z",
+  "rva": 2703688
+ },
+ {
+  "name": "??0GraphicsLight@GAME@@QEAA@XZ",
+  "rva": 2703696
+ },
+ {
+  "name": "?SetLightRigsEnabled@GraphicsMTRenderer@GAME@@QEAAX_N@Z",
+  "rva": 2703712
+ },
+ {
+  "name": "?RenderStyledRect@GraphicsCanvas@GAME@@QEAAXAEBVRect@2@AEBVName@2@AEBVColor@2@@Z",
+  "rva": 2703800
+ },
+ {
+  "name": "?Draw2DOrientedQuad@GAME@@YAXAEAVGraphicsPrimitiveDrawer@1@AEBVVec2@1@11@Z",
+  "rva": 2703888
+ },
+ {
+  "name": "?Project@Camera@GAME@@QEBA?AVVec2@2@AEBVVec3@2@AEBVViewport@2@@Z",
+  "rva": 2703896
+ },
+ {
+  "name": "?LoadCursorA@GraphicsEngine@GAME@@QEAAPEBVGraphicsCursor@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2703920
+ },
+ {
+  "name": "?SetObjectToWorldCoords@GraphicsLight@GAME@@QEAAXAEBVWorldCoords@2@@Z",
+  "rva": 2703936
+ },
+ {
+  "name": "?DrawDynamicRect@GraphicsCanvas@GAME@@QEAAXAEBVRect@2@0AEBVColor@2@M@Z",
+  "rva": 2703952
+ },
+ {
+  "name": "?GetCoords@WorldCamera@GAME@@QEBA?AVWorldCoords@2@XZ",
+  "rva": 2704224
+ },
+ {
+  "name": "?GetRegion@WorldCamera@GAME@@QEBAPEAVRegion@2@XZ",
+  "rva": 2704280
+ },
+ {
+  "name": "?RenderText3d@GraphicsCanvas@GAME@@QEAAXPEBVRegion@2@AEBVCamera@2@AEBVVec3@2@22AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@MAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@7@AEBVColor@2@@Z",
+  "rva": 2704312
+ },
+ {
+  "name": "?GetRegionCamera@WorldCamera@GAME@@QEBAAEBVCamera@2@XZ",
+  "rva": 2704336
+ },
+ {
+  "name": "??0Viewport@GAME@@QEAA@XZ",
+  "rva": 2704400
+ },
+ {
+  "name": "??0WorldFrustum@GAME@@QEAA@XZ",
+  "rva": 2704424
+ },
+ {
+  "name": "??0GraphicsEngineSettings@GAME@@QEAA@XZ",
+  "rva": 2704448
+ },
+ {
+  "name": "??0Viewport@GAME@@QEAA@HHHH@Z",
+  "rva": 2704568
+ },
+ {
+  "name": "?GetHeight@GraphicsEngine@GAME@@QEBAHXZ",
+  "rva": 2704576
+ },
+ {
+  "name": "?GetGraphicsEngine@Engine@GAME@@QEBAPEAVGraphicsEngine@2@XZ",
+  "rva": 2704584
+ },
+ {
+  "name": "?GetWidth@GraphicsEngine@GAME@@QEBAHXZ",
+  "rva": 2704592
+ },
+ {
+  "name": "?SetOptionsToDefaults@GraphicsEngine@GAME@@QEAAXPEAVOptions@2@@Z",
+  "rva": 2704600
+ },
+ {
+  "name": "?GetGenerationName@GraphicsEngine@GAME@@QEBAPEBDXZ",
+  "rva": 2704672
+ },
+ {
+  "name": "?GetRenderDevice@GraphicsEngine@GAME@@QEAAPEAVRenderDevice@2@XZ",
+  "rva": 2704680
+ },
+ {
+  "name": "?UpdateFromOptions@GraphicsEngine@GAME@@QEAA_NXZ",
+  "rva": 2704776
+ },
+ {
+  "name": "?Update@Engine@GAME@@QEAAXPEBVSphere@2@PEBVWorldFrustum@2@_N1@Z",
+  "rva": 2704800
+ },
+ {
+  "name": "?GetCanvas@GraphicsEngine@GAME@@QEAAAEAVGraphicsCanvas@2@XZ",
+  "rva": 2704808
+ },
+ {
+  "name": "?GetCameraDistance@WorldCamera@GAME@@QEBAMXZ",
+  "rva": 2704856
+ },
+ {
+  "name": "?GetCameraYaw@WorldCamera@GAME@@QEBAMXZ",
+  "rva": 2704864
+ },
+ {
+  "name": "?SetCameraFarPlane@WorldCamera@GAME@@QEAAXM@Z",
+  "rva": 2704872
+ },
+ {
+  "name": "?UpdateFromInput@WorldCamera@GAME@@QEAAXXZ",
+  "rva": 2704880
+ },
+ {
+  "name": "?Render@Engine@GAME@@QEAAXXZ",
+  "rva": 2704888
+ },
+ {
+  "name": "?AreStatsEnabled@GraphicsEngine@GAME@@QEBA_NXZ",
+  "rva": 2704928
+ },
+ {
+  "name": "?DisplayD3D9Stats@Engine@GAME@@QEAAXXZ",
+  "rva": 2704944
+ },
+ {
+  "name": "?NetworkFrustumStats@Engine@GAME@@QEAAX_N@Z",
+  "rva": 2705096
+ },
+ {
+  "name": "?EnableStats@GraphicsEngine@GAME@@QEAAX_N@Z",
+  "rva": 2705104
+ },
+ {
+  "name": "?RenderFrustum@DebugRenderManager@GAME@@QEAAXPEAVRegion@2@AEBVFrustum@2@AEBVColor@2@@Z",
+  "rva": 2705432
+ },
+ {
+  "name": "?Get@?$Singleton@VDebugRenderManager@GAME@@@GAME@@SAPEAVDebugRenderManager@2@XZ",
+  "rva": 2705440
+ },
+ {
+  "name": "?GetRegionFrustum@WorldFrustum@GAME@@QEAAAEAVFrustum@2@XZ",
+  "rva": 2705448
+ },
+ {
+  "name": "?GetRegion@WorldFrustum@GAME@@QEBAPEAVRegion@2@XZ",
+  "rva": 2705456
+ },
+ {
+  "name": "??1GraphicsEngineSettings@GAME@@QEAA@XZ",
+  "rva": 2706112
+ },
+ {
+  "name": "?GetColorTarget@GraphicsCanvas@GAME@@QEBAPEAVRenderSurface@2@XZ",
+  "rva": 2706152
+ },
+ {
+  "name": "?GetViewport@GraphicsCanvas@GAME@@QEBAAEBVViewport@2@XZ",
+  "rva": 2706160
+ },
+ {
+  "name": "?GetHeight@Viewport@GAME@@QEBAHXZ",
+  "rva": 2706168
+ },
+ {
+  "name": "?GetWidth@Viewport@GAME@@QEBAHXZ",
+  "rva": 2706176
+ },
+ {
+  "name": "?GraphicsAlign@GAME@@YA?AVRect@1@AEBV21@W4GraphicsXAlign@1@W4GraphicsYAlign@1@012@Z",
+  "rva": 2706184
+ },
+ {
+  "name": "??0GraphicsPrimitiveDrawer@GAME@@QEAA@AEAVGraphicsCanvas@1@@Z",
+  "rva": 2706192
+ },
+ {
+  "name": "??1GraphicsPrimitiveDrawer@GAME@@UEAA@XZ",
+  "rva": 2706200
+ },
+ {
+  "name": "?Enable2DMode@GraphicsPrimitiveDrawer@GAME@@QEAAXAEBVViewport@2@M@Z",
+  "rva": 2706208
+ },
+ {
+  "name": "?Draw2DRectangle@GAME@@YAXAEAVGraphicsPrimitiveDrawer@1@AEBVRect@1@1@Z",
+  "rva": 2706240
+ },
+ {
+  "name": "?Flush@GraphicsPrimitiveDrawer@GAME@@QEAAXXZ",
+  "rva": 2706248
+ },
+ {
+  "name": "?RenderBox@DebugRenderManager@GAME@@QEAAXPEAVRegion@2@AEBVOBBox@2@AEBVColor@2@@Z",
+  "rva": 2706304
+ },
+ {
+  "name": "?RenderPathableActors@Level@GAME@@QEBAXXZ",
+  "rva": 2706312
+ },
+ {
+  "name": "?GetUIScaleFactor@GraphicsEngine@GAME@@QEBAMXZ",
+  "rva": 2706344
+ },
+ {
+  "name": "?IsRenderingEnabled@GraphicsEngine@GAME@@QEBA_NXZ",
+  "rva": 2706424
+ },
+ {
+  "name": "?Clear@GraphicsCanvas@GAME@@QEAAXIM@Z",
+  "rva": 2706432
+ },
+ {
+  "name": "?SetViewport@GraphicsCanvas@GAME@@QEAAXAEBVViewport@2@@Z",
+  "rva": 2706440
+ },
+ {
+  "name": "?GetHeight@GraphicsCanvas@GAME@@QEBAHXZ",
+  "rva": 2706448
+ },
+ {
+  "name": "?GetWidth@GraphicsCanvas@GAME@@QEBAHXZ",
+  "rva": 2706456
+ },
+ {
+  "name": "?SetDefaultState@GraphicsCanvas@GAME@@QEAAXXZ",
+  "rva": 2706464
+ },
+ {
+  "name": "?RenderRect@GraphicsCanvas@GAME@@QEAAXAEBVRect@2@AEBVColor@2@@Z",
+  "rva": 2706488
+ },
+ {
+  "name": "?Render@OverlayActivityManager@GAME@@QEBAXAEAVGraphicsCanvas@2@@Z",
+  "rva": 2706560
+ },
+ {
+  "name": "?GetFrustum@Camera@GAME@@QEBA?AVFrustum@2@AEBVViewport@2@@Z",
+  "rva": 2706584
+ },
+ {
+  "name": "?GetSceneRenderer@GraphicsCanvas@GAME@@QEBAAEAVGraphicsMTRenderer@2@_N0@Z",
+  "rva": 2706592
+ },
+ {
+  "name": "?SetLightingEnabled@GraphicsMTRenderer@GAME@@QEAAX_N@Z",
+  "rva": 2706608
+ },
+ {
+  "name": "?IsLightingEnabled@GraphicsEngine@GAME@@QEBA_NXZ",
+  "rva": 2706616
+ },
+ {
+  "name": "?SetFogEnabled@GraphicsMTRenderer@GAME@@QEAAX_N@Z",
+  "rva": 2706624
+ },
+ {
+  "name": "?GetIsFogEnabled@GraphicsEngine@GAME@@QEBA_NXZ",
+  "rva": 2706632
+ },
+ {
+  "name": "?SetShadowsEnabled@GraphicsMTRenderer@GAME@@QEAAX_N@Z",
+  "rva": 2706640
+ },
+ {
+  "name": "?AreShadowsEnabled@GraphicsEngine@GAME@@QEBA_NXZ",
+  "rva": 2706648
+ },
+ {
+  "name": "?SetPostEffectsEnabled@GraphicsMTRenderer@GAME@@QEAAX_N@Z",
+  "rva": 2706656
+ },
+ {
+  "name": "?SetTargetGlowEnabled@GraphicsMTRenderer@GAME@@QEAAX_N@Z",
+  "rva": 2706664
+ },
+ {
+  "name": "?SetDepthOfFieldEnabled@GraphicsMTRenderer@GAME@@QEAAX_N@Z",
+  "rva": 2706672
+ },
+ {
+  "name": "?SetFXAAEnabled@GraphicsMTRenderer@GAME@@QEAAX_N@Z",
+  "rva": 2706680
+ },
+ {
+  "name": "?SetAmbientOcclusionEnabled@GraphicsMTRenderer@GAME@@QEAAX_N@Z",
+  "rva": 2706688
+ },
+ {
+  "name": "?SetShadowSoftness@GraphicsMTRenderer@GAME@@QEAAXM@Z",
+  "rva": 2706696
+ },
+ {
+  "name": "?SetFogColor@GraphicsMTRenderer@GAME@@QEAAXAEBVColor@2@@Z",
+  "rva": 2706712
+ },
+ {
+  "name": "?SetDepthFogParams@GraphicsMTRenderer@GAME@@QEAAXAEBVVec3@2@@Z",
+  "rva": 2706728
+ },
+ {
+  "name": "?SetHeightFogParams@GraphicsMTRenderer@GAME@@QEAAXAEBVVec3@2@@Z",
+  "rva": 2706744
+ },
+ {
+  "name": "?SetSkyAmbientColor@GraphicsMTRenderer@GAME@@QEAAXAEBVColor@2@@Z",
+  "rva": 2706760
+ },
+ {
+  "name": "?SetGroundAmbientColor@GraphicsMTRenderer@GAME@@QEAAXAEBVColor@2@@Z",
+  "rva": 2706776
+ },
+ {
+  "name": "?SetCameraTarget@GraphicsMTRenderer@GAME@@QEAAXAEBVWorldVec3@2@@Z",
+  "rva": 2706792
+ },
+ {
+  "name": "?IsTerrainEnabled@GraphicsEngine@GAME@@QEBA_NXZ",
+  "rva": 2706800
+ },
+ {
+  "name": "?AreDecalsEnabled@GraphicsEngine@GAME@@QEBA_NXZ",
+  "rva": 2706808
+ },
+ {
+  "name": "?AreEffectsEnabled@GraphicsEngine@GAME@@QEBA_NXZ",
+  "rva": 2706816
+ },
+ {
+  "name": "?IsWaterEnabled@GraphicsEngine@GAME@@QEBA_NXZ",
+  "rva": 2706824
+ },
+ {
+  "name": "?IsGrassEnabled@GraphicsEngine@GAME@@QEBA_NXZ",
+  "rva": 2706832
+ },
+ {
+  "name": "?Render@GraphicsMTRenderer@GAME@@QEAAXAEBVCamera@2@PEAVRegion@2@AEBVViewport@2@AEBVFrustum@2@I_NPEBVWorldFrustum@2@@Z",
+  "rva": 2706840
+ },
+ {
+  "name": "?IsRegionListEnabled@GraphicsEngine@GAME@@QEBA_NXZ",
+  "rva": 2706848
+ },
+ {
+  "name": "?GetRegionsInFrustum@World@GAME@@QEBAXAEAV?$vector@PEAVRegion@GAME@@@mem@@PEAVRegion@2@AEBVFrustum@2@_N@Z",
+  "rva": 2706872
+ },
+ {
+  "name": "?RenderWireframeRect@GraphicsCanvas@GAME@@QEAAXMMMMMMAEBVColor@2@AEBVVec3@2@@Z",
+  "rva": 2706904
+ },
+ {
+  "name": "?HasLoadedRenderData@Level@GAME@@QEBA_NXZ",
+  "rva": 2706912
+ },
+ {
+  "name": "?RenderCircle@GraphicsCanvas@GAME@@QEAAXMMMMMAEBVColor@2@AEBVVec3@2@@Z",
+  "rva": 2706952
+ },
+ {
+  "name": "?RenderLine@GraphicsCanvas@GAME@@QEAAXAEBVVec2@2@0AEBVColor@2@@Z",
+  "rva": 2706960
+ },
+ {
+  "name": "?GetCameraFarPlane@WorldCamera@GAME@@QEBAMXZ",
+  "rva": 2706984
+ },
+ {
+  "name": "?GetRenderDataLoadInflation@Engine@GAME@@SAMXZ",
+  "rva": 2707008
+ },
+ {
+  "name": "?RenderFrustum@GraphicsCanvas@GAME@@QEAAXMMAEBVFrustum@2@AEBVColor@2@AEBVVec3@2@@Z",
+  "rva": 2707016
+ },
+ {
+  "name": "?RenderFrustum3@GraphicsCanvas@GAME@@QEAAXMMAEBVFrustum@2@AEBVColor@2@AEBVVec3@2@2@Z",
+  "rva": 2707024
+ },
+ {
+  "name": "?GetRelativeFrustum@WorldFrustum@GAME@@QEBAXPEAVRegion@2@AEAVFrustum@2@@Z",
+  "rva": 2707032
+ },
+ {
+  "name": "?Flush@DebugRenderManager@GAME@@QEAAXAEAVGraphicsCanvas@2@PEAVRegion@2@AEBVCamera@2@AEBVViewport@2@@Z",
+  "rva": 2707040
+ },
+ {
+  "name": "?GetRegionFrustum@WorldCamera@GAME@@QEBA?AVFrustum@2@AEBVViewport@2@@Z",
+  "rva": 2707056
+ },
+ {
+  "name": "?TestIntersection@Portal@GAME@@QEBA_NAEBVFrustum@2@@Z",
+  "rva": 2707104
+ },
+ {
+  "name": "?GetRegionFrustum@WorldFrustum@GAME@@QEBAAEBVFrustum@2@XZ",
+  "rva": 2707192
+ },
+ {
+  "name": "?GetAspectRatio@Viewport@GAME@@QEBAMXZ",
+  "rva": 2707216
+ },
+ {
+  "name": "?GetDistance@WorldCamera@GAME@@QEBAMXZ",
+  "rva": 2707232
+ },
+ {
+  "name": "?GetSubFrustum@WorldCamera@GAME@@QEBA?AVWorldFrustum@2@AEBVVec2@2@0MAEBVViewport@2@@Z",
+  "rva": 2707240
+ },
+ {
+  "name": "?GetEntitiesInFrustum@World@GAME@@QEBAXAEAV?$vector@PEAVEntity@GAME@@@mem@@AEBVWorldFrustum@2@_NW4EntityListType@2@22@Z",
+  "rva": 2707248
+ },
+ {
+  "name": "??0RegionLoader@GAME@@QEAA@AEBVWorldFrustum@1@_N@Z",
+  "rva": 2707304
+ },
+ {
+  "name": "?GraphicsAlign@GAME@@YAXIIW4GraphicsXAlign@1@W4GraphicsYAlign@1@AEAM2@Z",
+  "rva": 2707352
+ },
+ {
+  "name": "?UnloadLibraries@RenderDevice@GAME@@SAXXZ",
+  "rva": 2707704
+ },
+ {
+  "name": "__imp_?SetCursor@WinWindow@GAME@@UEAAXPEAX@Z",
+  "rva": 2707952
+ },
+ {
+  "name": "__imp_?DisableSetCursor@WinWindow@GAME@@UEAAXXZ",
+  "rva": 2707960
+ },
+ {
+  "name": "?SetClippingRect@GraphicsCanvas@GAME@@QEAAXAEBVRect@2@_N@Z",
+  "rva": 2708000
+ },
+ {
+  "name": "?ClearClippingRect@GraphicsCanvas@GAME@@QEAAXXZ",
+  "rva": 2708016
+ },
+ {
+  "name": "?AlignPositionToScreen@GraphicsEngine@GAME@@QEBA?AVVec2@2@AEBV32@W4GraphicsXAlign@2@W4GraphicsYAlign@2@@Z",
+  "rva": 2708144
+ },
+ {
+  "name": "?Begin@GraphicsPrimitiveDrawer@GAME@@QEAAXW4PrimitiveType@12@@Z",
+  "rva": 2708152
+ },
+ {
+  "name": "?Draw2DDirectionalQuad@GAME@@YAXAEAVGraphicsPrimitiveDrawer@1@AEBVVec2@1@11AEBVColor@1@@Z",
+  "rva": 2708168
+ },
+ {
+  "name": "?End@GraphicsPrimitiveDrawer@GAME@@QEAAXXZ",
+  "rva": 2708176
+ },
+ {
+  "name": "?GetClippingRect@GraphicsCanvas@GAME@@QEAAAEBVRect@2@XZ",
+  "rva": 2708552
+ },
+ {
+  "name": "?SetFrustum@RegionLoader@GAME@@QEAAXAEBVWorldFrustum@2@@Z",
+  "rva": 2708600
+ },
+ {
+  "name": "??0Camera@GAME@@QEAA@XZ",
+  "rva": 2708648
+ },
+ {
+  "name": "?GetCoords@Camera@GAME@@QEBAAEBVCoords@2@XZ",
+  "rva": 2708656
+ },
+ {
+  "name": "?Initialize@WorldFrustum@GAME@@QEAAXPEAVRegion@2@AEBVFrustum@2@@Z",
+  "rva": 2708664
+ },
+ {
+  "name": "?SetNearPlane@Camera@GAME@@QEAAXM@Z",
+  "rva": 2708712
+ },
+ {
+  "name": "?SetFarPlane@Camera@GAME@@QEAAXM@Z",
+  "rva": 2708720
+ },
+ {
+  "name": "?SetFOV@Camera@GAME@@QEAAXM@Z",
+  "rva": 2708728
+ },
+ {
+  "name": "?SetCoords@Camera@GAME@@QEAAXAEBVCoords@2@@Z",
+  "rva": 2708736
+ },
+ {
+  "name": "?GetCustomScene@GraphicsMTRenderer@GAME@@QEAAPEAVGraphicsScene@2@AEBVCamera@2@PEAVRegion@2@AEBVViewport@2@AEBVFrustum@2@W4RenderFlag@2@@Z",
+  "rva": 2708824
+ },
+ {
+  "name": "?AddRegion@GraphicsScene@GAME@@QEAAXPEAVRegion@2@_N@Z",
+  "rva": 2708832
+ },
+ {
+  "name": "?GetRenderables@GraphicsScene@GAME@@QEAAAEAV?$vector@URenderableEntry@GAME@@@mem@@XZ",
+  "rva": 2708840
+ },
+ {
+  "name": "?SetClearFlags@GraphicsMTRenderer@GAME@@QEAAXI@Z",
+  "rva": 2708848
+ },
+ {
+  "name": "?SetDepthPassEnabled@GraphicsMTRenderer@GAME@@QEAAX_N@Z",
+  "rva": 2708856
+ },
+ {
+  "name": "?RenderCustomScene@GraphicsMTRenderer@GAME@@QEAAXAEAPEAVGraphicsScene@2@@Z",
+  "rva": 2708864
+ },
+ {
+  "name": "?ApplyFXAA@GraphicsCanvas@GAME@@QEAAXXZ",
+  "rva": 2708872
+ },
+ {
+  "name": "?GetSupportedDisplayModes@GraphicsEngine@GAME@@QEAAXAEAV?$vector@URenderDisplayMode@GAME@@@mem@@@Z",
+  "rva": 2709104
+ },
+ {
+  "name": "?SetLocalRegion@DebugRenderManager@GAME@@QEAAXPEAVRegion@2@@Z",
+  "rva": 2709208
+ },
+ {
+  "name": "?UpdateFrustum@Engine@GAME@@QEAAXHAEBVWorldFrustum@2@AEBVSphere@2@@Z",
+  "rva": 2709600
+ },
+ {
+  "name": "?GetFrustum@RegionLoader@GAME@@QEBAAEBVWorldFrustum@2@XZ",
+  "rva": 2709608
+ },
+ {
+  "name": "?Project@WorldCamera@GAME@@QEBA?AVVec2@2@AEBVWorldVec3@2@AEBVViewport@2@@Z",
+  "rva": 2710736
+ },
+ {
+  "name": "?SetColor@GraphicsPrimitiveDrawer@GAME@@QEAAXAEBVColor@2@@Z",
+  "rva": 2710776
+ },
+ {
+  "name": "?SetTexCoord@GraphicsPrimitiveDrawer@GAME@@QEAAXAEBVVec2@2@@Z",
+  "rva": 2710792
+ },
+ {
+  "name": "?RenderRadialWipeEffect@GraphicsCanvas@GAME@@QEAAXAEBVRect@2@AEBVVec2@2@AEBVColor@2@M_N@Z",
+  "rva": 2710816
+ },
+ {
+  "name": "?GetUIScaledRect@GraphicsEngine@GAME@@QEBAXAEBVRect@2@AEAV32@@Z",
+  "rva": 2710832
+ },
+ {
+  "name": "?GetDepthTarget@GraphicsCanvas@GAME@@QEBAPEAVRenderSurface@2@XZ",
+  "rva": 2710912
+ },
+ {
+  "name": "?SetClearColor@GraphicsCanvas@GAME@@QEAAXAEBVColor@2@@Z",
+  "rva": 2710928
+ },
+ {
+  "name": "?BlurFrameBuffer@GraphicsCanvas@GAME@@QEAAPEAVRenderSurface@2@IIAEBVRect@2@@Z",
+  "rva": 2710936
+ },
+ {
+  "name": "?SetCamera@GraphicsPrimitiveDrawer@GAME@@QEAAXPEBVRegion@2@AEBVCamera@2@AEBVViewport@2@@Z",
+  "rva": 2711008
+ },
+ {
+  "name": "?SetRegion@GraphicsPrimitiveDrawer@GAME@@QEAAXPEBVRegion@2@@Z",
+  "rva": 2711048
+ },
+ {
+  "name": "?SetType@Camera@GAME@@QEAAXW4CameraType@2@@Z",
+  "rva": 2711064
+ },
+ {
+  "name": "?SetWidth@Camera@GAME@@QEAAXM@Z",
+  "rva": 2711072
+ },
+ {
+  "name": "?SetHeight@Camera@GAME@@QEAAXM@Z",
+  "rva": 2711080
+ },
+ {
+  "name": "??0WorldFrustum@GAME@@QEAA@PEAVRegion@1@AEBVFrustum@1@@Z",
+  "rva": 2711088
+ },
+ {
+  "name": "?GetCamera@GameEngine@GAME@@QEAAPEAVGameCamera@2@XZ",
+  "rva": 2711744
+ },
+ {
+  "name": "?GetFrustumForPlayer@GameEngine@GAME@@QEBAXAEAVWorldFrustum@2@PEAVPlayer@2@M@Z",
+  "rva": 2711848
+ },
+ {
+  "name": "?GetFrustumForPlayer@GameEngine@GAME@@QEBAXAEAVWorldFrustum@2@AEBVWorldVec3@2@MMM@Z",
+  "rva": 2711856
+ },
+ {
+  "name": "?IsRenderingEnabled@GameEngine@GAME@@QEBA_NXZ",
+  "rva": 2711872
+ },
+ {
+  "name": "?ForceRenderingEnabled@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2711912
+ },
+ {
+  "name": "?Shake@GameCamera@GAME@@QEAAXAEBVViewport@2@HMAEBVWorldVec3@2@_N@Z",
+  "rva": 2712472
+ },
+ {
+  "name": "?SetZoom@GameCamera@GAME@@QEAAXM@Z",
+  "rva": 2712888
+ },
+ {
+  "name": "?GetDefaultCameraZoom@Player@GAME@@QEBAMXZ",
+  "rva": 2712896
+ },
+ {
+  "name": "?AdjustYaw@GameCamera@GAME@@QEAAXM@Z",
+  "rva": 2713240
+ },
+ {
+  "name": "?Zoom@GameCamera@GAME@@QEAAXM_N@Z",
+  "rva": 2713600
+ },
+ {
+  "name": "?StopRotation@GameCamera@GAME@@QEAAXXZ",
+  "rva": 2713696
+ },
+ {
+  "name": "?LerpToDefaults@GameCamera@GAME@@QEAAXXZ",
+  "rva": 2713704
+ },
+ {
+  "name": "?YawLeft@GameCamera@GAME@@QEAAX_N@Z",
+  "rva": 2713712
+ },
+ {
+  "name": "?YawRight@GameCamera@GAME@@QEAAX_N@Z",
+  "rva": 2713720
+ },
+ {
+  "name": "?Render@ActivityManager@GAME@@QEBAXAEAVGraphicsCanvas@2@@Z",
+  "rva": 2713784
+ },
+ {
+  "name": "?GetTransparencyFrustum@GameCamera@GAME@@QEBAAEBVWorldFrustum@2@XZ",
+  "rva": 2713792
+ },
+ {
+  "name": "?UpdateTransparencyFrustum@GameCamera@GAME@@QEAAXAEBVViewport@2@@Z",
+  "rva": 2713824
+ },
+ {
+  "name": "?SetRenderingEnabled@GameEngine@GAME@@QEAAX_NW4RenderingDisable@2@@Z",
+  "rva": 2714040
+ },
+ {
+  "name": "?AddToScene@AmbientShadow@GAME@@QEAAXAEAVGraphicsScene@2@AEBVWorldCoords@2@MM@Z",
+  "rva": 2715160
+ },
+ {
+  "name": "?RemoveLight@Player@GAME@@QEAAXXZ",
+  "rva": 2715184
+ },
+ {
+  "name": "??0FrustumUpdatePacket@GAME@@QEAA@XZ",
+  "rva": 2717032
+ },
+ {
+  "name": "??1FrustumUpdatePacket@GAME@@UEAA@XZ",
+  "rva": 2717040
+ },
+ {
+  "name": "__imp_?PrepareOutBuffer@FrustumUpdatePacket@GAME@@UEAAIXZ",
+  "rva": 2723704
+ },
+ {
+  "name": "__imp_?CopyInbound@FrustumUpdatePacket@GAME@@UEAAXPEAEH@Z",
+  "rva": 2723712
+ },
+ {
+  "name": "__imp_?GetPacketDescription@FrustumUpdatePacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2723720
+ },
+ {
+  "name": "?GetDistanceMin@GameCamera@GAME@@QEBAMXZ",
+  "rva": 2727000
+ },
+ {
+  "name": "?GetDistanceMax@GameCamera@GAME@@QEBAMXZ",
+  "rva": 2727008
+ },
+ {
+  "name": "?SetPlayer@CursorHandler@GAME@@QEAAXPEAVPlayer@2@@Z",
+  "rva": 2727064
+ },
+ {
+  "name": "?ShakeCamera@GameEngine@GAME@@QEAAXMM@Z",
+  "rva": 2728352
+ },
+ {
+  "name": "?GetDetailMapData@GameEngine@GAME@@QEAAXAEAV?$vector@UMinimapGameNugget@GAME@@@mem@@AEBVWorldFrustum@2@@Z",
+  "rva": 2728704
+ },
+ {
+  "name": "?SetMarketId@CursorHandler@GAME@@QEAAXI@Z",
+  "rva": 2729872
+ },
+ {
+  "name": "IsDebuggerPresent",
+  "rva": 2732624,
+  "type": "BOOL (__stdcall *)()"
+ },
+ {
+  "name": "__imp_IsProcessorFeaturePresent",
+  "rva": 2732848,
+  "type": "BOOL (__stdcall *)(DWORD ProcessorFeature)"
+ },
+ {
+  "name": "ClipCursor",
+  "rva": 2733240,
+  "type": "BOOL (__stdcall *)(const RECT *lpRect)"
+ },
+ {
+  "name": "aRenderer",
+  "rva": 2739096,
+  "type": "const char[]"
+ },
+ {
+  "name": "aFrustumUpdateP",
+  "rva": 2780896
+ },
+ {
+  "name": "aRenderbackgrou",
+  "rva": 2786136
+ },
+ {
+  "name": "aCameraZoomOut",
+  "rva": 2846424
+ },
+ {
+  "name": "aCameraMaxZoomI",
+  "rva": 2846440
+ },
+ {
+  "name": "aCameraMaxZoomO",
+  "rva": 2846464
+ },
+ {
+  "name": "aCameraDefaultZ",
+  "rva": 2846488
+ },
+ {
+  "name": "aCameraZoomIn",
+  "rva": 2846560
+ },
+ {
+  "name": "aCameraRotateLe",
+  "rva": 2846664
+ },
+ {
+  "name": "aCameraRotateRi",
+  "rva": 2846688
+ },
+ {
+  "name": "aCameraRotate",
+  "rva": 2846712
+ },
+ {
+  "name": "aLightdirection",
+  "rva": 2861472
+ },
+ {
+  "name": "aLightdirection_0",
+  "rva": 2861496
+ },
+ {
+  "name": "aLightdirection_1",
+  "rva": 2861520
+ },
+ {
+  "name": "aLightcolorR",
+  "rva": 2861544
+ },
+ {
+  "name": "aCamerafov",
+  "rva": 2861560
+ },
+ {
+  "name": "aCameranearplan",
+  "rva": 2861576
+ },
+ {
+  "name": "aCamerafarplane",
+  "rva": 2861592
+ },
+ {
+  "name": "aLightcolorG",
+  "rva": 2861720
+ },
+ {
+  "name": "aLightcolorB",
+  "rva": 2861736
+ },
+ {
+  "name": "aGraphicsStats",
+  "rva": 2888600
+ },
+ {
+  "name": "aGraphicsReload",
+  "rva": 2888744
+ },
+ {
+  "name": "aGraphicsSsaopa",
+  "rva": 2888976
+ },
+ {
+  "name": "aUiCursorCursor",
+  "rva": 2890704
+ },
+ {
+  "name": "aUiCursorCursor_4",
+  "rva": 2890736
+ },
+ {
+  "name": "aUiCursorCursor_5",
+  "rva": 2890768
+ },
+ {
+  "name": "aUiCursorCursor_6",
+  "rva": 2890800
+ },
+ {
+  "name": "aUiCursorCursor_7",
+  "rva": 2890832
+ },
+ {
+  "name": "aUiCursorCursor_0",
+  "rva": 2890872
+ },
+ {
+  "name": "aUiCursorCursor_1",
+  "rva": 2890904
+ },
+ {
+  "name": "aUiCursorCursor_2",
+  "rva": 2890936
+ },
+ {
+  "name": "aUiCursorCursor_3",
+  "rva": 2890976
+ },
+ {
+  "name": "aUiCursorCursor_8",
+  "rva": 2891016
+ },
+ {
+  "name": "aUiCursorCursor_9",
+  "rva": 2891048
+ },
+ {
+  "name": "aUiCursorCursor_10",
+  "rva": 2891080
+ },
+ {
+  "name": "aLightning",
+  "rva": 2935312
+ },
+ {
+  "name": "aLightuserdata",
+  "rva": 2971208
+ }
+]

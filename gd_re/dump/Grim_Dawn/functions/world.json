@@ -1,0 +1,197 @@
+[
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'World contains no spawn points!'",
+  "name": "s_World_contains_no_spawn_points",
+  "rva": 86752
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?SetCoords@World@GAME@@QEAAXPEAVEntity@2@AEBVWorldCoords@2@@Z",
+  "name": "w_World_SetCoords",
+  "rva": 253024
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?IncrementCharLevel@Character@GAME@@QEAAXXZ",
+  "name": "w_Character_IncrementCharLevel",
+  "rva": 324544
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'WorldCoords'",
+  "name": "s_WorldCoords",
+  "rva": 477408
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'WorldVec'",
+  "name": "s_WorldVec",
+  "rva": 481920
+ },
+ {
+  "name": "Lua_Game_GetMinPlayerLevel",
+  "rva": 486368
+ },
+ {
+  "name": "Lua_Game_GetMaxPlayerLevel",
+  "rva": 486416
+ },
+ {
+  "name": "Lua_Game_GetAveragePlayerLevel",
+  "rva": 486464
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string '__ThumbRegion'",
+  "name": "s_ThumbRegion",
+  "rva": 548432
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagCharLevelClass'",
+  "name": "s_tagCharLevelClass",
+  "rva": 552048
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagCharDetailsPlayerLevel'",
+  "name": "s_tagCharDetailsPlayerLevel",
+  "proto": "__int64 __fastcall(int)",
+  "rva": 562160
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!??0RegionId@GAME@@QEAA@AEBV01@@Z",
+  "name": "w_RegionId_RegionId",
+  "rva": 963664
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!??0RegionId@GAME@@QEAA@AEBV01@@Z",
+  "name": "w_RegionId_RegionId_2",
+  "rva": 964416
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!??0RegionId@GAME@@QEAA@AEBV01@@Z",
+  "name": "w_RegionId_RegionId_3",
+  "rva": 964848
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!??1RegionId@GAME@@QEAA@XZ",
+  "name": "w_RegionId_RegionId_4",
+  "rva": 964992
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!??1RegionId@GAME@@QEAA@XZ",
+  "name": "w_RegionId_RegionId_5",
+  "rva": 968288
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1WorldInitPacket@GAME@@UEAA@XZ",
+  "name": "w_WorldInitPacket_WorldInitPacket",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 982128
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1QuestCommandOpenDynGridEntrancePacket@GAME@@UEAA@XZ",
+  "name": "w_QuestCommandOpenDynGridEntrancePacket_QuestComma",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 985328
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?UnloadFOWForMapClose@World@GAME@@QEAAXXZ",
+  "name": "w_World_UnloadFOWForMapClose",
+  "rva": 1384928
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'itemLevel'",
+  "name": "s_itemLevel",
+  "rva": 1573584
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'playerLevel'",
+  "name": "s_playerLevel",
+  "rva": 1586624
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?GetCharLevel@Character@GAME@@QEBA?BIXZ",
+  "name": "w_Character_GetCharLevel",
+  "rva": 1586784
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagWorldMapWindowName'",
+  "name": "s_tagWorldMapWindowName",
+  "rva": 1852192
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagWorldMapWindowName'",
+  "name": "s_tagWorldMapWindowName_2",
+  "rva": 1852752
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?SetPlayerSpawnPoint@World@GAME@@QEAAXAEBVWorldCoords@2@@Z",
+  "name": "w_World_SetPlayerSpawnPoint",
+  "rva": 2000752
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string '__MenuPaperDollRegion'",
+  "name": "s_MenuPaperDollRegion",
+  "rva": 2221632
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?GetPaperdollRegion@Paperdoll@GAME@@QEBAPEAVRegion@2@XZ",
+  "name": "w_Paperdoll_GetPaperdollRegion",
+  "rva": 2385200
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'playerLevel'",
+  "name": "s_playerLevel_2",
+  "rva": 2392016
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?GetCharLevel@Character@GAME@@QEBA?BIXZ",
+  "name": "w_Character_GetCharLevel_2",
+  "rva": 2392176
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'personalPortalCurrent'",
+  "name": "s_personalPortalCurrent",
+  "rva": 2458496
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'character.ShowAngerLevels'",
+  "name": "s_character_ShowAngerLevels",
+  "rva": 2503184
+ },
+ {
+  "demangled": "public: virtual void GAME::CharacterActionBase::SetPreMoveData(class GAME::WorldVec3 const &, unsigned int, unsigned int, float)",
+  "name": "?SetPreMoveData@CharacterActionBase@GAME@@UEAAXAEBVWorldVec3@2@IIM@Z",
+  "proto": "void(GAME::CharacterActionBase *__hidden this, const struct GAME::WorldVec3 *, unsigned int, unsigned int, float)",
+  "rva": 2564418
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::WorldInitPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@WorldInitPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int(GAME::WorldInitPacket *__hidden this)",
+  "rva": 2566908
+ },
+ {
+  "demangled": "public: virtual void GAME::WorldInitPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@WorldInitPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void(GAME::WorldInitPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 2566914
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::WorldInitPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@WorldInitPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2566920
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::QuestCommandOpenDynGridEntrancePacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@QuestCommandOpenDynGridEntrancePacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int(GAME::QuestCommandOpenDynGridEntrancePacket *__hidden this)",
+  "rva": 2568942
+ },
+ {
+  "demangled": "public: virtual void GAME::QuestCommandOpenDynGridEntrancePacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@QuestCommandOpenDynGridEntrancePacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void(GAME::QuestCommandOpenDynGridEntrancePacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 2568948
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::QuestCommandOpenDynGridEntrancePacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@QuestCommandOpenDynGridEntrancePacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2568954
+ }
+]

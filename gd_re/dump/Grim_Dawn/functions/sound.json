@@ -1,0 +1,158 @@
+[
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'SpecialAttackSound4'",
+  "name": "s_SpecialAttackSound4",
+  "rva": 319840
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'genericSound1'",
+  "name": "s_genericSound1",
+  "rva": 326256
+ },
+ {
+  "name": "Lua_Game_PlayNetSound",
+  "rva": 487696
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!??1SoundDescriptor@GAME@@QEAA@XZ",
+  "name": "w_SoundDescriptor_SoundDescriptor",
+  "rva": 757488
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'Sound/Music/Music_Credits.ogg'",
+  "name": "s_Sound_Music_Music_Credits_ogg",
+  "rva": 758704
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?FadeSound@SoundManager@GAME@@QEAA_NHHH_N@Z",
+  "name": "w_SoundManager_FadeSound",
+  "rva": 759008
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1PlaySoundConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_PlaySoundConfigCmd_PlaySoundConfigCmd",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 931216
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1DungeonSoundPacket@GAME@@UEAA@XZ",
+  "name": "w_DungeonSoundPacket_DungeonSoundPacket",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 987824
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1PlaySoundConfigCmdPacket@GAME@@UEAA@XZ",
+  "name": "w_PlaySoundConfigCmdPacket_PlaySoundConfigCmdPacke",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 993392
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!??1VoiceChatPacket@GAME@@UEAA@XZ",
+  "name": "w_VoiceChatPacket_VoiceChatPacket",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 994416
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?EnablePauseHack@SoundPak@GAME@@QEAAXXZ",
+  "name": "w_SoundPak_EnablePauseHack",
+  "rva": 1064000
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?EnablePauseHack@SoundPak@GAME@@QEAAXXZ",
+  "name": "w_SoundPak_EnablePauseHack_2",
+  "rva": 1064112
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?EnablePauseHack@SoundPak@GAME@@QEAAXXZ",
+  "name": "w_SoundPak_EnablePauseHack_3",
+  "rva": 1065712
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?EnablePauseHack@SoundPak@GAME@@QEAAXXZ",
+  "name": "w_SoundPak_EnablePauseHack_4",
+  "rva": 1082032
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'constellationCompleteSound'",
+  "name": "s_constellationCompleteSound",
+  "rva": 1407952
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'PlayerDeathMusic'",
+  "name": "s_PlayerDeathMusic",
+  "rva": 1616400
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'skillSelectSound'",
+  "name": "s_skillSelectSound",
+  "rva": 1747872
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'selectCharacterItemSound'",
+  "name": "s_selectCharacterItemSound",
+  "rva": 2373696
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::VoiceChatPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@VoiceChatPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int(GAME::VoiceChatPacket *__hidden this)",
+  "rva": 2564352
+ },
+ {
+  "demangled": "public: virtual void GAME::VoiceChatPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@VoiceChatPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void(GAME::VoiceChatPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 2564358
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::VoiceChatPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@VoiceChatPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2564364
+ },
+ {
+  "demangled": "public: virtual void GAME::PlaySoundConfigCmd::Execute(void)",
+  "name": "?Execute@PlaySoundConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::PlaySoundConfigCmd *__hidden this)",
+  "rva": 2565558
+ },
+ {
+  "demangled": "public: virtual class GAME::NetPacket * GAME::PlaySoundConfigCmd::GetNetPacket(void)",
+  "name": "?GetNetPacket@PlaySoundConfigCmd@GAME@@UEAAPEAVNetPacket@2@XZ",
+  "proto": "struct GAME::NetPacket *(GAME::PlaySoundConfigCmd *__hidden this)",
+  "rva": 2565564
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::PlaySoundConfigCmdPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@PlaySoundConfigCmdPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int(GAME::PlaySoundConfigCmdPacket *__hidden this)",
+  "rva": 2566656
+ },
+ {
+  "demangled": "public: virtual void GAME::PlaySoundConfigCmdPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@PlaySoundConfigCmdPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void(GAME::PlaySoundConfigCmdPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 2566662
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::PlaySoundConfigCmdPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@PlaySoundConfigCmdPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2566668
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::DungeonSoundPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@DungeonSoundPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int(GAME::DungeonSoundPacket *__hidden this)",
+  "rva": 2567988
+ },
+ {
+  "demangled": "public: virtual void GAME::DungeonSoundPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@DungeonSoundPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void(GAME::DungeonSoundPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 2567994
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::DungeonSoundPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@DungeonSoundPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2568000
+ }
+]

@@ -1,0 +1,164 @@
+[
+ {
+  "name": "?AchievementIsUnlocked@Gog@GAME@@QEBA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5283896
+ },
+ {
+  "name": "?Get@Gog@GAME@@SAPEAV12@XZ",
+  "rva": 5283904
+ },
+ {
+  "name": "?AchievementUnlock@Gog@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5283944
+ },
+ {
+  "name": "??0GameTimer@GAME@@QEAA@AEBV01@@Z",
+  "rva": 5283968
+ },
+ {
+  "name": "?SyncAchievements@Gog@GAME@@QEAAXPEBV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 5284000
+ },
+ {
+  "name": "?AchievementReset@Gog@GAME@@QEAAXXZ",
+  "rva": 5284008
+ },
+ {
+  "name": "?Exit@CriticalSection@GAME@@QEAAXXZ",
+  "rva": 5284024
+ },
+ {
+  "name": "?Enter@CriticalSection@GAME@@QEAAXPEBD@Z",
+  "rva": 5284032
+ },
+ {
+  "name": "??0CriticalSection@GAME@@QEAA@XZ",
+  "rva": 5285720
+ },
+ {
+  "name": "??0GameTimer@GAME@@QEAA@XZ",
+  "rva": 5286400
+ },
+ {
+  "name": "?Reset@Timer@GAME@@QEAAXXZ",
+  "rva": 5286408
+ },
+ {
+  "name": "?Update@Timer@GAME@@QEAAX_N@Z",
+  "rva": 5286416
+ },
+ {
+  "name": "?GetElapsedTime@Timer@GAME@@QEBAHXZ",
+  "rva": 5286712
+ },
+ {
+  "name": "?GetTotalElapsedTime@Timer@GAME@@QEBAHXZ",
+  "rva": 5287472
+ },
+ {
+  "name": "??4GameTimer@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 5287952
+ },
+ {
+  "name": "??1CriticalSection@GAME@@UEAA@XZ",
+  "rva": 5288880
+ },
+ {
+  "name": "??0CriticalSectionLock@GAME@@QEAA@PEBDAEAVCriticalSection@1@_N@Z",
+  "rva": 5289920
+ },
+ {
+  "name": "??1CriticalSectionLock@GAME@@QEAA@XZ",
+  "rva": 5289928
+ },
+ {
+  "name": "?OwnsDLC@Gog@GAME@@QEBA_N_K@Z",
+  "rva": 5290664
+ },
+ {
+  "name": "LeaveCriticalSection",
+  "rva": 5293120,
+  "type": "void (__stdcall *)(LPCRITICAL_SECTION lpCriticalSection)"
+ },
+ {
+  "name": "DeleteCriticalSection",
+  "rva": 5293128,
+  "type": "void (__stdcall *)(LPCRITICAL_SECTION lpCriticalSection)"
+ },
+ {
+  "name": "__imp_GetCurrentThreadId",
+  "rva": 5293200,
+  "type": "DWORD (__stdcall *)()"
+ },
+ {
+  "name": "DisableThreadLibraryCalls",
+  "rva": 5293288,
+  "type": "BOOL (__stdcall *)(HMODULE hLibModule)"
+ },
+ {
+  "name": "EnterCriticalSection",
+  "rva": 5293320,
+  "type": "void (__stdcall *)(LPCRITICAL_SECTION lpCriticalSection)"
+ },
+ {
+  "name": "__imp___vcrt_InitializeCriticalSectionEx",
+  "rva": 5293744
+ },
+ {
+  "name": "aAchievementgro",
+  "rva": 5336248
+ },
+ {
+  "name": "aAchievements",
+  "rva": 5336280
+ },
+ {
+  "name": "aTimernormal",
+  "rva": 5647576
+ },
+ {
+  "name": "aTimerelite",
+  "rva": 5647696
+ },
+ {
+  "name": "aTimerultimate",
+  "rva": 5647712
+ },
+ {
+  "name": "aAchievementrec",
+  "rva": 5685000
+ },
+ {
+  "name": "aSurvivalTimer",
+  "rva": 5760520
+ },
+ {
+  "name": "aResetTimer",
+  "rva": 5760648
+ },
+ {
+  "name": "aResetTimer_0",
+  "rva": 5761480
+ },
+ {
+  "name": "aAchievementtra",
+  "rva": 5885232
+ },
+ {
+  "name": "??_7Achievement@GAME@@6B@",
+  "rva": 5905584
+ },
+ {
+  "name": "aMSteampoolCont",
+  "rva": 9252086
+ },
+ {
+  "name": "??_R0?AVAchievementManager@GAME@@@8",
+  "rva": 9390576
+ },
+ {
+  "name": "CriticalSection",
+  "rva": 9391264,
+  "type": "struct _RTL_CRITICAL_SECTION"
+ }
+]

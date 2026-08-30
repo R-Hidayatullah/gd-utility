@@ -1,0 +1,403 @@
+[
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?RemoveWidget@Engine@GAME@@QEAAXPEAVDisplayWidget@2@@Z",
+  "name": "w_Engine_RemoveWidget",
+  "rva": 63968
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!??1WinWindow@GAME@@UEAA@XZ",
+  "name": "w_WinWindow_WinWindow",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 546064
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagMenuGame01'",
+  "name": "s_tagMenuGame01",
+  "rva": 606608
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagDirectConnectMenuStatus2'",
+  "name": "s_tagDirectConnectMenuStatus2",
+  "rva": 612592
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagDirectConnectMenuConnecting'",
+  "name": "s_tagDirectConnectMenuConnecting",
+  "rva": 614672
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagMenuButton09'",
+  "name": "s_tagMenuButton09",
+  "rva": 620112
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagInfoButtonYes'",
+  "name": "s_tagInfoButtonYes",
+  "rva": 621472
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagMenuButton06'",
+  "name": "s_tagMenuButton06",
+  "rva": 622608
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagMenuButton06'",
+  "name": "s_tagMenuButton06_2",
+  "rva": 623440
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagMenuError17'",
+  "name": "s_tagMenuError17",
+  "rva": 624400
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagMenuButton06'",
+  "name": "s_tagMenuButton06_3",
+  "rva": 625376
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagMenuDeleteConfirm'",
+  "name": "s_tagMenuDeleteConfirm",
+  "rva": 626352
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagMenuError07'",
+  "name": "s_tagMenuError07",
+  "rva": 686720
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagQuickTipMainMenu'",
+  "name": "s_tagQuickTipMainMenu",
+  "rva": 739920
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagMenuButton08'",
+  "name": "s_tagMenuButton08",
+  "rva": 760048
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagFullscreenWindowed'",
+  "name": "s_tagFullscreenWindowed",
+  "proto": "__int64 __usercall@<rax>(int@<ecx>, int)",
+  "rva": 768864
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagKeybindingButton01'",
+  "name": "s_tagKeybindingButton01",
+  "rva": 802880
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!??1InterfaceSkin@GAME@@UEAA@XZ",
+  "name": "w_InterfaceSkin_InterfaceSkin",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 852320
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagMenuError14'",
+  "name": "s_tagMenuError14",
+  "rva": 865584
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagMenuError21a'",
+  "name": "s_tagMenuError21a",
+  "rva": 886352
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagMenuError08'",
+  "name": "s_tagMenuError08",
+  "rva": 893968
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'UI/MainMenu/ButtonGemDown.tex'",
+  "name": "s_UI_MainMenu_ButtonGemDown_tex",
+  "rva": 897440
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'challengeAreaRollover'",
+  "name": "s_challengeAreaRollover",
+  "rva": 1120752
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tab2InternalTraumaPercentDmgRollover'",
+  "name": "s_tab2InternalTraumaPercentDmgRollover",
+  "rva": 1181056
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tab3InternalTraumaPercentRetRollover'",
+  "name": "s_tab3InternalTraumaPercentRetRollover",
+  "rva": 1250240
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'ToggleSpeakButtonLocationX'",
+  "name": "s_ToggleSpeakButtonLocationX",
+  "rva": 1298048
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'UIDetailMapWidget'",
+  "name": "s_UIDetailMapWidget",
+  "rva": 1368416
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'endlessDungeonNameRollover'",
+  "name": "s_endlessDungeonNameRollover",
+  "rva": 1617440
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'achievementsWindow'",
+  "name": "s_achievementsWindow",
+  "rva": 1701296
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'UIShrineWindow: Shrine failed to complete'",
+  "name": "s_UIShrineWindow_Shrine_failed_to_complete",
+  "rva": 1722272
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'survivalMultiplierRollover'",
+  "name": "s_survivalMultiplierRollover",
+  "rva": 1763840
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'pixelSeparationBetweenCenteredWindowPair'",
+  "name": "s_pixelSeparationBetweenCenteredWindowPair",
+  "rva": 1780800
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'buttonDefaultRollover'",
+  "name": "s_buttonDefaultRollover",
+  "rva": 1793104
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagHUD_CooldownSecondsY'",
+  "name": "s_tagHUD_CooldownSecondsY",
+  "rva": 1797888
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'switchMapButton'",
+  "name": "s_switchMapButton",
+  "rva": 1850768
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'masterySelectedMasteryDescriptionScrollWindow'",
+  "name": "s_masterySelectedMasteryDescriptionScrollWindow",
+  "rva": 1884160
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'player not found in UIPlayerHud::ToggleCompass'",
+  "name": "s_player_not_found_in_UIPlayerHud_ToggleCompass",
+  "rva": 1936608
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'questCompleteButton'",
+  "name": "s_questCompleteButton",
+  "rva": 2073824
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'windowScreenAlignmentY'",
+  "name": "s_windowScreenAlignmentY",
+  "rva": 2228640
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'windowScreenAlignmentY'",
+  "name": "s_windowScreenAlignmentY_2",
+  "rva": 2272656
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'equipSwapButtonRollover'",
+  "name": "s_equipSwapButtonRollover",
+  "rva": 2284848
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'enchanterDismantleTabButtonRollover'",
+  "name": "s_enchanterDismantleTabButtonRollover",
+  "rva": 2318816
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagOptionsMenuExitMenuConfirm'",
+  "name": "s_tagOptionsMenuExitMenuConfirm",
+  "rva": 2324512
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'exitWindowTitle'",
+  "name": "s_exitWindowTitle",
+  "rva": 2325216
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'marketClearSearchButton'",
+  "name": "s_marketClearSearchButton",
+  "rva": 2346992
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagHUDPlayerHealthPercent_Head'",
+  "name": "s_tagHUDPlayerHealthPercent_Head",
+  "rva": 2407440
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?RemoveWidget@Engine@GAME@@QEAAXPEAVDisplayWidget@2@@Z",
+  "name": "w_Engine_RemoveWidget_2",
+  "rva": 2484496
+ },
+ {
+  "demangled": "public: virtual void GAME::DisplayWidget::Update(int)",
+  "name": "?Update@DisplayWidget@GAME@@UEAAXH@Z",
+  "proto": "void(GAME::DisplayWidget *__hidden this, int)",
+  "rva": 2563692
+ },
+ {
+  "demangled": "public: virtual bool GAME::DisplayWidget::HandleMouseEvent(struct GAME::InputDevice::MouseEvent const &)",
+  "name": "?HandleMouseEvent@DisplayWidget@GAME@@UEAA_NAEBUMouseEvent@InputDevice@2@@Z",
+  "proto": "bool(GAME::DisplayWidget *__hidden this, const struct GAME::InputDevice::MouseEvent *)",
+  "rva": 2563698
+ },
+ {
+  "demangled": "public: virtual bool GAME::DisplayWidget::HandleJoystickEvent(struct GAME::InputDevice::JoystickEvent const &)",
+  "name": "?HandleJoystickEvent@DisplayWidget@GAME@@UEAA_NAEBUJoystickEvent@InputDevice@2@@Z",
+  "proto": "bool(GAME::DisplayWidget *__hidden this, const struct GAME::InputDevice::JoystickEvent *)",
+  "rva": 2563704
+ },
+ {
+  "demangled": "public: virtual bool GAME::DisplayWidget::HandleControllerEvent(struct GAME::InputDevice::ControllerEvent const &)",
+  "name": "?HandleControllerEvent@DisplayWidget@GAME@@UEAA_NAEBUControllerEvent@InputDevice@2@@Z",
+  "proto": "bool(GAME::DisplayWidget *__hidden this, const struct GAME::InputDevice::ControllerEvent *)",
+  "rva": 2563710
+ },
+ {
+  "demangled": "public: virtual bool GAME::WinWindow::Initialize(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, int, int, int, int, void const *, enum GAME::EWindow::Style, struct HWND__ *)",
+  "name": "?Initialize@WinWindow@GAME@@UEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@HHHHPEBXW4Style@EWindow@2@PEAUHWND__@@@Z",
+  "rva": 2563740
+ },
+ {
+  "demangled": "public: virtual bool GAME::WinWindow::ProcessMessages(void)",
+  "name": "?ProcessMessages@WinWindow@GAME@@UEAA_NXZ",
+  "proto": "bool(GAME::WinWindow *__hidden this)",
+  "rva": 2563746
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::RegisterEventHandler(class GAME::WindowEventHandler *)",
+  "name": "?RegisterEventHandler@WinWindow@GAME@@UEAAXPEAVWindowEventHandler@2@@Z",
+  "proto": "void(GAME::WinWindow *__hidden this, struct GAME::WindowEventHandler *)",
+  "rva": 2563752
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::UnregisterEventHandler(class GAME::WindowEventHandler *)",
+  "name": "?UnregisterEventHandler@WinWindow@GAME@@UEAAXPEAVWindowEventHandler@2@@Z",
+  "proto": "void(GAME::WinWindow *__hidden this, struct GAME::WindowEventHandler *)",
+  "rva": 2563758
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::SetCaption(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?SetCaption@WinWindow@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2563764
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::SetSize(int, int, enum GAME::EWindow::Style)",
+  "name": "?SetSize@WinWindow@GAME@@UEAAXHHW4Style@EWindow@2@@Z",
+  "rva": 2563770
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::SetTopmost(bool)",
+  "name": "?SetTopmost@WinWindow@GAME@@UEAAX_N@Z",
+  "proto": "void(GAME::WinWindow *__hidden this, bool)",
+  "rva": 2563776
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::Maximize(void)",
+  "name": "?Maximize@WinWindow@GAME@@UEAAXXZ",
+  "proto": "void(GAME::WinWindow *__hidden this)",
+  "rva": 2563782
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::Minimize(void)",
+  "name": "?Minimize@WinWindow@GAME@@UEAAXXZ",
+  "proto": "void(GAME::WinWindow *__hidden this)",
+  "rva": 2563788
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::Show(bool)",
+  "name": "?Show@WinWindow@GAME@@UEAAX_N@Z",
+  "proto": "void(GAME::WinWindow *__hidden this, bool)",
+  "rva": 2563794
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::Center(void)",
+  "name": "?Center@WinWindow@GAME@@UEAAXXZ",
+  "proto": "void(GAME::WinWindow *__hidden this)",
+  "rva": 2563800
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::Close(void)",
+  "name": "?Close@WinWindow@GAME@@UEAAXXZ",
+  "proto": "void(GAME::WinWindow *__hidden this)",
+  "rva": 2563806
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::Activate(void)",
+  "name": "?Activate@WinWindow@GAME@@UEAAXXZ",
+  "proto": "void(GAME::WinWindow *__hidden this)",
+  "rva": 2563812
+ },
+ {
+  "demangled": "public: virtual bool GAME::WinWindow::IsActive(void)",
+  "name": "?IsActive@WinWindow@GAME@@UEAA_NXZ",
+  "proto": "bool(GAME::WinWindow *__hidden this)",
+  "rva": 2563818
+ },
+ {
+  "demangled": "public: virtual enum GAME::EWindow::Style GAME::WinWindow::GetStyle(void)const",
+  "name": "?GetStyle@WinWindow@GAME@@UEBA?AW4Style@EWindow@2@XZ",
+  "rva": 2563836
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::GetMonitorRect(struct tagRECT &, bool)",
+  "name": "?GetMonitorRect@WinWindow@GAME@@UEAAXAEAUtagRECT@@_N@Z",
+  "proto": "void(GAME::WinWindow *__hidden this, struct tagRECT *, bool)",
+  "rva": 2563842
+ },
+ {
+  "demangled": "public: virtual int GAME::WinWindow::GetX(void)const",
+  "name": "?GetX@WinWindow@GAME@@UEBAHXZ",
+  "proto": "int(GAME::WinWindow *__hidden this)",
+  "rva": 2563848
+ },
+ {
+  "demangled": "public: virtual int GAME::WinWindow::GetY(void)const",
+  "name": "?GetY@WinWindow@GAME@@UEBAHXZ",
+  "proto": "int(GAME::WinWindow *__hidden this)",
+  "rva": 2563854
+ },
+ {
+  "demangled": "public: virtual int GAME::WinWindow::GetWidth(void)const",
+  "name": "?GetWidth@WinWindow@GAME@@UEBAHXZ",
+  "proto": "int(GAME::WinWindow *__hidden this)",
+  "rva": 2563860
+ },
+ {
+  "demangled": "public: virtual int GAME::WinWindow::GetHeight(void)const",
+  "name": "?GetHeight@WinWindow@GAME@@UEBAHXZ",
+  "proto": "int(GAME::WinWindow *__hidden this)",
+  "rva": 2563866
+ },
+ {
+  "demangled": "public: virtual void GAME::WinWindow::SetGammaRamp(void const *)",
+  "name": "?SetGammaRamp@WinWindow@GAME@@UEAAXPEBX@Z",
+  "proto": "void(GAME::WinWindow *__hidden this, const void *)",
+  "rva": 2563872
+ },
+ {
+  "demangled": "public: virtual struct HWND__ * GAME::WinWindow::GetSystemWindow(void)const",
+  "name": "?GetSystemWindow@WinWindow@GAME@@UEBAPEAUHWND__@@XZ",
+  "proto": "HWND(GAME::WinWindow *__hidden this)",
+  "rva": 2563878
+ },
+ {
+  "demangled": "public: virtual bool GAME::DisplayWidget::HandleKeyEvent(class GAME::InputDevice::ButtonEvent const &)",
+  "name": "?HandleKeyEvent@DisplayWidget@GAME@@UEAA_NAEBVButtonEvent@InputDevice@2@@Z",
+  "proto": "bool(GAME::DisplayWidget *__hidden this, const struct GAME::InputDevice::ButtonEvent *)",
+  "rva": 2564370
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOptionScroll::GetRolloverText(class mem::vector<struct GAME::GameTextLine> &)const",
+  "name": "?GetRolloverText@HotSlotOptionScroll@GAME@@UEBAXAEAV?$vector@UGameTextLine@GAME@@@mem@@@Z",
+  "rva": 2569698
+ }
+]

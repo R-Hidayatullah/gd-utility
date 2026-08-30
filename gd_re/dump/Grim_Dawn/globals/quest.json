@@ -1,0 +1,622 @@
+[
+ {
+  "name": "?SetLanguage@Quest2Repository@GAME@@QEAAXW4Language@2@@Z",
+  "rva": 2711792
+ },
+ {
+  "name": "?Get@?$Singleton@VQuest2Repository@GAME@@@GAME@@SAPEAVQuest2Repository@2@XZ",
+  "rva": 2711800
+ },
+ {
+  "name": "?Reset@Quest2Repository@GAME@@QEAAXXZ",
+  "rva": 2712104
+ },
+ {
+  "name": "?Destroy@?$Singleton@VQuest2Repository@GAME@@@GAME@@SAXXZ",
+  "rva": 2712392
+ },
+ {
+  "name": "?QuestCommandLockDoor@GameEngine@GAME@@QEAAXI_N@Z",
+  "rva": 2712592
+ },
+ {
+  "name": "?QuestCommandOpenDoor@GameEngine@GAME@@QEAAXI_N@Z",
+  "rva": 2712600
+ },
+ {
+  "name": "?SetIsInMainQuest@Player@GAME@@QEAAX_N@Z",
+  "rva": 2712664
+ },
+ {
+  "name": "?IsInMainQuest@Player@GAME@@QEBA_NXZ",
+  "rva": 2712704
+ },
+ {
+  "name": "?ResetTutorialState@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2712736
+ },
+ {
+  "name": "?Load@Quest2Repository@GAME@@QEAAXXZ",
+  "rva": 2712872
+ },
+ {
+  "name": "?SetPlayerTokens@Quest2Repository@GAME@@QEAAXIAEBV?$vector@UTriggerToken@GAME@@@mem@@@Z",
+  "rva": 2712936
+ },
+ {
+  "name": "?UnlockTutorialPage@GameEngine@GAME@@QEAAXI_N@Z",
+  "rva": 2712976
+ },
+ {
+  "name": "?IsAvailableForConversations@Npc@GAME@@QEBA_NXZ",
+  "rva": 2713392
+ },
+ {
+  "name": "?AddDialog@DialogManager@GAME@@QEAAXW4DialogType@12@_NW4InterestedParty@12@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@11@Z",
+  "rva": 2713808
+ },
+ {
+  "name": "?GetDialogManager@GameEngine@GAME@@QEAAAEAVDialogManager@2@XZ",
+  "rva": 2713816
+ },
+ {
+  "name": "?QuestCommandLockChest@GameEngine@GAME@@QEAAXI_N@Z",
+  "rva": 2714064
+ },
+ {
+  "name": "?QuestCommandDestroyDestructible@GameEngine@GAME@@QEAAXIAEBVVec3@2@M_N@Z",
+  "rva": 2714072
+ },
+ {
+  "name": "?SetIsAvailabeForConversations@Npc@GAME@@QEAAX_N@Z",
+  "rva": 2714144
+ },
+ {
+  "name": "?QuestCommandToggleInvincible@GameEngine@GAME@@QEAAXI_N@Z",
+  "rva": 2714408
+ },
+ {
+  "name": "?AnyoneHasToken@Quest2Repository@GAME@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2714424
+ },
+ {
+  "name": "?GetQuest@Quest2Repository@GAME@@QEBAPEAVQuest2@2@I@Z",
+  "rva": 2714456
+ },
+ {
+  "name": "?GetNumTasks@Quest2@GAME@@QEBAIXZ",
+  "rva": 2714464
+ },
+ {
+  "name": "?GetTaskByIndex@Quest2@GAME@@QEBAPEAVQuest2Task@2@H@Z",
+  "rva": 2714472
+ },
+ {
+  "name": "?InProgress@Quest2Task@GAME@@QEBA_N_N@Z",
+  "rva": 2714480
+ },
+ {
+  "name": "?IsAvailable@Quest2Task@GAME@@QEBA_NXZ",
+  "rva": 2714488
+ },
+ {
+  "name": "?IsComplete@Quest2Task@GAME@@QEBA_NXZ",
+  "rva": 2714496
+ },
+ {
+  "name": "?GetTaskByUid@Quest2@GAME@@QEBAPEAVQuest2Task@2@I@Z",
+  "rva": 2714504
+ },
+ {
+  "name": "?BeginQuestTask@Quest2Repository@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I_N@Z",
+  "rva": 2714512
+ },
+ {
+  "name": "?GetFileName@Quest2@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2714520
+ },
+ {
+  "name": "?CompleteQuestTask@Quest2Repository@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 2714528
+ },
+ {
+  "name": "?SyncObjectivesOutbound@GameEngine@GAME@@QEAAXAEBV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@_N1I@Z",
+  "rva": 2714808
+ },
+ {
+  "name": "?QuestCommandEvent@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2714920
+ },
+ {
+  "name": "?QuestCommandGlobalEvent@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2714928
+ },
+ {
+  "name": "?QuestCommandUiNotify@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2714944
+ },
+ {
+  "name": "??0QuestMoveCompletedConfigCmd@GAME@@QEAA@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 2716040
+ },
+ {
+  "name": "??1QuestMoveCompletedConfigCmd@GAME@@UEAA@XZ",
+  "rva": 2716496
+ },
+ {
+  "name": "?GetQuests@Quest2Repository@GAME@@QEAAXAEAV?$vector@PEAVQuest2@GAME@@@mem@@W4Filter@12@@Z",
+  "rva": 2716840
+ },
+ {
+  "name": "?IsComplete@Quest2@GAME@@QEBA_N_N@Z",
+  "rva": 2716848
+ },
+ {
+  "name": "?GetId@Quest2@GAME@@QEBAIXZ",
+  "rva": 2716856
+ },
+ {
+  "name": "?IsBlocker@Quest2Task@GAME@@QEBA_NXZ",
+  "rva": 2716864
+ },
+ {
+  "name": "?GetUid@Quest2Task@GAME@@QEBAIXZ",
+  "rva": 2716872
+ },
+ {
+  "name": "?GetAllPlayerTokens@Quest2Repository@GAME@@QEBAXAEAV?$map@IV?$vector@UTriggerToken@GAME@@@mem@@@mem@@@Z",
+  "rva": 2716888
+ },
+ {
+  "name": "?SetAllPlayerTokens@Quest2Repository@GAME@@QEAAXIAEBV?$map@IV?$vector@UTriggerToken@GAME@@@mem@@@mem@@@Z",
+  "rva": 2716952
+ },
+ {
+  "name": "?QuestCommandDeclareTokens@GameEngine@GAME@@QEAAXIAEBV?$vector@UTriggerToken@GAME@@@mem@@@Z",
+  "rva": 2716960
+ },
+ {
+  "name": "__imp_?Execute@QuestMoveCompletedConfigCmd@GAME@@UEAAXXZ",
+  "rva": 2718728
+ },
+ {
+  "name": "?GetNumResponsesFor@DialogManager@GAME@@QEBAHW4InterestedParty@12@@Z",
+  "rva": 2727344
+ },
+ {
+  "name": "?GetResponseFor@DialogManager@GAME@@QEAA?AUYesNoResponse@12@W4InterestedParty@12@@Z",
+  "rva": 2727352
+ },
+ {
+  "name": "?GetQuestReferences@Conversation@GAME@@QEBAAEBV?$vector@UQuest2Ref@Conversation@GAME@@@mem@@XZ",
+  "rva": 2728408
+ },
+ {
+  "name": "?GetConditions@ConversationStep@GAME@@QEBAPEAVScriptableConditionCollection@2@XZ",
+  "rva": 2728416
+ },
+ {
+  "name": "?GetParent@ConversationStep@GAME@@QEBAPEAV12@XZ",
+  "rva": 2728456
+ },
+ {
+  "name": "?GetRoot@Conversation@GAME@@QEAAPEAVConversationStep@2@XZ",
+  "rva": 2728464
+ },
+ {
+  "name": "?GetSteps@ConversationStep@GAME@@QEBAAEBV?$vector@PEAVConversationStep@GAME@@@mem@@XZ",
+  "rva": 2728472
+ },
+ {
+  "name": "?GetSortOrder@ConversationStep@GAME@@QEBAHXZ",
+  "rva": 2728488
+ },
+ {
+  "name": "?GetType@ConversationStep@GAME@@QEBA?AW4Type@12@XZ",
+  "rva": 2728496
+ },
+ {
+  "name": "?GetLink@ConversationStep@GAME@@QEBAPEAV12@XZ",
+  "rva": 2728504
+ },
+ {
+  "name": "?GetFlags@ConversationStep@GAME@@QEBA?AW4Flag@12@XZ",
+  "rva": 2728512
+ },
+ {
+  "name": "?GetActions@ConversationStep@GAME@@QEBAPEAVScriptableActionCollection@2@XZ",
+  "rva": 2728520
+ },
+ {
+  "name": "?IsUsed@ConversationStep@GAME@@QEBA_NXZ",
+  "rva": 2728560
+ },
+ {
+  "name": "?AddSpeechToConversations@ConversationStore@GAME@@QEAAXII@Z",
+  "rva": 2728568
+ },
+ {
+  "name": "?GetConversationStore@Player@GAME@@QEAAAEAVConversationStore@2@XZ",
+  "rva": 2728576
+ },
+ {
+  "name": "?GetLocalizationIndex@ConversationStep@GAME@@QEBAHXZ",
+  "rva": 2728584
+ },
+ {
+  "name": "?GetId@Conversation@GAME@@QEBAIXZ",
+  "rva": 2728592
+ },
+ {
+  "name": "?StopVO@ConversationStep@GAME@@QEAAXXZ",
+  "rva": 2728600
+ },
+ {
+  "name": "?PlayVO@ConversationStep@GAME@@QEAAXXZ",
+  "rva": 2728608
+ },
+ {
+  "name": "?SetUsed@ConversationStep@GAME@@QEAAX_N@Z",
+  "rva": 2728616
+ },
+ {
+  "name": "?GetName@Conversation@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2728624
+ },
+ {
+  "name": "?GetTypeTag@ConversationStep@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2728632
+ },
+ {
+  "name": "??1Conversation@GAME@@QEAA@XZ",
+  "rva": 2728696
+ },
+ {
+  "name": "?AddDialog@DialogManager@GAME@@QEAAXW4DialogType@12@_NW4InterestedParty@12@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@1I1@Z",
+  "rva": 2728992
+ },
+ {
+  "name": "?ShowTutorialPage@GameEngine@GAME@@QEAAXI@Z",
+  "rva": 2729016
+ },
+ {
+  "name": "?GetNumDialog@DialogManager@GAME@@QEBAHXZ",
+  "rva": 2729032
+ },
+ {
+  "name": "?PeekTopDialog@DialogManager@GAME@@QEAAAEBUDialog@12@XZ",
+  "rva": 2729040
+ },
+ {
+  "name": "?AddResponse@DialogManager@GAME@@QEAAXAEBUYesNoResponse@12@@Z",
+  "rva": 2729048
+ },
+ {
+  "name": "?RemoveTopDialog@DialogManager@GAME@@QEAAXXZ",
+  "rva": 2729056
+ },
+ {
+  "name": "?GetObjectives@GameEngine@GAME@@QEAAAEBV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@XZ",
+  "rva": 2729928
+ },
+ {
+  "name": "?SyncObjectivesInbound@GameEngine@GAME@@QEAAXAEBV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@_N1@Z",
+  "rva": 2729936
+ },
+ {
+  "name": "?GetFactionQuestEnabled@GameEngine@GAME@@QEAA_NW4FactionType@2@@Z",
+  "rva": 2730192
+ },
+ {
+  "name": "?OnConversationEnd@StaticShrine@GAME@@QEAAXI@Z",
+  "rva": 2730312
+ },
+ {
+  "name": "?Clear@DialogManager@GAME@@QEAAXXZ",
+  "rva": 2731560
+ },
+ {
+  "name": "?GetText@Quest2Event@GAME@@QEBAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 2731680
+ },
+ {
+  "name": "?GetActions@Quest2Event@GAME@@QEBAPEAVScriptableActionCollection@2@XZ",
+  "rva": 2731688
+ },
+ {
+  "name": "?GetIncentives@Quest2Task@GAME@@QEBAAEBV?$vector@PEAVQuest2Event@GAME@@@mem@@XZ",
+  "rva": 2731720
+ },
+ {
+  "name": "?GetObjectives@Quest2Task@GAME@@QEBAAEBV?$vector@PEAVQuest2Objective@GAME@@@mem@@XZ",
+  "rva": 2731728
+ },
+ {
+  "name": "?GetRewards@Quest2Task@GAME@@QEBAAEBV?$vector@PEAVQuest2Event@GAME@@@mem@@XZ",
+  "rva": 2731736
+ },
+ {
+  "name": "?GetDescription@Quest2Task@GAME@@QEBAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ",
+  "rva": 2731744
+ },
+ {
+  "name": "?GetText@Quest2Objective@GAME@@QEBAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 2731752
+ },
+ {
+  "name": "?Evaluate@Quest2Objective@GAME@@QEBA_N_N@Z",
+  "rva": 2731760
+ },
+ {
+  "name": "?IsBlocked@Quest2@GAME@@QEBA_NXZ",
+  "rva": 2731768
+ },
+ {
+  "name": "?WasInProgress@Quest2Task@GAME@@QEBA_NXZ",
+  "rva": 2731776
+ },
+ {
+  "name": "?GetName@Quest2@GAME@@QEBAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ",
+  "rva": 2731784
+ },
+ {
+  "name": "?InProgress@Quest2@GAME@@QEBA_N_N@Z",
+  "rva": 2731792
+ },
+ {
+  "name": "?GetGroup@Quest2@GAME@@QEBAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ",
+  "rva": 2731800
+ },
+ {
+  "name": "?GetFlags@Quest2@GAME@@QEBA?AW4Flag@12@XZ",
+  "rva": 2731808
+ },
+ {
+  "name": "?IsTracked@Quest2@GAME@@QEBA_NXZ",
+  "rva": 2731816
+ },
+ {
+  "name": "?SetTracked@Quest2@GAME@@QEAAX_N@Z",
+  "rva": 2731824
+ },
+ {
+  "name": "?Evaluate@Quest2Event@GAME@@QEBA_NXZ",
+  "rva": 2731944
+ },
+ {
+  "name": "?GetActions@Quest2Objective@GAME@@QEBAPEAVScriptableActionCollection@2@XZ",
+  "rva": 2731952
+ },
+ {
+  "name": "?IsSatisfied@Quest2Objective@GAME@@QEBA?AW4Satisfied@12@XZ",
+  "rva": 2731968
+ },
+ {
+  "name": "?GetDisplayName@Quest2Repository@GAME@@QEBA_NIIAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 2731976
+ },
+ {
+  "name": "aQueststate",
+  "rva": 2745096
+ },
+ {
+  "name": "aQuestevent",
+  "rva": 2747808
+ },
+ {
+  "name": "aQuestglobaleve",
+  "rva": 2747824
+ },
+ {
+  "name": "aConversationsG",
+  "rva": 2774544
+ },
+ {
+  "name": "aQuestsGdd",
+  "rva": 2774568
+ },
+ {
+  "name": "aUiTutorialwind",
+  "rva": 2784368
+ },
+ {
+  "name": "aUiQuestionboxT",
+  "rva": 2810504
+ },
+ {
+  "name": "aUiQuestQuestWi",
+  "rva": 2810592
+ },
+ {
+  "name": "aUiQuestQuestSe",
+  "rva": 2810776
+ },
+ {
+  "name": "aUiConversation",
+  "rva": 2813144
+ },
+ {
+  "name": "aJournaltag",
+  "rva": 2821488
+ },
+ {
+  "name": "aTutorialpages",
+  "rva": 2833816
+ },
+ {
+  "name": "aObjectivebulle",
+  "rva": 2837720
+ },
+ {
+  "name": "aObjectivefonts",
+  "rva": 2837752
+ },
+ {
+  "name": "aQuestwindow",
+  "rva": 2846096
+ },
+ {
+  "name": "aRecordsUiQuest",
+  "rva": 2852424
+ },
+ {
+  "name": "aQuestTokensLoc",
+  "rva": 2855952
+ },
+ {
+  "name": "aQuestTokensMp",
+  "rva": 2855984
+ },
+ {
+  "name": "aQuesttitle",
+  "rva": 2856264
+ },
+ {
+  "name": "aObjectivetitle",
+  "rva": 2856344
+ },
+ {
+  "name": "aObjectivestyle",
+  "rva": 2856472
+ },
+ {
+  "name": "aObjectivesecti",
+  "rva": 2856784
+ },
+ {
+  "name": "aQuestnametext",
+  "rva": 2857232
+ },
+ {
+  "name": "aQuesttitle_0",
+  "rva": 2857632
+ },
+ {
+  "name": "aObjectivetitle_0",
+  "rva": 2857648
+ },
+ {
+  "name": "aObjectivestyle_0",
+  "rva": 2857784
+ },
+ {
+  "name": "aObjectivebitma_0",
+  "rva": 2858000
+ },
+ {
+  "name": "aObjectivesecti_0",
+  "rva": 2858040
+ },
+ {
+  "name": "aQuesttitlestri",
+  "rva": 2858384
+ },
+ {
+  "name": "aQuestnamestrin",
+  "rva": 2858408
+ },
+ {
+  "name": "aQuestrewardwin",
+  "rva": 2858920
+ },
+ {
+  "name": "aQuestrewardWin",
+  "rva": 2858976
+ },
+ {
+  "name": "aQuestRewardWin",
+  "rva": 2859344
+ },
+ {
+  "name": "aQuestfontstyle",
+  "rva": 2859408
+ },
+ {
+  "name": "aObjectivefonts_0",
+  "rva": 2859440
+ },
+ {
+  "name": "aObjectivebitma",
+  "rva": 2859496
+ },
+ {
+  "name": "aQuestcompleteb",
+  "rva": 2859576
+ },
+ {
+  "name": "aQuestbutton",
+  "rva": 2859632
+ },
+ {
+  "name": "aQuestjournal",
+  "rva": 2859648
+ },
+ {
+  "name": "aQuestlog",
+  "rva": 2859664
+ },
+ {
+  "name": "aQuestjournal_0",
+  "rva": 2859744
+ },
+ {
+  "name": "aQuestlog_0",
+  "rva": 2859760
+ },
+ {
+  "name": "aQuestacceptsou",
+  "rva": 2859792
+ },
+ {
+  "name": "aQuestcompletes",
+  "rva": 2859816
+ },
+ {
+  "name": "aQuestfailedmsg",
+  "rva": 2859872
+ },
+ {
+  "name": "aQuestupdatesou",
+  "rva": 2859968
+ },
+ {
+  "name": "aQuestfailedsou",
+  "rva": 2859992
+ },
+ {
+  "name": "aTutorialsound",
+  "rva": 2860040
+ },
+ {
+  "name": "aTutorialtag",
+  "rva": 2874800
+ },
+ {
+  "name": "aTutorialkey",
+  "rva": 2874816
+ },
+ {
+  "name": "aTutorialtrigge",
+  "rva": 2874848
+ },
+ {
+  "name": "aTutorialoffset",
+  "rva": 2874864
+ },
+ {
+  "name": "??_R0?AVUIQuestRewardWindow@GAME@@@8",
+  "rva": 3639264
+ },
+ {
+  "name": "??_R0?AVUIQuestWidget@GAME@@@8",
+  "rva": 3639312
+ },
+ {
+  "name": "??_R0?AVUIQuestWindow@GAME@@@8",
+  "rva": 3639360
+ },
+ {
+  "name": "??_R0?AVUITutorial@GAME@@@8",
+  "rva": 3639408
+ }
+]

@@ -1,0 +1,99 @@
+[
+ {
+  "name": "aArchiveReadfro",
+  "rva": 3174664
+ },
+ {
+  "name": "aArchiveReadcom",
+  "rva": 3174688
+ },
+ {
+  "name": "aArchiveBlockDe",
+  "rva": 3174816
+ },
+ {
+  "name": "aResourceLoader_1",
+  "rva": 3265344,
+  "type": "const char[]"
+ },
+ {
+  "name": "aResourceLoader",
+  "rva": 3265768
+ },
+ {
+  "name": "aResourceLoader_0",
+  "rva": 3265896
+ },
+ {
+  "name": "??_7FileSystem@GAME@@6B@",
+  "rva": 3366368
+ },
+ {
+  "name": "??_7FileSourceArchive@GAME@@6B@",
+  "rva": 3385344
+ },
+ {
+  "name": "aCloseArchiveGa",
+  "rva": 3968894
+ },
+ {
+  "name": "aCompressSocket",
+  "rva": 3970553
+ },
+ {
+  "name": "aDecompressSock",
+  "rva": 3981328
+ },
+ {
+  "name": "aLz4Compressbou",
+  "rva": 4239769
+ },
+ {
+  "name": "aLz4CompressDef",
+  "rva": 4239787
+ },
+ {
+  "name": "aLz4CompressDes",
+  "rva": 4239808
+ },
+ {
+  "name": "aLz4CompressFas",
+  "rva": 4239830
+ },
+ {
+  "name": "aLz4CompressFas_0",
+  "rva": 4239848
+ },
+ {
+  "name": "aLz4CompressFas_1",
+  "rva": 4239875
+ },
+ {
+  "name": "aLz4DecompressF",
+  "rva": 4239942
+ },
+ {
+  "name": "aLz4DecompressF_0",
+  "rva": 4239962
+ },
+ {
+  "name": "aLz4DecompressF_1",
+  "rva": 4239991
+ },
+ {
+  "name": "aLz4DecompressS",
+  "rva": 4240021
+ },
+ {
+  "name": "aLz4DecompressS_0",
+  "rva": 4240041
+ },
+ {
+  "name": "aLz4DecompressS_1",
+  "rva": 4240070
+ },
+ {
+  "name": "aLz4DecompressS_2",
+  "rva": 4240098
+ }
+]

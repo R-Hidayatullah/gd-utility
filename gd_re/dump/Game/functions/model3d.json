@@ -1,0 +1,422 @@
+[
+ {
+  "demangled": "public: virtual class GAME::ABBox const & GAME::AmbientShadow::GetRenderPassBoundingBox(void)const",
+  "name": "?GetRenderPassBoundingBox@AmbientShadow@GAME@@UEBAAEBVABBox@2@XZ",
+  "proto": "const struct GAME::ABBox *__fastcall(GAME::AmbientShadow *__hidden this)",
+  "rva": 116736
+ },
+ {
+  "demangled": "public: virtual void GAME::FxPak::UpdateBoundingBox(void)",
+  "name": "?UpdateBoundingBox@FxPak@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::FxPak *__hidden this)",
+  "rva": 159136
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::Armor::GetGenderMesh(enum GAME::Character_Gender)const",
+  "name": "?GetGenderMesh@Armor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@W4Character_Gender@2@@Z",
+  "rva": 168912
+ },
+ {
+  "demangled": "protected: virtual bool GAME::Armor::HasMatchingMesh(unsigned int)const",
+  "name": "?HasMatchingMesh@Armor@GAME@@MEBA_NI@Z",
+  "proto": "bool __fastcall(GAME::Armor *__hidden this, unsigned int)",
+  "rva": 169296
+ },
+ {
+  "demangled": "protected: void GAME::Armor::ChangeArmorMesh(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?ChangeArmorMesh@Armor@GAME@@IEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@00@Z",
+  "rva": 171184
+ },
+ {
+  "demangled": "public: void GAME::ArmorProtective_Head::SetHeadMesh(class GAME::Actor &, enum GAME::Character_Gender)",
+  "name": "?SetHeadMesh@ArmorProtective_Head@GAME@@QEAAXAEAVActor@2@W4Character_Gender@2@@Z",
+  "rva": 186576
+ },
+ {
+  "demangled": "protected: void GAME::ArmorProtective_Head::ResetHeadMesh(class GAME::Actor &)",
+  "name": "?ResetHeadMesh@ArmorProtective_Head@GAME@@IEAAXAEAVActor@2@@Z",
+  "proto": "void __fastcall(GAME::ArmorProtective_Head *__hidden this, struct GAME::Actor *)",
+  "rva": 187232
+ },
+ {
+  "demangled": "public: void GAME::ArmorProtective_Head::GetAlternateMesh(class GAME::Character &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &)",
+  "name": "?GetAlternateMesh@ArmorProtective_Head@GAME@@QEAAXAEAVCharacter@2@AEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@11@Z",
+  "rva": 187824
+ },
+ {
+  "demangled": "protected: void GAME::ArmorProtective_Head::ChangeHeadMesh(class GAME::Actor &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?ChangeHeadMesh@ArmorProtective_Head@GAME@@IEAAXAEAVActor@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@11@Z",
+  "rva": 188592
+ },
+ {
+  "demangled": "public: void GAME::Character::GetLivingCharacters(class mem::vector<class GAME::Entity *> &, class GAME::ABBox const &)",
+  "name": "?GetLivingCharacters@Character@GAME@@QEAAXAEAV?$vector@PEAVEntity@GAME@@@mem@@AEBVABBox@2@@Z",
+  "rva": 332336
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::Character::AddMeshEffect(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?AddMeshEffect@Character@GAME@@UEAAIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 385776
+ },
+ {
+  "demangled": "public: virtual void GAME::Character::StartMeshEffect(unsigned int)",
+  "name": "?StartMeshEffect@Character@GAME@@UEAAXI@Z",
+  "proto": "void __fastcall(GAME::Character *__hidden this, unsigned int)",
+  "rva": 385792
+ },
+ {
+  "demangled": "public: virtual void GAME::Character::StopMeshEffect(unsigned int)",
+  "name": "?StopMeshEffect@Character@GAME@@UEAAXI@Z",
+  "proto": "void __fastcall(GAME::Character *__hidden this, unsigned int)",
+  "rva": 385808
+ },
+ {
+  "demangled": "public: virtual void GAME::Character::RemoveMeshEffect(unsigned int &)",
+  "name": "?RemoveMeshEffect@Character@GAME@@UEAAXAEAI@Z",
+  "proto": "void __fastcall(GAME::Character *__hidden this, unsigned int *)",
+  "rva": 385824
+ },
+ {
+  "demangled": "public: void GAME::Character::SetOverrideAnimations(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, enum GAME::MeshOverrideSlot)",
+  "name": "?SetOverrideAnimations@Character@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@W4MeshOverrideSlot@2@@Z",
+  "rva": 387232
+ },
+ {
+  "demangled": "public: void GAME::Character::SetOverrideMesh(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, enum GAME::MeshOverrideSlot)",
+  "name": "?SetOverrideMesh@Character@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@W4MeshOverrideSlot@2@@Z",
+  "rva": 387632
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsMeshInstance * GAME::Character::GetMeshInstance(void)const",
+  "name": "?GetMeshInstance@Character@GAME@@UEBAPEAVGraphicsMeshInstance@2@XZ",
+  "proto": "struct GAME::GraphicsMeshInstance *__fastcall(GAME::Character *__hidden this)",
+  "rva": 388320
+ },
+ {
+  "demangled": "public: class GAME::GraphicsMeshInstance * GAME::Character::GetOriginalMeshInstance(void)const",
+  "name": "?GetOriginalMeshInstance@Character@GAME@@QEBAPEAVGraphicsMeshInstance@2@XZ",
+  "proto": "struct GAME::GraphicsMeshInstance *__fastcall(GAME::Character *__hidden this)",
+  "rva": 388368
+ },
+ {
+  "demangled": "public: static class GAME::RTTI_ClassInfo const & GAME::FxMesh::GetStaticClassInfo(void)",
+  "name": "?GetStaticClassInfo@FxMesh@GAME@@SAAEBVRTTI_ClassInfo@2@XZ",
+  "proto": "const struct GAME::RTTI_ClassInfo *(void)",
+  "rva": 748896
+ },
+ {
+  "demangled": "protected: void GAME::CharFxPak::LoadMesh(void)",
+  "name": "?LoadMesh@CharFxPak@GAME@@IEAAXXZ",
+  "proto": "void __fastcall(GAME::CharFxPak *__hidden this)",
+  "rva": 752480
+ },
+ {
+  "demangled": "protected: void GAME::CharFxPak::RemoveMesh(void)",
+  "name": "?RemoveMesh@CharFxPak@GAME@@IEAAXXZ",
+  "proto": "void __fastcall(GAME::CharFxPak *__hidden this)",
+  "rva": 753504
+ },
+ {
+  "demangled": "protected: static void * GAME::FxMesh::RTTI_new(void)",
+  "name": "?RTTI_new@FxMesh@GAME@@KAPEAXXZ",
+  "proto": "void *(void)",
+  "rva": 838736
+ },
+ {
+  "demangled": "public: virtual void GAME::DeathHandler::StopMeshEffects(void)",
+  "name": "?StopMeshEffects@DeathHandler@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::DeathHandler *__hidden this)",
+  "rva": 1660992
+ },
+ {
+  "demangled": "public: virtual void GAME::DynamicTeleporter::UpdateBoundingBox(void)",
+  "name": "?UpdateBoundingBox@DynamicTeleporter@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::DynamicTeleporter *__hidden this)",
+  "rva": 2015408
+ },
+ {
+  "demangled": "protected: void GAME::FixedItemShrine::StartActiveFXMesh(void)",
+  "name": "?StartActiveFXMesh@FixedItemShrine@GAME@@IEAAXXZ",
+  "proto": "void __fastcall(GAME::FixedItemShrine *__hidden this)",
+  "rva": 2205472
+ },
+ {
+  "demangled": "public: GAME::FxMesh::FxMesh(void)",
+  "name": "??0FxMesh@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::FxMesh *__hidden this)",
+  "rva": 2232912
+ },
+ {
+  "demangled": "public: virtual GAME::FxMesh::~FxMesh(void)",
+  "name": "??1FxMesh@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::FxMesh *__hidden this)",
+  "rva": 2233200
+ },
+ {
+  "demangled": "public: virtual bool GAME::FxMesh::PreLoad(bool)",
+  "name": "?PreLoad@FxMesh@GAME@@UEAA_N_N@Z",
+  "proto": "bool __fastcall(GAME::FxMesh *__hidden this, bool)",
+  "rva": 2233568
+ },
+ {
+  "demangled": "public: virtual void GAME::FxMesh::LoadResources(void)",
+  "name": "?LoadResources@FxMesh@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::FxMesh *__hidden this)",
+  "rva": 2235008
+ },
+ {
+  "demangled": "public: virtual void GAME::FxMesh::UpdateBoundingBox(void)",
+  "name": "?UpdateBoundingBox@FxMesh@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::FxMesh *__hidden this)",
+  "rva": 2235392
+ },
+ {
+  "demangled": "public: virtual void GAME::FxMesh::InitialUpdate(void)",
+  "name": "?InitialUpdate@FxMesh@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::FxMesh *__hidden this)",
+  "rva": 2236096
+ },
+ {
+  "demangled": "private: virtual void GAME::FxMesh::CreateAttachmentsFromMesh(void)",
+  "name": "?CreateAttachmentsFromMesh@FxMesh@GAME@@EEAAXXZ",
+  "proto": "void __fastcall(GAME::FxMesh *__hidden this)",
+  "rva": 2236160
+ },
+ {
+  "demangled": "public: virtual void GAME::FxMesh::UpdateSelf(int)",
+  "name": "?UpdateSelf@FxMesh@GAME@@UEAAXH@Z",
+  "proto": "void __fastcall(GAME::FxMesh *__hidden this, int)",
+  "rva": 2236816
+ },
+ {
+  "demangled": "public: virtual void GAME::FxMesh::AddToScene(class GAME::GraphicsScene &, class GAME::Frustum const *)",
+  "name": "?AddToScene@FxMesh@GAME@@UEAAXAEAVGraphicsScene@2@PEBVFrustum@2@@Z",
+  "proto": "void __fastcall(GAME::FxMesh *__hidden this, struct GAME::GraphicsScene *, const struct GAME::Frustum *)",
+  "rva": 2237408
+ },
+ {
+  "demangled": "public: virtual bool GAME::FxMesh::AnimationCallback(class GAME::Name const &)",
+  "name": "?AnimationCallback@FxMesh@GAME@@UEAA_NAEBVName@2@@Z",
+  "proto": "bool __fastcall(GAME::FxMesh *__hidden this, const struct GAME::Name *)",
+  "rva": 2237536
+ },
+ {
+  "demangled": "public: virtual class GAME::WorldCoords GAME::FxMesh::GetAttachedCoordsInRegion(class GAME::Name const &, bool)const",
+  "name": "?GetAttachedCoordsInRegion@FxMesh@GAME@@UEBA?AVWorldCoords@2@AEBVName@2@_N@Z",
+  "rva": 2237744
+ },
+ {
+  "demangled": "public: virtual class GAME::WorldCoords GAME::FxMesh::GetAttachedCoords(class GAME::Name const &)const",
+  "name": "?GetAttachedCoords@FxMesh@GAME@@UEBA?AVWorldCoords@2@AEBVName@2@@Z",
+  "rva": 2238208
+ },
+ {
+  "demangled": "public: virtual void GAME::FxMesh::Start(void)",
+  "name": "?Start@FxMesh@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::FxMesh *__hidden this)",
+  "rva": 2238624
+ },
+ {
+  "demangled": "public: virtual void GAME::FxMesh::Stop(void)",
+  "name": "?Stop@FxMesh@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::FxMesh *__hidden this)",
+  "rva": 2238800
+ },
+ {
+  "demangled": "private: virtual void GAME::FxMesh::EndAnimation(void)",
+  "name": "?EndAnimation@FxMesh@GAME@@EEAAXXZ",
+  "proto": "void __fastcall(GAME::FxMesh *__hidden this)",
+  "rva": 2238848
+ },
+ {
+  "demangled": "public: virtual void GAME::FxMesh::AddToWorld(class GAME::WorldCoords const &)",
+  "name": "?AddToWorld@FxMesh@GAME@@UEAAXAEBVWorldCoords@2@@Z",
+  "proto": "void __fastcall(GAME::FxMesh *__hidden this, const struct GAME::WorldCoords *)",
+  "rva": 2238912
+ },
+ {
+  "demangled": "public: void GAME::Item::UpdateMesh(void)",
+  "name": "?UpdateMesh@Item@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Item *__hidden this)",
+  "rva": 2618288
+ },
+ {
+  "demangled": "public: virtual bool GAME::ItemEquipment::UseAlternateMesh(bool)const",
+  "name": "?UseAlternateMesh@ItemEquipment@GAME@@UEBA_N_N@Z",
+  "proto": "bool __fastcall(GAME::ItemEquipment *__hidden this, bool)",
+  "rva": 2718320
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::ItemEquipment::GetAlternateMeshName(void)const",
+  "name": "?GetAlternateMeshName@ItemEquipment@GAME@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2718624
+ },
+ {
+  "demangled": "protected: void GAME::Monster::SelectAlternativeMeshAndTextures(void)",
+  "name": "?SelectAlternativeMeshAndTextures@Monster@GAME@@IEAAXXZ",
+  "proto": "void __fastcall(GAME::Monster *__hidden this)",
+  "rva": 2931104
+ },
+ {
+  "demangled": "public: virtual void GAME::NavBlocker::UpdateBoundingBox(void)",
+  "name": "?UpdateBoundingBox@NavBlocker@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::NavBlocker *__hidden this)",
+  "rva": 2957408
+ },
+ {
+  "demangled": "private: void GAME::Paperdoll::SyncMesh(bool)",
+  "name": "?SyncMesh@Paperdoll@GAME@@AEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Paperdoll *__hidden this, bool)",
+  "rva": 3206416
+ },
+ {
+  "demangled": "public: void GAME::PFxManager::StartMeshEffect(unsigned int)",
+  "name": "?StartMeshEffect@PFxManager@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::PFxManager *__hidden this, unsigned int)",
+  "rva": 3235696
+ },
+ {
+  "demangled": "public: void GAME::PFxManager::StopMeshEffect(unsigned int)",
+  "name": "?StopMeshEffect@PFxManager@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::PFxManager *__hidden this, unsigned int)",
+  "rva": 3236000
+ },
+ {
+  "demangled": "public: void GAME::PFxManager::RemoveMeshEffect(unsigned int &)",
+  "name": "?RemoveMeshEffect@PFxManager@GAME@@QEAAXAEAI@Z",
+  "proto": "void __fastcall(GAME::PFxManager *__hidden this, unsigned int *)",
+  "rva": 3236240
+ },
+ {
+  "demangled": "public: unsigned int GAME::PFxManager::AddMeshEffect(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?AddMeshEffect@PFxManager@GAME@@QEAAIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 3236368
+ },
+ {
+  "demangled": "public: virtual void GAME::ScriptEntity::UpdateBoundingBox(void)",
+  "name": "?UpdateBoundingBox@ScriptEntity@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ScriptEntity *__hidden this)",
+  "rva": 3827104
+ },
+ {
+  "demangled": "public: virtual class GAME::PhysicsMeshBase const * GAME::ScriptEntity::GetPhysicsMesh(void)const",
+  "name": "?GetPhysicsMesh@ScriptEntity@GAME@@UEBAPEBVPhysicsMeshBase@2@XZ",
+  "proto": "const struct GAME::PhysicsMeshBase *__fastcall(GAME::ScriptEntity *__hidden this)",
+  "rva": 3827872
+ },
+ {
+  "demangled": "public: virtual void GAME::SetPiece::UpdateBoundingBox(void)",
+  "name": "?UpdateBoundingBox@SetPiece@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::SetPiece *__hidden this)",
+  "rva": 3855328
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::Skill_Modifier::GetShapeshiftMeshOverride(enum GAME::Character_Gender)const",
+  "name": "?GetShapeshiftMeshOverride@Skill_Modifier@GAME@@UEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@W4Character_Gender@2@@Z",
+  "rva": 4273920
+ },
+ {
+  "demangled": "protected: bool GAME::SpecialCharHandler_IcyCharacter::AllowBone(class GAME::GraphicsMeshInstance const *, struct GAME::GraphicsMesh::Bone const &)const",
+  "name": "?AllowBone@SpecialCharHandler_IcyCharacter@GAME@@IEBA_NPEBVGraphicsMeshInstance@2@AEBUBone@GraphicsMesh@2@@Z",
+  "proto": "bool __fastcall(GAME::SpecialCharHandler_IcyCharacter *__hidden this, const struct GAME::GraphicsMeshInstance *, const struct GAME::GraphicsMesh::Bone *)",
+  "rva": 4639440
+ },
+ {
+  "demangled": "public: virtual void GAME::StaticTeleporter::UpdateBoundingBox(void)",
+  "name": "?UpdateBoundingBox@StaticTeleporter@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::StaticTeleporter *__hidden this)",
+  "rva": 4668224
+ },
+ {
+  "demangled": "public: void GAME::TerrainDecoration::CreateGeometry(void)",
+  "name": "?CreateGeometry@TerrainDecoration@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::TerrainDecoration *__hidden this)",
+  "rva": 4763952
+ },
+ {
+  "demangled": "public: virtual class GAME::PhysicsMeshBase const * GAME::Actor::GetPhysicsMesh(void)const",
+  "name": "?GetPhysicsMesh@Actor@GAME@@UEBAPEBVPhysicsMeshBase@2@XZ",
+  "proto": "const struct GAME::PhysicsMeshBase *(GAME::Actor *__hidden this)",
+  "rva": 5114400
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::UpdateBoundingBox(void)",
+  "name": "?UpdateBoundingBox@Actor@GAME@@UEAAXXZ",
+  "proto": "void(GAME::Actor *__hidden this)",
+  "rva": 5114412
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::Actor::GetAlternateMeshName(void)const",
+  "name": "?GetAlternateMeshName@Actor@GAME@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 5114712
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::GeometryBusStop(class GAME::ABBox const &, class mem::vector<struct GAME::GeometryBusAdvanced::Vertex> &, class mem::vector<struct GAME::GeometryBusAdvanced::Face> &, float)",
+  "name": "?GeometryBusStop@Actor@GAME@@UEAAXAEBVABBox@2@AEAV?$vector@UVertex@GeometryBusAdvanced@GAME@@@mem@@AEAV?$vector@UFace@GeometryBusAdvanced@GAME@@@5@M@Z",
+  "rva": 5114802
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::GeometryBusStop(class GAME::ABBox const &, class mem::vector<struct GAME::GeometryBus::SimpleFace> &)",
+  "name": "?GeometryBusStop@Actor@GAME@@UEAAXAEBVABBox@2@AEAV?$vector@USimpleFace@GeometryBus@GAME@@@mem@@@Z",
+  "rva": 5114808
+ },
+ {
+  "demangled": "public: virtual bool GAME::Actor::UseAlternateMesh(bool)const",
+  "name": "?UseAlternateMesh@Actor@GAME@@UEBA_N_N@Z",
+  "proto": "bool(GAME::Actor *__hidden this, bool)",
+  "rva": 5114826
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsMeshInstance * GAME::Actor::GetMeshInstance(void)const",
+  "name": "?GetMeshInstance@Actor@GAME@@UEBAPEAVGraphicsMeshInstance@2@XZ",
+  "proto": "struct GAME::GraphicsMeshInstance *(GAME::Actor *__hidden this)",
+  "rva": 5114988
+ },
+ {
+  "demangled": "public: virtual class GAME::PhysicsMeshBase const * GAME::Entity::GetPhysicsMesh(void)const",
+  "name": "?GetPhysicsMesh@Entity@GAME@@UEBAPEBVPhysicsMeshBase@2@XZ",
+  "proto": "const struct GAME::PhysicsMeshBase *(GAME::Entity *__hidden this)",
+  "rva": 5115192
+ },
+ {
+  "demangled": "public: virtual void GAME::Light::UpdateBoundingBox(void)",
+  "name": "?UpdateBoundingBox@Light@GAME@@UEAAXXZ",
+  "proto": "void(GAME::Light *__hidden this)",
+  "rva": 5115420
+ },
+ {
+  "demangled": "public: virtual void GAME::LineEffect2::UpdateBoundingBox(void)",
+  "name": "?UpdateBoundingBox@LineEffect2@GAME@@UEAAXXZ",
+  "proto": "void(GAME::LineEffect2 *__hidden this)",
+  "rva": 5115504
+ },
+ {
+  "demangled": "public: virtual class GAME::ABBox const & GAME::LineEffect2::GetRenderPassBoundingBox(void)const",
+  "name": "?GetRenderPassBoundingBox@LineEffect2@GAME@@UEBAAEBVABBox@2@XZ",
+  "proto": "const struct GAME::ABBox *(GAME::LineEffect2 *__hidden this)",
+  "rva": 5115570
+ },
+ {
+  "demangled": "public: virtual void GAME::LineEffect::UpdateBoundingBox(void)",
+  "name": "?UpdateBoundingBox@LineEffect@GAME@@UEAAXXZ",
+  "proto": "void(GAME::LineEffect *__hidden this)",
+  "rva": 5115648
+ },
+ {
+  "demangled": "public: virtual class GAME::ABBox const & GAME::LineEffect::GetRenderPassBoundingBox(void)const",
+  "name": "?GetRenderPassBoundingBox@LineEffect@GAME@@UEBAAEBVABBox@2@XZ",
+  "proto": "const struct GAME::ABBox *(GAME::LineEffect *__hidden this)",
+  "rva": 5115672
+ },
+ {
+  "demangled": "public: virtual void GAME::EffectEntity::UpdateBoundingBox(void)",
+  "name": "?UpdateBoundingBox@EffectEntity@GAME@@UEAAXXZ",
+  "proto": "void(GAME::EffectEntity *__hidden this)",
+  "rva": 5115732
+ },
+ {
+  "demangled": "protected: virtual void GAME::GrassObject::SetupGrassGeometry(class GAME::TerrainBase *, class mem::vector<unsigned int> const &, int, int, int, int, class GAME::TerrainPatch *)",
+  "name": "?SetupGrassGeometry@GrassObject@GAME@@MEAAXPEAVTerrainBase@2@AEBV?$vector@I@mem@@HHHHPEAVTerrainPatch@2@@Z",
+  "rva": 5115828
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "name": "?RenderText2d@GraphicsCanvas@GAME@@QEAAXVRect@2@PEBGAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@MW4GraphicsXAlign@2@W4GraphicsYAlign@2@W4FontLayout@2@@Z",
+  "rva": 2703592
+ },
+ {
+  "name": "?RenderText2dBox@GraphicsCanvas@GAME@@QEAAXHHAEBVColor@2@PEBGPEBVGraphicsFont2@2@H_NPEBV32@W4FontStyleFlag@2@W4FontLayout@2@@Z",
+  "rva": 2703616
+ },
+ {
+  "name": "?RenderText2d@GraphicsCanvas@GAME@@QEAAXHHPEBGAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@MW4GraphicsXAlign@2@W4GraphicsYAlign@2@W4FontLayout@2@@Z",
+  "rva": 2703880
+ },
+ {
+  "name": "?GetUtilityFontStyle@Engine@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2704232
+ },
+ {
+  "name": "?LoadFont@GraphicsEngine@GAME@@QEAAPEBVGraphicsFont2@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2706024
+ },
+ {
+  "name": "?UnloadFont@GraphicsEngine@GAME@@QEAAXPEBVGraphicsFont2@2@@Z",
+  "rva": 2706056
+ },
+ {
+  "name": "?RenderText2d@GraphicsCanvas@GAME@@QEAAXHHAEBVColor@2@PEBGPEBVGraphicsFont2@2@HW4GraphicsXAlign@2@W4GraphicsYAlign@2@W4FontStyleFlag@2@W4FontLayout@2@@Z",
+  "rva": 2706496
+ },
+ {
+  "name": "?RenderText2d@GraphicsCanvas@GAME@@QEAAXHHAEBVColor@2@PEBDPEBVGraphicsFont2@2@HW4GraphicsXAlign@2@W4GraphicsYAlign@2@W4FontStyleFlag@2@W4FontLayout@2@@Z",
+  "rva": 2706504
+ },
+ {
+  "name": "?RenderText2dBox@GraphicsCanvas@GAME@@QEAAXHHAEBVColor@2@PEBDPEBVGraphicsFont2@2@H_NPEBV32@W4FontStyleFlag@2@W4FontLayout@2@@Z",
+  "rva": 2706552
+ },
+ {
+  "name": "?RenderColoredText2d@GraphicsCanvas@GAME@@QEAAXHHPEBDAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBVColor@2@W4FontLayout@2@@Z",
+  "rva": 2706928
+ },
+ {
+  "name": "?ProcessCharacter@GraphicsFont2@GAME@@AEBAIGGAEAW4FontStyleFlag@2@AEAVColor@2@1@Z",
+  "rva": 2707128
+ },
+ {
+  "name": "?GetStyle@GraphicsFont2@GAME@@QEBAPEBUStyle@12@IW4FontStyleFlag@2@@Z",
+  "rva": 2707136
+ },
+ {
+  "name": "?GetMetric@GraphicsFont2@GAME@@QEBAPEBUFNTMetric@12@PEBUStyle@12@G@Z",
+  "rva": 2707144
+ },
+ {
+  "name": "?GetKerningAmount@GraphicsFont2@GAME@@QEBAHPEBUStyle@12@GG@Z",
+  "rva": 2707160
+ },
+ {
+  "name": "?LoadFontDirect@StyleManager@GAME@@QEAAPEBVGraphicsFont2@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2707968
+ },
+ {
+  "name": "?GetLineHeight@GraphicsFont2@GAME@@QEBAIIW4FontStyleFlag@2@@Z",
+  "rva": 2708008
+ },
+ {
+  "name": "?RenderText2d@GraphicsCanvas@GAME@@QEAAXVRect@2@AEBVColor@2@PEBGPEBVGraphicsFont2@2@HW4GraphicsXAlign@2@W4GraphicsYAlign@2@W4FontStyleFlag@2@W4FontLayout@2@@Z",
+  "rva": 2708560
+ },
+ {
+  "name": "?GetLineHeight@FontStyle@GAME@@QEBAIXZ",
+  "rva": 2709536
+ },
+ {
+  "name": "?RenderColoredText2d@GraphicsCanvas@GAME@@QEAAXHHAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@4@AEBVColor@2@W4FontLayout@2@@Z",
+  "rva": 2710752
+ },
+ {
+  "name": "?RenderText2d@GraphicsCanvas@GAME@@QEAAXHHAEBVColor@2@0PEBGPEBVGraphicsFont2@2@HW4GraphicsXAlign@2@W4GraphicsYAlign@2@W4FontStyleFlag@2@W4FontLayout@2@@Z",
+  "rva": 2710824
+ },
+ {
+  "name": "?GetGlyphs@GameController@GAME@@QEBAXW4ActionSet@12@I_NAEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 2727016
+ },
+ {
+  "name": "aFonts",
+  "rva": 2740916
+ },
+ {
+  "name": "aFontsMiscFnt_0",
+  "rva": 2748904
+ },
+ {
+  "name": "aFontsCreditsFn",
+  "rva": 2763248
+ },
+ {
+  "name": "aFontsMiscFnt_1",
+  "rva": 2775072
+ },
+ {
+  "name": "aFontsMiscFnt",
+  "rva": 2776184
+ },
+ {
+  "name": "aFontstyle",
+  "rva": 2785912
+ },
+ {
+  "name": "aFontstyle_0",
+  "rva": 2847536
+ },
+ {
+  "name": "aFontstyle_1",
+  "rva": 2848520
+ },
+ {
+  "name": "aFontstyle_2",
+  "rva": 2862320
+ },
+ {
+  "name": "aFontname",
+  "rva": 2872472
+ },
+ {
+  "name": "aFontcolorred",
+  "rva": 2872488
+ },
+ {
+  "name": "aFontcolorgreen",
+  "rva": 2872504
+ },
+ {
+  "name": "aFontcolorblue",
+  "rva": 2872520
+ },
+ {
+  "name": "aFontsize",
+  "rva": 2872576
+ }
+]

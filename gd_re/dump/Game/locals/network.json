@@ -1,0 +1,90 @@
+[
+ {
+  "lvars": [],
+  "name": "?CopyInbound@AllPlayersHeartbeatPacket@GAME@@UEAAXPEAEH@Z",
+  "rva": 3114688,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 240
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CopyInbound@AllPlayersBasicInfoPacket@GAME@@UEAAXPEAEH@Z",
+  "rva": 3120240,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 488
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CopyInbound@DungeonProgressToClientPacket@GAME@@UEAAXPEAEH@Z",
+  "rva": 3142544,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?VerifyPlayerEquipment@PlayerManagerClient@GAME@@IEAAXXZ",
+  "rva": 3406592,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetPlayerWithName@PlayerManagerClient@GAME@@QEBAIAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 3408688,
+  "stkvars": [
+   {
+    "name": "String2",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetPlayerPing@PlayerManagerClient@GAME@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@I@Z",
+  "rva": 3414160,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?HandlePlayerHeartbeatOutbound@PlayerManagerServer@GAME@@QEAAXXZ",
+  "rva": 3421952,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?HandlePlayerUpdateOutbound@PlayerManagerServer@GAME@@IEAAXXZ",
+  "rva": 3422880,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ }
+]

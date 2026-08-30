@@ -1,0 +1,111 @@
+[
+ {
+  "demangled": "public: static class GAME::RTTI_ClassInfo const & GAME::ProxyMenu::GetStaticClassInfo(void)",
+  "name": "?GetStaticClassInfo@ProxyMenu@GAME@@SAAEBVRTTI_ClassInfo@2@XZ",
+  "proto": "const struct GAME::RTTI_ClassInfo *(void)",
+  "rva": 778784
+ },
+ {
+  "demangled": "protected: static void * GAME::ProxyMenu::RTTI_new(void)",
+  "name": "?RTTI_new@ProxyMenu@GAME@@KAPEAXXZ",
+  "proto": "void *(void)",
+  "rva": 844912
+ },
+ {
+  "demangled": "public: bool GAME::GameEngine::DisplayCaravanWindow(unsigned int)",
+  "name": "?DisplayCaravanWindow@GameEngine@GAME@@QEAA_NI@Z",
+  "proto": "bool __fastcall(GAME::GameEngine *__hidden this, unsigned int)",
+  "rva": 2332720
+ },
+ {
+  "demangled": "public: bool GAME::GameEngine::DisplayTransmutesWindow(unsigned int)",
+  "name": "?DisplayTransmutesWindow@GameEngine@GAME@@QEAA_NI@Z",
+  "proto": "bool __fastcall(GAME::GameEngine *__hidden this, unsigned int)",
+  "rva": 2332752
+ },
+ {
+  "demangled": "public: bool GAME::GameEngine::DisplayEnchanterWindow(unsigned int)",
+  "name": "?DisplayEnchanterWindow@GameEngine@GAME@@QEAA_NI@Z",
+  "proto": "bool __fastcall(GAME::GameEngine *__hidden this, unsigned int)",
+  "rva": 2333200
+ },
+ {
+  "demangled": "public: bool GAME::GameEngine::DisplayCrafterWindow(unsigned int)",
+  "name": "?DisplayCrafterWindow@GameEngine@GAME@@QEAA_NI@Z",
+  "proto": "bool __fastcall(GAME::GameEngine *__hidden this, unsigned int)",
+  "rva": 2333216
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::NotifyCrafterWindow(void)",
+  "name": "?NotifyCrafterWindow@GameEngine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2333232
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOptionPotion::GetRolloverText(class mem::vector<struct GAME::GameTextLine> &)const",
+  "name": "?GetRolloverText@HotSlotOptionPotion@GAME@@UEBAXAEAV?$vector@UGameTextLine@GAME@@@mem@@@Z",
+  "rva": 2562048
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOptionScroll::GetRolloverText(class mem::vector<struct GAME::GameTextLine> &)const",
+  "name": "?GetRolloverText@HotSlotOptionScroll@GAME@@UEBAXAEAV?$vector@UGameTextLine@GAME@@@mem@@@Z",
+  "rva": 2565328
+ },
+ {
+  "demangled": "public: bool GAME::Monster::GetShowStatusWidget(void)const",
+  "name": "?GetShowStatusWidget@Monster@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Monster *__hidden this)",
+  "rva": 2894560
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> GAME::Npc::GetRolloverDescription(void)const",
+  "name": "?GetRolloverDescription@Npc@GAME@@UEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ",
+  "rva": 3169376
+ },
+ {
+  "demangled": "public: class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> GAME::Player::GetRolloverDescription(void)const",
+  "name": "?GetRolloverDescription@Player@GAME@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ",
+  "rva": 3252928
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> GAME::Player::GetMenuDescription(void)const",
+  "name": "?GetMenuDescription@Player@GAME@@UEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ",
+  "rva": 3321536
+ },
+ {
+  "demangled": "private: bool GAME::ProxyMenu::PlaceNextObject(void)",
+  "name": "?PlaceNextObject@ProxyMenu@GAME@@AEAA_NXZ",
+  "proto": "bool __fastcall(GAME::ProxyMenu *__hidden this)",
+  "rva": 3547296
+ },
+ {
+  "demangled": "public: GAME::ProxyMenu::ProxyMenu(void)",
+  "name": "??0ProxyMenu@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ProxyMenu *__hidden this)",
+  "rva": 3547632
+ },
+ {
+  "demangled": "public: virtual GAME::ProxyMenu::~ProxyMenu(void)",
+  "name": "??1ProxyMenu@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ProxyMenu *__hidden this)",
+  "rva": 3547776
+ },
+ {
+  "demangled": "public: virtual void GAME::ProxyMenu::UpdateSelf(int)",
+  "name": "?UpdateSelf@ProxyMenu@GAME@@UEAAXH@Z",
+  "proto": "void __fastcall(GAME::ProxyMenu *__hidden this, int)",
+  "rva": 3548496
+ },
+ {
+  "demangled": "private: void GAME::TradeManager::OpenTradeWindow(void)",
+  "name": "?OpenTradeWindow@TradeManager@GAME@@AEAAXXZ",
+  "proto": "void __fastcall(GAME::TradeManager *__hidden this)",
+  "rva": 4769104
+ },
+ {
+  "demangled": "private: void GAME::TradeManager::CloseTradeWindow(void)",
+  "name": "?CloseTradeWindow@TradeManager@GAME@@AEAAXXZ",
+  "proto": "void __fastcall(GAME::TradeManager *__hidden this)",
+  "rva": 4769120
+ }
+]

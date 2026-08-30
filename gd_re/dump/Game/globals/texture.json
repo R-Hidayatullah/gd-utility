@@ -1,0 +1,270 @@
+[
+ {
+  "name": "__imp_?GetIntersection@Actor@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "rva": 5284336
+ },
+ {
+  "name": "__imp_?GetIntersection@Entity@GAME@@UEBAXAEBVRay@2@MAEAVIntersection@2@W4PhysicsSurface@2@@Z",
+  "rva": 5284344
+ },
+ {
+  "name": "__imp_?PhysicsGetSurfaceType@IPhysics2@GAME@@UEAA?AW4PhysicsSurface@2@H@Z",
+  "rva": 5284864
+ },
+ {
+  "name": "?LoadTexture@GraphicsEngine@GAME@@QEAAPEBVGraphicsTexture@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5284920
+ },
+ {
+  "name": "?UnloadTexture@GraphicsEngine@GAME@@QEAAXPEBVGraphicsTexture@2@@Z",
+  "rva": 5284936
+ },
+ {
+  "name": "?SetTexture@GraphicsShader2@GAME@@QEBA_NAEBVName@2@IPEBVRenderTexture@2@@Z",
+  "rva": 5285040
+ },
+ {
+  "name": "?GetTexture@GraphicsTexture@GAME@@QEBAPEBVRenderTexture@2@XZ",
+  "rva": 5285048
+ },
+ {
+  "name": "__imp_?GetIntersection@Entity@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "rva": 5285888
+ },
+ {
+  "name": "?SetBaseTexture@Actor@GAME@@QEAAXPEBD@Z",
+  "rva": 5286152
+ },
+ {
+  "name": "?SetBumpTexture@Actor@GAME@@QEAAXPEBD@Z",
+  "rva": 5286160
+ },
+ {
+  "name": "?GetSurfaceTypeBelow@World@GAME@@QEBA?AW4PhysicsSurface@2@PEAVEntity@2@@Z",
+  "rva": 5286496
+ },
+ {
+  "name": "__imp_?GetIntersection@Light@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "rva": 5287752
+ },
+ {
+  "name": "?GetWidth@GraphicsTexture@GAME@@QEBAHXZ",
+  "rva": 5288288
+ },
+ {
+  "name": "?GetHeight@GraphicsTexture@GAME@@QEBAHXZ",
+  "rva": 5288296
+ },
+ {
+  "name": "?RenderRect@GraphicsCanvas@GAME@@QEAAXAEBVRect@2@0PEBVRenderTexture@2@AEBVColor@2@@Z",
+  "rva": 5288304
+ },
+ {
+  "name": "__imp_?GetTexture@LineEffect2@GAME@@UEBAPEBVGraphicsTexture@2@HAEBVName@2@@Z",
+  "rva": 5289240
+ },
+ {
+  "name": "?ResetDynamicTexture@GraphicsFont2@GAME@@AEBAXXZ",
+  "rva": 5290368
+ },
+ {
+  "name": "?GetBaseTextureName@Actor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 5290648
+ },
+ {
+  "name": "?GetBumpTextureName@Actor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 5290656
+ },
+ {
+  "name": "?GetBaseTexturesSize@Actor@GAME@@QEBAIXZ",
+  "rva": 5290704
+ },
+ {
+  "name": "?GetBaseTextureName@Actor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 5290712
+ },
+ {
+  "name": "?GetBumpTexturesSize@Actor@GAME@@QEBAIXZ",
+  "rva": 5290720
+ },
+ {
+  "name": "?GetBumpTextureName@Actor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 5290728
+ },
+ {
+  "name": "?GetSpecTextureName@Actor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 5290736
+ },
+ {
+  "name": "?GetSpecTexturesSize@Actor@GAME@@QEBAIXZ",
+  "rva": 5290744
+ },
+ {
+  "name": "?GetSpecTextureName@Actor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 5290752
+ },
+ {
+  "name": "?GetGlowTextureName@Actor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 5290760
+ },
+ {
+  "name": "?GetGlowTexturesSize@Actor@GAME@@QEBAIXZ",
+  "rva": 5290768
+ },
+ {
+  "name": "?GetGlowTextureName@Actor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 5290776
+ },
+ {
+  "name": "?SetSpecTexture@Actor@GAME@@QEAAXPEBD@Z",
+  "rva": 5290984
+ },
+ {
+  "name": "?SetGlowTexture@Actor@GAME@@QEAAXPEBD@Z",
+  "rva": 5290992
+ },
+ {
+  "name": "?RestoreBaseTextures@Actor@GAME@@QEAAXXZ",
+  "rva": 5291000
+ },
+ {
+  "name": "?RestoreBumpTextures@Actor@GAME@@QEAAXXZ",
+  "rva": 5291008
+ },
+ {
+  "name": "?RestoreSpecTextures@Actor@GAME@@QEAAXXZ",
+  "rva": 5291016
+ },
+ {
+  "name": "?RestoreGlowTextures@Actor@GAME@@QEAAXXZ",
+  "rva": 5291024
+ },
+ {
+  "name": "?SetTexture@LineEffect@GAME@@QEAAXPEBD@Z",
+  "rva": 5291072
+ },
+ {
+  "name": "__imp_?GetTexture@LineEffect@GAME@@UEBAPEBVGraphicsTexture@2@HAEBVName@2@@Z",
+  "rva": 5291152
+ },
+ {
+  "name": "__imp_?GetIntersection@EffectEntity@GAME@@UEBAXAEBVRay@2@AEAVIntersection@2@W4PhysicsSurface@2@_N@Z",
+  "rva": 5291272
+ },
+ {
+  "name": "?GetIntersection@World@GAME@@QEBAXAEBVWorldRay@2@AEAVWorldIntersection@2@W4PhysicsSurface@2@_NM3@Z",
+  "rva": 5292440
+ },
+ {
+  "name": "aFxTexturesAmbi",
+  "rva": 5336824
+ },
+ {
+  "name": "aSystemTextures_0",
+  "rva": 5659856
+ },
+ {
+  "name": "aSystemTextures",
+  "rva": 5659888
+ },
+ {
+  "name": "aBitmapupname",
+  "rva": 5699600
+ },
+ {
+  "name": "aBitmapdownname",
+  "rva": 5699616
+ },
+ {
+  "name": "aSystemTextures_1",
+  "rva": 5702640
+ },
+ {
+  "name": "aBitmap",
+  "rva": 5705060
+ },
+ {
+  "name": "aBitmap_0",
+  "rva": 5705468
+ },
+ {
+  "name": "aBitmap_1",
+  "rva": 5705476
+ },
+ {
+  "name": "aBitmap_2",
+  "rva": 5706456
+ },
+ {
+  "name": "aBitmapfemale",
+  "rva": 5707424
+ },
+ {
+  "name": "aBitmap_3",
+  "rva": 5707496
+ },
+ {
+  "name": "aBitmap_4",
+  "rva": 5709736
+ },
+ {
+  "name": "aBitmap_5",
+  "rva": 5713140
+ },
+ {
+  "name": "aTexturestretch",
+  "rva": 5713360
+ },
+ {
+  "name": "aTexture",
+  "rva": 5713400
+ },
+ {
+  "name": "aSystemTextures_2",
+  "rva": 5744856
+ },
+ {
+  "name": "aBitmapname",
+  "rva": 5749408
+ },
+ {
+  "name": "aBitmap_6",
+  "rva": 5763408
+ },
+ {
+  "name": "aBitmapbuttonup",
+  "rva": 5763416
+ },
+ {
+  "name": "aBitmapbuttondo",
+  "rva": 5763480
+ },
+ {
+  "name": "aBitmap_7",
+  "rva": 5788500
+ },
+ {
+  "name": "aSystemTextures_3",
+  "rva": 5899816
+ },
+ {
+  "name": "?HealthBitmapUpName@HotSlotOptionPotion@GAME@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@A",
+  "rva": 9394816,
+  "type": "GAME::ControllerNpcAnimalStateFollowHerd *"
+ },
+ {
+  "name": "?HealthBitmapDownName@HotSlotOptionPotion@GAME@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@A",
+  "rva": 9394848,
+  "type": "GAME::ControllerNpcAnimalStateFollowHerd *"
+ },
+ {
+  "name": "?ManaBitmapUpName@HotSlotOptionPotion@GAME@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@A",
+  "rva": 9394912,
+  "type": "GAME::ControllerNpcAnimalStateFollowHerd *"
+ },
+ {
+  "name": "?ManaBitmapDownName@HotSlotOptionPotion@GAME@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@A",
+  "rva": 9394944,
+  "type": "GAME::ControllerNpcAnimalStateFollowHerd *"
+ }
+]

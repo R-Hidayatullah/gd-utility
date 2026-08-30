@@ -1,0 +1,655 @@
+[
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::Actor::GetDbrShaderName(void)const",
+  "name": "?GetDbrShaderName@Actor@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 168192
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Actor@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 170944
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::LoadLite(class GAME::LoadTable const &, bool)",
+  "name": "?LoadLite@Actor@GAME@@UEAAXAEBVLoadTable@2@_N@Z",
+  "proto": "void __fastcall(GAME::Actor *__hidden this, const struct GAME::LoadTable *, bool)",
+  "rva": 174064
+ },
+ {
+  "demangled": "public: virtual void GAME::Billboard::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Billboard@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Billboard *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 254496
+ },
+ {
+  "demangled": "public: virtual void GAME::ChaosBeam::Load(class GAME::LoadTable const &)",
+  "name": "?Load@ChaosBeam@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::ChaosBeam *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 288336
+ },
+ {
+  "demangled": "public: void GAME::ColorPulse::LoadFromDatabase(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadFromDatabase@ColorPulse@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 310528
+ },
+ {
+  "demangled": "public: virtual void GAME::DayNightLight::Load(class GAME::LoadTable const &)",
+  "name": "?Load@DayNightLight@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::DayNightLight *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 333008
+ },
+ {
+  "demangled": "public: virtual void GAME::Decal::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Decal@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Decal *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 360432
+ },
+ {
+  "demangled": "public: virtual void GAME::EffectEntity::Load(class GAME::LoadTable const &)",
+  "name": "?Load@EffectEntity@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void(GAME::EffectEntity *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 406512
+ },
+ {
+  "demangled": "private: void GAME::Engine::LoadMainDatabase(void)",
+  "name": "?LoadMainDatabase@Engine@GAME@@AEAAXXZ",
+  "proto": "void __fastcall(GAME::Engine *__hidden this)",
+  "rva": 469776
+ },
+ {
+  "demangled": "public: void GAME::Engine::LoadCustomMapDatabase(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadCustomMapDatabase@Engine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "proto": "__int64 __fastcall(GAME::Engine *this)",
+  "rva": 470336
+ },
+ {
+  "demangled": "public: void GAME::Engine::LoadSurvival1Database(void)",
+  "name": "?LoadSurvival1Database@Engine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Engine *__hidden this)",
+  "rva": 470416
+ },
+ {
+  "demangled": "public: void GAME::Engine::LoadSurvival2Database(void)",
+  "name": "?LoadSurvival2Database@Engine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Engine *__hidden this)",
+  "rva": 470592
+ },
+ {
+  "demangled": "public: void GAME::Engine::LoadSurvival3Database(void)",
+  "name": "?LoadSurvival3Database@Engine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Engine *__hidden this)",
+  "rva": 470768
+ },
+ {
+  "demangled": "public: void GAME::Engine::LoadAdditionalDatabases(class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> const &)",
+  "name": "?LoadAdditionalDatabases@Engine@GAME@@QEAAXAEBV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 470944
+ },
+ {
+  "demangled": "public: void GAME::Engine::CleanseDatabase(void)",
+  "name": "?CleanseDatabase@Engine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Engine *__hidden this)",
+  "rva": 471808
+ },
+ {
+  "demangled": "private: bool GAME::Engine::LoadDatabase(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadDatabase@Engine@GAME@@AEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 471856
+ },
+ {
+  "demangled": "public: bool GAME::Engine::HasLoadedCustomDatabase(void)const",
+  "name": "?HasLoadedCustomDatabase@Engine@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Engine *__hidden this)",
+  "rva": 486656
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::LoadWithoutScripts(class GAME::LoadTable const &)",
+  "name": "?LoadWithoutScripts@Entity@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 508240
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Entity@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 508304
+ },
+ {
+  "demangled": "public: virtual void GAME::FireLight::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FireLight@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FireLight *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 559280
+ },
+ {
+  "demangled": "public: virtual void GAME::FlickerLight::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FlickerLight@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FlickerLight *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 560880
+ },
+ {
+  "demangled": "public: virtual void GAME::FlyingBolt::Load(class GAME::LoadTable const &)",
+  "name": "?Load@FlyingBolt@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::FlyingBolt *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 561648
+ },
+ {
+  "demangled": "public: void GAME::GraphicsMeshInstance::SetDbrShader(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?SetDbrShader@GraphicsMeshInstance@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 796080
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::GraphicsMeshInstance::GetDbrShaderName(void)const",
+  "name": "?GetDbrShaderName@GraphicsMeshInstance@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 796224
+ },
+ {
+  "demangled": "public: void GAME::GraphicsMeshInstance::SetTransparentDbrShader(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?SetTransparentDbrShader@GraphicsMeshInstance@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 796240
+ },
+ {
+  "demangled": "public: void GAME::GraphicsMeshInstance::DisableDbrShader(bool)",
+  "name": "?DisableDbrShader@GraphicsMeshInstance@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::GraphicsMeshInstance *__hidden this, bool)",
+  "rva": 796336
+ },
+ {
+  "demangled": "public: class GAME::GraphicsShader2 const * GAME::GraphicsMeshInstance::SetDbrOverrideShader(char const *)",
+  "name": "?SetDbrOverrideShader@GraphicsMeshInstance@GAME@@QEAAPEBVGraphicsShader2@2@PEBD@Z",
+  "proto": "const struct GAME::GraphicsShader2 *(GAME::GraphicsMeshInstance *__hidden this, const char *)",
+  "rva": 796352
+ },
+ {
+  "demangled": "protected: void GAME::HookPack::LoadEventHook(class GAME::LoadTable const &, unsigned int, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadEventHook@HookPack@GAME@@IEAAXAEBVLoadTable@2@IAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 965584
+ },
+ {
+  "demangled": "protected: virtual bool GAME::HookPack::LoadHooks(unsigned int, class GAME::LoadTable const &)",
+  "name": "?LoadHooks@HookPack@GAME@@MEAA_NIAEBVLoadTable@2@@Z",
+  "proto": "bool __fastcall(GAME::HookPack *__hidden this, unsigned int, const struct GAME::LoadTable *)",
+  "rva": 965824
+ },
+ {
+  "demangled": "public: virtual void GAME::PointDisturbance::Load(class GAME::LoadTable const &)",
+  "name": "?Load@PointDisturbance@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::PointDisturbance *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1111616
+ },
+ {
+  "demangled": "private: void GAME::GridSystem::LoadWallPiece(class GAME::LoadTable const &, struct GAME::GridSystem::WallPiece &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned char)",
+  "name": "?LoadWallPiece@GridSystem@GAME@@AEAAXAEBVLoadTable@2@AEAUWallPiece@12@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@E@Z",
+  "rva": 1165168
+ },
+ {
+  "demangled": "public: virtual void GAME::GridSystem::Load(class GAME::LoadTable const &)",
+  "name": "?Load@GridSystem@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void(GAME::GridSystem *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1165824
+ },
+ {
+  "demangled": "public: virtual void GAME::Light::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Light@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Light *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1263808
+ },
+ {
+  "demangled": "public: virtual void GAME::Lightning2::Load(class GAME::LoadTable const &)",
+  "name": "?Load@Lightning2@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::Lightning2 *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1266288
+ },
+ {
+  "demangled": "public: virtual void GAME::LineEffect2::Load(class GAME::LoadTable const &)",
+  "name": "?Load@LineEffect2@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::LineEffect2 *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1283888
+ },
+ {
+  "demangled": "public: GAME::LoadTable::LoadTable(void)",
+  "name": "??0LoadTable@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::LoadTable *__hidden this)",
+  "rva": 1288448
+ },
+ {
+  "demangled": "public: virtual GAME::LoadTable::~LoadTable(void)",
+  "name": "??1LoadTable@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::LoadTable *__hidden this)",
+  "rva": 1288656
+ },
+ {
+  "demangled": "public: virtual void GAME::LoadTable::Deserialize(class GAME::BasicTextParser<char> &)",
+  "name": "?Deserialize@LoadTable@GAME@@UEAAXAEAV?$BasicTextParser@D@2@@Z",
+  "rva": 1288768
+ },
+ {
+  "demangled": "public: virtual void GAME::LoadTable::Serialize(struct _iobuf *)const",
+  "name": "?Serialize@LoadTable@GAME@@UEBAXPEAU_iobuf@@@Z",
+  "proto": "void(GAME::LoadTable *__hidden this, struct _iobuf *)",
+  "rva": 1289504
+ },
+ {
+  "demangled": "public: virtual char const * GAME::LoadTable::GetValue(char const *, char const *)const",
+  "name": "?GetValue@LoadTable@GAME@@UEBAPEBDPEBD0@Z",
+  "proto": "const char *(GAME::LoadTable *__hidden this, const char *, const char *)",
+  "rva": 1289696
+ },
+ {
+  "demangled": "public: virtual char const * GAME::LoadTable::GetValue(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, char const *)const",
+  "name": "?GetValue@LoadTable@GAME@@UEBAPEBDAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBD@Z",
+  "rva": 1290080
+ },
+ {
+  "demangled": "public: virtual int GAME::LoadTable::GetInt(char const *, int)const",
+  "name": "?GetInt@LoadTable@GAME@@UEBAHPEBDH@Z",
+  "proto": "int(GAME::LoadTable *__hidden this, const char *, int)",
+  "rva": 1290112
+ },
+ {
+  "demangled": "public: virtual int GAME::LoadTable::GetInt(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, int)const",
+  "name": "?GetInt@LoadTable@GAME@@UEBAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H@Z",
+  "rva": 1290512
+ },
+ {
+  "demangled": "public: virtual float GAME::LoadTable::GetFloat(char const *, float)const",
+  "name": "?GetFloat@LoadTable@GAME@@UEBAMPEBDM@Z",
+  "proto": "float(GAME::LoadTable *__hidden this, const char *, float)",
+  "rva": 1290544
+ },
+ {
+  "demangled": "public: virtual float GAME::LoadTable::GetFloat(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, float)const",
+  "name": "?GetFloat@LoadTable@GAME@@UEBAMAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@M@Z",
+  "rva": 1290960
+ },
+ {
+  "demangled": "public: virtual bool GAME::LoadTable::GetBool(char const *, bool)const",
+  "name": "?GetBool@LoadTable@GAME@@UEBA_NPEBD_N@Z",
+  "proto": "bool(GAME::LoadTable *__hidden this, const char *, bool)",
+  "rva": 1290992
+ },
+ {
+  "demangled": "public: virtual bool GAME::LoadTable::GetBool(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool)const",
+  "name": "?GetBool@LoadTable@GAME@@UEBA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 1291392
+ },
+ {
+  "demangled": "public: virtual int GAME::LoadTable::GetArrayInt(char const *, unsigned int, int)const",
+  "name": "?GetArrayInt@LoadTable@GAME@@UEBAHPEBDIH@Z",
+  "proto": "int(GAME::LoadTable *__hidden this, const char *, unsigned int, int)",
+  "rva": 1291424
+ },
+ {
+  "demangled": "public: virtual int GAME::LoadTable::GetArrayInt(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int, int)const",
+  "name": "?GetArrayInt@LoadTable@GAME@@UEBAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@IH@Z",
+  "rva": 1292048
+ },
+ {
+  "demangled": "public: virtual void GAME::LoadTable::GetArrayInt(char const *, class mem::vector<int> &)const",
+  "name": "?GetArrayInt@LoadTable@GAME@@UEBAXPEBDAEAV?$vector@H@mem@@@Z",
+  "rva": 1292080
+ },
+ {
+  "demangled": "public: virtual void GAME::LoadTable::GetArrayInt(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class mem::vector<int> &)const",
+  "name": "?GetArrayInt@LoadTable@GAME@@UEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV?$vector@H@mem@@@Z",
+  "rva": 1292704
+ },
+ {
+  "demangled": "public: virtual float GAME::LoadTable::GetArrayFloat(char const *, unsigned int, float)const",
+  "name": "?GetArrayFloat@LoadTable@GAME@@UEBAMPEBDIM@Z",
+  "proto": "float(GAME::LoadTable *__hidden this, const char *, unsigned int, float)",
+  "rva": 1292736
+ },
+ {
+  "demangled": "public: virtual float GAME::LoadTable::GetArrayFloat(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int, float)const",
+  "name": "?GetArrayFloat@LoadTable@GAME@@UEBAMAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@IM@Z",
+  "rva": 1293360
+ },
+ {
+  "demangled": "public: virtual void GAME::LoadTable::GetArrayFloat(char const *, class mem::vector<float> &)const",
+  "name": "?GetArrayFloat@LoadTable@GAME@@UEBAXPEBDAEAV?$vector@M@mem@@@Z",
+  "rva": 1293392
+ },
+ {
+  "demangled": "public: virtual void GAME::LoadTable::GetArrayFloat(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class mem::vector<float> &)const",
+  "name": "?GetArrayFloat@LoadTable@GAME@@UEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV?$vector@M@mem@@@Z",
+  "rva": 1294032
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::LoadTable::GetArrayValue(char const *, unsigned int, char const *)const",
+  "name": "?GetArrayValue@LoadTable@GAME@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBDI0@Z",
+  "rva": 1294064
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::LoadTable::GetArrayValue(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int, char const *)const",
+  "name": "?GetArrayValue@LoadTable@GAME@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV34@IPEBD@Z",
+  "rva": 1294768
+ },
+ {
+  "demangled": "public: virtual void GAME::LoadTable::GetArrayValue(char const *, class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> &)const",
+  "name": "?GetArrayValue@LoadTable@GAME@@UEBAXPEBDAEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 1294832
+ },
+ {
+  "demangled": "public: virtual void GAME::LoadTable::GetArrayValue(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> &)const",
+  "name": "?GetArrayValue@LoadTable@GAME@@UEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 1295232
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::LoadTable::GetNumElementsForField(char const *)const",
+  "name": "?GetNumElementsForField@LoadTable@GAME@@UEBAIPEBD@Z",
+  "proto": "unsigned int(GAME::LoadTable *__hidden this, const char *)",
+  "rva": 1295264
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::LoadTable::GetNumElementsForField(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)const",
+  "name": "?GetNumElementsForField@LoadTable@GAME@@UEBAIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1295680
+ },
+ {
+  "demangled": "private: void GAME::LoadTable::MakeTokens(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> &)const",
+  "name": "?MakeTokens@LoadTable@GAME@@AEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 1295712
+ },
+ {
+  "demangled": "public: class GAME::EffectResource const * GAME::LoadTable::LoadResourceEffect(char const *, unsigned int)const",
+  "name": "?LoadResourceEffect@LoadTable@GAME@@QEBAPEBVEffectResource@2@PEBDI@Z",
+  "proto": "const struct GAME::EffectResource *__fastcall(GAME::LoadTable *__hidden this, const char *, unsigned int)",
+  "rva": 1296512
+ },
+ {
+  "demangled": "public: class GAME::GraphicsMesh const * GAME::LoadTable::LoadMesh(char const *, unsigned int)const",
+  "name": "?LoadMesh@LoadTable@GAME@@QEBAPEBVGraphicsMesh@2@PEBDI@Z",
+  "proto": "const struct GAME::GraphicsMesh *__fastcall(GAME::LoadTable *__hidden this, const char *, unsigned int)",
+  "rva": 1296752
+ },
+ {
+  "demangled": "public: class GAME::GraphicsShader2 const * GAME::LoadTable::LoadShader2(char const *, unsigned int)const",
+  "name": "?LoadShader2@LoadTable@GAME@@QEBAPEBVGraphicsShader2@2@PEBDI@Z",
+  "proto": "const struct GAME::GraphicsShader2 *__fastcall(GAME::LoadTable *__hidden this, const char *, unsigned int)",
+  "rva": 1296896
+ },
+ {
+  "demangled": "public: class GAME::GraphicsTexture const * GAME::LoadTable::LoadTexture(char const *, unsigned int)const",
+  "name": "?LoadTexture@LoadTable@GAME@@QEBAPEBVGraphicsTexture@2@PEBDI@Z",
+  "proto": "const struct GAME::GraphicsTexture *__fastcall(GAME::LoadTable *__hidden this, const char *, unsigned int)",
+  "rva": 1297040
+ },
+ {
+  "demangled": "public: class GAME::GraphicsAnim const * GAME::LoadTable::LoadAnimation(char const *, unsigned int)const",
+  "name": "?LoadAnimation@LoadTable@GAME@@QEBAPEBVGraphicsAnim@2@PEBDI@Z",
+  "proto": "const struct GAME::GraphicsAnim *__fastcall(GAME::LoadTable *__hidden this, const char *, unsigned int)",
+  "rva": 1297296
+ },
+ {
+  "demangled": "public: class GAME::GraphicsAnim const * GAME::LoadTable::LoadAnimationFromFile(char const *)const",
+  "name": "?LoadAnimationFromFile@LoadTable@GAME@@QEBAPEBVGraphicsAnim@2@PEBD@Z",
+  "proto": "const struct GAME::GraphicsAnim *__fastcall(GAME::LoadTable *__hidden this, const char *)",
+  "rva": 1297440
+ },
+ {
+  "demangled": "public: class GAME::Object * GAME::LoadTable::CreateObjectFromProperty(char const *)const",
+  "name": "?CreateObjectFromProperty@LoadTable@GAME@@QEBAPEAVObject@2@PEBD@Z",
+  "proto": "struct GAME::Object *__fastcall(GAME::LoadTable *__hidden this, const char *)",
+  "rva": 1297584
+ },
+ {
+  "demangled": "public: class GAME::Object * GAME::LoadTable::CreateObjectFromFile(char const *)const",
+  "name": "?CreateObjectFromFile@LoadTable@GAME@@QEBAPEAVObject@2@PEBD@Z",
+  "proto": "struct GAME::Object *__fastcall(GAME::LoadTable *__hidden this, const char *)",
+  "rva": 1297632
+ },
+ {
+  "demangled": "public: class GAME::Name GAME::LoadTable::CreateName(char const *)const",
+  "name": "?CreateName@LoadTable@GAME@@QEBA?AVName@2@PEBD@Z",
+  "rva": 1297648
+ },
+ {
+  "demangled": "public: class GAME::Object * GAME::LoadTable::CreateObjectFromFile(char const *)const",
+  "name": "?CreateObjectFromFile@LoadTable@GAME@@QEBAPEAVObject@2@PEBD@Z_0",
+  "proto": "struct GAME::Object *__fastcall(GAME::LoadTable *__hidden this, const char *)",
+  "rva": 1299040
+ },
+ {
+  "demangled": "public: virtual GAME::LoadTableBinary::~LoadTableBinary(void)",
+  "name": "??1LoadTableBinary@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::LoadTableBinary *__hidden this)",
+  "rva": 1301088
+ },
+ {
+  "demangled": "public: virtual void GAME::LoadTableBinary::Deserialize(class GAME::BinaryReader &)",
+  "name": "?Deserialize@LoadTableBinary@GAME@@UEAAXAEAVBinaryReader@2@@Z",
+  "proto": "void __fastcall(GAME::LoadTableBinary *__hidden this, struct GAME::BinaryReader *)",
+  "rva": 1301408
+ },
+ {
+  "demangled": "public: virtual void GAME::LoadTableBinary::Serialize(struct _iobuf *)const",
+  "name": "?Serialize@LoadTableBinary@GAME@@UEBAXPEAU_iobuf@@@Z",
+  "proto": "void(GAME::LoadTableBinary *__hidden this, struct _iobuf *)",
+  "rva": 1302400
+ },
+ {
+  "demangled": "public: virtual char const * GAME::LoadTableBinary::GetValue(char const *, char const *)const",
+  "name": "?GetValue@LoadTableBinary@GAME@@UEBAPEBDPEBD0@Z",
+  "proto": "const char *__fastcall(GAME::LoadTableBinary *__hidden this, const char *, const char *)",
+  "rva": 1303024
+ },
+ {
+  "demangled": "public: virtual char const * GAME::LoadTableBinary::GetValue(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, char const *)const",
+  "name": "?GetValue@LoadTableBinary@GAME@@UEBAPEBDAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBD@Z",
+  "proto": "__int64 __fastcall(GAME::LoadTableBinary *this)",
+  "rva": 1303168
+ },
+ {
+  "demangled": "private: char const * GAME::LoadTableBinary::GetValue(int, char const *)const",
+  "name": "?GetValue@LoadTableBinary@GAME@@AEBAPEBDHPEBD@Z",
+  "proto": "const char *__fastcall(GAME::LoadTableBinary *__hidden this, int, const char *)",
+  "rva": 1303312
+ },
+ {
+  "demangled": "public: virtual int GAME::LoadTableBinary::GetInt(char const *, int)const",
+  "name": "?GetInt@LoadTableBinary@GAME@@UEBAHPEBDH@Z",
+  "proto": "__int64 __fastcall(GAME::LoadTableBinary *__hidden this, const char *, int)",
+  "rva": 1303488
+ },
+ {
+  "demangled": "public: virtual int GAME::LoadTableBinary::GetInt(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, int)const",
+  "name": "?GetInt@LoadTableBinary@GAME@@UEBAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H@Z",
+  "rva": 1303504
+ },
+ {
+  "demangled": "public: virtual float GAME::LoadTableBinary::GetFloat(char const *, float)const",
+  "name": "?GetFloat@LoadTableBinary@GAME@@UEBAMPEBDM@Z",
+  "proto": "float __fastcall(GAME::LoadTableBinary *__hidden this, const char *, float)",
+  "rva": 1303520
+ },
+ {
+  "demangled": "public: virtual float GAME::LoadTableBinary::GetFloat(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, float)const",
+  "name": "?GetFloat@LoadTableBinary@GAME@@UEBAMAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@M@Z",
+  "rva": 1303536
+ },
+ {
+  "demangled": "public: virtual bool GAME::LoadTableBinary::GetBool(char const *, bool)const",
+  "name": "?GetBool@LoadTableBinary@GAME@@UEBA_NPEBD_N@Z",
+  "proto": "bool __fastcall(GAME::LoadTableBinary *__hidden this, const char *, bool)",
+  "rva": 1303552
+ },
+ {
+  "demangled": "public: virtual bool GAME::LoadTableBinary::GetBool(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool)const",
+  "name": "?GetBool@LoadTableBinary@GAME@@UEBA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(GAME::LoadTableBinary *this)",
+  "rva": 1303696
+ },
+ {
+  "demangled": "private: bool GAME::LoadTableBinary::GetBool(int, bool)const",
+  "name": "?GetBool@LoadTableBinary@GAME@@AEBA_NH_N@Z",
+  "proto": "bool __fastcall(GAME::LoadTableBinary *__hidden this, int, bool)",
+  "rva": 1303840
+ },
+ {
+  "demangled": "public: virtual int GAME::LoadTableBinary::GetArrayInt(char const *, unsigned int, int)const",
+  "name": "?GetArrayInt@LoadTableBinary@GAME@@UEBAHPEBDIH@Z",
+  "proto": "__int64 __fastcall(GAME::LoadTableBinary *__hidden this, const char *, unsigned int, int)",
+  "rva": 1303968
+ },
+ {
+  "demangled": "public: virtual int GAME::LoadTableBinary::GetArrayInt(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int, int)const",
+  "name": "?GetArrayInt@LoadTableBinary@GAME@@UEBAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@IH@Z",
+  "proto": "__int64 __fastcall(GAME::LoadTableBinary *this)",
+  "rva": 1304112
+ },
+ {
+  "demangled": "private: int GAME::LoadTableBinary::GetArrayInt(int, unsigned int, int)const",
+  "name": "?GetArrayInt@LoadTableBinary@GAME@@AEBAHHIH@Z",
+  "proto": "__int64 __fastcall(GAME::LoadTableBinary *__hidden this, int, unsigned int, int)",
+  "rva": 1304272
+ },
+ {
+  "demangled": "public: virtual void GAME::LoadTableBinary::GetArrayInt(char const *, class mem::vector<int> &)const",
+  "name": "?GetArrayInt@LoadTableBinary@GAME@@UEBAXPEBDAEAV?$vector@H@mem@@@Z",
+  "rva": 1304416
+ },
+ {
+  "demangled": "public: virtual void GAME::LoadTableBinary::GetArrayInt(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class mem::vector<int> &)const",
+  "name": "?GetArrayInt@LoadTableBinary@GAME@@UEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV?$vector@H@mem@@@Z",
+  "rva": 1304560
+ },
+ {
+  "demangled": "private: void GAME::LoadTableBinary::GetArrayInt(int, class mem::vector<int> &)const",
+  "name": "?GetArrayInt@LoadTableBinary@GAME@@AEBAXHAEAV?$vector@H@mem@@@Z",
+  "rva": 1304720
+ },
+ {
+  "demangled": "public: virtual float GAME::LoadTableBinary::GetArrayFloat(char const *, unsigned int, float)const",
+  "name": "?GetArrayFloat@LoadTableBinary@GAME@@UEBAMPEBDIM@Z",
+  "proto": "float __fastcall(GAME::LoadTableBinary *__hidden this, const char *, unsigned int, float)",
+  "rva": 1304944
+ },
+ {
+  "demangled": "public: virtual float GAME::LoadTableBinary::GetArrayFloat(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int, float)const",
+  "name": "?GetArrayFloat@LoadTableBinary@GAME@@UEBAMAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@IM@Z",
+  "proto": "__int64 __fastcall(GAME::LoadTableBinary *this)",
+  "rva": 1305104
+ },
+ {
+  "demangled": "private: float GAME::LoadTableBinary::GetArrayFloat(int, unsigned int, float)const",
+  "name": "?GetArrayFloat@LoadTableBinary@GAME@@AEBAMHIM@Z",
+  "proto": "float __fastcall(GAME::LoadTableBinary *__hidden this, int, unsigned int, float)",
+  "rva": 1305264
+ },
+ {
+  "demangled": "public: virtual void GAME::LoadTableBinary::GetArrayFloat(char const *, class mem::vector<float> &)const",
+  "name": "?GetArrayFloat@LoadTableBinary@GAME@@UEBAXPEBDAEAV?$vector@M@mem@@@Z",
+  "rva": 1305376
+ },
+ {
+  "demangled": "public: virtual void GAME::LoadTableBinary::GetArrayFloat(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class mem::vector<float> &)const",
+  "name": "?GetArrayFloat@LoadTableBinary@GAME@@UEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV?$vector@M@mem@@@Z",
+  "rva": 1305520
+ },
+ {
+  "demangled": "private: void GAME::LoadTableBinary::GetArrayFloat(int, class mem::vector<float> &)const",
+  "name": "?GetArrayFloat@LoadTableBinary@GAME@@AEBAXHAEAV?$vector@M@mem@@@Z",
+  "rva": 1305680
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::LoadTableBinary::GetArrayValue(char const *, unsigned int, char const *)const",
+  "name": "?GetArrayValue@LoadTableBinary@GAME@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBDI0@Z",
+  "proto": "__int64 __usercall@<rax>(GAME::LoadTableBinary *this@<rcx>, void *@<rdx>, char *)",
+  "rva": 1305904
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::LoadTableBinary::GetArrayValue(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int, char const *)const",
+  "name": "?GetArrayValue@LoadTableBinary@GAME@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV34@IPEBD@Z",
+  "proto": "__int64 __usercall@<rax>(GAME::LoadTableBinary *this@<rcx>, void *@<rdx>, char *)",
+  "rva": 1306192
+ },
+ {
+  "demangled": "private: char const * GAME::LoadTableBinary::GetArrayValue(int, unsigned int, char const *)const",
+  "name": "?GetArrayValue@LoadTableBinary@GAME@@AEBAPEBDHIPEBD@Z",
+  "proto": "const char *__fastcall(GAME::LoadTableBinary *__hidden this, int, unsigned int, const char *)",
+  "rva": 1306512
+ },
+ {
+  "demangled": "public: virtual void GAME::LoadTableBinary::GetArrayValue(char const *, class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> &)const",
+  "name": "?GetArrayValue@LoadTableBinary@GAME@@UEBAXPEBDAEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 1306720
+ },
+ {
+  "demangled": "public: virtual void GAME::LoadTableBinary::GetArrayValue(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> &)const",
+  "name": "?GetArrayValue@LoadTableBinary@GAME@@UEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 1306880
+ },
+ {
+  "demangled": "private: void GAME::LoadTableBinary::GetArrayValue(int, class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> &)const",
+  "name": "?GetArrayValue@LoadTableBinary@GAME@@AEBAXHAEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 1307056
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::LoadTableBinary::GetNumElementsForField(char const *)const",
+  "name": "?GetNumElementsForField@LoadTableBinary@GAME@@UEBAIPEBD@Z",
+  "proto": "unsigned int __fastcall(GAME::LoadTableBinary *__hidden this, const char *)",
+  "rva": 1307632
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::LoadTableBinary::GetNumElementsForField(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)const",
+  "name": "?GetNumElementsForField@LoadTableBinary@GAME@@UEBAIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1307824
+ },
+ {
+  "demangled": "public: virtual void GAME::NoiseTexture::Load(class GAME::LoadTable const &)",
+  "name": "?Load@NoiseTexture@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::NoiseTexture *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1552816
+ },
+ {
+  "demangled": "public: class GAME::LoadTable const & GAME::ObjectManager::GetLoadTable(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)const",
+  "name": "?GetLoadTable@ObjectManager@GAME@@QEBAAEBVLoadTable@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1561024
+ },
+ {
+  "demangled": "public: class GAME::LoadTable const * GAME::ObjectManager::LoadTableFile(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadTableFile@ObjectManager@GAME@@QEAAPEBVLoadTable@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1561040
+ },
+ {
+  "demangled": "public: virtual void GAME::PulseLight::Load(class GAME::LoadTable const &)",
+  "name": "?Load@PulseLight@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::PulseLight *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1635008
+ },
+ {
+  "demangled": "public: void GAME::Serializer::Serialize(class GAME::LoadTable const &, class GAME::BinaryWriter *, bool)const",
+  "name": "?Serialize@Serializer@GAME@@QEBAXAEBVLoadTable@2@PEAVBinaryWriter@2@_N@Z",
+  "proto": "void __fastcall(GAME::Serializer *__hidden this, const struct GAME::LoadTable *, struct GAME::BinaryWriter *, bool)",
+  "rva": 1720000
+ },
+ {
+  "demangled": "public: virtual void GAME::SoundPak::Load(class GAME::LoadTable const &)",
+  "name": "?Load@SoundPak@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::SoundPak *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1801552
+ },
+ {
+  "demangled": "public: class GAME::LoadTable const & GAME::TableDepot::GetLoadTable(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)const",
+  "name": "?GetLoadTable@TableDepot@GAME@@QEBAAEBVLoadTable@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1814400
+ },
+ {
+  "demangled": "public: virtual void GAME::TerrainType::Load(class GAME::LoadTable const &)",
+  "name": "?Load@TerrainType@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::TerrainType *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1928096
+ },
+ {
+  "demangled": "public: virtual void GAME::TrailEffect::Load(class GAME::LoadTable const &)",
+  "name": "?Load@TrailEffect@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "proto": "void __fastcall(GAME::TrailEffect *__hidden this, const struct GAME::LoadTable *)",
+  "rva": 1980064
+ },
+ {
+  "demangled": "private: void GAME::ZoneManager::LoadDBR(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadDBR@ZoneManager@GAME@@AEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2232800
+ }
+]

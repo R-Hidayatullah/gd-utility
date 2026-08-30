@@ -1,0 +1,98 @@
+[
+ {
+  "demangled": "public: void GAME::CharacterBio::StreamProperties(class GAME::IOStream *)",
+  "name": "?StreamProperties@CharacterBio@GAME@@QEAAXPEAVIOStream@2@@Z",
+  "proto": "void __fastcall(GAME::CharacterBio *__hidden this, struct GAME::IOStream *)",
+  "rva": 513936
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOptionPotionSkill::StreamProperties(class GAME::IOStream *)",
+  "name": "?StreamProperties@HotSlotOptionPotionSkill@GAME@@UEAAXPEAVIOStream@2@@Z",
+  "proto": "void __fastcall(GAME::HotSlotOptionPotionSkill *__hidden this, struct GAME::IOStream *)",
+  "rva": 1965872
+ },
+ {
+  "demangled": "public: void GAME::EquipmentCtrl::StreamProperties(class GAME::IOStream *)",
+  "name": "?StreamProperties@EquipmentCtrl@GAME@@QEAAXPEAVIOStream@2@@Z",
+  "proto": "void __fastcall(GAME::EquipmentCtrl *__hidden this, struct GAME::IOStream *)",
+  "rva": 2047984
+ },
+ {
+  "demangled": "public: void GAME::FactionPack::StreamProperties(class GAME::IOStream *, unsigned int)",
+  "name": "?StreamProperties@FactionPack@GAME@@QEAAXPEAVIOStream@2@I@Z",
+  "proto": "void __fastcall(GAME::FactionPack *__hidden this, struct GAME::IOStream *, unsigned int)",
+  "rva": 2145888
+ },
+ {
+  "demangled": "public: bool GAME::GameEngine::StreamPlayerFormulas(class GAME::IOStream *, bool &)",
+  "name": "?StreamPlayerFormulas@GameEngine@GAME@@QEAA_NPEAVIOStream@2@AEA_N@Z",
+  "proto": "bool __fastcall(GAME::GameEngine *__hidden this, struct GAME::IOStream *, bool *)",
+  "rva": 2347856
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOption::StreamProperties(class GAME::IOStream *)",
+  "name": "?StreamProperties@HotSlotOption@GAME@@UEAAXPEAVIOStream@2@@Z",
+  "proto": "void __fastcall(GAME::HotSlotOption *__hidden this, struct GAME::IOStream *)",
+  "rva": 2560512
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOptionScroll::StreamProperties(class GAME::IOStream *)",
+  "name": "?StreamProperties@HotSlotOptionScroll@GAME@@UEAAXPEAVIOStream@2@@Z",
+  "proto": "void __fastcall(GAME::HotSlotOptionScroll *__hidden this, struct GAME::IOStream *)",
+  "rva": 2565632
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOptionSkill::StreamProperties(class GAME::IOStream *)",
+  "name": "?StreamProperties@HotSlotOptionSkill@GAME@@UEAAXPEAVIOStream@2@@Z",
+  "proto": "void __fastcall(GAME::HotSlotOptionSkill *__hidden this, struct GAME::IOStream *)",
+  "rva": 2569856
+ },
+ {
+  "demangled": "public: void GAME::PlayerInventoryCtrl::StreamProperties(class GAME::IOStream *)",
+  "name": "?StreamProperties@PlayerInventoryCtrl@GAME@@QEAAXPEAVIOStream@2@@Z",
+  "proto": "void __fastcall(GAME::PlayerInventoryCtrl *__hidden this, struct GAME::IOStream *)",
+  "rva": 3381328
+ },
+ {
+  "demangled": "public: void GAME::PlayStats::StreamProperties(class GAME::IOStream *)",
+  "name": "?StreamProperties@PlayStats@GAME@@QEAAXPEAVIOStream@2@@Z",
+  "proto": "void __fastcall(GAME::PlayStats *__hidden this, struct GAME::IOStream *)",
+  "rva": 3440432
+ },
+ {
+  "demangled": "public: void GAME::Quest2Objective::StreamState(class GAME::IOStream *)",
+  "name": "?StreamState@Quest2Objective@GAME@@QEAAXPEAVIOStream@2@@Z",
+  "proto": "void __fastcall(GAME::Quest2Objective *__hidden this, struct GAME::IOStream *)",
+  "rva": 3577936
+ },
+ {
+  "demangled": "public: void GAME::Quest2Task::StreamState(class GAME::IOStream *)",
+  "name": "?StreamState@Quest2Task@GAME@@QEAAXPEAVIOStream@2@@Z",
+  "proto": "void __fastcall(GAME::Quest2Task *__hidden this, struct GAME::IOStream *)",
+  "rva": 3593632
+ },
+ {
+  "demangled": "public: void GAME::SkillManager::StreamProperties(class GAME::IOStream *)",
+  "name": "?StreamProperties@SkillManager@GAME@@QEAAXPEAVIOStream@2@@Z",
+  "proto": "void __fastcall(GAME::SkillManager *__hidden this, struct GAME::IOStream *)",
+  "rva": 4434208
+ },
+ {
+  "demangled": "public: void GAME::SkillState::StreamProperties(class GAME::IOStream *)",
+  "name": "?StreamProperties@SkillState@GAME@@QEAAXPEAVIOStream@2@@Z",
+  "proto": "void __fastcall(GAME::SkillState *__hidden this, struct GAME::IOStream *)",
+  "rva": 4607680
+ },
+ {
+  "demangled": "public: void GAME::SkillActiveState::StreamProperties(class GAME::IOStream *)",
+  "name": "?StreamProperties@SkillActiveState@GAME@@QEAAXPEAVIOStream@2@@Z",
+  "proto": "void __fastcall(GAME::SkillActiveState *__hidden this, struct GAME::IOStream *)",
+  "rva": 4608560
+ },
+ {
+  "demangled": "public: void GAME::ItemReplicaInfo::StreamProperties(class GAME::IOStream *, unsigned int)",
+  "name": "?StreamProperties@ItemReplicaInfo@GAME@@QEAAXPEAVIOStream@2@I@Z",
+  "proto": "void __fastcall(GAME::ItemReplicaInfo *__hidden this, struct GAME::IOStream *, unsigned int)",
+  "rva": 4772112
+ }
+]

@@ -1,0 +1,123 @@
+[
+ {
+  "name": "LZ4_versionNumber",
+  "rva": 2540384
+ },
+ {
+  "name": "LZ4_versionString",
+  "rva": 2540400
+ },
+ {
+  "name": "LZ4_compressBound",
+  "rva": 2540416
+ },
+ {
+  "name": "LZ4_sizeofState",
+  "rva": 2540464
+ },
+ {
+  "name": "LZ4_compress_fast_extState",
+  "rva": 2540480
+ },
+ {
+  "name": "LZ4_compress_fast",
+  "rva": 2544544
+ },
+ {
+  "name": "LZ4_compress_default",
+  "rva": 2544640
+ },
+ {
+  "name": "LZ4_compress_destSize",
+  "rva": 2546608
+ },
+ {
+  "name": "LZ4_createStream",
+  "rva": 2546688
+ },
+ {
+  "name": "LZ4_resetStream",
+  "rva": 2546752
+ },
+ {
+  "name": "LZ4_freeStreamDecode",
+  "rva": 2546768
+ },
+ {
+  "name": "LZ4_loadDict",
+  "rva": 2546800
+ },
+ {
+  "name": "LZ4_compress_fast_continue",
+  "rva": 2547184
+ },
+ {
+  "name": "LZ4_saveDict",
+  "rva": 2552736
+ },
+ {
+  "name": "LZ4_decompress_safe",
+  "rva": 2552848
+ },
+ {
+  "name": "LZ4_decompress_safe_partial",
+  "rva": 2553600
+ },
+ {
+  "name": "LZ4_decompress_fast",
+  "rva": 2554368
+ },
+ {
+  "name": "LZ4_createStreamDecode",
+  "rva": 2555008
+ },
+ {
+  "name": "LZ4_setStreamDecode",
+  "rva": 2555024
+ },
+ {
+  "name": "LZ4_decompress_safe_continue",
+  "rva": 2555056
+ },
+ {
+  "name": "LZ4_decompress_fast_continue",
+  "rva": 2556976
+ },
+ {
+  "name": "LZ4_decompress_safe_usingDict",
+  "rva": 2558704
+ },
+ {
+  "name": "LZ4_decompress_fast_usingDict",
+  "rva": 2561424
+ },
+ {
+  "demangled": "public: virtual void GAME::Engine::Initialize(class GAME::EWindow *, class GAME::GraphicsEngineSettings const &, bool, class GAME::FileSystem *, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool, bool, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool, bool, bool)",
+  "name": "?Initialize@Engine@GAME@@UEAAXPEAVEWindow@2@AEBVGraphicsEngineSettings@2@_NPEAVFileSystem@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N54555@Z",
+  "rva": 2563722
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOptionSkill::StreamProperties(class GAME::IOStream *)",
+  "name": "?StreamProperties@HotSlotOptionSkill@GAME@@UEAAXPEAVIOStream@2@@Z",
+  "proto": "void(GAME::HotSlotOptionSkill *__hidden this, struct GAME::IOStream *)",
+  "rva": 2569608
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOptionScroll::StreamProperties(class GAME::IOStream *)",
+  "name": "?StreamProperties@HotSlotOptionScroll@GAME@@UEAAXPEAVIOStream@2@@Z",
+  "proto": "void(GAME::HotSlotOptionScroll *__hidden this, struct GAME::IOStream *)",
+  "rva": 2569710
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOptionEvade::StreamProperties(class GAME::IOStream *)",
+  "name": "?StreamProperties@HotSlotOptionEvade@GAME@@UEAAXPEAVIOStream@2@@Z",
+  "proto": "void(GAME::HotSlotOptionEvade *__hidden this, struct GAME::IOStream *)",
+  "rva": 2569770
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOptionPotionSkill::StreamProperties(class GAME::IOStream *)",
+  "name": "?StreamProperties@HotSlotOptionPotionSkill@GAME@@UEAAXPEAVIOStream@2@@Z",
+  "proto": "void(GAME::HotSlotOptionPotionSkill *__hidden this, struct GAME::IOStream *)",
+  "rva": 2569800
+ }
+]

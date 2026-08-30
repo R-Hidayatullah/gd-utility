@@ -1,0 +1,24 @@
+[
+ {
+  "lvars": [],
+  "name": "?Load@LuaManager@GAME@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z_0",
+  "rva": 992944,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 536
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?RegisterForUpdates@LuaManager@GAME@@QEAAXIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H@Z",
+  "rva": 996544,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 232
+   }
+  ]
+ }
+]

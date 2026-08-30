@@ -1,0 +1,43 @@
+[
+ {
+  "name": "?GetInputDevice@Engine@GAME@@QEAAPEAVInputDevice@2@XZ",
+  "rva": 5289384
+ },
+ {
+  "name": "?kDefaultBindRadius@BindingInteractable@GAME@@0MB",
+  "rva": 5336972
+ },
+ {
+  "name": "aBindinginterac",
+  "rva": 5502904,
+  "type": "const char[]"
+ },
+ {
+  "name": "aInputmodeMouse",
+  "rva": 5685496
+ },
+ {
+  "name": "aInputmodeSteam",
+  "rva": 5685624
+ },
+ {
+  "name": "aInputmodeGamep",
+  "rva": 5685656
+ },
+ {
+  "name": "??_7BindingInteractable@GAME@@6BObject@1@@",
+  "rva": 5943848
+ },
+ {
+  "name": "aLoadBindingint",
+  "rva": 8817439
+ },
+ {
+  "name": "aRttiNewBinding",
+  "rva": 8980434
+ },
+ {
+  "name": "?classInfo@BindingInteractable@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9355264
+ }
+]

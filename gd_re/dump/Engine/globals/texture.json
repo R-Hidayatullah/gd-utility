@@ -1,0 +1,432 @@
+[
+ {
+  "name": "FreeImage_GetWidth",
+  "rva": 3133496
+ },
+ {
+  "name": "FreeImage_ConvertTo32Bits",
+  "rva": 3133504
+ },
+ {
+  "name": "FreeImage_ConvertTo24Bits",
+  "rva": 3133512
+ },
+ {
+  "name": "FreeImage_ConvertTo8Bits",
+  "rva": 3133520
+ },
+ {
+  "name": "FreeImage_Unload",
+  "rva": 3133528
+ },
+ {
+  "name": "FreeImage_LoadFromMemory",
+  "rva": 3133536
+ },
+ {
+  "name": "FreeImage_CloseMemory",
+  "rva": 3133544
+ },
+ {
+  "name": "FreeImage_ConvertFromRawBits",
+  "rva": 3133552
+ },
+ {
+  "name": "FreeImage_Save",
+  "rva": 3133560
+ },
+ {
+  "name": "FreeImage_GetFileTypeFromMemory",
+  "rva": 3133568
+ },
+ {
+  "name": "FreeImage_OpenMemory",
+  "rva": 3133576
+ },
+ {
+  "name": "FreeImage_GetBits",
+  "rva": 3133584
+ },
+ {
+  "name": "FreeImage_GetLine",
+  "rva": 3133592
+ },
+ {
+  "name": "FreeImage_GetPitch",
+  "rva": 3133600
+ },
+ {
+  "name": "FreeImage_GetHeight",
+  "rva": 3133608
+ },
+ {
+  "name": "FreeImage_GetImageType",
+  "rva": 3133616
+ },
+ {
+  "name": "FreeImage_GetBPP",
+  "rva": 3133624
+ },
+ {
+  "name": "FreeImage_ConvertToRawBits",
+  "rva": 3133632
+ },
+ {
+  "name": "CreateBitmap",
+  "rva": 3133776,
+  "type": "HBITMAP (__stdcall *)(int nWidth, int nHeight, UINT nPlanes, UINT nBitCount, const void *lpBits)"
+ },
+ {
+  "name": "aTexturefilenam",
+  "rva": 3176224
+ },
+ {
+  "name": "aTexturestretch",
+  "rva": 3177120
+ },
+ {
+  "name": "aTexture",
+  "rva": 3177136
+ },
+ {
+  "name": "aDDS",
+  "rva": 3179904,
+  "type": "const char[]"
+ },
+ {
+  "name": "aTexture_0",
+  "rva": 3180592
+ },
+ {
+  "name": "aTexturefileS",
+  "rva": 3181016
+ },
+ {
+  "name": "aTexture_1",
+  "rva": 3181408,
+  "type": "const char[]"
+ },
+ {
+  "name": "aImageresourcem",
+  "rva": 3186768
+ },
+ {
+  "name": "aFxTexturesLigh",
+  "rva": 3192512,
+  "type": "const char[]"
+ },
+ {
+  "name": "aTextureresourc",
+  "rva": 3196160
+ },
+ {
+  "name": "aTextures",
+  "rva": 3196960
+ },
+ {
+  "name": "aTextures_0",
+  "rva": 3197176,
+  "type": "const char[]"
+ },
+ {
+  "name": "aTexture_2",
+  "rva": 3200784
+ },
+ {
+  "name": "aTexture_3",
+  "rva": 3200992
+ },
+ {
+  "name": "aTexture_4",
+  "rva": 3201288
+ },
+ {
+  "name": "aSystemTextures",
+  "rva": 3207840
+ },
+ {
+  "name": "aTexture0",
+  "rva": 3209280
+ },
+ {
+  "name": "aBitmap",
+  "rva": 3220828
+ },
+ {
+  "name": "aSystemTextures_0",
+  "rva": 3224080
+ },
+ {
+  "name": "aFxTexturesLigh_0",
+  "rva": 3225288
+ },
+ {
+  "name": "aTexturelength",
+  "rva": 3225344
+ },
+ {
+  "name": "aTexture_5",
+  "rva": 3225480
+ },
+ {
+  "name": "aFxTexturesLigh_1",
+  "rva": 3226624
+ },
+ {
+  "name": "aTexturelength_0",
+  "rva": 3226920
+ },
+ {
+  "name": "aTexturespeed",
+  "rva": 3226936
+ },
+ {
+  "name": "aFxTexturesBeam",
+  "rva": 3226960
+ },
+ {
+  "name": "aTexture_6",
+  "rva": 3226984
+ },
+ {
+  "name": "aFrameDDSocketE",
+  "rva": 3238528,
+  "type": "const char[]"
+ },
+ {
+  "name": "aTexturescale",
+  "rva": 3254784
+ },
+ {
+  "name": "aTexture0_0",
+  "rva": 3254800
+ },
+ {
+  "name": "aTextureoffset",
+  "rva": 3254856
+ },
+ {
+  "name": "aTexture6",
+  "rva": 3254872
+ },
+ {
+  "name": "aTexture5",
+  "rva": 3254904
+ },
+ {
+  "name": "aTexture7",
+  "rva": 3254960
+ },
+ {
+  "name": "aTexture2",
+  "rva": 3254992
+ },
+ {
+  "name": "aTexture1",
+  "rva": 3255024
+ },
+ {
+  "name": "aTexture4",
+  "rva": 3255056
+ },
+ {
+  "name": "aTexture3",
+  "rva": 3255088
+ },
+ {
+  "name": "aTexturequality",
+  "rva": 3257800
+ },
+ {
+  "name": "aSamplerStates",
+  "rva": 3264376
+ },
+ {
+  "name": "aTexture_7",
+  "rva": 3268256
+ },
+ {
+  "name": "aTextureoffset_0",
+  "rva": 3276832
+ },
+ {
+  "name": "aTexturescale_0",
+  "rva": 3276848
+ },
+ {
+  "name": "aTexturescale_1",
+  "rva": 3277696
+ },
+ {
+  "name": "aTextureoffset_1",
+  "rva": 3277752
+ },
+ {
+  "name": "aTexturefilenam_0",
+  "rva": 3278864
+ },
+ {
+  "name": "aSurfacetype",
+  "rva": 3278960
+ },
+ {
+  "name": "aSystemTextures_1",
+  "rva": 3283464
+ },
+ {
+  "name": "aTexture_8",
+  "rva": 3283496
+ },
+ {
+  "name": "aTexturedistanc",
+  "rva": 3283608
+ },
+ {
+  "name": "aTexturerepeat",
+  "rva": 3283648
+ },
+ {
+  "name": "aSystemTextures_2",
+  "rva": 3287024
+ },
+ {
+  "name": "aSurfaceparams",
+  "rva": 3287688
+ },
+ {
+  "name": "aTexturescroll",
+  "rva": 3287936
+ },
+ {
+  "name": "aTextureoffset_2",
+  "rva": 3287968
+ },
+ {
+  "name": "aTexturedirecti",
+  "rva": 3287984
+ },
+ {
+  "name": "aTexturescale_2",
+  "rva": 3288024
+ },
+ {
+  "name": "aTexture_9",
+  "rva": 3293032
+ },
+ {
+  "name": "?numLayers@NoiseTexture@GAME@@0IB",
+  "rva": 3368304
+ },
+ {
+  "name": "??_7RenderTexture@GAME@@6B@",
+  "rva": 3368552
+ },
+ {
+  "name": "??_7RenderSurface@GAME@@6B@",
+  "rva": 3378432
+ },
+ {
+  "name": "??_7NoiseTexture@GAME@@6B@",
+  "rva": 3379984
+ },
+ {
+  "name": "aCreateImageGam",
+  "rva": 3973638
+ },
+ {
+  "name": "aDestroyImageGa",
+  "rva": 3984979
+ },
+ {
+  "name": "aDestroyImagere",
+  "rva": 3985008
+ },
+ {
+  "name": "aGetbufferImage",
+  "rva": 4016241
+ },
+ {
+  "name": "aGetdataImagere",
+  "rva": 4024080
+ },
+ {
+  "name": "aGetformatImage",
+  "rva": 4034206
+ },
+ {
+  "name": "aGetheightImage",
+  "rva": 4039161
+ },
+ {
+  "name": "aGetheightImage_0",
+  "rva": 4039192
+ },
+ {
+  "name": "aGetpitchImageG",
+  "rva": 4067231
+ },
+ {
+  "name": "aGetwidthImageG",
+  "rva": 4097384
+ },
+ {
+  "name": "aGetwidthImager",
+  "rva": 4097414
+ },
+ {
+  "name": "aImageloadEffec",
+  "rva": 4103032
+ },
+ {
+  "name": "aLoadImageGameQ",
+  "rva": 4119237
+ },
+ {
+  "name": "aLoadImageGameQ_0",
+  "rva": 4119291
+ },
+ {
+  "name": "aSaveImageGameQ",
+  "rva": 4170276
+ },
+ {
+  "name": "aTexturescaleWa",
+  "rva": 4216395
+ },
+ {
+  "name": "aTexturescaleWa_0",
+  "rva": 4216443
+ },
+ {
+  "name": "aWritetgaImageG",
+  "rva": 4232458
+ },
+ {
+  "name": "__IMPORT_DESCRIPTOR_FreeImage",
+  "rva": 4240280
+ },
+ {
+  "name": "?kDefaultNoiseTexture@WaterType@GAME@@2PEBDEB",
+  "rva": 4278384,
+  "type": "void *"
+ },
+ {
+  "name": "?kDefaultWakeTexture@WaterType@GAME@@2PEBDEB",
+  "rva": 4278400,
+  "type": "void *"
+ },
+ {
+  "name": "?kDefaultBodyTexture@WaterType@GAME@@2PEBDEB",
+  "rva": 4278416,
+  "type": "void *"
+ },
+ {
+  "name": "?kDefaultObjectTexture@WaterType@GAME@@2PEBDEB",
+  "rva": 4278424,
+  "type": "void *"
+ },
+ {
+  "name": "?classInfo@NoiseTexture@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 4279136
+ }
+]

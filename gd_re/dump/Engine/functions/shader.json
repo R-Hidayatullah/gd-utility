@@ -1,0 +1,408 @@
+[
+ {
+  "demangled": "public: void GAME::Billboard::SetShader(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?SetShader@Billboard@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 254256
+ },
+ {
+  "demangled": "public: virtual class GAME::Name const & GAME::TrailEffect::GetShaderStyle(int, class GAME::Name const &, enum GAME::RenderGenerationId, class GAME::GraphicsLight const *)const",
+  "name": "?GetShaderStyle@TrailEffect@GAME@@UEBAAEBVName@2@HAEBV32@W4RenderGenerationId@2@PEBVGraphicsLight@2@@Z",
+  "rva": 255632
+ },
+ {
+  "demangled": "public: void GAME::DebugRenderManager::RenderLine(class GAME::Region *, class GAME::Vec3 const &, class GAME::Vec3 const &, class GAME::Color const &, class GAME::GraphicsShader2 const *)",
+  "name": "?RenderLine@DebugRenderManager@GAME@@QEAAXPEAVRegion@2@AEBVVec3@2@1AEBVColor@2@PEBVGraphicsShader2@2@@Z",
+  "proto": "void __fastcall(GAME::DebugRenderManager *__hidden this, struct GAME::Region *, const struct GAME::Vec3 *, const struct GAME::Vec3 *, const struct GAME::Color *, const struct GAME::GraphicsShader2 *)",
+  "rva": 355168
+ },
+ {
+  "demangled": "public: void GAME::DebugRenderManager::RenderLines(class GAME::Region *, class mem::vector<class GAME::Vec3> const &, class GAME::Color const &, class GAME::GraphicsShader2 const *)",
+  "name": "?RenderLines@DebugRenderManager@GAME@@QEAAXPEAVRegion@2@AEBV?$vector@VVec3@GAME@@@mem@@AEBVColor@2@PEBVGraphicsShader2@2@@Z",
+  "rva": 355456
+ },
+ {
+  "demangled": "public: void GAME::DebugRenderManager::RenderThickLine(class GAME::Region *, class GAME::Vec3 const &, class GAME::Vec3 const &, float, class GAME::Color const &, class GAME::GraphicsShader2 const *)",
+  "name": "?RenderThickLine@DebugRenderManager@GAME@@QEAAXPEAVRegion@2@AEBVVec3@2@1MAEBVColor@2@PEBVGraphicsShader2@2@@Z",
+  "proto": "void __fastcall(GAME::DebugRenderManager *__hidden this, struct GAME::Region *, const struct GAME::Vec3 *, const struct GAME::Vec3 *, float, const struct GAME::Color *, const struct GAME::GraphicsShader2 *)",
+  "rva": 355728
+ },
+ {
+  "demangled": "public: void GAME::DebugRenderManager::RenderThickLine(class GAME::Region *, class GAME::Vec3 const &, class GAME::Vec3 const &, float, class GAME::Color const &, class GAME::Color const &, class GAME::GraphicsShader2 const *)",
+  "name": "?RenderThickLine@DebugRenderManager@GAME@@QEAAXPEAVRegion@2@AEBVVec3@2@1MAEBVColor@2@2PEBVGraphicsShader2@2@@Z",
+  "proto": "void __fastcall(GAME::DebugRenderManager *__hidden this, struct GAME::Region *, const struct GAME::Vec3 *, const struct GAME::Vec3 *, float, const struct GAME::Color *, const struct GAME::Color *, const struct GAME::GraphicsShader2 *)",
+  "rva": 356048
+ },
+ {
+  "demangled": "public: void GAME::DebugRenderManager::RenderTri(class GAME::Region *, class GAME::Vec3 const &, class GAME::Vec3 const &, class GAME::Vec3 const &, class GAME::Color const &, class GAME::GraphicsShader2 const *)",
+  "name": "?RenderTri@DebugRenderManager@GAME@@QEAAXPEAVRegion@2@AEBVVec3@2@11AEBVColor@2@PEBVGraphicsShader2@2@@Z",
+  "proto": "void __fastcall(GAME::DebugRenderManager *__hidden this, struct GAME::Region *, const struct GAME::Vec3 *, const struct GAME::Vec3 *, const struct GAME::Vec3 *, const struct GAME::Color *, const struct GAME::GraphicsShader2 *)",
+  "rva": 356368
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsShader2 const * GAME::Decal::GetShader2(int, class GAME::Name const &)const",
+  "name": "?GetShader2@Decal@GAME@@UEBAPEBVGraphicsShader2@2@HAEBVName@2@@Z",
+  "proto": "const struct GAME::GraphicsShader2 *__fastcall(GAME::Decal *__hidden this, int, const struct GAME::Name *)",
+  "rva": 365712
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsShader2 const * GAME::DecalSet::GetShader2(int, class GAME::Name const &)const",
+  "name": "?GetShader2@DecalSet@GAME@@UEBAPEBVGraphicsShader2@2@HAEBVName@2@@Z",
+  "proto": "const struct GAME::GraphicsShader2 *__fastcall(GAME::DecalSet *__hidden this, int, const struct GAME::Name *)",
+  "rva": 374464
+ },
+ {
+  "demangled": "public: void GAME::EffectData::ShaderLoad(int, char const *)",
+  "name": "?ShaderLoad@EffectData@GAME@@QEAAXHPEBD@Z",
+  "proto": "void(GAME::EffectData *__hidden this, int, const char *)",
+  "rva": 400624
+ },
+ {
+  "demangled": "public: void GAME::EmitterData::SetShaderName(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?SetShaderName@EmitterData@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 423664
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::EmitterData::GetShaderName(void)const",
+  "name": "?GetShaderName@EmitterData@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 423728
+ },
+ {
+  "demangled": "private: void GAME::EmitterData::UpdateShader(enum GAME::RenderBlendFactor, enum GAME::RenderBlendFactor)",
+  "name": "?UpdateShader@EmitterData@GAME@@AEAAXW4RenderBlendFactor@2@0@Z",
+  "rva": 423776
+ },
+ {
+  "demangled": "public: void GAME::Emitter::ReloadShader(void)",
+  "name": "?ReloadShader@Emitter@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this)",
+  "rva": 432384
+ },
+ {
+  "demangled": "public: void GAME::Emitter::UpdateShader(class GAME::EmitterData const *)",
+  "name": "?UpdateShader@Emitter@GAME@@QEAAXPEBVEmitterData@2@@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, const struct GAME::EmitterData *)",
+  "rva": 433328
+ },
+ {
+  "demangled": "private: class GAME::GraphicsShader2 const * GAME::Emitter::GetShaderForStyle(class GAME::Name const &)const",
+  "name": "?GetShaderForStyle@Emitter@GAME@@AEBAPEBVGraphicsShader2@2@AEBVName@2@@Z",
+  "proto": "const struct GAME::GraphicsShader2 *__fastcall(GAME::Emitter *__hidden this, const struct GAME::Name *)",
+  "rva": 440064
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsShader2 const * GAME::Emitter::GetShader2(int, class GAME::Name const &)const",
+  "name": "?GetShader2@Emitter@GAME@@UEBAPEBVGraphicsShader2@2@HAEBVName@2@@Z",
+  "proto": "const struct GAME::GraphicsShader2 *(GAME::Emitter *__hidden this, int, const struct GAME::Name *)",
+  "rva": 451808
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::WaterType::ShaderName(void)const",
+  "name": "?ShaderName@WaterType@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 460864
+ },
+ {
+  "demangled": "public: class GAME::GraphicsShader2 const * GAME::TerrainType::GetShader(void)const",
+  "name": "?GetShader@TerrainType@GAME@@QEBAPEBVGraphicsShader2@2@XZ",
+  "proto": "const struct GAME::GraphicsShader2 *__fastcall(GAME::TerrainType *__hidden this)",
+  "rva": 475328
+ },
+ {
+  "demangled": "public: void GAME::FFDGizmo::SetShaderParameters(class GAME::GraphicsShader2 const *)const",
+  "name": "?SetShaderParameters@FFDGizmo@GAME@@QEBAXPEBVGraphicsShader2@2@@Z",
+  "proto": "void(GAME::FFDGizmo *__hidden this, const struct GAME::GraphicsShader2 *)",
+  "rva": 527168
+ },
+ {
+  "demangled": "public: virtual void GAME::GMIEffectIcey::SetShaderParameters(class GAME::GraphicsShader2 const *)const",
+  "name": "?SetShaderParameters@GMIEffectIcey@GAME@@UEBAXPEBVGraphicsShader2@2@@Z",
+  "proto": "void(GAME::GMIEffectIcey *__hidden this, const struct GAME::GraphicsShader2 *)",
+  "rva": 581792
+ },
+ {
+  "demangled": "public: class GAME::GraphicsShader2 const * GAME::GraphicsEngine::LoadShader2(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LoadShader2@GraphicsEngine@GAME@@QEAAPEBVGraphicsShader2@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 606992
+ },
+ {
+  "demangled": "public: void GAME::GraphicsEngine::UnloadShader2(class GAME::GraphicsShader2 const *)",
+  "name": "?UnloadShader2@GraphicsEngine@GAME@@QEAAXPEBVGraphicsShader2@2@@Z",
+  "proto": "void __fastcall(GAME::GraphicsEngine *__hidden this, const struct GAME::GraphicsShader2 *)",
+  "rva": 607024
+ },
+ {
+  "demangled": "public: class GAME::GraphicsShader2 const * GAME::GraphicsEngine::GetOverlayShader(void)const",
+  "name": "?GetOverlayShader@GraphicsEngine@GAME@@QEBAPEBVGraphicsShader2@2@XZ",
+  "proto": "const struct GAME::GraphicsShader2 *__fastcall(GAME::GraphicsEngine *__hidden this)",
+  "rva": 611200
+ },
+ {
+  "demangled": "public: enum GAME::PixelShaderVersion GAME::GraphicsEngine::GetPixelShaderVersion(void)const",
+  "name": "?GetPixelShaderVersion@GraphicsEngine@GAME@@QEBA?AW4PixelShaderVersion@2@XZ",
+  "rva": 614000
+ },
+ {
+  "demangled": "public: class GAME::GraphicsShader2 const * GAME::GraphicsFont2::GetShader(void)const",
+  "name": "?GetShader@GraphicsFont2@GAME@@QEBAPEBVGraphicsShader2@2@XZ",
+  "proto": "const struct GAME::GraphicsShader2 *__fastcall(GAME::GraphicsFont2 *__hidden this)",
+  "rva": 731200
+ },
+ {
+  "demangled": "public: class GAME::GraphicsShader2 const * GAME::TerrainRenderInterfaceBase::GetGrassShader(void)const",
+  "name": "?GetGrassShader@TerrainRenderInterfaceBase@GAME@@QEBAPEBVGraphicsShader2@2@XZ",
+  "proto": "const struct GAME::GraphicsShader2 *__fastcall(GAME::TerrainRenderInterfaceBase *__hidden this)",
+  "rva": 785312
+ },
+ {
+  "demangled": "protected: void GAME::GraphicsMTRenderer::SetShaderParamsForScene(class GAME::GraphicsScene const &, class GAME::GraphicsShader2 const *, struct GAME::LightEntry const *)const",
+  "name": "?SetShaderParamsForScene@GraphicsMTRenderer@GAME@@IEBAXAEBVGraphicsScene@2@PEBVGraphicsShader2@2@PEBULightEntry@2@@Z",
+  "proto": "void(GAME::GraphicsMTRenderer *__hidden this, const struct GAME::GraphicsScene *, const struct GAME::GraphicsShader2 *, const struct GAME::LightEntry *)",
+  "rva": 852560
+ },
+ {
+  "demangled": "protected: void GAME::GraphicsMTRenderer::SetShaderParamsForShadow(class GAME::GraphicsScene const &, class GAME::GraphicsShader2 const *, struct GAME::LightEntry const *)const",
+  "name": "?SetShaderParamsForShadow@GraphicsMTRenderer@GAME@@IEBAXAEBVGraphicsScene@2@PEBVGraphicsShader2@2@PEBULightEntry@2@@Z",
+  "proto": "void __fastcall(GAME::GraphicsMTRenderer *__hidden this, const struct GAME::GraphicsScene *, const struct GAME::GraphicsShader2 *, const struct GAME::LightEntry *)",
+  "rva": 856048
+ },
+ {
+  "demangled": "protected: unsigned int GAME::GraphicsMTRenderer::RenderScenePasses(class GAME::GraphicsScene &, class mem::vector<struct GAME::RenderablePass> &, int, int, int, bool, bool, struct GAME::GraphicsMTRenderer::ShaderParamsSetter &)const",
+  "name": "?RenderScenePasses@GraphicsMTRenderer@GAME@@IEBAIAEAVGraphicsScene@2@AEAV?$vector@URenderablePass@GAME@@@mem@@HHH_N2AEAUShaderParamsSetter@12@@Z",
+  "rva": 857296
+ },
+ {
+  "demangled": "public: void GAME::GraphicsPrimitiveDrawer::SetShader(class GAME::GraphicsShader2 const *)",
+  "name": "?SetShader@GraphicsPrimitiveDrawer@GAME@@QEAAXPEBVGraphicsShader2@2@@Z",
+  "proto": "void __fastcall(GAME::GraphicsPrimitiveDrawer *__hidden this, const struct GAME::GraphicsShader2 *)",
+  "rva": 911392
+ },
+ {
+  "demangled": "public: void GAME::GraphicsPrimitiveDrawer::SetShader(class GAME::GraphicsShader2 const *, class GAME::Name const &)",
+  "name": "?SetShader@GraphicsPrimitiveDrawer@GAME@@QEAAXPEBVGraphicsShader2@2@AEBVName@2@@Z",
+  "proto": "void __fastcall(GAME::GraphicsPrimitiveDrawer *__hidden this, const struct GAME::GraphicsShader2 *, const struct GAME::Name *)",
+  "rva": 911584
+ },
+ {
+  "demangled": "public: virtual GAME::GraphicsShader2::~GraphicsShader2(void)",
+  "name": "??1GraphicsShader2@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::GraphicsShader2 *__hidden this)",
+  "rva": 943456
+ },
+ {
+  "demangled": "public: virtual enum GAME::Resource::InitResult GAME::GraphicsShader2::Initialize(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, void const *, int)",
+  "name": "?Initialize@GraphicsShader2@GAME@@UEAA?AW4InitResult@Resource@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBXH@Z",
+  "rva": 943728
+ },
+ {
+  "demangled": "public: virtual void GAME::GraphicsShader2::Destroy(void)",
+  "name": "?Destroy@GraphicsShader2@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::GraphicsShader2 *__hidden this)",
+  "rva": 944544
+ },
+ {
+  "demangled": "public: virtual void GAME::GraphicsShader2::PreLoadDependentResources(void)",
+  "name": "?PreLoadDependentResources@GraphicsShader2@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::GraphicsShader2 *__hidden this)",
+  "rva": 945264
+ },
+ {
+  "demangled": "public: bool GAME::GraphicsShader2::GetIsReadyToUse(void)const",
+  "name": "?GetIsReadyToUse@GraphicsShader2@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::GraphicsShader2 *__hidden this)",
+  "rva": 945504
+ },
+ {
+  "demangled": "public: unsigned int GAME::GraphicsShader2::FindStyleByName(class GAME::Name const &)const",
+  "name": "?FindStyleByName@GraphicsShader2@GAME@@QEBAIAEBVName@2@@Z",
+  "proto": "unsigned int __fastcall(GAME::GraphicsShader2 *__hidden this, const struct GAME::Name *)",
+  "rva": 945552
+ },
+ {
+  "demangled": "public: int GAME::GraphicsShader2::GetSortOrder(unsigned int)const",
+  "name": "?GetSortOrder@GraphicsShader2@GAME@@QEBAHI@Z",
+  "proto": "__int64 __fastcall(GAME::GraphicsShader2 *__hidden this, unsigned int)",
+  "rva": 945696
+ },
+ {
+  "demangled": "public: class GAME::Name const & GAME::GraphicsShader2::GetStyleName(unsigned int)const",
+  "name": "?GetStyleName@GraphicsShader2@GAME@@QEBAAEBVName@2@I@Z",
+  "proto": "const struct GAME::Name *__fastcall(GAME::GraphicsShader2 *__hidden this, unsigned int)",
+  "rva": 945744
+ },
+ {
+  "demangled": "public: bool GAME::GraphicsShader2::HasParameter(class GAME::Name const &)const",
+  "name": "?HasParameter@GraphicsShader2@GAME@@QEBA_NAEBVName@2@@Z",
+  "proto": "bool __fastcall(GAME::GraphicsShader2 *__hidden this, const struct GAME::Name *)",
+  "rva": 945792
+ },
+ {
+  "demangled": "public: bool GAME::GraphicsShader2::Begin(unsigned int)const",
+  "name": "?Begin@GraphicsShader2@GAME@@QEBA_NI@Z",
+  "proto": "bool __fastcall(GAME::GraphicsShader2 *__hidden this, unsigned int)",
+  "rva": 945936
+ },
+ {
+  "demangled": "public: void GAME::GraphicsShader2::Begin(void)const",
+  "name": "?Begin@GraphicsShader2@GAME@@QEBAXXZ",
+  "proto": "void __fastcall(GAME::GraphicsShader2 *__hidden this)",
+  "rva": 946032
+ },
+ {
+  "demangled": "public: void GAME::GraphicsShader2::End(void)const",
+  "name": "?End@GraphicsShader2@GAME@@QEBAXXZ",
+  "proto": "void __fastcall(GAME::GraphicsShader2 *__hidden this)",
+  "rva": 946048
+ },
+ {
+  "demangled": "public: bool GAME::GraphicsShader2::SetInt(class GAME::Name const &, unsigned int, int)const",
+  "name": "?SetInt@GraphicsShader2@GAME@@QEBA_NAEBVName@2@IH@Z",
+  "proto": "bool __fastcall(GAME::GraphicsShader2 *__hidden this, const struct GAME::Name *, unsigned int, int)",
+  "rva": 946256
+ },
+ {
+  "demangled": "public: bool GAME::GraphicsShader2::SetFloat(class GAME::Name const &, unsigned int, float)const",
+  "name": "?SetFloat@GraphicsShader2@GAME@@QEBA_NAEBVName@2@IM@Z",
+  "proto": "bool __fastcall(GAME::GraphicsShader2 *__hidden this, const struct GAME::Name *, unsigned int, float)",
+  "rva": 946416
+ },
+ {
+  "demangled": "public: bool GAME::GraphicsShader2::SetFloat2(class GAME::Name const &, unsigned int, float const * const)const",
+  "name": "?SetFloat2@GraphicsShader2@GAME@@QEBA_NAEBVName@2@IQEBM@Z",
+  "proto": "bool __fastcall(GAME::GraphicsShader2 *__hidden this, const struct GAME::Name *, unsigned int, const float *const)",
+  "rva": 946560
+ },
+ {
+  "demangled": "public: bool GAME::GraphicsShader2::SetFloat3(class GAME::Name const &, unsigned int, float const * const)const",
+  "name": "?SetFloat3@GraphicsShader2@GAME@@QEBA_NAEBVName@2@IQEBM@Z",
+  "proto": "bool __fastcall(GAME::GraphicsShader2 *__hidden this, const struct GAME::Name *, unsigned int, const float *const)",
+  "rva": 946592
+ },
+ {
+  "demangled": "public: bool GAME::GraphicsShader2::SetFloat4(class GAME::Name const &, unsigned int, float const * const)const",
+  "name": "?SetFloat4@GraphicsShader2@GAME@@QEBA_NAEBVName@2@IQEBM@Z",
+  "proto": "bool __fastcall(GAME::GraphicsShader2 *__hidden this, const struct GAME::Name *, unsigned int, const float *const)",
+  "rva": 946624
+ },
+ {
+  "demangled": "public: bool GAME::GraphicsShader2::SetFloat4x3(class GAME::Name const &, unsigned int, float const * const)const",
+  "name": "?SetFloat4x3@GraphicsShader2@GAME@@QEBA_NAEBVName@2@IQEBM@Z",
+  "proto": "bool __fastcall(GAME::GraphicsShader2 *__hidden this, const struct GAME::Name *, unsigned int, const float *const)",
+  "rva": 946656
+ },
+ {
+  "demangled": "public: bool GAME::GraphicsShader2::SetFloat4x4(class GAME::Name const &, unsigned int, float const * const)const",
+  "name": "?SetFloat4x4@GraphicsShader2@GAME@@QEBA_NAEBVName@2@IQEBM@Z",
+  "proto": "bool __fastcall(GAME::GraphicsShader2 *__hidden this, const struct GAME::Name *, unsigned int, const float *const)",
+  "rva": 946688
+ },
+ {
+  "demangled": "public: bool GAME::GraphicsShader2::SetFloat2(class GAME::Name const &, unsigned int, class GAME::Vec2 const &)const",
+  "name": "?SetFloat2@GraphicsShader2@GAME@@QEBA_NAEBVName@2@IAEBVVec2@2@@Z",
+  "proto": "bool __fastcall(GAME::GraphicsShader2 *__hidden this, const struct GAME::Name *, unsigned int, const struct GAME::Vec2 *)",
+  "rva": 946880
+ },
+ {
+  "demangled": "public: bool GAME::GraphicsShader2::SetFloat3(class GAME::Name const &, unsigned int, class GAME::Vec3 const &)const",
+  "name": "?SetFloat3@GraphicsShader2@GAME@@QEBA_NAEBVName@2@IAEBVVec3@2@@Z",
+  "proto": "bool __fastcall(GAME::GraphicsShader2 *__hidden this, const struct GAME::Name *, unsigned int, const struct GAME::Vec3 *)",
+  "rva": 947056
+ },
+ {
+  "demangled": "public: bool GAME::GraphicsShader2::SetFloat4x3(class GAME::Name const &, unsigned int, class GAME::Coords const &)const",
+  "name": "?SetFloat4x3@GraphicsShader2@GAME@@QEBA_NAEBVName@2@IAEBVCoords@2@@Z",
+  "proto": "bool __fastcall(GAME::GraphicsShader2 *__hidden this, const struct GAME::Name *, unsigned int, const struct GAME::Coords *)",
+  "rva": 947264
+ },
+ {
+  "demangled": "public: void GAME::GraphicsShader2::Render(char const *)const",
+  "name": "?Render@GraphicsShader2@GAME@@QEBAXPEBD@Z",
+  "proto": "void __fastcall(GAME::GraphicsShader2 *__hidden this, const char *)",
+  "rva": 947696
+ },
+ {
+  "demangled": "public: void GAME::GraphicsShader2::Render(char const *, class GAME::RenderDevice *, enum GAME::RenderPrimitiveType, int, int, int, int, int)const",
+  "name": "?Render@GraphicsShader2@GAME@@QEBAXPEBDPEAVRenderDevice@2@W4RenderPrimitiveType@2@HHHHH@Z",
+  "rva": 947760
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::GraphicsShader2::GetSystemMemoryUsage(void)const",
+  "name": "?GetSystemMemoryUsage@GraphicsShader2@GAME@@UEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::GraphicsShader2 *__hidden this)",
+  "rva": 955664
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::GraphicsShader2::GetVideoMemoryUsage(void)const",
+  "name": "?GetVideoMemoryUsage@GraphicsShader2@GAME@@UEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::GraphicsShader2 *__hidden this)",
+  "rva": 956256
+ },
+ {
+  "demangled": "public: void GAME::LineEffect::SetShader(char const *)",
+  "name": "?SetShader@LineEffect@GAME@@QEAAXPEBD@Z",
+  "proto": "void(GAME::LineEffect *__hidden this, const char *)",
+  "rva": 1279248
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsShader2 const * GAME::TrailEffect::GetShader2(int, class GAME::Name const &)const",
+  "name": "?GetShader2@TrailEffect@GAME@@UEBAPEBVGraphicsShader2@2@HAEBVName@2@@Z",
+  "proto": "const struct GAME::GraphicsShader2 *__fastcall(GAME::TrailEffect *__hidden this, int, const struct GAME::Name *)",
+  "rva": 1279680
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsShader2 const * GAME::Terrain::GetLayerShader(void)const",
+  "name": "?GetLayerShader@Terrain@GAME@@UEBAPEBVGraphicsShader2@2@XZ",
+  "proto": "const struct GAME::GraphicsShader2 *__fastcall(GAME::Terrain *__hidden this)",
+  "rva": 1850016
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsShader2 const * GAME::TerrainPatch::GetShader2(int, class GAME::Name const &)const",
+  "name": "?GetShader2@TerrainPatch@GAME@@UEBAPEBVGraphicsShader2@2@HAEBVName@2@@Z",
+  "proto": "const struct GAME::GraphicsShader2 *__fastcall(GAME::TerrainPatch *__hidden this, int, const struct GAME::Name *)",
+  "rva": 1881504
+ },
+ {
+  "demangled": "public: virtual class GAME::Name const & GAME::TerrainPatch::GetShaderStyle(int, class GAME::Name const &, enum GAME::RenderGenerationId, class GAME::GraphicsLight const *)const",
+  "name": "?GetShaderStyle@TerrainPatch@GAME@@UEBAAEBVName@2@HAEBV32@W4RenderGenerationId@2@PEBVGraphicsLight@2@@Z",
+  "rva": 1881552
+ },
+ {
+  "demangled": "public: class GAME::GraphicsShader2 const * GAME::TerrainRenderInterfaceBase::GetLayerShader(void)const",
+  "name": "?GetLayerShader@TerrainRenderInterfaceBase@GAME@@QEBAPEBVGraphicsShader2@2@XZ",
+  "proto": "const struct GAME::GraphicsShader2 *__fastcall(GAME::TerrainRenderInterfaceBase *__hidden this)",
+  "rva": 1903808
+ },
+ {
+  "demangled": "public: void GAME::TerrainType::SetShaderParams(class GAME::GraphicsShader2 const *, int)const",
+  "name": "?SetShaderParams@TerrainType@GAME@@QEBAXPEBVGraphicsShader2@2@H@Z",
+  "proto": "void(GAME::TerrainType *__hidden this, const struct GAME::GraphicsShader2 *, int)",
+  "rva": 1933056
+ },
+ {
+  "demangled": "public: void GAME::TerrainType::SetGrassShaderParams(class GAME::GraphicsShader2 const *)const",
+  "name": "?SetGrassShaderParams@TerrainType@GAME@@QEBAXPEBVGraphicsShader2@2@@Z",
+  "proto": "void(GAME::TerrainType *__hidden this, const struct GAME::GraphicsShader2 *)",
+  "rva": 1934288
+ },
+ {
+  "demangled": "public: class GAME::GraphicsShader2 const * GAME::Water::GetWavesShader(void)const",
+  "name": "?GetWavesShader@Water@GAME@@QEBAPEBVGraphicsShader2@2@XZ",
+  "proto": "const struct GAME::GraphicsShader2 *__fastcall(GAME::Water *__hidden this)",
+  "rva": 2026656
+ },
+ {
+  "demangled": "public: void GAME::WaterType::ReloadShader(void)",
+  "name": "?ReloadShader@WaterType@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::WaterType *__hidden this)",
+  "rva": 2086528
+ },
+ {
+  "demangled": "public: void GAME::WaterType::SetShaderParams(class GAME::IntVec3 const &)const",
+  "name": "?SetShaderParams@WaterType@GAME@@QEBAXAEBVIntVec3@2@@Z",
+  "proto": "void __fastcall(GAME::WaterType *__hidden this, const struct GAME::IntVec3 *)",
+  "rva": 2086688
+ },
+ {
+  "demangled": "public: class GAME::GraphicsShader2 const * GAME::WeatherManager::GetShader(enum GAME::WeatherManager::Shader, enum GAME::WeatherTemplate::Blending, bool, bool &)const",
+  "name": "?GetShader@WeatherManager@GAME@@QEBAPEBVGraphicsShader2@2@W4Shader@12@W4Blending@WeatherTemplate@2@_NAEA_N@Z",
+  "rva": 2120240
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "lvars": [],
+  "name": "s_LuaGlue_FunctionCall_s_failed",
+  "rva": 2510272,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 56
+   },
+   {
+    "name": "Buffer",
+    "off": 96
+   }
+  ]
+ }
+]

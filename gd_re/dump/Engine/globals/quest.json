@@ -1,0 +1,132 @@
+[
+ {
+  "name": "DialogBoxIndirectParamA",
+  "rva": 3135120,
+  "type": "INT_PTR (__stdcall *)(HINSTANCE hInstance, LPCDLGTEMPLATEA hDialogTemplate, HWND hWndParent, DLGPROC lpDialogFunc, LPARAM dwInitParam)"
+ },
+ {
+  "name": "EndDialog",
+  "rva": 3135208,
+  "type": "BOOL (__stdcall *)(HWND hDlg, INT_PTR nResult)"
+ },
+ {
+  "name": "aQuest_0",
+  "rva": 3171516
+ },
+ {
+  "name": "aConversationre",
+  "rva": 3186736
+ },
+ {
+  "name": "aQuestmessagepa",
+  "rva": 3247600
+ },
+ {
+  "name": "aQuestcommandmo",
+  "rva": 3249376
+ },
+ {
+  "name": "aQuestcommandde",
+  "rva": 3249400
+ },
+ {
+  "name": "aQuestcommandpl",
+  "rva": 3249432
+ },
+ {
+  "name": "aQuestcommandwa",
+  "rva": 3249464
+ },
+ {
+  "name": "aQuestcommanden",
+  "rva": 3249632
+ },
+ {
+  "name": "aQuestcommandop_0",
+  "rva": 3249672
+ },
+ {
+  "name": "aQuestcommandco",
+  "rva": 3249712
+ },
+ {
+  "name": "aQuestcommandbe",
+  "rva": 3249752
+ },
+ {
+  "name": "aQuestcommandlo",
+  "rva": 3249808
+ },
+ {
+  "name": "aQuestcommandus",
+  "rva": 3249840
+ },
+ {
+  "name": "aQuestcommandlo_0",
+  "rva": 3249872
+ },
+ {
+  "name": "aQuestcommandop",
+  "rva": 3249904
+ },
+ {
+  "name": "aQuestcommandui",
+  "rva": 3249936
+ },
+ {
+  "name": "aQuestcommandgl",
+  "rva": 3249968
+ },
+ {
+  "name": "aQuestcommandta",
+  "rva": 3250000
+ },
+ {
+  "name": "aQuestcommandde_0",
+  "rva": 3250032
+ },
+ {
+  "name": "aQuestcommandgi",
+  "rva": 3250072
+ },
+ {
+  "name": "aQuestcommandco_0",
+  "rva": 3250104
+ },
+ {
+  "name": "aQuestcommandev",
+  "rva": 3250136
+ },
+ {
+  "name": "aQuestcommandre",
+  "rva": 3250160
+ },
+ {
+  "name": "aQuestanimation",
+  "rva": 3253232
+ },
+ {
+  "name": "aQuestmovecompl",
+  "rva": 3253272
+ },
+ {
+  "name": "aQuestwidgetope",
+  "rva": 3257040
+ },
+ {
+  "name": "aTutorialtips",
+  "rva": 3257536
+ },
+ {
+  "name": "aDialogvolume",
+  "rva": 3258560
+ },
+ {
+  "name": "aDialog",
+  "rva": 3266556
+ },
+ {
+  "name": "aQuest",
+  "rva": 3367172
+ }
+]

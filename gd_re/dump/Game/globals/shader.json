@@ -1,0 +1,70 @@
+[
+ {
+  "name": "?LoadShader2@GraphicsEngine@GAME@@QEAAPEBVGraphicsShader2@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5284896
+ },
+ {
+  "name": "?UnloadShader2@GraphicsEngine@GAME@@QEAAXPEBVGraphicsShader2@2@@Z",
+  "rva": 5284928
+ },
+ {
+  "name": "?FindStyleByName@GraphicsShader2@GAME@@QEBAIAEBVName@2@@Z",
+  "rva": 5284976
+ },
+ {
+  "name": "?GetSortOrder@GraphicsShader2@GAME@@QEBAHI@Z",
+  "rva": 5284984
+ },
+ {
+  "name": "?Begin@GraphicsShader2@GAME@@QEBAXXZ",
+  "rva": 5285024
+ },
+ {
+  "name": "?SetFloat4x4@GraphicsShader2@GAME@@QEBA_NAEBVName@2@IAEBVMat4@2@@Z",
+  "rva": 5285032
+ },
+ {
+  "name": "?Render@GraphicsShader2@GAME@@QEBAXPEBDPEAVRenderDevice@2@W4RenderPrimitiveType@2@HHHHH@Z",
+  "rva": 5285056
+ },
+ {
+  "name": "?End@GraphicsShader2@GAME@@QEBAXXZ",
+  "rva": 5285064
+ },
+ {
+  "name": "?RenderLine@DebugRenderManager@GAME@@QEAAXPEAVRegion@2@AEBVVec3@2@1AEBVColor@2@PEBVGraphicsShader2@2@@Z",
+  "rva": 5285128
+ },
+ {
+  "name": "?GetBasicShader@GraphicsEngine@GAME@@QEBAPEBVGraphicsShader2@2@XZ",
+  "rva": 5285144
+ },
+ {
+  "name": "__imp_?GetShader2@LineEffect2@GAME@@UEBAPEBVGraphicsShader2@2@HAEBVName@2@@Z",
+  "rva": 5289224
+ },
+ {
+  "name": "__imp_?GetShaderStyle@LineEffect2@GAME@@UEBAAEBVName@2@HAEBV32@W4RenderGenerationId@2@PEBVGraphicsLight@2@@Z",
+  "rva": 5289232
+ },
+ {
+  "name": "__imp_?SetShaderParameters@GMIEffectIcey@GAME@@UEBAXPEBVGraphicsShader2@2@@Z",
+  "rva": 5290448
+ },
+ {
+  "name": "__imp_?GetShader2@LineEffect@GAME@@UEBAPEBVGraphicsShader2@2@HAEBVName@2@@Z",
+  "rva": 5291136
+ },
+ {
+  "name": "__imp_?GetShaderStyle@LineEffect@GAME@@UEBAAEBVName@2@HAEBV32@W4RenderGenerationId@2@PEBVGraphicsLight@2@@Z",
+  "rva": 5291144
+ },
+ {
+  "name": "aShadersEffects",
+  "rva": 5336784
+ },
+ {
+  "name": "aShader",
+  "rva": 5713408
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "lvars": [],
+  "name": "?Update@AnimChannel@GAME@@QEAA_NHAEBVName@2@AEAVSkeletalPose@2@AEAVVec3@2@_N@Z",
+  "rva": 231744,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?PullParentBones@EffectEntity@GAME@@AEAA_NAEAV?$vector@UEmitterBone@GAME@@@mem@@@Z",
+  "rva": 409392,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadANMData@GraphicsAnim@GAME@@QEAA_NPEBXHH@Z",
+  "rva": 625152,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 56
+   },
+   {
+    "name": "Size",
+    "off": 72
+   },
+   {
+    "name": "Block",
+    "off": 264
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WriteData@SkeletalPose@GAME@@QEBAXAEAVBinaryWriter@2@_N@Z",
+  "rva": 1761872,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 104
+   },
+   {
+    "name": "Buffer",
+    "off": 256
+   }
+  ]
+ }
+]

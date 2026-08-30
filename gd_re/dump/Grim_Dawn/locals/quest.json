@@ -1,0 +1,13 @@
+[
+ {
+  "lvars": [],
+  "name": "s_tagQuestBlockedDescription",
+  "rva": 2016464,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 56
+   }
+  ]
+ }
+]

@@ -1,0 +1,35 @@
+[
+ {
+  "demangled": "public: void GAME::GameInfo::SetInstancedLoot(bool)",
+  "name": "?SetInstancedLoot@GameInfo@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::GameInfo *__hidden this, bool)",
+  "rva": 574304
+ },
+ {
+  "demangled": "public: bool GAME::GameInfo::GetInstancedLoot(void)const",
+  "name": "?GetInstancedLoot@GameInfo@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::GameInfo *__hidden this)",
+  "rva": 574320
+ },
+ {
+  "demangled": "public: void GAME::GameInfo::SetPlayerInfo(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class mem::vector<class GAME::GameInfoAttachedInventoryItem> const &, int, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool, int, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?SetPlayerInfo@GameInfo@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0AEBV?$vector@VGameInfoAttachedInventoryItem@GAME@@@mem@@H0_NH0@Z",
+  "rva": 575120
+ },
+ {
+  "demangled": "public: void GAME::GameInfo::SetPlayerInfo(class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class mem::vector<class GAME::GameInfoAttachedInventoryItem> const &, int, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool, int, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?SetPlayerInfo@GameInfo@GAME@@QEAAXAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@4@AEBV?$vector@VGameInfoAttachedInventoryItem@GAME@@@mem@@H1_NH1@Z",
+  "rva": 575504
+ },
+ {
+  "demangled": "public: void GAME::GameInfo::AddPlayer(class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class mem::vector<class GAME::GameInfoAttachedInventoryItem> const &, int, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class mem::vector<unsigned int> const &, unsigned int, bool, int, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?AddPlayer@GameInfo@GAME@@QEAAXAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@4@AEBV?$vector@VGameInfoAttachedInventoryItem@GAME@@@mem@@H11AEBV?$vector@I@7@I_NH1@Z",
+  "rva": 576368
+ },
+ {
+  "demangled": "public: void GAME::Tracker::PushItemInfo(char const *, char const *, struct GAME::TrackerItemInfoS const &)",
+  "name": "?PushItemInfo@Tracker@GAME@@QEAAXPEBD0AEBUTrackerItemInfoS@2@@Z",
+  "proto": "void __fastcall(GAME::Tracker *__hidden this, const char *, const char *, const struct GAME::TrackerItemInfoS *)",
+  "rva": 1964832
+ }
+]

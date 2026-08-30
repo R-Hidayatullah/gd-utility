@@ -1,0 +1,70 @@
+[
+ {
+  "lvars": [],
+  "name": "__scrt_dllmain_exception_filter",
+  "rva": 2978588,
+  "stkvars": [
+   {
+    "name": "ExceptionNum",
+    "off": 80
+   },
+   {
+    "name": "ExceptionPtr",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "__scrt_fastfail",
+  "rva": 2983336,
+  "stkvars": [
+   {
+    "name": "HandlerData",
+    "off": 40
+   },
+   {
+    "name": "EstablisherFrame",
+    "off": 48
+   },
+   {
+    "name": "ExceptionInfo",
+    "off": 64
+   },
+   {
+    "name": "ContextRecord",
+    "off": 240
+   },
+   {
+    "name": "ImageBase",
+    "off": 1496
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "__security_init_cookie",
+  "rva": 2983664,
+  "stkvars": [
+   {
+    "name": "SystemTimeAsFileTime",
+    "off": 56
+   },
+   {
+    "name": "PerformanceCount",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?_RTC_GetSrcLine@@YAHPEAEPEA_WKPEAH1K@Z",
+  "rva": 2985736,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 120
+   }
+  ]
+ }
+]

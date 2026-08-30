@@ -1,0 +1,3317 @@
+[
+ {
+  "demangled": "public: GAME::NetworkAddress::NetworkAddress(class GAME::NetworkAddress const &)",
+  "name": "??0NetworkAddress@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::NetworkAddress *__hidden this, const struct GAME::NetworkAddress *)",
+  "rva": 37264
+ },
+ {
+  "demangled": "public: GAME::IPVNetworkAddress::IPVNetworkAddress(class GAME::IPVNetworkAddress const &)",
+  "name": "??0IPVNetworkAddress@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::IPVNetworkAddress *__hidden this, const struct GAME::IPVNetworkAddress *)",
+  "rva": 37312
+ },
+ {
+  "demangled": "public: class GAME::IPVNetworkAddress & GAME::IPVNetworkAddress::operator=(class GAME::IPVNetworkAddress const &)",
+  "name": "??4IPVNetworkAddress@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 37424
+ },
+ {
+  "demangled": "public: GAME::NetPacketHeader::NetPacketHeader(class GAME::NetPacketHeader const &)",
+  "name": "??0NetPacketHeader@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::NetPacketHeader *__hidden this, const struct GAME::NetPacketHeader *)",
+  "rva": 37504
+ },
+ {
+  "demangled": "public: class GAME::NetPacketHeader & GAME::NetPacketHeader::operator=(class GAME::NetPacketHeader const &)",
+  "name": "??4NetPacketHeader@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 37760
+ },
+ {
+  "demangled": "public: GAME::NetPacket::NetPacket(class GAME::NetPacket const &)",
+  "name": "??0NetPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::NetPacket *__hidden this, const struct GAME::NetPacket *)",
+  "rva": 37984
+ },
+ {
+  "demangled": "public: class GAME::NetPacket & GAME::NetPacket::operator=(class GAME::NetPacket const &)",
+  "name": "??4NetPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 38128
+ },
+ {
+  "demangled": "public: void GAME::NetPacketOutBuffer::Add(char const *)",
+  "name": "?Add@NetPacketOutBuffer@GAME@@QEAAXPEBD@Z",
+  "proto": "void __fastcall(GAME::NetPacketOutBuffer *__hidden this, const char *)",
+  "rva": 48272
+ },
+ {
+  "demangled": "public: void GAME::NetPacketOutBuffer::Add(class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &)",
+  "name": "?Add@NetPacketOutBuffer@GAME@@QEAAXAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 48288
+ },
+ {
+  "demangled": "public: GAME::NetPacketOutBuffer::~NetPacketOutBuffer(void)",
+  "name": "??1NetPacketOutBuffer@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::NetPacketOutBuffer *__hidden this)",
+  "rva": 48400
+ },
+ {
+  "demangled": "public: GAME::NetPacketOutBuffer::NetPacketOutBuffer(class GAME::NetPacketOutBuffer const &)",
+  "name": "??0NetPacketOutBuffer@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::NetPacketOutBuffer *__hidden this, const struct GAME::NetPacketOutBuffer *)",
+  "rva": 48464
+ },
+ {
+  "demangled": "public: GAME::NetPacketOutBuffer::NetPacketOutBuffer(class GAME::NetPacketOutBuffer &&)",
+  "name": "??0NetPacketOutBuffer@GAME@@QEAA@$$QEAV01@@Z",
+  "rva": 48512
+ },
+ {
+  "demangled": "public: class GAME::NetPacketOutBuffer & GAME::NetPacketOutBuffer::operator=(class GAME::NetPacketOutBuffer const &)",
+  "name": "??4NetPacketOutBuffer@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 48576
+ },
+ {
+  "demangled": "public: class GAME::NetPacketOutBuffer & GAME::NetPacketOutBuffer::operator=(class GAME::NetPacketOutBuffer &&)",
+  "name": "??4NetPacketOutBuffer@GAME@@QEAAAEAV01@$$QEAV01@@Z",
+  "rva": 48624
+ },
+ {
+  "demangled": "public: void GAME::NetPacketInBuffer::Remove(class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> &)",
+  "name": "?Remove@NetPacketInBuffer@GAME@@QEAAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 48832
+ },
+ {
+  "demangled": "public: class GAME::NetPacketInBuffer & GAME::NetPacketInBuffer::operator=(class GAME::NetPacketInBuffer &&)",
+  "name": "??4NetPacketInBuffer@GAME@@QEAAAEAV01@$$QEAV01@@Z",
+  "rva": 48944
+ },
+ {
+  "demangled": "public: GAME::NetPacketDescriber::NetPacketDescriber(class GAME::NetPacketDescriber const &)",
+  "name": "??0NetPacketDescriber@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::NetPacketDescriber *__hidden this, const struct GAME::NetPacketDescriber *)",
+  "rva": 49072
+ },
+ {
+  "demangled": "public: GAME::NetPacketDescriber::NetPacketDescriber(class GAME::NetPacketDescriber &&)",
+  "name": "??0NetPacketDescriber@GAME@@QEAA@$$QEAV01@@Z",
+  "rva": 49168
+ },
+ {
+  "demangled": "public: class GAME::NetPacketDescriber & GAME::NetPacketDescriber::operator=(class GAME::NetPacketDescriber const &)",
+  "name": "??4NetPacketDescriber@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 49264
+ },
+ {
+  "demangled": "public: class GAME::NetPacketDescriber & GAME::NetPacketDescriber::operator=(class GAME::NetPacketDescriber &&)",
+  "name": "??4NetPacketDescriber@GAME@@QEAAAEAV01@$$QEAV01@@Z",
+  "rva": 49344
+ },
+ {
+  "demangled": "public: virtual bool GAME::StubConnectionManager::Shutdown(void)",
+  "name": "?Shutdown@StubConnectionManager@GAME@@UEAA_NXZ",
+  "proto": "bool __fastcall(GAME::StubConnectionManager *__hidden this)",
+  "rva": 52304
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::NetPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@NetPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::NetPacket *__hidden this)",
+  "rva": 54192
+ },
+ {
+  "demangled": "public: GAME::ObjectInteractionPacket::ObjectInteractionPacket(class GAME::ObjectInteractionPacket const &)",
+  "name": "??0ObjectInteractionPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ObjectInteractionPacket *__hidden this, const struct GAME::ObjectInteractionPacket *)",
+  "rva": 57024
+ },
+ {
+  "demangled": "public: class GAME::ObjectInteractionPacket & GAME::ObjectInteractionPacket::operator=(class GAME::ObjectInteractionPacket const &)",
+  "name": "??4ObjectInteractionPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 57120
+ },
+ {
+  "demangled": "public: GAME::ObjectContainerPacket::ObjectContainerPacket(class GAME::ObjectContainerPacket const &)",
+  "name": "??0ObjectContainerPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ObjectContainerPacket *__hidden this, const struct GAME::ObjectContainerPacket *)",
+  "rva": 57328
+ },
+ {
+  "demangled": "public: GAME::Socket::Socket(class GAME::Socket const &)",
+  "name": "??0Socket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::Socket *__hidden this, const struct GAME::Socket *)",
+  "rva": 62464
+ },
+ {
+  "demangled": "public: class GAME::NetworkQueue & GAME::NetworkQueue::operator=(class GAME::NetworkQueue const &)",
+  "name": "??4NetworkQueue@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 63184
+ },
+ {
+  "demangled": "public: GAME::NetworkSocket::NetworkSocket(class GAME::NetworkSocket const &)",
+  "name": "??0NetworkSocket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::NetworkSocket *__hidden this, const struct GAME::NetworkSocket *)",
+  "rva": 63280
+ },
+ {
+  "demangled": "public: GAME::NetworkRateCounter::NetworkRateCounter(class GAME::NetworkRateCounter const &)",
+  "name": "??0NetworkRateCounter@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::NetworkRateCounter *__hidden this, const struct GAME::NetworkRateCounter *)",
+  "rva": 63808
+ },
+ {
+  "demangled": "public: class GAME::NetworkRateCounter & GAME::NetworkRateCounter::operator=(class GAME::NetworkRateCounter const &)",
+  "name": "??4NetworkRateCounter@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 63888
+ },
+ {
+  "demangled": "public: unsigned int GAME::NetworkLinkStats::GetReceivePacketCount(void)const",
+  "name": "?GetReceivePacketCount@NetworkLinkStats@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::NetworkLinkStats *__hidden this)",
+  "rva": 64128
+ },
+ {
+  "demangled": "public: unsigned int GAME::NetworkLinkStats::GetTransmitPacketCount(void)const",
+  "name": "?GetTransmitPacketCount@NetworkLinkStats@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::NetworkLinkStats *__hidden this)",
+  "rva": 64160
+ },
+ {
+  "demangled": "public: unsigned int GAME::NetworkLinkStats::GetTransmitByteCount(void)const",
+  "name": "?GetTransmitByteCount@NetworkLinkStats@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::NetworkLinkStats *__hidden this)",
+  "rva": 64176
+ },
+ {
+  "demangled": "public: GAME::NetworkLinkStats::NetworkLinkStats(class GAME::NetworkLinkStats const &)",
+  "name": "??0NetworkLinkStats@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::NetworkLinkStats *__hidden this, const struct GAME::NetworkLinkStats *)",
+  "rva": 64208
+ },
+ {
+  "demangled": "public: class GAME::NetworkLinkStats & GAME::NetworkLinkStats::operator=(class GAME::NetworkLinkStats const &)",
+  "name": "??4NetworkLinkStats@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 65088
+ },
+ {
+  "demangled": "public: GAME::ServerInfo::~ServerInfo(void)",
+  "name": "??1ServerInfo@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::ServerInfo *__hidden this)",
+  "rva": 66272
+ },
+ {
+  "demangled": "public: GAME::ServerInfo::ServerInfo(struct GAME::ServerInfo const &)",
+  "name": "??0ServerInfo@GAME@@QEAA@AEBU01@@Z",
+  "proto": "__int64 __fastcall(GAME::ServerInfo *__hidden this, const struct GAME::ServerInfo *)",
+  "rva": 66400
+ },
+ {
+  "demangled": "public: GAME::ServerInfo::ServerInfo(struct GAME::ServerInfo &&)",
+  "name": "??0ServerInfo@GAME@@QEAA@$$QEAU01@@Z",
+  "rva": 66736
+ },
+ {
+  "demangled": "public: struct GAME::ServerInfo & GAME::ServerInfo::operator=(struct GAME::ServerInfo const &)",
+  "name": "??4ServerInfo@GAME@@QEAAAEAU01@AEBU01@@Z",
+  "rva": 67072
+ },
+ {
+  "demangled": "public: struct GAME::ServerInfo & GAME::ServerInfo::operator=(struct GAME::ServerInfo &&)",
+  "name": "??4ServerInfo@GAME@@QEAAAEAU01@$$QEAU01@@Z",
+  "rva": 67344
+ },
+ {
+  "demangled": "public: GAME::NetworkServerBrowser::NetworkServerBrowser(class GAME::NetworkServerBrowser const &)",
+  "name": "??0NetworkServerBrowser@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::NetworkServerBrowser *__hidden this, const struct GAME::NetworkServerBrowser *)",
+  "rva": 67616
+ },
+ {
+  "demangled": "public: class GAME::NetworkServerBrowser & GAME::NetworkServerBrowser::operator=(class GAME::NetworkServerBrowser const &)",
+  "name": "??4NetworkServerBrowser@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 67744
+ },
+ {
+  "demangled": "public: GAME::ConnectionManager::ConnectionManager(class GAME::ConnectionManager const &)",
+  "name": "??0ConnectionManager@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ConnectionManager *__hidden this, const struct GAME::ConnectionManager *)",
+  "rva": 67984
+ },
+ {
+  "demangled": "public: class GAME::ConnectionManager & GAME::ConnectionManager::operator=(class GAME::ConnectionManager const &)",
+  "name": "??4ConnectionManager@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 68640
+ },
+ {
+  "demangled": "public: GAME::StubConnectionManager::StubConnectionManager(class GAME::StubConnectionManager const &)",
+  "name": "??0StubConnectionManager@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::StubConnectionManager *__hidden this, const struct GAME::StubConnectionManager *)",
+  "rva": 69824
+ },
+ {
+  "demangled": "public: class GAME::StubConnectionManager & GAME::StubConnectionManager::operator=(class GAME::StubConnectionManager const &)",
+  "name": "??4StubConnectionManager@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 69872
+ },
+ {
+  "demangled": "public: GAME::ServerConnectionManager::ServerConnectionManager(class GAME::ServerConnectionManager const &)",
+  "name": "??0ServerConnectionManager@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ServerConnectionManager *__hidden this, const struct GAME::ServerConnectionManager *)",
+  "rva": 70064
+ },
+ {
+  "demangled": "public: class GAME::ServerConnectionManager & GAME::ServerConnectionManager::operator=(class GAME::ServerConnectionManager const &)",
+  "name": "??4ServerConnectionManager@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 70416
+ },
+ {
+  "demangled": "public: GAME::ClientConnectionManager::ClientConnectionManager(class GAME::ClientConnectionManager const &)",
+  "name": "??0ClientConnectionManager@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ClientConnectionManager *__hidden this, const struct GAME::ClientConnectionManager *)",
+  "rva": 70944
+ },
+ {
+  "demangled": "public: class GAME::ClientConnectionManager & GAME::ClientConnectionManager::operator=(class GAME::ClientConnectionManager const &)",
+  "name": "??4ClientConnectionManager@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 71056
+ },
+ {
+  "demangled": "public: GAME::ClientServerQueryPacket::ClientServerQueryPacket(class GAME::ClientServerQueryPacket const &)",
+  "name": "??0ClientServerQueryPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ClientServerQueryPacket *__hidden this, const struct GAME::ClientServerQueryPacket *)",
+  "rva": 71376
+ },
+ {
+  "demangled": "public: class GAME::ClientServerQueryPacket & GAME::ClientServerQueryPacket::operator=(class GAME::ClientServerQueryPacket const &)",
+  "name": "??4ClientServerQueryPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 71600
+ },
+ {
+  "demangled": "public: GAME::ServerAnnouncePacket::ServerAnnouncePacket(class GAME::ServerAnnouncePacket const &)",
+  "name": "??0ServerAnnouncePacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ServerAnnouncePacket *__hidden this, const struct GAME::ServerAnnouncePacket *)",
+  "rva": 71952
+ },
+ {
+  "demangled": "public: class GAME::ServerAnnouncePacket & GAME::ServerAnnouncePacket::operator=(class GAME::ServerAnnouncePacket const &)",
+  "name": "??4ServerAnnouncePacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 72336
+ },
+ {
+  "demangled": "public: GAME::ServerConnectRequestPacket::ServerConnectRequestPacket(class GAME::ServerConnectRequestPacket const &)",
+  "name": "??0ServerConnectRequestPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ServerConnectRequestPacket *__hidden this, const struct GAME::ServerConnectRequestPacket *)",
+  "rva": 72752
+ },
+ {
+  "demangled": "public: class GAME::ServerConnectRequestPacket & GAME::ServerConnectRequestPacket::operator=(class GAME::ServerConnectRequestPacket const &)",
+  "name": "??4ServerConnectRequestPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 73344
+ },
+ {
+  "demangled": "public: GAME::ServerConnectAckPacket::ServerConnectAckPacket(class GAME::ServerConnectAckPacket const &)",
+  "name": "??0ServerConnectAckPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ServerConnectAckPacket *__hidden this, const struct GAME::ServerConnectAckPacket *)",
+  "rva": 73920
+ },
+ {
+  "demangled": "public: class GAME::ServerConnectAckPacket & GAME::ServerConnectAckPacket::operator=(class GAME::ServerConnectAckPacket const &)",
+  "name": "??4ServerConnectAckPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 74192
+ },
+ {
+  "demangled": "public: GAME::ServerConnectRejectPacket::ServerConnectRejectPacket(class GAME::ServerConnectRejectPacket const &)",
+  "name": "??0ServerConnectRejectPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ServerConnectRejectPacket *__hidden this, const struct GAME::ServerConnectRejectPacket *)",
+  "rva": 74544
+ },
+ {
+  "demangled": "public: class GAME::ServerConnectRejectPacket & GAME::ServerConnectRejectPacket::operator=(class GAME::ServerConnectRejectPacket const &)",
+  "name": "??4ServerConnectRejectPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 74688
+ },
+ {
+  "demangled": "public: GAME::ConnectionVerifyPacket::ConnectionVerifyPacket(class GAME::ConnectionVerifyPacket const &)",
+  "name": "??0ConnectionVerifyPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ConnectionVerifyPacket *__hidden this, const struct GAME::ConnectionVerifyPacket *)",
+  "rva": 74912
+ },
+ {
+  "demangled": "public: class GAME::ConnectionVerifyPacket & GAME::ConnectionVerifyPacket::operator=(class GAME::ConnectionVerifyPacket const &)",
+  "name": "??4ConnectionVerifyPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 75136
+ },
+ {
+  "demangled": "public: GAME::ClientReadyPacket::ClientReadyPacket(class GAME::ClientReadyPacket const &)",
+  "name": "??0ClientReadyPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ClientReadyPacket *__hidden this, const struct GAME::ClientReadyPacket *)",
+  "rva": 75488
+ },
+ {
+  "demangled": "public: class GAME::ClientReadyPacket & GAME::ClientReadyPacket::operator=(class GAME::ClientReadyPacket const &)",
+  "name": "??4ClientReadyPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 75536
+ },
+ {
+  "demangled": "public: GAME::DisconnectClientPacket::DisconnectClientPacket(class GAME::DisconnectClientPacket const &)",
+  "name": "??0DisconnectClientPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::DisconnectClientPacket *__hidden this, const struct GAME::DisconnectClientPacket *)",
+  "rva": 75728
+ },
+ {
+  "demangled": "public: class GAME::DisconnectClientPacket & GAME::DisconnectClientPacket::operator=(class GAME::DisconnectClientPacket const &)",
+  "name": "??4DisconnectClientPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 75856
+ },
+ {
+  "demangled": "public: GAME::HeartbeatPacket::HeartbeatPacket(class GAME::HeartbeatPacket const &)",
+  "name": "??0HeartbeatPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::HeartbeatPacket *__hidden this, const struct GAME::HeartbeatPacket *)",
+  "rva": 76080
+ },
+ {
+  "demangled": "public: class GAME::RemoveClientPacket & GAME::RemoveClientPacket::operator=(class GAME::RemoveClientPacket const &)",
+  "name": "??4RemoveClientPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 76144
+ },
+ {
+  "demangled": "public: GAME::HeartbeatResponsePacket::HeartbeatResponsePacket(class GAME::HeartbeatResponsePacket const &)",
+  "name": "??0HeartbeatResponsePacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::HeartbeatResponsePacket *__hidden this, const struct GAME::HeartbeatResponsePacket *)",
+  "rva": 76352
+ },
+ {
+  "demangled": "public: class GAME::HeartbeatResponsePacket & GAME::HeartbeatResponsePacket::operator=(class GAME::HeartbeatResponsePacket const &)",
+  "name": "??4HeartbeatResponsePacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 76448
+ },
+ {
+  "demangled": "public: GAME::PingPacket::PingPacket(class GAME::PingPacket const &)",
+  "name": "??0PingPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::PingPacket *__hidden this, const struct GAME::PingPacket *)",
+  "rva": 76688
+ },
+ {
+  "demangled": "public: GAME::DebugMessagePacket::DebugMessagePacket(class GAME::DebugMessagePacket const &)",
+  "name": "??0DebugMessagePacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::DebugMessagePacket *__hidden this, const struct GAME::DebugMessagePacket *)",
+  "rva": 76912
+ },
+ {
+  "demangled": "public: GAME::RemoveClientPacket::RemoveClientPacket(class GAME::RemoveClientPacket const &)",
+  "name": "??0RemoveClientPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::RemoveClientPacket *__hidden this, const struct GAME::RemoveClientPacket *)",
+  "rva": 77184
+ },
+ {
+  "demangled": "public: GAME::ChatPacket::ChatPacket(class GAME::ChatPacket const &)",
+  "name": "??0ChatPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ChatPacket *__hidden this, const struct GAME::ChatPacket *)",
+  "rva": 77408
+ },
+ {
+  "demangled": "public: class GAME::ChatPacket & GAME::ChatPacket::operator=(class GAME::ChatPacket const &)",
+  "name": "??4ChatPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 77664
+ },
+ {
+  "demangled": "public: GAME::CharacterActionPacket::CharacterActionPacket(class GAME::CharacterActionPacket const &)",
+  "name": "??0CharacterActionPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::CharacterActionPacket *__hidden this, const struct GAME::CharacterActionPacket *)",
+  "rva": 77968
+ },
+ {
+  "demangled": "public: class GAME::CharacterActionPacket & GAME::CharacterActionPacket::operator=(class GAME::CharacterActionPacket const &)",
+  "name": "??4CharacterActionPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 78144
+ },
+ {
+  "demangled": "public: GAME::RequestResendPacket::RequestResendPacket(class GAME::RequestResendPacket const &)",
+  "name": "??0RequestResendPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::RequestResendPacket *__hidden this, const struct GAME::RequestResendPacket *)",
+  "rva": 78448
+ },
+ {
+  "demangled": "public: class GAME::RequestResendPacket & GAME::RequestResendPacket::operator=(class GAME::RequestResendPacket const &)",
+  "name": "??4RequestResendPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 78528
+ },
+ {
+  "demangled": "public: GAME::LinkControlAckPacket::LinkControlAckPacket(class GAME::LinkControlAckPacket const &)",
+  "name": "??0LinkControlAckPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::LinkControlAckPacket *__hidden this, const struct GAME::LinkControlAckPacket *)",
+  "rva": 78752
+ },
+ {
+  "demangled": "public: GAME::LinkMTUTestPacket::LinkMTUTestPacket(class GAME::LinkMTUTestPacket const &)",
+  "name": "??0LinkMTUTestPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::LinkMTUTestPacket *__hidden this, const struct GAME::LinkMTUTestPacket *)",
+  "rva": 78976
+ },
+ {
+  "demangled": "public: class GAME::LinkMTUTestPacket & GAME::LinkMTUTestPacket::operator=(class GAME::LinkMTUTestPacket const &)",
+  "name": "??4LinkMTUTestPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 79072
+ },
+ {
+  "demangled": "public: GAME::FragmentPacket::FragmentPacket(class GAME::FragmentPacket const &)",
+  "name": "??0FragmentPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::FragmentPacket *__hidden this, const struct GAME::FragmentPacket *)",
+  "rva": 79280
+ },
+ {
+  "demangled": "public: class GAME::FragmentPacket & GAME::FragmentPacket::operator=(class GAME::FragmentPacket const &)",
+  "name": "??4FragmentPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 79392
+ },
+ {
+  "demangled": "public: GAME::CDKeyPacket::CDKeyPacket(class GAME::CDKeyPacket const &)",
+  "name": "??0CDKeyPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::CDKeyPacket *__hidden this, const struct GAME::CDKeyPacket *)",
+  "rva": 79616
+ },
+ {
+  "demangled": "public: class GAME::CDKeyPacket & GAME::CDKeyPacket::operator=(class GAME::CDKeyPacket const &)",
+  "name": "??4CDKeyPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 79824
+ },
+ {
+  "demangled": "public: GAME::SpawnActorPacket::SpawnActorPacket(class GAME::SpawnActorPacket const &)",
+  "name": "??0SpawnActorPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::SpawnActorPacket *__hidden this, const struct GAME::SpawnActorPacket *)",
+  "rva": 80096
+ },
+ {
+  "demangled": "public: class GAME::SpawnActorPacket & GAME::SpawnActorPacket::operator=(class GAME::SpawnActorPacket const &)",
+  "name": "??4SpawnActorPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 80368
+ },
+ {
+  "demangled": "public: GAME::RemoveEntityPacket::RemoveEntityPacket(class GAME::RemoveEntityPacket const &)",
+  "name": "??0RemoveEntityPacket@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::RemoveEntityPacket *__hidden this, const struct GAME::RemoveEntityPacket *)",
+  "rva": 80752
+ },
+ {
+  "demangled": "public: class GAME::RemoveEntityPacket & GAME::RemoveEntityPacket::operator=(class GAME::RemoveEntityPacket const &)",
+  "name": "??4RemoveEntityPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 80848
+ },
+ {
+  "demangled": "public: GAME::NetworkShim::NetworkShim(class GAME::NetworkShim const &)",
+  "name": "??0NetworkShim@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::NetworkShim *__hidden this, const struct GAME::NetworkShim *)",
+  "rva": 157088
+ },
+ {
+  "demangled": "public: class GAME::StubNetworkShim & GAME::StubNetworkShim::operator=(class GAME::StubNetworkShim const &)",
+  "name": "??4StubNetworkShim@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 157152
+ },
+ {
+  "demangled": "public: GAME::StubNetworkShim::StubNetworkShim(class GAME::StubNetworkShim const &)",
+  "name": "??0StubNetworkShim@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::StubNetworkShim *__hidden this, const struct GAME::StubNetworkShim *)",
+  "rva": 157392
+ },
+ {
+  "demangled": "public: GAME::ServerNetworkShim::ServerNetworkShim(class GAME::ServerNetworkShim const &)",
+  "name": "??0ServerNetworkShim@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ServerNetworkShim *__hidden this, const struct GAME::ServerNetworkShim *)",
+  "rva": 157616
+ },
+ {
+  "demangled": "public: bool GAME::NetworkControllerBase::IsCommunciationsEnabled(void)",
+  "name": "?IsCommunciationsEnabled@NetworkControllerBase@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::NetworkControllerBase *__hidden this)",
+  "rva": 157840
+ },
+ {
+  "demangled": "public: GAME::NetworkControllerBase::NetworkControllerBase(void)",
+  "name": "??0NetworkControllerBase@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::NetworkControllerBase *__hidden this)",
+  "rva": 157856
+ },
+ {
+  "demangled": "public: GAME::NetworkControllerBase::NetworkControllerBase(class GAME::NetworkControllerBase const &)",
+  "name": "??0NetworkControllerBase@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::NetworkControllerBase *__hidden this, const struct GAME::NetworkControllerBase *)",
+  "rva": 157872
+ },
+ {
+  "demangled": "public: bool const GAME::ActorConfigCommand::SupportsNetwork(void)const",
+  "name": "?SupportsNetwork@ActorConfigCommand@GAME@@QEBA?B_NXZ",
+  "proto": "bool __fastcall(GAME::ActorConfigCommand *__hidden this)",
+  "rva": 197648
+ },
+ {
+  "demangled": "public: enum GAME::NetworkMode GAME::ConnectionManager::GetNetworkMode(void)",
+  "name": "?GetNetworkMode@ConnectionManager@GAME@@QEAA?AW4NetworkMode@2@XZ",
+  "rva": 239936
+ },
+ {
+  "demangled": "public: void GAME::NetworkServerBrowser::SetServerListTimeout(int)",
+  "name": "?SetServerListTimeout@NetworkServerBrowser@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::NetworkServerBrowser *__hidden this, int)",
+  "rva": 246624
+ },
+ {
+  "demangled": "public: unsigned int GAME::NetPacketHeader::Size(void)",
+  "name": "?Size@NetPacketHeader@GAME@@QEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::NetPacketHeader *__hidden this)",
+  "rva": 279408
+ },
+ {
+  "demangled": "public: void GAME::NetworkServerBrowser::InitializeLANBrowser(void)",
+  "name": "?InitializeLANBrowser@NetworkServerBrowser@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::NetworkServerBrowser *__hidden this)",
+  "rva": 351648
+ },
+ {
+  "demangled": "public: GAME::RouterServices::RouterServices(class GAME::RouterServices const &)",
+  "name": "??0RouterServices@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::RouterServices *__hidden this, const struct GAME::RouterServices *)",
+  "rva": 381824
+ },
+ {
+  "demangled": "public: static bool GAME::Singleton<class GAME::RouterServices>::HasInstantiated(void)",
+  "name": "?HasInstantiated@?$Singleton@VRouterServices@GAME@@@GAME@@SA_NXZ",
+  "rva": 383728
+ },
+ {
+  "demangled": "public: static class GAME::RouterServices * GAME::Singleton<class GAME::RouterServices>::Get(void)",
+  "name": "?Get@?$Singleton@VRouterServices@GAME@@@GAME@@SAPEAVRouterServices@2@XZ",
+  "rva": 383888
+ },
+ {
+  "demangled": "public: static void GAME::Singleton<class GAME::RouterServices>::Destroy(void)",
+  "name": "?Destroy@?$Singleton@VRouterServices@GAME@@@GAME@@SAXXZ",
+  "rva": 384096
+ },
+ {
+  "demangled": "public: void GAME::NetworkEntityList::ClearDebugEntityList(void)",
+  "name": "?ClearDebugEntityList@NetworkEntityList@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::NetworkEntityList *__hidden this)",
+  "rva": 459296
+ },
+ {
+  "demangled": "public: GAME::NetworkEntityList::NetworkEntityList(class GAME::NetworkEntityList const &)",
+  "name": "??0NetworkEntityList@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::NetworkEntityList *__hidden this, const struct GAME::NetworkEntityList *)",
+  "rva": 459312
+ },
+ {
+  "demangled": "public: class GAME::NetworkEntityList & GAME::NetworkEntityList::operator=(class GAME::NetworkEntityList const &)",
+  "name": "??4NetworkEntityList@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 459440
+ },
+ {
+  "demangled": "public: GAME::ServerEntityList::ServerEntityList(class GAME::ServerEntityList const &)",
+  "name": "??0ServerEntityList@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ServerEntityList *__hidden this, const struct GAME::ServerEntityList *)",
+  "rva": 459664
+ },
+ {
+  "demangled": "public: class GAME::ServerEntityList & GAME::ServerEntityList::operator=(class GAME::ServerEntityList const &)",
+  "name": "??4ServerEntityList@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 459840
+ },
+ {
+  "demangled": "public: GAME::ClientEntityList::ClientEntityList(class GAME::ClientEntityList const &)",
+  "name": "??0ClientEntityList@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ClientEntityList *__hidden this, const struct GAME::ClientEntityList *)",
+  "rva": 460256
+ },
+ {
+  "demangled": "public: class GAME::NetworkEntityList * GAME::Engine::GetNetworkEntityList(void)",
+  "name": "?GetNetworkEntityList@Engine@GAME@@QEAAPEAVNetworkEntityList@2@XZ",
+  "proto": "struct GAME::NetworkEntityList *__fastcall(GAME::Engine *__hidden this)",
+  "rva": 475344
+ },
+ {
+  "demangled": "public: void GAME::Engine::ShowNetworkDisplay(bool)",
+  "name": "?ShowNetworkDisplay@Engine@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Engine *__hidden this, bool)",
+  "rva": 479904
+ },
+ {
+  "demangled": "public: virtual class GAME::NetworkEntityList * GAME::ConnectionManager::GetNetworkEntityList(void)",
+  "name": "?GetNetworkEntityList@ConnectionManager@GAME@@UEAAPEAVNetworkEntityList@2@XZ",
+  "proto": "struct GAME::NetworkEntityList *__fastcall(GAME::ConnectionManager *__hidden this)",
+  "rva": 485088
+ },
+ {
+  "demangled": "public: void GAME::Engine::SetAsNetworkClient(void)",
+  "name": "?SetAsNetworkClient@Engine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Engine *__hidden this)",
+  "rva": 486816
+ },
+ {
+  "demangled": "public: void GAME::Engine::SetAsNetworkServer(bool)",
+  "name": "?SetAsNetworkServer@Engine@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Engine *__hidden this, bool)",
+  "rva": 486864
+ },
+ {
+  "demangled": "public: void GAME::Engine::SetAsNetworkStub(void)",
+  "name": "?SetAsNetworkStub@Engine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Engine *__hidden this)",
+  "rva": 486912
+ },
+ {
+  "demangled": "public: bool GAME::Engine::IsNetworkClient(void)",
+  "name": "?IsNetworkClient@Engine@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::Engine *__hidden this)",
+  "rva": 486960
+ },
+ {
+  "demangled": "public: bool GAME::Engine::IsNetworkServer(void)",
+  "name": "?IsNetworkServer@Engine@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::Engine *__hidden this)",
+  "rva": 486992
+ },
+ {
+  "demangled": "public: bool GAME::Engine::IsDedicatedServer(void)const",
+  "name": "?IsDedicatedServer@Engine@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Engine *__hidden this)",
+  "rva": 487024
+ },
+ {
+  "demangled": "public: void GAME::Engine::ShutdownNetwork(void)",
+  "name": "?ShutdownNetwork@Engine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Engine *__hidden this)",
+  "rva": 487040
+ },
+ {
+  "demangled": "public: class GAME::ConnectionManager * GAME::Engine::GetNetworkConnectionManager(void)",
+  "name": "?GetNetworkConnectionManager@Engine@GAME@@QEAAPEAVConnectionManager@2@XZ",
+  "proto": "struct GAME::ConnectionManager *__fastcall(GAME::Engine *__hidden this)",
+  "rva": 488224
+ },
+ {
+  "demangled": "public: class GAME::NetworkControllerBase * GAME::Engine::GetNetworkController(void)",
+  "name": "?GetNetworkController@Engine@GAME@@QEAAPEAVNetworkControllerBase@2@XZ",
+  "proto": "struct GAME::NetworkControllerBase *__fastcall(GAME::Engine *__hidden this)",
+  "rva": 488240
+ },
+ {
+  "demangled": "public: void GAME::Engine::SetNetworkController(class GAME::NetworkControllerBase *)",
+  "name": "?SetNetworkController@Engine@GAME@@QEAAXPEAVNetworkControllerBase@2@@Z",
+  "proto": "void __fastcall(GAME::Engine *__hidden this, struct GAME::NetworkControllerBase *)",
+  "rva": 488256
+ },
+ {
+  "demangled": "public: class GAME::NetworkShim * GAME::Engine::GetNetworkShim(void)",
+  "name": "?GetNetworkShim@Engine@GAME@@QEAAPEAVNetworkShim@2@XZ",
+  "proto": "struct GAME::NetworkShim *__fastcall(GAME::Engine *__hidden this)",
+  "rva": 488272
+ },
+ {
+  "demangled": "public: bool GAME::Engine::IsNetworkEnabled(void)",
+  "name": "?IsNetworkEnabled@Engine@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::Engine *__hidden this)",
+  "rva": 488288
+ },
+ {
+  "demangled": "public: void GAME::Engine::SetNetPacketCreator(class GAME::NetworkPacketCreatorBase *)",
+  "name": "?SetNetPacketCreator@Engine@GAME@@QEAAXPEAVNetworkPacketCreatorBase@2@@Z",
+  "proto": "void __fastcall(GAME::Engine *__hidden this, struct GAME::NetworkPacketCreatorBase *)",
+  "rva": 488304
+ },
+ {
+  "demangled": "public: class GAME::NetPacket * GAME::Engine::CreateNetPacket(enum GAME::PACKET_TYPE)",
+  "name": "?CreateNetPacket@Engine@GAME@@QEAAPEAVNetPacket@2@W4PACKET_TYPE@2@@Z",
+  "rva": 488320
+ },
+ {
+  "demangled": "public: void GAME::Engine::DumpNetworkStats(void)",
+  "name": "?DumpNetworkStats@Engine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Engine *__hidden this)",
+  "rva": 488368
+ },
+ {
+  "demangled": "public: void GAME::Engine::SetNetworkLogging(bool)",
+  "name": "?SetNetworkLogging@Engine@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Engine *__hidden this, bool)",
+  "rva": 488400
+ },
+ {
+  "demangled": "public: void GAME::Engine::SetNetworkStats(bool)",
+  "name": "?SetNetworkStats@Engine@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Engine *__hidden this, bool)",
+  "rva": 488416
+ },
+ {
+  "demangled": "private: void GAME::Engine::UpdateClientEntities(int)",
+  "name": "?UpdateClientEntities@Engine@GAME@@AEAAXH@Z",
+  "proto": "void __fastcall(GAME::Engine *__hidden this, int)",
+  "rva": 488688
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::Engine::GetCDKey(void)const",
+  "name": "?GetCDKey@Engine@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 490864
+ },
+ {
+  "demangled": "public: bool GAME::Engine::IsCDKeyValid(void)",
+  "name": "?IsCDKeyValid@Engine@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::Engine *__hidden this)",
+  "rva": 490928
+ },
+ {
+  "demangled": "public: void GAME::Engine::SetCDKey(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?SetCDKey@Engine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 491616
+ },
+ {
+  "demangled": "public: void GAME::Engine::LogNetworkEntities(int)",
+  "name": "?LogNetworkEntities@Engine@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::Engine *__hidden this, int)",
+  "rva": 492112
+ },
+ {
+  "demangled": "public: bool GAME::RouterServices::ServicesAvailable(void)",
+  "name": "?ServicesAvailable@RouterServices@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::RouterServices *__hidden this)",
+  "rva": 492928
+ },
+ {
+  "demangled": "public: virtual bool GAME::Entity::ShouldServerSpawn(int)const",
+  "name": "?ShouldServerSpawn@Entity@GAME@@UEBA_NH@Z",
+  "proto": "bool __fastcall(GAME::Entity *__hidden this, int)",
+  "rva": 514192
+ },
+ {
+  "demangled": "public: void GAME::Entity::SetShouldServerSpawn(bool)",
+  "name": "?SetShouldServerSpawn@Entity@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, bool)",
+  "rva": 514208
+ },
+ {
+  "demangled": "public: virtual class GAME::NetPacket * GAME::Entity::CreateSpawnNetPacket(void)",
+  "name": "?CreateSpawnNetPacket@Entity@GAME@@UEAAPEAVNetPacket@2@XZ",
+  "proto": "struct GAME::NetPacket *__fastcall(GAME::Entity *__hidden this)",
+  "rva": 514224
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::WriteReplicationData(class GAME::NetPacketOutBuffer &)",
+  "name": "?WriteReplicationData@Entity@GAME@@UEAAXAEAVNetPacketOutBuffer@2@@Z",
+  "proto": "void(GAME::Entity *__hidden this, struct GAME::NetPacketOutBuffer *)",
+  "rva": 516160
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::ReadReplicationData(class GAME::NetPacketInBuffer &)",
+  "name": "?ReadReplicationData@Entity@GAME@@UEAAXAEAVNetPacketInBuffer@2@@Z",
+  "proto": "void __fastcall(GAME::Entity *__hidden this, struct GAME::NetPacketInBuffer *)",
+  "rva": 516224
+ },
+ {
+  "demangled": "public: bool GAME::Entity::IsOwnedByClient(void)",
+  "name": "?IsOwnedByClient@Entity@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::Entity *__hidden this)",
+  "rva": 516336
+ },
+ {
+  "demangled": "public: void GAME::GameInfo::SetIsServer(bool)",
+  "name": "?SetIsServer@GameInfo@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::GameInfo *__hidden this, bool)",
+  "rva": 575920
+ },
+ {
+  "demangled": "public: void GAME::Gog::LeaveCurrentLobby(void)",
+  "name": "?LeaveCurrentLobby@Gog@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Gog *__hidden this)",
+  "rva": 583888
+ },
+ {
+  "demangled": "public: virtual int GAME::WinWindow::GetClientWidth(void)const",
+  "name": "?GetClientWidth@WinWindow@GAME@@UEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::WinWindow *__hidden this)",
+  "rva": 968784
+ },
+ {
+  "demangled": "public: virtual int GAME::WinWindow::GetClientHeight(void)const",
+  "name": "?GetClientHeight@WinWindow@GAME@@UEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::WinWindow *__hidden this)",
+  "rva": 968816
+ },
+ {
+  "demangled": "public: GAME::IPVNetworkAddress::IPVNetworkAddress(void)",
+  "name": "??0IPVNetworkAddress@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::IPVNetworkAddress *__hidden this)",
+  "rva": 976640
+ },
+ {
+  "demangled": "public: GAME::IPVNetworkAddress::IPVNetworkAddress(struct in_addr const &, unsigned short)",
+  "name": "??0IPVNetworkAddress@GAME@@QEAA@AEBUin_addr@@G@Z",
+  "proto": "__int64 __fastcall(GAME::IPVNetworkAddress *__hidden this, const struct in_addr *, unsigned __int16)",
+  "rva": 976704
+ },
+ {
+  "demangled": "public: GAME::IPVNetworkAddress::IPVNetworkAddress(struct in6_addr const &, unsigned short)",
+  "name": "??0IPVNetworkAddress@GAME@@QEAA@AEBUin6_addr@@G@Z",
+  "proto": "__int64 __fastcall(GAME::IPVNetworkAddress *__hidden this, const struct in6_addr *, unsigned __int16)",
+  "rva": 976816
+ },
+ {
+  "demangled": "public: GAME::IPVNetworkAddress::IPVNetworkAddress(class GAME::IPVNetworkAddress const &, unsigned short)",
+  "name": "??0IPVNetworkAddress@GAME@@QEAA@AEBV01@G@Z",
+  "proto": "__int64 __fastcall(GAME::IPVNetworkAddress *__hidden this, const struct GAME::IPVNetworkAddress *, unsigned __int16)",
+  "rva": 976928
+ },
+ {
+  "demangled": "public: GAME::IPVNetworkAddress::IPVNetworkAddress(union GAME::IPVNetworkAddress::ipv_storage const &)",
+  "name": "??0IPVNetworkAddress@GAME@@QEAA@AEBTipv_storage@01@@Z",
+  "proto": "__int64 __fastcall(GAME::IPVNetworkAddress *__hidden this, const union GAME::IPVNetworkAddress::ipv_storage *)",
+  "rva": 977040
+ },
+ {
+  "demangled": "public: GAME::IPVNetworkAddress::IPVNetworkAddress(enum GAME::NetworkAddressType, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned short)",
+  "name": "??0IPVNetworkAddress@GAME@@QEAA@W4NetworkAddressType@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@G@Z",
+  "rva": 977136
+ },
+ {
+  "demangled": "public: GAME::IPVNetworkAddress::IPVNetworkAddress(unsigned int, unsigned short)",
+  "name": "??0IPVNetworkAddress@GAME@@QEAA@IG@Z",
+  "proto": "__int64 __fastcall(GAME::IPVNetworkAddress *__hidden this, unsigned int, unsigned __int16)",
+  "rva": 977472
+ },
+ {
+  "demangled": "public: unsigned int GAME::IPVNetworkAddress::GetSockAddrSize(void)const",
+  "name": "?GetSockAddrSize@IPVNetworkAddress@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::IPVNetworkAddress *__hidden this)",
+  "rva": 977584
+ },
+ {
+  "demangled": "public: unsigned int GAME::IPVNetworkAddress::GetAddrIPV4(void)const",
+  "name": "?GetAddrIPV4@IPVNetworkAddress@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::IPVNetworkAddress *__hidden this)",
+  "rva": 977616
+ },
+ {
+  "demangled": "public: unsigned short GAME::IPVNetworkAddress::GetPort(void)const",
+  "name": "?GetPort@IPVNetworkAddress@GAME@@QEBAGXZ",
+  "proto": "unsigned __int16 __fastcall(GAME::IPVNetworkAddress *__hidden this)",
+  "rva": 977632
+ },
+ {
+  "demangled": "public: void GAME::IPVNetworkAddress::SetPort(unsigned short)",
+  "name": "?SetPort@IPVNetworkAddress@GAME@@QEAAXG@Z",
+  "proto": "void __fastcall(GAME::IPVNetworkAddress *__hidden this, unsigned __int16)",
+  "rva": 977664
+ },
+ {
+  "demangled": "public: enum GAME::NetworkAddressType GAME::IPVNetworkAddress::GetAddressType(void)const",
+  "name": "?GetAddressType@IPVNetworkAddress@GAME@@QEBA?AW4NetworkAddressType@2@XZ",
+  "rva": 977696
+ },
+ {
+  "demangled": "public: virtual bool GAME::IPVNetworkAddress::IsValid(void)const",
+  "name": "?IsValid@IPVNetworkAddress@GAME@@UEBA_NXZ",
+  "proto": "bool __fastcall(GAME::IPVNetworkAddress *__hidden this)",
+  "rva": 977728
+ },
+ {
+  "demangled": "public: void GAME::IPVNetworkAddress::Invalidate(void)",
+  "name": "?Invalidate@IPVNetworkAddress@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::IPVNetworkAddress *__hidden this)",
+  "rva": 977824
+ },
+ {
+  "demangled": "public: bool GAME::IPVNetworkAddress::operator==(class GAME::IPVNetworkAddress const &)const",
+  "name": "??8IPVNetworkAddress@GAME@@QEBA_NAEBV01@@Z",
+  "rva": 977856
+ },
+ {
+  "demangled": "public: bool GAME::IPVNetworkAddress::operator!=(class GAME::IPVNetworkAddress const &)const",
+  "name": "??9IPVNetworkAddress@GAME@@QEBA_NAEBV01@@Z",
+  "rva": 977952
+ },
+ {
+  "demangled": "public: bool GAME::IPVNetworkAddress::IsIPAddressEqual(class GAME::IPVNetworkAddress const &)const",
+  "name": "?IsIPAddressEqual@IPVNetworkAddress@GAME@@QEBA_NAEBV12@@Z",
+  "proto": "bool __fastcall(GAME::IPVNetworkAddress *__hidden this, const struct GAME::IPVNetworkAddress *)",
+  "rva": 978048
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::IPVNetworkAddress::ToString(void)const",
+  "name": "?ToString@IPVNetworkAddress@GAME@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 978128
+ },
+ {
+  "demangled": "public: static class GAME::IPVNetworkAddress GAME::IPVNetworkAddress::Any(enum GAME::NetworkAddressType, unsigned short)",
+  "name": "?Any@IPVNetworkAddress@GAME@@SA?AV12@W4NetworkAddressType@2@G@Z",
+  "rva": 978416
+ },
+ {
+  "demangled": "public: GAME::NetworkAddress::NetworkAddress(enum GAME::NetworkInfrastructureType)",
+  "name": "??0NetworkAddress@GAME@@QEAA@W4NetworkInfrastructureType@1@@Z",
+  "rva": 1001168
+ },
+ {
+  "demangled": "private: GAME::RouterServices::RouterServices(void)",
+  "name": "??0RouterServices@GAME@@AEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::RouterServices *__hidden this)",
+  "rva": 1009456
+ },
+ {
+  "demangled": "public: GAME::RouterServices::~RouterServices(void)",
+  "name": "??1RouterServices@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::RouterServices *__hidden this)",
+  "rva": 1009680
+ },
+ {
+  "demangled": "public: void GAME::RouterServices::ForceInitialize(void)",
+  "name": "?ForceInitialize@RouterServices@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::RouterServices *__hidden this)",
+  "rva": 1009808
+ },
+ {
+  "demangled": "public: void GAME::RouterServices::Initialize(bool)",
+  "name": "?Initialize@RouterServices@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::RouterServices *__hidden this, bool)",
+  "rva": 1009824
+ },
+ {
+  "demangled": "public: bool GAME::RouterServices::ServicesEnabled(void)",
+  "name": "?ServicesEnabled@RouterServices@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::RouterServices *__hidden this)",
+  "rva": 1010480
+ },
+ {
+  "demangled": "public: bool GAME::RouterServices::MapPort(enum GAME::UPnP::Protocol, unsigned short)",
+  "name": "?MapPort@RouterServices@GAME@@QEAA_NW4Protocol@UPnP@2@G@Z",
+  "rva": 1010544
+ },
+ {
+  "demangled": "public: unsigned short GAME::RouterServices::MapRandomPort(enum GAME::UPnP::Protocol)",
+  "name": "?MapRandomPort@RouterServices@GAME@@QEAAGW4Protocol@UPnP@2@@Z",
+  "rva": 1010960
+ },
+ {
+  "demangled": "public: bool GAME::RouterServices::UnmapPort(enum GAME::UPnP::Protocol, unsigned short)",
+  "name": "?UnmapPort@RouterServices@GAME@@QEAA_NW4Protocol@UPnP@2@G@Z",
+  "rva": 1011408
+ },
+ {
+  "demangled": "public: void GAME::RouterServices::UnmapAllGDMappings(void)",
+  "name": "?UnmapAllGDMappings@RouterServices@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::RouterServices *__hidden this)",
+  "rva": 1011680
+ },
+ {
+  "demangled": "private: bool GAME::RouterServices::IsMine(struct GAME::UPnP::PortMapping const &)",
+  "name": "?IsMine@RouterServices@GAME@@AEAA_NAEBUPortMapping@UPnP@2@@Z",
+  "proto": "bool __fastcall(GAME::RouterServices *__hidden this, const struct GAME::UPnP::PortMapping *)",
+  "rva": 1012304
+ },
+ {
+  "demangled": "public: void GAME::RouterServices::LogMappingsToConsole(void)",
+  "name": "?LogMappingsToConsole@RouterServices@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::RouterServices *__hidden this)",
+  "rva": 1012688
+ },
+ {
+  "demangled": "public: struct GAME::UPnP::RouterStatus GAME::RouterServices::GetRouterStatus(void)",
+  "name": "?GetRouterStatus@RouterServices@GAME@@QEAA?AURouterStatus@UPnP@2@XZ",
+  "rva": 1013936
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::RouterServices::GetRouterConnectionType(void)",
+  "name": "?GetRouterConnectionType@RouterServices@GAME@@QEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 1013984
+ },
+ {
+  "demangled": "public: unsigned int GAME::NetPacketHeader::GetAuthenticationSize(void)",
+  "name": "?GetAuthenticationSize@NetPacketHeader@GAME@@QEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::NetPacketHeader *__hidden this)",
+  "rva": 1315136
+ },
+ {
+  "demangled": "public: GAME::ConnectionManager::ConnectionManager(void)",
+  "name": "??0ConnectionManager@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ConnectionManager *__hidden this)",
+  "rva": 1400992
+ },
+ {
+  "demangled": "public: virtual GAME::ConnectionManager::~ConnectionManager(void)",
+  "name": "??1ConnectionManager@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ConnectionManager *__hidden this)",
+  "rva": 1401568
+ },
+ {
+  "demangled": "public: virtual void GAME::ConnectionManager::Initialize(enum GAME::NetworkMode)",
+  "name": "?Initialize@ConnectionManager@GAME@@UEAAXW4NetworkMode@2@@Z",
+  "rva": 1402432
+ },
+ {
+  "demangled": "public: virtual bool GAME::ConnectionManager::Shutdown(void)",
+  "name": "?Shutdown@ConnectionManager@GAME@@UEAA_NXZ",
+  "proto": "bool __fastcall(GAME::ConnectionManager *__hidden this)",
+  "rva": 1403040
+ },
+ {
+  "demangled": "protected: virtual void GAME::ConnectionManager::InitializeControlSocket(void)",
+  "name": "?InitializeControlSocket@ConnectionManager@GAME@@MEAAXXZ",
+  "proto": "void __fastcall(GAME::ConnectionManager *__hidden this)",
+  "rva": 1403184
+ },
+ {
+  "demangled": "public: void GAME::ConnectionManager::SetMaxHosts(unsigned int)",
+  "name": "?SetMaxHosts@ConnectionManager@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::ConnectionManager *__hidden this, unsigned int)",
+  "rva": 1403312
+ },
+ {
+  "demangled": "public: bool GAME::ConnectionManager::IsConnectedToServer(void)",
+  "name": "?IsConnectedToServer@ConnectionManager@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::ConnectionManager *__hidden this)",
+  "rva": 1403344
+ },
+ {
+  "demangled": "public: virtual bool GAME::ConnectionManager::IsReadyForGameLoad(void)",
+  "name": "?IsReadyForGameLoad@ConnectionManager@GAME@@UEAA_NXZ",
+  "proto": "bool __fastcall(GAME::ConnectionManager *__hidden this)",
+  "rva": 1403360
+ },
+ {
+  "demangled": "public: virtual void GAME::ConnectionManager::Update(int)",
+  "name": "?Update@ConnectionManager@GAME@@UEAAXH@Z",
+  "proto": "void __fastcall(GAME::ConnectionManager *__hidden this, int)",
+  "rva": 1403392
+ },
+ {
+  "demangled": "protected: void GAME::ConnectionManager::UpdateFrameStats(bool)",
+  "name": "?UpdateFrameStats@ConnectionManager@GAME@@IEAAX_N@Z",
+  "proto": "void __fastcall(GAME::ConnectionManager *__hidden this, bool)",
+  "rva": 1404080
+ },
+ {
+  "demangled": "protected: void GAME::ConnectionManager::SubtractPacketCounts(class mem::map<enum GAME::PACKET_TYPE, struct GAME::NetPacketCounterEntry> const &, class mem::map<enum GAME::PACKET_TYPE, struct GAME::NetPacketCounterEntry> const &, class mem::map<enum GAME::PACKET_TYPE, struct GAME::NetPacketCounterEntry> &)",
+  "name": "?SubtractPacketCounts@ConnectionManager@GAME@@IEAAXAEBV?$map@W4PACKET_TYPE@GAME@@UNetPacketCounterEntry@2@@mem@@0AEAV34@@Z",
+  "rva": 1405056
+ },
+ {
+  "demangled": "protected: unsigned short GAME::ConnectionManager::GetNextEphemeralPort(int)const",
+  "name": "?GetNextEphemeralPort@ConnectionManager@GAME@@IEBAGH@Z",
+  "proto": "unsigned __int16 __fastcall(GAME::ConnectionManager *__hidden this, int)",
+  "rva": 1405808
+ },
+ {
+  "demangled": "public: virtual bool GAME::ConnectionManager::SendPacketToHost(class GAME::NetPacket &, int)",
+  "name": "?SendPacketToHost@ConnectionManager@GAME@@UEAA_NAEAVNetPacket@2@H@Z",
+  "proto": "bool __fastcall(GAME::ConnectionManager *__hidden this, struct GAME::NetPacket *, int)",
+  "rva": 1405840
+ },
+ {
+  "demangled": "public: virtual void GAME::ConnectionManager::FlushConnection(int)",
+  "name": "?FlushConnection@ConnectionManager@GAME@@UEAAXH@Z",
+  "proto": "void __fastcall(GAME::ConnectionManager *__hidden this, int)",
+  "rva": 1406400
+ },
+ {
+  "demangled": "public: bool GAME::ConnectionManager::IsSendOk(int, enum GAME::PACKET_CLASS)",
+  "name": "?IsSendOk@ConnectionManager@GAME@@QEAA_NHW4PACKET_CLASS@2@@Z",
+  "rva": 1406496
+ },
+ {
+  "demangled": "public: bool GAME::ConnectionManager::IsReceiveOk(int, enum GAME::PACKET_CLASS)",
+  "name": "?IsReceiveOk@ConnectionManager@GAME@@QEAA_NHW4PACKET_CLASS@2@@Z",
+  "rva": 1406608
+ },
+ {
+  "demangled": "public: enum GAME::PublicIPCheckState GAME::ConnectionManager::CheckPublicIP(class GAME::IPVNetworkAddress &, class GAME::IPVNetworkAddress &)",
+  "name": "?CheckPublicIP@ConnectionManager@GAME@@QEAA?AW4PublicIPCheckState@2@AEAVIPVNetworkAddress@2@0@Z",
+  "rva": 1406624
+ },
+ {
+  "demangled": "protected: bool GAME::ConnectionManager::SendControlPackets(class GAME::NetworkAddress const &, class GAME::NetPacket &)",
+  "name": "?SendControlPackets@ConnectionManager@GAME@@IEAA_NAEBVNetworkAddress@2@AEAVNetPacket@2@@Z",
+  "proto": "bool __fastcall(GAME::ConnectionManager *__hidden this, const struct GAME::NetworkAddress *, struct GAME::NetPacket *)",
+  "rva": 1406736
+ },
+ {
+  "demangled": "protected: bool GAME::ConnectionManager::SendControlPacket(class GAME::Socket *, class GAME::NetworkAddress const &, class GAME::NetPacket &)",
+  "name": "?SendControlPacket@ConnectionManager@GAME@@IEAA_NPEAVSocket@2@AEBVNetworkAddress@2@AEAVNetPacket@2@@Z",
+  "proto": "bool __fastcall(GAME::ConnectionManager *__hidden this, struct GAME::Socket *, const struct GAME::NetworkAddress *, struct GAME::NetPacket *)",
+  "rva": 1406928
+ },
+ {
+  "demangled": "protected: class GAME::NetPacket * GAME::ConnectionManager::ReceiveControlPacket(class GAME::Socket * &)",
+  "name": "?ReceiveControlPacket@ConnectionManager@GAME@@IEAAPEAVNetPacket@2@AEAPEAVSocket@2@@Z",
+  "proto": "struct GAME::NetPacket *__fastcall(GAME::ConnectionManager *__hidden this, struct GAME::Socket **)",
+  "rva": 1407232
+ },
+ {
+  "demangled": "public: class GAME::IPVNetworkAddress const & GAME::ConnectionManager::GetPublicIP(void)const",
+  "name": "?GetPublicIP@ConnectionManager@GAME@@QEBAAEBVIPVNetworkAddress@2@XZ",
+  "proto": "const struct GAME::IPVNetworkAddress *__fastcall(GAME::ConnectionManager *__hidden this)",
+  "rva": 1407424
+ },
+ {
+  "demangled": "public: int GAME::ConnectionManager::GetListeningPort(void)",
+  "name": "?GetListeningPort@ConnectionManager@GAME@@QEAAHXZ",
+  "proto": "__int64 __fastcall(GAME::ConnectionManager *__hidden this)",
+  "rva": 1407440
+ },
+ {
+  "demangled": "public: int GAME::ConnectionManager::GetLocalHostID(void)",
+  "name": "?GetLocalHostID@ConnectionManager@GAME@@QEAAHXZ",
+  "proto": "__int64 __fastcall(GAME::ConnectionManager *__hidden this)",
+  "rva": 1407456
+ },
+ {
+  "demangled": "public: int GAME::ConnectionManager::GetOfflineHostID(void)",
+  "name": "?GetOfflineHostID@ConnectionManager@GAME@@QEAAHXZ",
+  "proto": "__int64 __fastcall(GAME::ConnectionManager *__hidden this)",
+  "rva": 1407472
+ },
+ {
+  "demangled": "public: void GAME::ConnectionManager::FindLocalIP(void)",
+  "name": "?FindLocalIP@ConnectionManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ConnectionManager *__hidden this)",
+  "rva": 1407488
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::ConnectionManager::FindLocalHostName(void)",
+  "name": "?FindLocalHostName@ConnectionManager@GAME@@QEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 1407504
+ },
+ {
+  "demangled": "public: void GAME::ConnectionManager::EnableHeartbeat(bool)",
+  "name": "?EnableHeartbeat@ConnectionManager@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::ConnectionManager *__hidden this, bool)",
+  "rva": 1407776
+ },
+ {
+  "demangled": "public: virtual void GAME::ConnectionManager::DisconnectHost(int, char const *)",
+  "name": "?DisconnectHost@ConnectionManager@GAME@@UEAAXHPEBD@Z",
+  "proto": "void(GAME::ConnectionManager *__hidden this, int, const char *)",
+  "rva": 1407792
+ },
+ {
+  "demangled": "public: bool GAME::ConnectionManager::IsBanned(class mem::vector<unsigned int> const &)",
+  "name": "?IsBanned@ConnectionManager@GAME@@QEAA_NAEBV?$vector@I@mem@@@Z",
+  "rva": 1408752
+ },
+ {
+  "demangled": "public: bool GAME::ConnectionManager::IsInitialized(void)",
+  "name": "?IsInitialized@ConnectionManager@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::ConnectionManager *__hidden this)",
+  "rva": 1408768
+ },
+ {
+  "demangled": "public: void GAME::ConnectionManager::SetNetworkLogging(bool)",
+  "name": "?SetNetworkLogging@ConnectionManager@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::ConnectionManager *__hidden this, bool)",
+  "rva": 1408784
+ },
+ {
+  "demangled": "public: void GAME::ConnectionManager::SetNetworkStatisticsGathering(bool)",
+  "name": "?SetNetworkStatisticsGathering@ConnectionManager@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::ConnectionManager *__hidden this, bool)",
+  "rva": 1408992
+ },
+ {
+  "demangled": "public: struct GAME::NetworkFrameStats const & GAME::ConnectionManager::GetNetworkTotalFrameStats(void)const",
+  "name": "?GetNetworkTotalFrameStats@ConnectionManager@GAME@@QEBAAEBUNetworkFrameStats@2@XZ",
+  "proto": "const struct GAME::NetworkFrameStats *__fastcall(GAME::ConnectionManager *__hidden this)",
+  "rva": 1409088
+ },
+ {
+  "demangled": "protected: void GAME::ConnectionManager::SetEntityList(class GAME::NetworkEntityList *)",
+  "name": "?SetEntityList@ConnectionManager@GAME@@IEAAXPEAVNetworkEntityList@2@@Z",
+  "proto": "void __fastcall(GAME::ConnectionManager *__hidden this, struct GAME::NetworkEntityList *)",
+  "rva": 1409104
+ },
+ {
+  "demangled": "public: bool GAME::ConnectionManager::IsSocketErrorFatal(class mem::vector<int> const &)",
+  "name": "?IsSocketErrorFatal@ConnectionManager@GAME@@QEAA_NAEBV?$vector@H@mem@@@Z",
+  "rva": 1409168
+ },
+ {
+  "demangled": "public: bool GAME::ConnectionManager::IsHostConnected(int const &)",
+  "name": "?IsHostConnected@ConnectionManager@GAME@@QEAA_NAEBH@Z",
+  "proto": "bool __fastcall(GAME::ConnectionManager *__hidden this, const int *)",
+  "rva": 1409280
+ },
+ {
+  "demangled": "public: static class mem::vector<class GAME::NetworkAdapter> const & GAME::ConnectionManager::GetNetworkAdapters(int &)",
+  "name": "?GetNetworkAdapters@ConnectionManager@GAME@@SAAEBV?$vector@VNetworkAdapter@GAME@@@mem@@AEAH@Z",
+  "rva": 1409392
+ },
+ {
+  "demangled": "public: static void GAME::ConnectionManager::GetRecommendedNetworkAdapterAddress(class GAME::IPVNetworkAddress &)",
+  "name": "?GetRecommendedNetworkAdapterAddress@ConnectionManager@GAME@@SAXAEAVIPVNetworkAddress@2@@Z",
+  "proto": "void __fastcall(struct GAME::IPVNetworkAddress *)",
+  "rva": 1410976
+ },
+ {
+  "demangled": "public: class mem::vector<unsigned int> GAME::ConnectionManager::GetKeyHash(void)",
+  "name": "?GetKeyHash@ConnectionManager@GAME@@QEAA?AV?$vector@I@mem@@XZ",
+  "rva": 1411136
+ },
+ {
+  "demangled": "public: unsigned int GAME::ConnectionManager::GetPing(void)",
+  "name": "?GetPing@ConnectionManager@GAME@@QEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::ConnectionManager *__hidden this)",
+  "rva": 1412208
+ },
+ {
+  "demangled": "public: unsigned int GAME::ConnectionManager::GetPingForHost(int)",
+  "name": "?GetPingForHost@ConnectionManager@GAME@@QEAAIH@Z",
+  "proto": "unsigned int __fastcall(GAME::ConnectionManager *__hidden this, int)",
+  "rva": 1412240
+ },
+ {
+  "demangled": "protected: class GAME::NetworkConnection * GAME::ConnectionManager::ResetServerConnection(enum GAME::NetworkInfrastructureType)",
+  "name": "?ResetServerConnection@ConnectionManager@GAME@@IEAAPEAVNetworkConnection@2@W4NetworkInfrastructureType@2@@Z",
+  "rva": 1412352
+ },
+ {
+  "demangled": "public: GAME::StubConnectionManager::StubConnectionManager(void)",
+  "name": "??0StubConnectionManager@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::StubConnectionManager *__hidden this)",
+  "rva": 1413056
+ },
+ {
+  "demangled": "public: virtual GAME::StubConnectionManager::~StubConnectionManager(void)",
+  "name": "??1StubConnectionManager@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::StubConnectionManager *__hidden this)",
+  "rva": 1413232
+ },
+ {
+  "demangled": "public: virtual void GAME::StubConnectionManager::Update(int)",
+  "name": "?Update@StubConnectionManager@GAME@@UEAAXH@Z",
+  "proto": "void __fastcall(GAME::StubConnectionManager *__hidden this, int)",
+  "rva": 1413248
+ },
+ {
+  "demangled": "public: virtual void GAME::StubConnectionManager::Initialize(enum GAME::NetworkMode)",
+  "name": "?Initialize@StubConnectionManager@GAME@@UEAAXW4NetworkMode@2@@Z",
+  "rva": 1413264
+ },
+ {
+  "demangled": "public: GAME::ServerConnectionManager::ServerConnectionManager(void)",
+  "name": "??0ServerConnectionManager@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ServerConnectionManager *__hidden this)",
+  "rva": 1413280
+ },
+ {
+  "demangled": "public: virtual GAME::ServerConnectionManager::~ServerConnectionManager(void)",
+  "name": "??1ServerConnectionManager@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ServerConnectionManager *__hidden this)",
+  "rva": 1413520
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerConnectionManager::Initialize(enum GAME::NetworkMode)",
+  "name": "?Initialize@ServerConnectionManager@GAME@@UEAAXW4NetworkMode@2@@Z",
+  "rva": 1413696
+ },
+ {
+  "demangled": "public: virtual bool GAME::ServerConnectionManager::Shutdown(void)",
+  "name": "?Shutdown@ServerConnectionManager@GAME@@UEAA_NXZ",
+  "proto": "bool __fastcall(GAME::ServerConnectionManager *__hidden this)",
+  "rva": 1414416
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerConnectionManager::GlobalEnableNetwork(void)",
+  "name": "?GlobalEnableNetwork@ServerConnectionManager@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ServerConnectionManager *__hidden this)",
+  "rva": 1414608
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerConnectionManager::InitializeControlSocket(void)",
+  "name": "?InitializeControlSocket@ServerConnectionManager@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ServerConnectionManager *__hidden this)",
+  "rva": 1414720
+ },
+ {
+  "demangled": "protected: virtual bool GAME::ServerConnectionManager::StartInternet(void)",
+  "name": "?StartInternet@ServerConnectionManager@GAME@@MEAA_NXZ",
+  "proto": "bool __fastcall(GAME::ServerConnectionManager *__hidden this)",
+  "rva": 1417152
+ },
+ {
+  "demangled": "public: virtual bool GAME::ServerConnectionManager::ConnectToLoopback(void)",
+  "name": "?ConnectToLoopback@ServerConnectionManager@GAME@@UEAA_NXZ",
+  "proto": "bool __fastcall(GAME::ServerConnectionManager *__hidden this)",
+  "rva": 1417936
+ },
+ {
+  "demangled": "public: virtual bool GAME::ServerConnectionManager::ConnectToLANServer(class GAME::IPVNetworkAddress const &, unsigned short)",
+  "name": "?ConnectToLANServer@ServerConnectionManager@GAME@@UEAA_NAEBVIPVNetworkAddress@2@G@Z",
+  "proto": "bool __fastcall(GAME::ServerConnectionManager *__hidden this, const struct GAME::IPVNetworkAddress *, unsigned __int16)",
+  "rva": 1418432
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerConnectionManager::DisconnectFromServer(void)",
+  "name": "?DisconnectFromServer@ServerConnectionManager@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ServerConnectionManager *__hidden this)",
+  "rva": 1419152
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerConnectionManager::DisconnectHost(int, char const *)",
+  "name": "?DisconnectHost@ServerConnectionManager@GAME@@UEAAXHPEBD@Z",
+  "proto": "void __fastcall(GAME::ServerConnectionManager *__hidden this, int, const char *)",
+  "rva": 1419200
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerConnectionManager::Update(int)",
+  "name": "?Update@ServerConnectionManager@GAME@@UEAAXH@Z",
+  "proto": "void __fastcall(GAME::ServerConnectionManager *__hidden this, int)",
+  "rva": 1419296
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerConnectionManager::HandlePacket(class GAME::NetPacket *)",
+  "name": "?HandlePacket@ServerConnectionManager@GAME@@UEAAXPEAVNetPacket@2@@Z",
+  "proto": "void __fastcall(GAME::ServerConnectionManager *__hidden this, struct GAME::NetPacket *)",
+  "rva": 1421344
+ },
+ {
+  "demangled": "private: void GAME::ServerConnectionManager::HandleControlSocketPacket(class GAME::Socket *, class GAME::NetPacket *)",
+  "name": "?HandleControlSocketPacket@ServerConnectionManager@GAME@@AEAAXPEAVSocket@2@PEAVNetPacket@2@@Z",
+  "proto": "void __fastcall(GAME::ServerConnectionManager *__hidden this, struct GAME::Socket *, struct GAME::NetPacket *)",
+  "rva": 1421872
+ },
+ {
+  "demangled": "private: int GAME::ServerConnectionManager::CreateNewConnection(class GAME::NetworkConnection *, class GAME::NetworkAddress const *, class GAME::NetworkAddress const *, int)",
+  "name": "?CreateNewConnection@ServerConnectionManager@GAME@@AEAAHPEAVNetworkConnection@2@PEBVNetworkAddress@2@1H@Z",
+  "proto": "__int64 __fastcall(GAME::ServerConnectionManager *__hidden this, struct GAME::NetworkConnection *, const struct GAME::NetworkAddress *, const struct GAME::NetworkAddress *, int)",
+  "rva": 1423088
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerConnectionManager::RemoveEntity(int, unsigned int)",
+  "name": "?RemoveEntity@ServerConnectionManager@GAME@@UEAAXHI@Z",
+  "proto": "void __fastcall(GAME::ServerConnectionManager *__hidden this, int, unsigned int)",
+  "rva": 1423552
+ },
+ {
+  "demangled": "public: void GAME::ServerConnectionManager::SetClientTagHasAuthKey(int, class mem::vector<unsigned char> const &)",
+  "name": "?SetClientTagHasAuthKey@ServerConnectionManager@GAME@@QEAAXHAEBV?$vector@E@mem@@@Z",
+  "rva": 1423664
+ },
+ {
+  "demangled": "public: bool GAME::ServerConnectionManager::GetClientTagHasAuthKey(int, class mem::vector<unsigned char> &)const",
+  "name": "?GetClientTagHasAuthKey@ServerConnectionManager@GAME@@QEBA_NHAEAV?$vector@E@mem@@@Z",
+  "rva": 1423936
+ },
+ {
+  "demangled": "public: virtual bool GAME::ServerConnectionManager::SendPacket(class GAME::NetPacket &)",
+  "name": "?SendPacket@ServerConnectionManager@GAME@@UEAA_NAEAVNetPacket@2@@Z",
+  "proto": "bool __fastcall(GAME::ServerConnectionManager *__hidden this, struct GAME::NetPacket *)",
+  "rva": 1424176
+ },
+ {
+  "demangled": "public: virtual bool GAME::ServerConnectionManager::SendPacketToHost(class GAME::NetPacket &, int)",
+  "name": "?SendPacketToHost@ServerConnectionManager@GAME@@UEAA_NAEAVNetPacket@2@H@Z",
+  "proto": "bool __fastcall(GAME::ServerConnectionManager *__hidden this, struct GAME::NetPacket *, int)",
+  "rva": 1424304
+ },
+ {
+  "demangled": "public: virtual bool GAME::ServerConnectionManager::SendPacketToServer(class GAME::NetPacket &)",
+  "name": "?SendPacketToServer@ServerConnectionManager@GAME@@UEAA_NAEAVNetPacket@2@@Z",
+  "proto": "bool __fastcall(GAME::ServerConnectionManager *__hidden this, struct GAME::NetPacket *)",
+  "rva": 1424400
+ },
+ {
+  "demangled": "public: virtual bool GAME::ServerConnectionManager::SendPacketToGroup(class GAME::NetPacket &, class mem::vector<unsigned int> const &)",
+  "name": "?SendPacketToGroup@ServerConnectionManager@GAME@@UEAA_NAEAVNetPacket@2@AEBV?$vector@I@mem@@@Z",
+  "rva": 1424608
+ },
+ {
+  "demangled": "public: virtual bool GAME::ServerConnectionManager::SendPacketExcluding(int, class GAME::NetPacket &)",
+  "name": "?SendPacketExcluding@ServerConnectionManager@GAME@@UEAA_NHAEAVNetPacket@2@@Z",
+  "proto": "bool __fastcall(GAME::ServerConnectionManager *__hidden this, int, struct GAME::NetPacket *)",
+  "rva": 1424752
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerConnectionManager::DumpHostTable(void)",
+  "name": "?DumpHostTable@ServerConnectionManager@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ServerConnectionManager *__hidden this)",
+  "rva": 1424896
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerConnectionManager::DumpStats(void)",
+  "name": "?DumpStats@ServerConnectionManager@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ServerConnectionManager *__hidden this)",
+  "rva": 1425824
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerConnectionManager::DumpStatsToString(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &)",
+  "name": "?DumpStatsToString@ServerConnectionManager@GAME@@UEAAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1426240
+ },
+ {
+  "demangled": "protected: class GAME::NetworkAddressResolver * GAME::ServerConnectionManager::CreateAddressResolver(enum GAME::NetworkInfrastructureType, enum GAME::NetworkMode)",
+  "name": "?CreateAddressResolver@ServerConnectionManager@GAME@@IEAAPEAVNetworkAddressResolver@2@W4NetworkInfrastructureType@2@W4NetworkMode@2@@Z",
+  "rva": 1426688
+ },
+ {
+  "demangled": "public: GAME::ClientConnectionManager::ClientConnectionManager(void)",
+  "name": "??0ClientConnectionManager@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ClientConnectionManager *__hidden this)",
+  "rva": 1426896
+ },
+ {
+  "demangled": "public: virtual GAME::ClientConnectionManager::~ClientConnectionManager(void)",
+  "name": "??1ClientConnectionManager@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ClientConnectionManager *__hidden this)",
+  "rva": 1427168
+ },
+ {
+  "demangled": "public: virtual void GAME::ClientConnectionManager::Initialize(enum GAME::NetworkMode)",
+  "name": "?Initialize@ClientConnectionManager@GAME@@UEAAXW4NetworkMode@2@@Z",
+  "rva": 1427264
+ },
+ {
+  "demangled": "public: virtual bool GAME::ClientConnectionManager::Shutdown(void)",
+  "name": "?Shutdown@ClientConnectionManager@GAME@@UEAA_NXZ",
+  "proto": "bool __fastcall(GAME::ClientConnectionManager *__hidden this)",
+  "rva": 1427504
+ },
+ {
+  "demangled": "protected: virtual void GAME::ClientConnectionManager::InitializeControlSocket(void)",
+  "name": "?InitializeControlSocket@ClientConnectionManager@GAME@@MEAAXXZ",
+  "proto": "void __fastcall(GAME::ClientConnectionManager *__hidden this)",
+  "rva": 1427648
+ },
+ {
+  "demangled": "protected: virtual bool GAME::ClientConnectionManager::StartInternet(void)",
+  "name": "?StartInternet@ClientConnectionManager@GAME@@MEAA_NXZ",
+  "proto": "bool __fastcall(GAME::ClientConnectionManager *__hidden this)",
+  "rva": 1429840
+ },
+ {
+  "demangled": "public: virtual void GAME::ClientConnectionManager::Update(int)",
+  "name": "?Update@ClientConnectionManager@GAME@@UEAAXH@Z",
+  "proto": "void __fastcall(GAME::ClientConnectionManager *__hidden this, int)",
+  "rva": 1430080
+ },
+ {
+  "demangled": "public: virtual void GAME::ClientConnectionManager::HandlePacket(class GAME::NetPacket *)",
+  "name": "?HandlePacket@ClientConnectionManager@GAME@@UEAAXPEAVNetPacket@2@@Z",
+  "proto": "void __fastcall(GAME::ClientConnectionManager *__hidden this, struct GAME::NetPacket *)",
+  "rva": 1431088
+ },
+ {
+  "demangled": "private: void GAME::ClientConnectionManager::HandleControlSocketPacket(class GAME::Socket *, class GAME::NetPacket *)",
+  "name": "?HandleControlSocketPacket@ClientConnectionManager@GAME@@AEAAXPEAVSocket@2@PEAVNetPacket@2@@Z",
+  "proto": "void __fastcall(GAME::ClientConnectionManager *__hidden this, struct GAME::Socket *, struct GAME::NetPacket *)",
+  "rva": 1431680
+ },
+ {
+  "demangled": "public: virtual bool GAME::ClientConnectionManager::SendPacket(class GAME::NetPacket &)",
+  "name": "?SendPacket@ClientConnectionManager@GAME@@UEAA_NAEAVNetPacket@2@@Z",
+  "proto": "bool __fastcall(GAME::ClientConnectionManager *__hidden this, struct GAME::NetPacket *)",
+  "rva": 1433024
+ },
+ {
+  "demangled": "public: virtual bool GAME::ClientConnectionManager::SendPacketToServer(class GAME::NetPacket &)",
+  "name": "?SendPacketToServer@ClientConnectionManager@GAME@@UEAA_NAEAVNetPacket@2@@Z",
+  "proto": "bool __fastcall(GAME::ClientConnectionManager *__hidden this, struct GAME::NetPacket *)",
+  "rva": 1433248
+ },
+ {
+  "demangled": "public: virtual void GAME::ClientConnectionManager::FindLANServer(void)",
+  "name": "?FindLANServer@ClientConnectionManager@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ClientConnectionManager *__hidden this)",
+  "rva": 1433264
+ },
+ {
+  "demangled": "public: virtual void GAME::ClientConnectionManager::PingServer(class GAME::IPVNetworkAddress const &)",
+  "name": "?PingServer@ClientConnectionManager@GAME@@UEAAXAEBVIPVNetworkAddress@2@@Z",
+  "proto": "void __fastcall(GAME::ClientConnectionManager *__hidden this, const struct GAME::IPVNetworkAddress *)",
+  "rva": 1434256
+ },
+ {
+  "demangled": "public: virtual bool GAME::ClientConnectionManager::ConnectToLANServer(class GAME::IPVNetworkAddress const &, class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &)",
+  "name": "?ConnectToLANServer@ClientConnectionManager@GAME@@UEAA_NAEBVIPVNetworkAddress@2@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 1434576
+ },
+ {
+  "demangled": "public: virtual bool GAME::ClientConnectionManager::ConnectToInternetHost(struct GAME::ServerInfo *, class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &)",
+  "name": "?ConnectToInternetHost@ClientConnectionManager@GAME@@UEAA_NPEAUServerInfo@2@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 1435296
+ },
+ {
+  "demangled": "public: virtual void GAME::ClientConnectionManager::DisconnectFromServer(void)",
+  "name": "?DisconnectFromServer@ClientConnectionManager@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ClientConnectionManager *__hidden this)",
+  "rva": 1436592
+ },
+ {
+  "demangled": "protected: class GAME::NetworkAddressResolver * GAME::ClientConnectionManager::CreateAddressResolver(enum GAME::NetworkInfrastructureType, enum GAME::NetworkMode, class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &)",
+  "name": "?CreateAddressResolver@ClientConnectionManager@GAME@@IEAAPEAVNetworkAddressResolver@2@W4NetworkInfrastructureType@2@W4NetworkMode@2@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 1436976
+ },
+ {
+  "demangled": "public: virtual void GAME::ClientConnectionManager::ConnectionAttemptAborted(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?ConnectionAttemptAborted@ClientConnectionManager@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1437104
+ },
+ {
+  "demangled": "public: class GAME::NetworkServerBrowser & GAME::ClientConnectionManager::GetServerBrowser(void)",
+  "name": "?GetServerBrowser@ClientConnectionManager@GAME@@QEAAAEAVNetworkServerBrowser@2@XZ",
+  "proto": "struct GAME::NetworkServerBrowser *__fastcall(GAME::ClientConnectionManager *__hidden this)",
+  "rva": 1437248
+ },
+ {
+  "demangled": "public: virtual void GAME::ClientConnectionManager::DumpHostTable(void)",
+  "name": "?DumpHostTable@ClientConnectionManager@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ClientConnectionManager *__hidden this)",
+  "rva": 1437264
+ },
+ {
+  "demangled": "public: virtual void GAME::ClientConnectionManager::DumpStats(void)",
+  "name": "?DumpStats@ClientConnectionManager@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ClientConnectionManager *__hidden this)",
+  "rva": 1437696
+ },
+ {
+  "demangled": "public: virtual void GAME::ClientConnectionManager::DumpStatsToString(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &)",
+  "name": "?DumpStatsToString@ClientConnectionManager@GAME@@UEAAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1437824
+ },
+ {
+  "demangled": "public: unsigned int GAME::ClientConnectionManager::GetPing(void)",
+  "name": "?GetPing@ClientConnectionManager@GAME@@QEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::ClientConnectionManager *__hidden this)",
+  "rva": 1437984
+ },
+ {
+  "demangled": "public: GAME::NetworkEntityList::NetworkEntityList(void)",
+  "name": "??0NetworkEntityList@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::NetworkEntityList *__hidden this)",
+  "rva": 1457696
+ },
+ {
+  "demangled": "public: virtual GAME::NetworkEntityList::~NetworkEntityList(void)",
+  "name": "??1NetworkEntityList@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::NetworkEntityList *__hidden this)",
+  "rva": 1457760
+ },
+ {
+  "demangled": "public: virtual void GAME::NetworkEntityList::CreateNewClient(int)",
+  "name": "?CreateNewClient@NetworkEntityList@GAME@@UEAAXH@Z",
+  "proto": "void __fastcall(GAME::NetworkEntityList *__hidden this, int)",
+  "rva": 1458288
+ },
+ {
+  "demangled": "public: virtual void GAME::NetworkEntityList::ActivateClient(int)",
+  "name": "?ActivateClient@NetworkEntityList@GAME@@UEAAXH@Z",
+  "proto": "void __fastcall(GAME::NetworkEntityList *__hidden this, int)",
+  "rva": 1458528
+ },
+ {
+  "demangled": "public: bool GAME::NetworkEntityList::IsClientActive(int)",
+  "name": "?IsClientActive@NetworkEntityList@GAME@@QEAA_NH@Z",
+  "proto": "bool __fastcall(GAME::NetworkEntityList *__hidden this, int)",
+  "rva": 1458560
+ },
+ {
+  "demangled": "public: virtual struct GAME::FrustumEntry * GAME::NetworkEntityList::GetClient(int)",
+  "name": "?GetClient@NetworkEntityList@GAME@@UEAAPEAUFrustumEntry@2@H@Z",
+  "proto": "struct GAME::FrustumEntry *__fastcall(GAME::NetworkEntityList *__hidden this, int)",
+  "rva": 1458592
+ },
+ {
+  "demangled": "public: struct GAME::FrustumEntry * GAME::NetworkEntityList::GetClientByIndex(unsigned int)const",
+  "name": "?GetClientByIndex@NetworkEntityList@GAME@@QEBAPEAUFrustumEntry@2@I@Z",
+  "proto": "struct GAME::FrustumEntry *__fastcall(GAME::NetworkEntityList *__hidden this, unsigned int)",
+  "rva": 1458672
+ },
+ {
+  "demangled": "public: unsigned int GAME::NetworkEntityList::GetNumClients(void)const",
+  "name": "?GetNumClients@NetworkEntityList@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::NetworkEntityList *__hidden this)",
+  "rva": 1458688
+ },
+ {
+  "demangled": "public: virtual void GAME::NetworkEntityList::RemoveClient(int)",
+  "name": "?RemoveClient@NetworkEntityList@GAME@@UEAAXH@Z",
+  "proto": "void __fastcall(GAME::NetworkEntityList *__hidden this, int)",
+  "rva": 1458704
+ },
+ {
+  "demangled": "public: virtual void GAME::NetworkEntityList::RemoveAllClients(void)",
+  "name": "?RemoveAllClients@NetworkEntityList@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::NetworkEntityList *__hidden this)",
+  "rva": 1458896
+ },
+ {
+  "demangled": "public: virtual void GAME::NetworkEntityList::AddEntity(int, class GAME::Entity *, int)",
+  "name": "?AddEntity@NetworkEntityList@GAME@@UEAAXHPEAVEntity@2@H@Z",
+  "proto": "void __fastcall(GAME::NetworkEntityList *__hidden this, int, struct GAME::Entity *, int)",
+  "rva": 1459072
+ },
+ {
+  "demangled": "public: virtual void GAME::NetworkEntityList::RemoveEntity(int, class GAME::Entity *)",
+  "name": "?RemoveEntity@NetworkEntityList@GAME@@UEAAXHPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::NetworkEntityList *__hidden this, int, struct GAME::Entity *)",
+  "rva": 1459440
+ },
+ {
+  "demangled": "public: virtual void GAME::NetworkEntityList::RemoveEntityFromAllClients(class GAME::Entity *)",
+  "name": "?RemoveEntityFromAllClients@NetworkEntityList@GAME@@UEAAXPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::NetworkEntityList *__hidden this, struct GAME::Entity *)",
+  "rva": 1459648
+ },
+ {
+  "demangled": "public: virtual bool GAME::NetworkEntityList::IsEntityExistOnClient(int, class GAME::Entity *)",
+  "name": "?IsEntityExistOnClient@NetworkEntityList@GAME@@UEAA_NHPEAVEntity@2@@Z",
+  "proto": "bool __fastcall(GAME::NetworkEntityList *__hidden this, int, struct GAME::Entity *)",
+  "rva": 1459856
+ },
+ {
+  "demangled": "public: virtual bool GAME::NetworkEntityList::DoesEntityExistOnAnyClient(class GAME::Entity *)",
+  "name": "?DoesEntityExistOnAnyClient@NetworkEntityList@GAME@@UEAA_NPEAVEntity@2@@Z",
+  "proto": "bool __fastcall(GAME::NetworkEntityList *__hidden this, struct GAME::Entity *)",
+  "rva": 1459968
+ },
+ {
+  "demangled": "public: virtual void GAME::NetworkEntityList::RemoveTimeout(int, class GAME::Entity *)",
+  "name": "?RemoveTimeout@NetworkEntityList@GAME@@UEAAXHPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::NetworkEntityList *__hidden this, int, struct GAME::Entity *)",
+  "rva": 1460128
+ },
+ {
+  "demangled": "public: void GAME::NetworkEntityList::DebugValidateClient(int, class mem::vector<unsigned int> const *)",
+  "name": "?DebugValidateClient@NetworkEntityList@GAME@@QEAAXHPEBV?$vector@I@mem@@@Z",
+  "rva": 1464608
+ },
+ {
+  "demangled": "protected: void GAME::NetworkEntityList::DebugDumpDiscrepancies(int)",
+  "name": "?DebugDumpDiscrepancies@NetworkEntityList@GAME@@IEAAXH@Z",
+  "proto": "void __fastcall(GAME::NetworkEntityList *__hidden this, int)",
+  "rva": 1464672
+ },
+ {
+  "demangled": "public: unsigned int GAME::NetworkEntityList::TestListValidity(void)",
+  "name": "?TestListValidity@NetworkEntityList@GAME@@QEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::NetworkEntityList *__hidden this)",
+  "rva": 1466480
+ },
+ {
+  "demangled": "public: GAME::ServerEntityList::ServerEntityList(void)",
+  "name": "??0ServerEntityList@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ServerEntityList *__hidden this)",
+  "rva": 1466816
+ },
+ {
+  "demangled": "public: virtual GAME::ServerEntityList::~ServerEntityList(void)",
+  "name": "??1ServerEntityList@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ServerEntityList *__hidden this)",
+  "rva": 1466992
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerEntityList::CreateNewClient(int)",
+  "name": "?CreateNewClient@ServerEntityList@GAME@@UEAAXH@Z",
+  "proto": "void __fastcall(GAME::ServerEntityList *__hidden this, int)",
+  "rva": 1467040
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerEntityList::Update(int)",
+  "name": "?Update@ServerEntityList@GAME@@UEAAXH@Z",
+  "proto": "void __fastcall(GAME::ServerEntityList *__hidden this, int)",
+  "rva": 1467072
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerEntityList::AddEntityToAllClients(class GAME::Entity *)",
+  "name": "?AddEntityToAllClients@ServerEntityList@GAME@@UEAAXPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::ServerEntityList *__hidden this, struct GAME::Entity *)",
+  "rva": 1468096
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerEntityList::HandleCreatedEntity(class GAME::Entity *)",
+  "name": "?HandleCreatedEntity@ServerEntityList@GAME@@UEAAXPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::ServerEntityList *__hidden this, struct GAME::Entity *)",
+  "rva": 1468208
+ },
+ {
+  "demangled": "private: void GAME::ServerEntityList::PadTimeout(void)",
+  "name": "?PadTimeout@ServerEntityList@GAME@@AEAAXXZ",
+  "proto": "void __fastcall(GAME::ServerEntityList *__hidden this)",
+  "rva": 1468880
+ },
+ {
+  "demangled": "public: GAME::ClientEntityList::ClientEntityList(void)",
+  "name": "??0ClientEntityList@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ClientEntityList *__hidden this)",
+  "rva": 1468976
+ },
+ {
+  "demangled": "public: virtual GAME::ClientEntityList::~ClientEntityList(void)",
+  "name": "??1ClientEntityList@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ClientEntityList *__hidden this)",
+  "rva": 1469040
+ },
+ {
+  "demangled": "public: virtual void GAME::ClientEntityList::AddEntity(int, class GAME::Entity *, int)",
+  "name": "?AddEntity@ClientEntityList@GAME@@UEAAXHPEAVEntity@2@H@Z",
+  "proto": "void(GAME::ClientEntityList *__hidden this, int, struct GAME::Entity *, int)",
+  "rva": 1469056
+ },
+ {
+  "demangled": "public: virtual void GAME::ClientEntityList::RemoveEntity(int, class GAME::Entity *)",
+  "name": "?RemoveEntity@ClientEntityList@GAME@@UEAAXHPEAVEntity@2@@Z",
+  "proto": "void(GAME::ClientEntityList *__hidden this, int, struct GAME::Entity *)",
+  "rva": 1469104
+ },
+ {
+  "demangled": "public: virtual void GAME::ClientEntityList::RemoveEntityFromAllClients(class GAME::Entity *)",
+  "name": "?RemoveEntityFromAllClients@ClientEntityList@GAME@@UEAAXPEAVEntity@2@@Z",
+  "proto": "void(GAME::ClientEntityList *__hidden this, struct GAME::Entity *)",
+  "rva": 1469184
+ },
+ {
+  "demangled": "public: virtual void GAME::ClientEntityList::HandleCreatedEntity(class GAME::Entity *)",
+  "name": "?HandleCreatedEntity@ClientEntityList@GAME@@UEAAXPEAVEntity@2@@Z",
+  "proto": "void __fastcall(GAME::ClientEntityList *__hidden this, struct GAME::Entity *)",
+  "rva": 1469248
+ },
+ {
+  "demangled": "public: GAME::NetworkRateCounter::NetworkRateCounter(unsigned int)",
+  "name": "??0NetworkRateCounter@GAME@@QEAA@I@Z",
+  "proto": "__int64 __fastcall(GAME::NetworkRateCounter *__hidden this, unsigned int)",
+  "rva": 1473504
+ },
+ {
+  "demangled": "public: virtual GAME::NetworkRateCounter::~NetworkRateCounter(void)",
+  "name": "??1NetworkRateCounter@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::NetworkRateCounter *__hidden this)",
+  "rva": 1473632
+ },
+ {
+  "demangled": "public: void GAME::NetworkRateCounter::ProcessPacket(unsigned long)",
+  "name": "?ProcessPacket@NetworkRateCounter@GAME@@QEAAXK@Z",
+  "proto": "void __fastcall(GAME::NetworkRateCounter *__hidden this, unsigned int)",
+  "rva": 1473696
+ },
+ {
+  "demangled": "public: unsigned long GAME::NetworkRateCounter::GetRate(void)",
+  "name": "?GetRate@NetworkRateCounter@GAME@@QEAAKXZ",
+  "proto": "unsigned int __fastcall(GAME::NetworkRateCounter *__hidden this)",
+  "rva": 1474016
+ },
+ {
+  "demangled": "public: GAME::NetworkLinkStats::NetworkLinkStats(void)",
+  "name": "??0NetworkLinkStats@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::NetworkLinkStats *__hidden this)",
+  "rva": 1474080
+ },
+ {
+  "demangled": "public: virtual GAME::NetworkLinkStats::~NetworkLinkStats(void)",
+  "name": "??1NetworkLinkStats@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::NetworkLinkStats *__hidden this)",
+  "rva": 1474512
+ },
+ {
+  "demangled": "public: void GAME::NetworkLinkStats::ProcessReceive(class GAME::NetPacket &)",
+  "name": "?ProcessReceive@NetworkLinkStats@GAME@@QEAAXAEAVNetPacket@2@@Z",
+  "proto": "void __fastcall(GAME::NetworkLinkStats *__hidden this, struct GAME::NetPacket *)",
+  "rva": 1475008
+ },
+ {
+  "demangled": "public: void GAME::NetworkLinkStats::LogRetransmitRequest(int)",
+  "name": "?LogRetransmitRequest@NetworkLinkStats@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::NetworkLinkStats *__hidden this, int)",
+  "rva": 1475648
+ },
+ {
+  "demangled": "public: void GAME::NetworkLinkStats::LogDuplicatePacketReceived(int)",
+  "name": "?LogDuplicatePacketReceived@NetworkLinkStats@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::NetworkLinkStats *__hidden this, int)",
+  "rva": 1475664
+ },
+ {
+  "demangled": "public: void GAME::NetworkLinkStats::ProcessTransmit(class GAME::NetPacket &)",
+  "name": "?ProcessTransmit@NetworkLinkStats@GAME@@QEAAXAEAVNetPacket@2@@Z",
+  "proto": "void __fastcall(GAME::NetworkLinkStats *__hidden this, struct GAME::NetPacket *)",
+  "rva": 1475680
+ },
+ {
+  "demangled": "public: void GAME::NetworkLinkStats::LogRetransmit(int)",
+  "name": "?LogRetransmit@NetworkLinkStats@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::NetworkLinkStats *__hidden this, int)",
+  "rva": 1476336
+ },
+ {
+  "demangled": "public: void GAME::NetworkLinkStats::DumpStats(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?DumpStats@NetworkLinkStats@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1476352
+ },
+ {
+  "demangled": "public: void GAME::NetworkLinkStats::DumpStatsToString(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &, bool)",
+  "name": "?DumpStatsToString@NetworkLinkStats@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV34@_N@Z",
+  "rva": 1478864
+ },
+ {
+  "demangled": "public: void GAME::NetworkLinkStats::AddTransmitPacketCounts(class mem::map<enum GAME::PACKET_TYPE, struct GAME::NetPacketCounterEntry> &)const",
+  "name": "?AddTransmitPacketCounts@NetworkLinkStats@GAME@@QEBAXAEAV?$map@W4PACKET_TYPE@GAME@@UNetPacketCounterEntry@2@@mem@@@Z",
+  "rva": 1482336
+ },
+ {
+  "demangled": "public: void GAME::NetworkLinkStats::AddReceivePacketCounts(class mem::map<enum GAME::PACKET_TYPE, struct GAME::NetPacketCounterEntry> &)const",
+  "name": "?AddReceivePacketCounts@NetworkLinkStats@GAME@@QEBAXAEAV?$map@W4PACKET_TYPE@GAME@@UNetPacketCounterEntry@2@@mem@@@Z",
+  "rva": 1482352
+ },
+ {
+  "demangled": "private: void GAME::NetworkLinkStats::AddPacketCounts(class mem::map<enum GAME::PACKET_TYPE, struct GAME::NetPacketCounterEntry> &, class mem::map<enum GAME::PACKET_TYPE, struct GAME::NetPacketCounterEntry> const &)const",
+  "name": "?AddPacketCounts@NetworkLinkStats@GAME@@AEBAXAEAV?$map@W4PACKET_TYPE@GAME@@UNetPacketCounterEntry@2@@mem@@AEBV34@@Z",
+  "rva": 1482368
+ },
+ {
+  "demangled": "private: void GAME::NetworkLinkStats::InsertField(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &, int)",
+  "name": "?InsertField@NetworkLinkStats@GAME@@AEAAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H@Z",
+  "rva": 1482688
+ },
+ {
+  "demangled": "private: void GAME::NetworkLinkStats::InsertField(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &, char const *)",
+  "name": "?InsertField@NetworkLinkStats@GAME@@AEAAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBD@Z",
+  "rva": 1482800
+ },
+ {
+  "demangled": "private: void GAME::NetworkLinkStats::InsertField(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?InsertField@NetworkLinkStats@GAME@@AEAAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV34@@Z",
+  "rva": 1482880
+ },
+ {
+  "demangled": "private: void GAME::NetworkLinkStats::InsertField(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &, char const *, int)",
+  "name": "?InsertField@NetworkLinkStats@GAME@@AEAAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBDH@Z",
+  "rva": 1482960
+ },
+ {
+  "demangled": "private: unsigned int GAME::NetworkLinkStats::SafeDivide(unsigned int, unsigned int)",
+  "name": "?SafeDivide@NetworkLinkStats@GAME@@AEAAIII@Z",
+  "proto": "unsigned int __fastcall(GAME::NetworkLinkStats *__hidden this, unsigned int, unsigned int)",
+  "rva": 1483136
+ },
+ {
+  "demangled": "public: void GAME::NetworkLinkStats::LogSocketError(int)",
+  "name": "?LogSocketError@NetworkLinkStats@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::NetworkLinkStats *__hidden this, int)",
+  "rva": 1483152
+ },
+ {
+  "demangled": "public: GAME::ObjectInteractionPacket::ObjectInteractionPacket(enum GAME::PACKET_TYPE)",
+  "name": "??0ObjectInteractionPacket@GAME@@QEAA@W4PACKET_TYPE@1@@Z",
+  "rva": 1484672
+ },
+ {
+  "demangled": "public: virtual GAME::ObjectInteractionPacket::~ObjectInteractionPacket(void)",
+  "name": "??1ObjectInteractionPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ObjectInteractionPacket *__hidden this)",
+  "rva": 1484736
+ },
+ {
+  "demangled": "public: virtual bool GAME::ObjectInteractionPacket::CheckObjects(int)",
+  "name": "?CheckObjects@ObjectInteractionPacket@GAME@@UEAA_NH@Z",
+  "proto": "bool __fastcall(GAME::ObjectInteractionPacket *__hidden this, int)",
+  "rva": 1484848
+ },
+ {
+  "demangled": "public: virtual void GAME::ObjectInteractionPacket::FinishObjectProcessing(void)",
+  "name": "?FinishObjectProcessing@ObjectInteractionPacket@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ObjectInteractionPacket *__hidden this)",
+  "rva": 1485232
+ },
+ {
+  "demangled": "public: void GAME::ObjectInteractionPacket::RegisterId(class GAME::SmartObjectId *)",
+  "name": "?RegisterId@ObjectInteractionPacket@GAME@@QEAAXPEAVSmartObjectId@2@@Z",
+  "proto": "void __fastcall(GAME::ObjectInteractionPacket *__hidden this, struct GAME::SmartObjectId *)",
+  "rva": 1485344
+ },
+ {
+  "demangled": "public: GAME::ObjectContainerPacket::ObjectContainerPacket(enum GAME::PACKET_TYPE)",
+  "name": "??0ObjectContainerPacket@GAME@@QEAA@W4PACKET_TYPE@1@@Z",
+  "rva": 1485376
+ },
+ {
+  "demangled": "public: virtual GAME::ObjectContainerPacket::~ObjectContainerPacket(void)",
+  "name": "??1ObjectContainerPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ObjectContainerPacket *__hidden this)",
+  "rva": 1485440
+ },
+ {
+  "demangled": "public: GAME::NetPacketHeader::NetPacketHeader(void)",
+  "name": "??0NetPacketHeader@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::NetPacketHeader *__hidden this)",
+  "rva": 1485456
+ },
+ {
+  "demangled": "public: GAME::NetPacketHeader::~NetPacketHeader(void)",
+  "name": "??1NetPacketHeader@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::NetPacketHeader *__hidden this)",
+  "rva": 1485536
+ },
+ {
+  "demangled": "public: void GAME::NetPacketHeader::Deserialize(unsigned char const *)",
+  "name": "?Deserialize@NetPacketHeader@GAME@@QEAAXPEBE@Z",
+  "proto": "void __fastcall(GAME::NetPacketHeader *__hidden this, const unsigned __int8 *)",
+  "rva": 1485584
+ },
+ {
+  "demangled": "public: unsigned char const * GAME::NetPacketHeader::Serialize(bool)",
+  "name": "?Serialize@NetPacketHeader@GAME@@QEAAPEBE_N@Z",
+  "proto": "const unsigned __int8 *__fastcall(GAME::NetPacketHeader *__hidden this, bool)",
+  "rva": 1485696
+ },
+ {
+  "demangled": "public: GAME::NetPacket::NetPacket(enum GAME::PACKET_TYPE)",
+  "name": "??0NetPacket@GAME@@QEAA@W4PACKET_TYPE@1@@Z",
+  "rva": 1485824
+ },
+ {
+  "demangled": "public: virtual GAME::NetPacket::~NetPacket(void)",
+  "name": "??1NetPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::NetPacket *__hidden this)",
+  "rva": 1485984
+ },
+ {
+  "demangled": "public: void GAME::NetPacket::CreateOutBuffer(unsigned int)",
+  "name": "?CreateOutBuffer@NetPacket@GAME@@QEAAXI@Z",
+  "proto": "void(GAME::NetPacket *__hidden this, unsigned int)",
+  "rva": 1486112
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::NetPacket::GetOutBufferSize(void)",
+  "name": "?GetOutBufferSize@NetPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::NetPacket *__hidden this)",
+  "rva": 1486192
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::NetPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@NetPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 1486208
+ },
+ {
+  "demangled": "public: void GAME::NetPacket::SetNetPacketCreator(class GAME::NetworkPacketCreatorBase *)",
+  "name": "?SetNetPacketCreator@NetPacket@GAME@@QEAAXPEAVNetworkPacketCreatorBase@2@@Z",
+  "proto": "void __fastcall(GAME::NetPacket *__hidden this, struct GAME::NetworkPacketCreatorBase *)",
+  "rva": 1486272
+ },
+ {
+  "demangled": "public: void GAME::NetPacket::SetReceiveBuffer(unsigned char *, unsigned int)",
+  "name": "?SetReceiveBuffer@NetPacket@GAME@@QEAAXPEAEI@Z",
+  "proto": "void __fastcall(GAME::NetPacket *__hidden this, unsigned __int8 *, unsigned int)",
+  "rva": 1486288
+ },
+ {
+  "demangled": "public: unsigned char * GAME::NetPacket::GetReceiveBuffer(void)",
+  "name": "?GetReceiveBuffer@NetPacket@GAME@@QEAAPEAEXZ",
+  "proto": "unsigned __int8 *__fastcall(GAME::NetPacket *__hidden this)",
+  "rva": 1486384
+ },
+ {
+  "demangled": "public: unsigned int GAME::NetPacket::GetReceiveBufferSize(void)",
+  "name": "?GetReceiveBufferSize@NetPacket@GAME@@QEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::NetPacket *__hidden this)",
+  "rva": 1486400
+ },
+ {
+  "demangled": "protected: class GAME::NetPacket * GAME::NetPacket::CreatePacket(enum GAME::PACKET_TYPE)",
+  "name": "?CreatePacket@NetPacket@GAME@@IEAAPEAV12@W4PACKET_TYPE@2@@Z",
+  "rva": 1486416
+ },
+ {
+  "demangled": "public: enum GAME::PACKET_CLASS GAME::NetPacket::GetPacketClass(void)const",
+  "name": "?GetPacketClass@NetPacket@GAME@@QEBA?AW4PACKET_CLASS@2@XZ",
+  "rva": 1486464
+ },
+ {
+  "demangled": "unsigned int GAME::StringToNetworkIndex(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?StringToNetworkIndex@GAME@@YAIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1486480
+ },
+ {
+  "demangled": "class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::NetworkIndexToString(unsigned int)",
+  "name": "?NetworkIndexToString@GAME@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "proto": "__int64 __fastcall(void *)",
+  "rva": 1486816
+ },
+ {
+  "demangled": "public: GAME::NetPacketOutBuffer::NetPacketOutBuffer(class GAME::NetPacket *)",
+  "name": "??0NetPacketOutBuffer@GAME@@QEAA@PEAVNetPacket@1@@Z",
+  "proto": "__int64 __fastcall(GAME::NetPacketOutBuffer *__hidden this, struct GAME::NetPacket *)",
+  "rva": 1486960
+ },
+ {
+  "demangled": "public: unsigned int GAME::NetPacketOutBuffer::Done(bool)",
+  "name": "?Done@NetPacketOutBuffer@GAME@@QEAAI_N@Z",
+  "proto": "unsigned int __fastcall(GAME::NetPacketOutBuffer *__hidden this, bool)",
+  "rva": 1486992
+ },
+ {
+  "demangled": "public: void GAME::NetPacketOutBuffer::AddRaw(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?AddRaw@NetPacketOutBuffer@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1487200
+ },
+ {
+  "demangled": "public: void GAME::NetPacketOutBuffer::Add(class GAME::IPVNetworkAddress const *)",
+  "name": "?Add@NetPacketOutBuffer@GAME@@QEAAXPEBVIPVNetworkAddress@2@@Z",
+  "proto": "void __fastcall(GAME::NetPacketOutBuffer *__hidden this, const struct GAME::IPVNetworkAddress *)",
+  "rva": 1487312
+ },
+ {
+  "demangled": "public: void GAME::NetPacketOutBuffer::AddFileName(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?AddFileName@NetPacketOutBuffer@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1487392
+ },
+ {
+  "demangled": "public: void GAME::NetPacketOutBuffer::Add(class GAME::SmartObjectId const *)",
+  "name": "?Add@NetPacketOutBuffer@GAME@@QEAAXPEBVSmartObjectId@2@@Z",
+  "proto": "void __fastcall(GAME::NetPacketOutBuffer *__hidden this, const struct GAME::SmartObjectId *)",
+  "rva": 1488112
+ },
+ {
+  "demangled": "public: void GAME::NetPacketOutBuffer::Add(class GAME::SmartObjectIdNullable const *)",
+  "name": "?Add@NetPacketOutBuffer@GAME@@QEAAXPEBVSmartObjectIdNullable@2@@Z",
+  "proto": "void __fastcall(GAME::NetPacketOutBuffer *__hidden this, const struct GAME::SmartObjectIdNullable *)",
+  "rva": 1488624
+ },
+ {
+  "demangled": "public: void GAME::NetPacketOutBuffer::Add(class GAME::SmartObjectIdList const &)",
+  "name": "?Add@NetPacketOutBuffer@GAME@@QEAAXAEBVSmartObjectIdList@2@@Z",
+  "proto": "void __fastcall(GAME::NetPacketOutBuffer *__hidden this, const struct GAME::SmartObjectIdList *)",
+  "rva": 1488640
+ },
+ {
+  "demangled": "public: void GAME::NetPacketOutBuffer::Add(class GAME::SmartObjectIdListNullable const &)",
+  "name": "?Add@NetPacketOutBuffer@GAME@@QEAAXAEBVSmartObjectIdListNullable@2@@Z",
+  "proto": "void __fastcall(GAME::NetPacketOutBuffer *__hidden this, const struct GAME::SmartObjectIdListNullable *)",
+  "rva": 1488784
+ },
+ {
+  "demangled": "public: void GAME::NetPacketOutBuffer::Add(bool const *)",
+  "name": "?Add@NetPacketOutBuffer@GAME@@QEAAXPEB_N@Z",
+  "proto": "void __fastcall(GAME::NetPacketOutBuffer *__hidden this, const bool *)",
+  "rva": 1488800
+ },
+ {
+  "demangled": "public: void GAME::NetPacketOutBuffer::Add(class GAME::Name const *)",
+  "name": "?Add@NetPacketOutBuffer@GAME@@QEAAXPEBVName@2@@Z",
+  "proto": "void __fastcall(GAME::NetPacketOutBuffer *__hidden this, const struct GAME::Name *)",
+  "rva": 1488960
+ },
+ {
+  "demangled": "public: void GAME::NetPacketOutBuffer::Add16Bit(unsigned int const *)",
+  "name": "?Add16Bit@NetPacketOutBuffer@GAME@@QEAAXPEBI@Z",
+  "proto": "void __fastcall(GAME::NetPacketOutBuffer *__hidden this, const unsigned int *)",
+  "rva": 1488992
+ },
+ {
+  "demangled": "public: void GAME::NetPacketOutBuffer::Add16Bit(int const *)",
+  "name": "?Add16Bit@NetPacketOutBuffer@GAME@@QEAAXPEBH@Z",
+  "proto": "void __fastcall(GAME::NetPacketOutBuffer *__hidden this, const int *)",
+  "rva": 1489024
+ },
+ {
+  "demangled": "public: GAME::NetPacketInBuffer::NetPacketInBuffer(class GAME::NetPacketHeader *, unsigned char *, int)",
+  "name": "??0NetPacketInBuffer@GAME@@QEAA@PEAVNetPacketHeader@1@PEAEH@Z",
+  "proto": "__int64 __fastcall(GAME::NetPacketInBuffer *__hidden this, struct GAME::NetPacketHeader *, unsigned __int8 *, int)",
+  "rva": 1489104
+ },
+ {
+  "demangled": "public: void GAME::NetPacketInBuffer::RemoveRaw(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &)",
+  "name": "?RemoveRaw@NetPacketInBuffer@GAME@@QEAAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1489232
+ },
+ {
+  "demangled": "public: void GAME::NetPacketInBuffer::Remove(class GAME::SmartObjectId *)",
+  "name": "?Remove@NetPacketInBuffer@GAME@@QEAAXPEAVSmartObjectId@2@@Z",
+  "proto": "void __fastcall(GAME::NetPacketInBuffer *__hidden this, struct GAME::SmartObjectId *)",
+  "rva": 1489680
+ },
+ {
+  "demangled": "public: void GAME::NetPacketInBuffer::Remove(class GAME::SmartObjectIdNullable *)",
+  "name": "?Remove@NetPacketInBuffer@GAME@@QEAAXPEAVSmartObjectIdNullable@2@@Z",
+  "proto": "void __fastcall(GAME::NetPacketInBuffer *__hidden this, struct GAME::SmartObjectIdNullable *)",
+  "rva": 1490272
+ },
+ {
+  "demangled": "public: void GAME::NetPacketInBuffer::Remove(class GAME::SmartObjectIdList &)",
+  "name": "?Remove@NetPacketInBuffer@GAME@@QEAAXAEAVSmartObjectIdList@2@@Z",
+  "proto": "void __fastcall(GAME::NetPacketInBuffer *__hidden this, struct GAME::SmartObjectIdList *)",
+  "rva": 1490288
+ },
+ {
+  "demangled": "public: void GAME::NetPacketInBuffer::Remove(bool *)",
+  "name": "?Remove@NetPacketInBuffer@GAME@@QEAAXPEA_N@Z",
+  "proto": "void __fastcall(GAME::NetPacketInBuffer *__hidden this, bool *)",
+  "rva": 1491232
+ },
+ {
+  "demangled": "public: void GAME::NetPacketInBuffer::Remove(class GAME::SmartObjectIdListNullable &)",
+  "name": "?Remove@NetPacketInBuffer@GAME@@QEAAXAEAVSmartObjectIdListNullable@2@@Z",
+  "proto": "void __fastcall(GAME::NetPacketInBuffer *__hidden this, struct GAME::SmartObjectIdListNullable *)",
+  "rva": 1491248
+ },
+ {
+  "demangled": "public: void GAME::NetPacketInBuffer::Remove(class GAME::Name *)",
+  "name": "?Remove@NetPacketInBuffer@GAME@@QEAAXPEAVName@2@@Z",
+  "proto": "void __fastcall(GAME::NetPacketInBuffer *__hidden this, struct GAME::Name *)",
+  "rva": 1491264
+ },
+ {
+  "demangled": "public: void GAME::NetPacketInBuffer::Remove(class GAME::IPVNetworkAddress *)",
+  "name": "?Remove@NetPacketInBuffer@GAME@@QEAAXPEAVIPVNetworkAddress@2@@Z",
+  "proto": "void __fastcall(GAME::NetPacketInBuffer *__hidden this, struct GAME::IPVNetworkAddress *)",
+  "rva": 1491296
+ },
+ {
+  "demangled": "public: void GAME::NetPacketInBuffer::Remove16Bit(unsigned int *)",
+  "name": "?Remove16Bit@NetPacketInBuffer@GAME@@QEAAXPEAI@Z",
+  "proto": "void __fastcall(GAME::NetPacketInBuffer *__hidden this, unsigned int *)",
+  "rva": 1491376
+ },
+ {
+  "demangled": "public: void GAME::NetPacketInBuffer::Remove16Bit(int *)",
+  "name": "?Remove16Bit@NetPacketInBuffer@GAME@@QEAAXPEAH@Z",
+  "proto": "void __fastcall(GAME::NetPacketInBuffer *__hidden this, int *)",
+  "rva": 1491424
+ },
+ {
+  "demangled": "public: GAME::NetPacketDescriber::NetPacketDescriber(class GAME::NetPacket *, bool)",
+  "name": "??0NetPacketDescriber@GAME@@QEAA@PEAVNetPacket@1@_N@Z",
+  "proto": "__int64 __fastcall(GAME::NetPacketDescriber *__hidden this, struct GAME::NetPacket *, bool)",
+  "rva": 1491456
+ },
+ {
+  "demangled": "public: void GAME::NetPacketDescriber::InsertDescription(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>, int, int)",
+  "name": "?InsertDescription@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0HH@Z",
+  "rva": 1492080
+ },
+ {
+  "demangled": "public: void GAME::NetPacketDescriber::Heading(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>, int)",
+  "name": "?Heading@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H@Z",
+  "rva": 1493408
+ },
+ {
+  "demangled": "public: void GAME::NetPacketDescriber::Describe(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, int)",
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV34@H@Z",
+  "rva": 1493664
+ },
+ {
+  "demangled": "public: void GAME::NetPacketDescriber::Describe(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>, class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &, int)",
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@4@H@Z",
+  "rva": 1493920
+ },
+ {
+  "demangled": "public: void GAME::NetPacketDescriber::Describe(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>, unsigned int, int)",
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@IH@Z",
+  "rva": 1494272
+ },
+ {
+  "demangled": "public: void GAME::NetPacketDescriber::Describe(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>, char, int)",
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@DH@Z",
+  "rva": 1494512
+ },
+ {
+  "demangled": "public: void GAME::NetPacketDescriber::Describe(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>, float, int)",
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@MH@Z",
+  "rva": 1494752
+ },
+ {
+  "demangled": "public: void GAME::NetPacketDescriber::Describe(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>, enum GAME::PACKET_TYPE, int)",
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@W4PACKET_TYPE@2@H@Z",
+  "rva": 1494992
+ },
+ {
+  "demangled": "public: void GAME::NetPacketDescriber::Describe(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>, struct in_addr, int)",
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@Uin_addr@@H@Z",
+  "rva": 1495312
+ },
+ {
+  "demangled": "public: void GAME::NetPacketDescriber::Describe(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>, bool, int)",
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_NH@Z",
+  "rva": 1495600
+ },
+ {
+  "demangled": "public: void GAME::NetPacketDescriber::Describe(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>, class GAME::Vec3 &, int)",
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAVVec3@2@H@Z",
+  "rva": 1496800
+ },
+ {
+  "demangled": "public: void GAME::NetPacketDescriber::Describe(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>, class GAME::Coords &, int)",
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAVCoords@2@H@Z",
+  "rva": 1498016
+ },
+ {
+  "demangled": "public: void GAME::NetPacketDescriber::Describe(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>, class GAME::Plane const &, int)",
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBVPlane@2@H@Z",
+  "rva": 1498416
+ },
+ {
+  "demangled": "public: void GAME::NetPacketDescriber::Describe(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>, class GAME::SmartObjectId const &, int)",
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBVSmartObjectId@2@H@Z",
+  "rva": 1499248
+ },
+ {
+  "demangled": "public: void GAME::NetPacketDescriber::Describe(class GAME::NetPacket *, bool)",
+  "name": "?Describe@NetPacketDescriber@GAME@@QEAAXPEAVNetPacket@2@_N@Z",
+  "proto": "void __fastcall(GAME::NetPacketDescriber *__hidden this, struct GAME::NetPacket *, bool)",
+  "rva": 1499424
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::NetPacketDescriber::GetDescription(void)",
+  "name": "?GetDescription@NetPacketDescriber@GAME@@QEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 1501376
+ },
+ {
+  "demangled": "public: GAME::NetworkQueue::NetworkQueue(unsigned int)",
+  "name": "??0NetworkQueue@GAME@@QEAA@I@Z",
+  "proto": "_QWORD(GAME::NetworkQueue *__hidden this, unsigned int)",
+  "rva": 1502480
+ },
+ {
+  "demangled": "public: GAME::NetworkQueue::~NetworkQueue(void)",
+  "name": "??1NetworkQueue@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::NetworkQueue *__hidden this)",
+  "rva": 1502592
+ },
+ {
+  "demangled": "public: bool GAME::NetworkQueue::Insert(void *, int)",
+  "name": "?Insert@NetworkQueue@GAME@@QEAA_NPEAXH@Z",
+  "proto": "bool __fastcall(GAME::NetworkQueue *__hidden this, void *Src, int)",
+  "rva": 1502640
+ },
+ {
+  "demangled": "public: bool GAME::NetworkQueue::Remove(unsigned char *, int)",
+  "name": "?Remove@NetworkQueue@GAME@@QEAA_NPEAEH@Z",
+  "proto": "bool __fastcall(GAME::NetworkQueue *__hidden this, unsigned __int8 *, int)",
+  "rva": 1503040
+ },
+ {
+  "demangled": "public: unsigned char GAME::NetworkQueue::PeekHead(void)",
+  "name": "?PeekHead@NetworkQueue@GAME@@QEAAEXZ",
+  "proto": "unsigned __int8 __fastcall(GAME::NetworkQueue *__hidden this)",
+  "rva": 1503408
+ },
+ {
+  "demangled": "public: bool GAME::NetworkQueue::Peek(unsigned char *, int)",
+  "name": "?Peek@NetworkQueue@GAME@@QEAA_NPEAEH@Z",
+  "proto": "bool(GAME::NetworkQueue *__hidden this, unsigned __int8 *, int)",
+  "rva": 1503424
+ },
+ {
+  "demangled": "public: int GAME::NetworkQueue::GetDataSize(void)",
+  "name": "?GetDataSize@NetworkQueue@GAME@@QEAAHXZ",
+  "proto": "__int64 __fastcall(GAME::NetworkQueue *__hidden this)",
+  "rva": 1503600
+ },
+ {
+  "demangled": "public: int GAME::NetworkQueue::GetSpaceFree(void)",
+  "name": "?GetSpaceFree@NetworkQueue@GAME@@QEAAHXZ",
+  "proto": "__int64 __fastcall(GAME::NetworkQueue *__hidden this)",
+  "rva": 1503664
+ },
+ {
+  "demangled": "private: void GAME::NetworkQueue::IncrementFreeSpace(int)",
+  "name": "?IncrementFreeSpace@NetworkQueue@GAME@@AEAAXH@Z",
+  "proto": "void __fastcall(GAME::NetworkQueue *__hidden this, int)",
+  "rva": 1503728
+ },
+ {
+  "demangled": "private: void GAME::NetworkQueue::DecrementFreeSpace(int)",
+  "name": "?DecrementFreeSpace@NetworkQueue@GAME@@AEAAXH@Z",
+  "proto": "void __fastcall(GAME::NetworkQueue *__hidden this, int)",
+  "rva": 1503792
+ },
+ {
+  "demangled": "public: GAME::ServerInfo::ServerInfo(void)",
+  "name": "??0ServerInfo@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ServerInfo *__hidden this)",
+  "rva": 1503856
+ },
+ {
+  "demangled": "public: GAME::NetworkServerBrowser::NetworkServerBrowser(void)",
+  "name": "??0NetworkServerBrowser@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::NetworkServerBrowser *__hidden this)",
+  "rva": 1504032
+ },
+ {
+  "demangled": "public: virtual GAME::NetworkServerBrowser::~NetworkServerBrowser(void)",
+  "name": "??1NetworkServerBrowser@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::NetworkServerBrowser *__hidden this)",
+  "rva": 1504096
+ },
+ {
+  "demangled": "public: bool GAME::NetworkServerBrowser::InitializeInternetBrowser(void)",
+  "name": "?InitializeInternetBrowser@NetworkServerBrowser@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::NetworkServerBrowser *__hidden this)",
+  "rva": 1504256
+ },
+ {
+  "demangled": "public: bool GAME::NetworkServerBrowser::IsBrowserEnabled(void)",
+  "name": "?IsBrowserEnabled@NetworkServerBrowser@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::NetworkServerBrowser *__hidden this)",
+  "rva": 1504640
+ },
+ {
+  "demangled": "public: void GAME::NetworkServerBrowser::ShutdownLANBrowser(void)",
+  "name": "?ShutdownLANBrowser@NetworkServerBrowser@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::NetworkServerBrowser *__hidden this)",
+  "rva": 1504672
+ },
+ {
+  "demangled": "public: void GAME::NetworkServerBrowser::ShutdownInternetBrowser(void)",
+  "name": "?ShutdownInternetBrowser@NetworkServerBrowser@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::NetworkServerBrowser *__hidden this)",
+  "rva": 1504704
+ },
+ {
+  "demangled": "public: void GAME::NetworkServerBrowser::Update(int)",
+  "name": "?Update@NetworkServerBrowser@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::NetworkServerBrowser *__hidden this, int)",
+  "rva": 1504832
+ },
+ {
+  "demangled": "public: void GAME::NetworkServerBrowser::AddServer(struct GAME::ServerInfo *, enum GAME::NetworkInfrastructureType)",
+  "name": "?AddServer@NetworkServerBrowser@GAME@@QEAAXPEAUServerInfo@2@W4NetworkInfrastructureType@2@@Z",
+  "rva": 1505632
+ },
+ {
+  "demangled": "public: void GAME::NetworkServerBrowser::AddFilter(char const *, char const *)",
+  "name": "?AddFilter@NetworkServerBrowser@GAME@@QEAAXPEBD0@Z",
+  "proto": "void __fastcall(GAME::NetworkServerBrowser *__hidden this, const char *, const char *)",
+  "rva": 1505968
+ },
+ {
+  "demangled": "public: bool GAME::NetworkServerBrowser::UpdateServerList(enum GAME::ServerListType)",
+  "name": "?UpdateServerList@NetworkServerBrowser@GAME@@QEAA_NW4ServerListType@2@@Z",
+  "rva": 1506096
+ },
+ {
+  "demangled": "public: bool GAME::NetworkServerBrowser::IsInServerList(class GAME::IPVNetworkAddress const &)",
+  "name": "?IsInServerList@NetworkServerBrowser@GAME@@QEAA_NAEBVIPVNetworkAddress@2@@Z",
+  "proto": "bool __fastcall(GAME::NetworkServerBrowser *__hidden this, const struct GAME::IPVNetworkAddress *)",
+  "rva": 1506256
+ },
+ {
+  "demangled": "public: struct GAME::ServerInfo * GAME::NetworkServerBrowser::GetServer(unsigned __int64, class GAME::IPVNetworkAddress const &)",
+  "name": "?GetServer@NetworkServerBrowser@GAME@@QEAAPEAUServerInfo@2@_KAEBVIPVNetworkAddress@2@@Z",
+  "proto": "struct GAME::ServerInfo *__fastcall(GAME::NetworkServerBrowser *__hidden this, unsigned __int64, const struct GAME::IPVNetworkAddress *)",
+  "rva": 1506400
+ },
+ {
+  "demangled": "public: void GAME::NetworkServerBrowser::ClearServerList(void)",
+  "name": "?ClearServerList@NetworkServerBrowser@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::NetworkServerBrowser *__hidden this)",
+  "rva": 1506544
+ },
+ {
+  "demangled": "public: void GAME::NetworkServerBrowser::RemoveServer(struct GAME::ServerInfo *)",
+  "name": "?RemoveServer@NetworkServerBrowser@GAME@@QEAAXPEAUServerInfo@2@@Z",
+  "proto": "void __fastcall(GAME::NetworkServerBrowser *__hidden this, struct GAME::ServerInfo *)",
+  "rva": 1506768
+ },
+ {
+  "demangled": "public: class GAME::IPVNetworkAddress const & GAME::NetworkServerBrowser::GetMyPublicIP(void)const",
+  "name": "?GetMyPublicIP@NetworkServerBrowser@GAME@@QEBAAEBVIPVNetworkAddress@2@XZ",
+  "proto": "const struct GAME::IPVNetworkAddress *__fastcall(GAME::NetworkServerBrowser *__hidden this)",
+  "rva": 1506992
+ },
+ {
+  "demangled": "public: bool GAME::NetworkServerBrowser::IsServerListUpdating(void)",
+  "name": "?IsServerListUpdating@NetworkServerBrowser@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::NetworkServerBrowser *__hidden this)",
+  "rva": 1507040
+ },
+ {
+  "demangled": "public: void GAME::NetworkServerBrowser::CancelServerListUpdate(void)",
+  "name": "?CancelServerListUpdate@NetworkServerBrowser@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::NetworkServerBrowser *__hidden this)",
+  "rva": 1507168
+ },
+ {
+  "demangled": "public: int GAME::NetworkServerBrowser::GetPing(class GAME::IPVNetworkAddress const &)const",
+  "name": "?GetPing@NetworkServerBrowser@GAME@@QEBAHAEBVIPVNetworkAddress@2@@Z",
+  "proto": "__int64 __fastcall(GAME::NetworkServerBrowser *__hidden this, const struct GAME::IPVNetworkAddress *)",
+  "rva": 1507264
+ },
+ {
+  "demangled": "public: struct GAME::ServerInfo * GAME::NetworkServerBrowser::GetServer(unsigned int)",
+  "name": "?GetServer@NetworkServerBrowser@GAME@@QEAAPEAUServerInfo@2@I@Z",
+  "proto": "struct GAME::ServerInfo *__fastcall(GAME::NetworkServerBrowser *__hidden this, unsigned int)",
+  "rva": 1507424
+ },
+ {
+  "demangled": "private: class GAME::NetworkServerBrowserImpl * GAME::NetworkServerBrowser::CreateImplementation(enum GAME::NetworkInfrastructureType)",
+  "name": "?CreateImplementation@NetworkServerBrowser@GAME@@AEAAPEAVNetworkServerBrowserImpl@2@W4NetworkInfrastructureType@2@@Z",
+  "rva": 1507440
+ },
+ {
+  "demangled": "public: GAME::NetworkShim::NetworkShim(void)",
+  "name": "??0NetworkShim@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::NetworkShim *__hidden this)",
+  "rva": 1507760
+ },
+ {
+  "demangled": "public: virtual GAME::NetworkShim::~NetworkShim(void)",
+  "name": "??1NetworkShim@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::NetworkShim *__hidden this)",
+  "rva": 1507840
+ },
+ {
+  "demangled": "public: virtual void GAME::NetworkShim::SendCharacterAction(class GAME::CharacterAction *)",
+  "name": "?SendCharacterAction@NetworkShim@GAME@@UEAAXPEAVCharacterAction@2@@Z",
+  "proto": "void __fastcall(GAME::NetworkShim *__hidden this, struct GAME::CharacterAction *)",
+  "rva": 1508560
+ },
+ {
+  "demangled": "public: virtual void GAME::NetworkShim::SendConfigCommand(class GAME::ActorConfigCommand *)",
+  "name": "?SendConfigCommand@NetworkShim@GAME@@UEAAXPEAVActorConfigCommand@2@@Z",
+  "proto": "void __fastcall(GAME::NetworkShim *__hidden this, struct GAME::ActorConfigCommand *)",
+  "rva": 1508752
+ },
+ {
+  "demangled": "public: void GAME::NetworkShim::SetNetworkStats(bool)",
+  "name": "?SetNetworkStats@NetworkShim@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::NetworkShim *__hidden this, bool)",
+  "rva": 1508928
+ },
+ {
+  "demangled": "public: void GAME::NetworkShim::DumpPacketStatsToFile(char const *)",
+  "name": "?DumpPacketStatsToFile@NetworkShim@GAME@@QEAAXPEBD@Z",
+  "proto": "void __fastcall(GAME::NetworkShim *__hidden this, const char *)",
+  "rva": 1508944
+ },
+ {
+  "demangled": "protected: void GAME::NetworkShim::LogCharacterPacket(unsigned int, enum GAME::PACKET_TYPE, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?LogCharacterPacket@NetworkShim@GAME@@IEAAXIW4PACKET_TYPE@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1511248
+ },
+ {
+  "demangled": "public: GAME::StubNetworkShim::StubNetworkShim(void)",
+  "name": "??0StubNetworkShim@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::StubNetworkShim *__hidden this)",
+  "rva": 1512080
+ },
+ {
+  "demangled": "public: virtual GAME::StubNetworkShim::~StubNetworkShim(void)",
+  "name": "??1StubNetworkShim@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::StubNetworkShim *__hidden this)",
+  "rva": 1512160
+ },
+ {
+  "demangled": "public: GAME::ServerNetworkShim::ServerNetworkShim(void)",
+  "name": "??0ServerNetworkShim@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ServerNetworkShim *__hidden this)",
+  "rva": 1512176
+ },
+ {
+  "demangled": "public: virtual GAME::ServerNetworkShim::~ServerNetworkShim(void)",
+  "name": "??1ServerNetworkShim@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ServerNetworkShim *__hidden this)",
+  "rva": 1512256
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerNetworkShim::SendCharacterAction(class GAME::CharacterAction *)",
+  "name": "?SendCharacterAction@ServerNetworkShim@GAME@@UEAAXPEAVCharacterAction@2@@Z",
+  "proto": "void __fastcall(GAME::ServerNetworkShim *__hidden this, struct GAME::CharacterAction *)",
+  "rva": 1512272
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerNetworkShim::SendConfigCommand(class GAME::ActorConfigCommand *)",
+  "name": "?SendConfigCommand@ServerNetworkShim@GAME@@UEAAXPEAVActorConfigCommand@2@@Z",
+  "proto": "void __fastcall(GAME::ServerNetworkShim *__hidden this, struct GAME::ActorConfigCommand *)",
+  "rva": 1512288
+ },
+ {
+  "demangled": "public: GAME::NetworkSocket::NetworkSocket(enum GAME::Socket::Type)",
+  "name": "??0NetworkSocket@GAME@@QEAA@W4Type@Socket@1@@Z",
+  "rva": 1513248
+ },
+ {
+  "demangled": "public: virtual GAME::NetworkSocket::~NetworkSocket(void)",
+  "name": "??1NetworkSocket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::NetworkSocket *__hidden this)",
+  "rva": 1513488
+ },
+ {
+  "demangled": "public: unsigned __int64 GAME::NetworkSocket::GetSocketHandle(void)const",
+  "name": "?GetSocketHandle@NetworkSocket@GAME@@QEBA_KXZ",
+  "proto": "unsigned __int64 __fastcall(GAME::NetworkSocket *__hidden this)",
+  "rva": 1513600
+ },
+ {
+  "demangled": "public: void GAME::NetworkSocket::SetSocketHandle(unsigned __int64)",
+  "name": "?SetSocketHandle@NetworkSocket@GAME@@QEAAX_K@Z",
+  "proto": "void __fastcall(GAME::NetworkSocket *__hidden this, unsigned __int64)",
+  "rva": 1513616
+ },
+ {
+  "demangled": "public: virtual bool GAME::NetworkSocket::Connect(class GAME::NetworkAddress const &)",
+  "name": "?Connect@NetworkSocket@GAME@@UEAA_NAEBVNetworkAddress@2@@Z",
+  "proto": "bool __fastcall(GAME::NetworkSocket *__hidden this, const struct GAME::NetworkAddress *)",
+  "rva": 1513632
+ },
+ {
+  "demangled": "public: virtual bool GAME::NetworkSocket::Bind(class GAME::NetworkAddress const &)",
+  "name": "?Bind@NetworkSocket@GAME@@UEAA_NAEBVNetworkAddress@2@@Z",
+  "proto": "bool __fastcall(GAME::NetworkSocket *__hidden this, const struct GAME::NetworkAddress *)",
+  "rva": 1513792
+ },
+ {
+  "demangled": "public: virtual class GAME::NetworkAddress const & GAME::NetworkSocket::GetLocalAddress(void)const",
+  "name": "?GetLocalAddress@NetworkSocket@GAME@@UEBAAEBVNetworkAddress@2@XZ",
+  "proto": "const struct GAME::NetworkAddress *__fastcall(GAME::NetworkSocket *__hidden this)",
+  "rva": 1514432
+ },
+ {
+  "demangled": "public: virtual class GAME::NetworkAddress const & GAME::NetworkSocket::GetRemoteAddress(void)const",
+  "name": "?GetRemoteAddress@NetworkSocket@GAME@@UEBAAEBVNetworkAddress@2@XZ",
+  "proto": "const struct GAME::NetworkAddress *__fastcall(GAME::NetworkSocket *__hidden this)",
+  "rva": 1514448
+ },
+ {
+  "demangled": "public: virtual void GAME::NetworkSocket::Disconnect(void)",
+  "name": "?Disconnect@NetworkSocket@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::NetworkSocket *__hidden this)",
+  "rva": 1514464
+ },
+ {
+  "demangled": "public: virtual void GAME::NetworkSocket::DumpInterfaceInfo(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?DumpInterfaceInfo@NetworkSocket@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1514480
+ },
+ {
+  "demangled": "public: GAME::ClientServerQueryPacket::ClientServerQueryPacket(void)",
+  "name": "??0ClientServerQueryPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ClientServerQueryPacket *__hidden this)",
+  "rva": 1515008
+ },
+ {
+  "demangled": "public: virtual GAME::ClientServerQueryPacket::~ClientServerQueryPacket(void)",
+  "name": "??1ClientServerQueryPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ClientServerQueryPacket *__hidden this)",
+  "rva": 1515104
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::ClientServerQueryPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@ClientServerQueryPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::ClientServerQueryPacket *__hidden this)",
+  "rva": 1515120
+ },
+ {
+  "demangled": "public: virtual void GAME::ClientServerQueryPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@ClientServerQueryPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::ClientServerQueryPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 1515424
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::ClientServerQueryPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@ClientServerQueryPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1515616
+ },
+ {
+  "demangled": "public: GAME::ServerAnnouncePacket::ServerAnnouncePacket(void)",
+  "name": "??0ServerAnnouncePacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ServerAnnouncePacket *__hidden this)",
+  "rva": 1516112
+ },
+ {
+  "demangled": "public: virtual GAME::ServerAnnouncePacket::~ServerAnnouncePacket(void)",
+  "name": "??1ServerAnnouncePacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ServerAnnouncePacket *__hidden this)",
+  "rva": 1516304
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::ServerAnnouncePacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@ServerAnnouncePacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::ServerAnnouncePacket *__hidden this)",
+  "rva": 1516496
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerAnnouncePacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@ServerAnnouncePacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::ServerAnnouncePacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 1518976
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::ServerAnnouncePacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@ServerAnnouncePacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1521376
+ },
+ {
+  "demangled": "public: GAME::ServerConnectRequestPacket::ServerConnectRequestPacket(void)",
+  "name": "??0ServerConnectRequestPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ServerConnectRequestPacket *__hidden this)",
+  "rva": 1522224
+ },
+ {
+  "demangled": "public: virtual GAME::ServerConnectRequestPacket::~ServerConnectRequestPacket(void)",
+  "name": "??1ServerConnectRequestPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ServerConnectRequestPacket *__hidden this)",
+  "rva": 1522464
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::ServerConnectRequestPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@ServerConnectRequestPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::ServerConnectRequestPacket *__hidden this)",
+  "rva": 1522864
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerConnectRequestPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@ServerConnectRequestPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::ServerConnectRequestPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 1524144
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::ServerConnectRequestPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@ServerConnectRequestPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1524784
+ },
+ {
+  "demangled": "public: GAME::ServerConnectAckPacket::ServerConnectAckPacket(void)",
+  "name": "??0ServerConnectAckPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ServerConnectAckPacket *__hidden this)",
+  "rva": 1526160
+ },
+ {
+  "demangled": "public: virtual GAME::ServerConnectAckPacket::~ServerConnectAckPacket(void)",
+  "name": "??1ServerConnectAckPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ServerConnectAckPacket *__hidden this)",
+  "rva": 1526288
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::ServerConnectAckPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@ServerConnectAckPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::ServerConnectAckPacket *__hidden this)",
+  "rva": 1526384
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerConnectAckPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@ServerConnectAckPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::ServerConnectAckPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 1526976
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::ServerConnectAckPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@ServerConnectAckPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1527216
+ },
+ {
+  "demangled": "public: GAME::ServerConnectRejectPacket::ServerConnectRejectPacket(void)",
+  "name": "??0ServerConnectRejectPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ServerConnectRejectPacket *__hidden this)",
+  "rva": 1527808
+ },
+ {
+  "demangled": "public: virtual GAME::ServerConnectRejectPacket::~ServerConnectRejectPacket(void)",
+  "name": "??1ServerConnectRejectPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ServerConnectRejectPacket *__hidden this)",
+  "rva": 1527888
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::ServerConnectRejectPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@ServerConnectRejectPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::ServerConnectRejectPacket *__hidden this)",
+  "rva": 1528000
+ },
+ {
+  "demangled": "public: virtual void GAME::ServerConnectRejectPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@ServerConnectRejectPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::ServerConnectRejectPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 1528240
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::ServerConnectRejectPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@ServerConnectRejectPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1528464
+ },
+ {
+  "demangled": "public: GAME::ConnectionVerifyPacket::ConnectionVerifyPacket(void)",
+  "name": "??0ConnectionVerifyPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ConnectionVerifyPacket *__hidden this)",
+  "rva": 1528736
+ },
+ {
+  "demangled": "public: virtual GAME::ConnectionVerifyPacket::~ConnectionVerifyPacket(void)",
+  "name": "??1ConnectionVerifyPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ConnectionVerifyPacket *__hidden this)",
+  "rva": 1528832
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::ConnectionVerifyPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@ConnectionVerifyPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::ConnectionVerifyPacket *__hidden this)",
+  "rva": 1528848
+ },
+ {
+  "demangled": "public: virtual void GAME::ConnectionVerifyPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@ConnectionVerifyPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::ConnectionVerifyPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 1529040
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::ConnectionVerifyPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@ConnectionVerifyPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1529216
+ },
+ {
+  "demangled": "public: GAME::ClientReadyPacket::ClientReadyPacket(void)",
+  "name": "??0ClientReadyPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ClientReadyPacket *__hidden this)",
+  "rva": 1529536
+ },
+ {
+  "demangled": "public: virtual GAME::ClientReadyPacket::~ClientReadyPacket(void)",
+  "name": "??1ClientReadyPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ClientReadyPacket *__hidden this)",
+  "rva": 1529584
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::ClientReadyPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@ClientReadyPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::ClientReadyPacket *__hidden this)",
+  "rva": 1529600
+ },
+ {
+  "demangled": "public: virtual void GAME::ClientReadyPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@ClientReadyPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::ClientReadyPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 1529696
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::ClientReadyPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@ClientReadyPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1529808
+ },
+ {
+  "demangled": "public: GAME::DisconnectClientPacket::DisconnectClientPacket(void)",
+  "name": "??0DisconnectClientPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::DisconnectClientPacket *__hidden this)",
+  "rva": 1529904
+ },
+ {
+  "demangled": "public: virtual GAME::DisconnectClientPacket::~DisconnectClientPacket(void)",
+  "name": "??1DisconnectClientPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::DisconnectClientPacket *__hidden this)",
+  "rva": 1529984
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::DisconnectClientPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@DisconnectClientPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::DisconnectClientPacket *__hidden this)",
+  "rva": 1530096
+ },
+ {
+  "demangled": "public: virtual void GAME::DisconnectClientPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@DisconnectClientPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::DisconnectClientPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 1530320
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::DisconnectClientPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@DisconnectClientPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1530544
+ },
+ {
+  "demangled": "public: GAME::HeartbeatPacket::HeartbeatPacket(void)",
+  "name": "??0HeartbeatPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::HeartbeatPacket *__hidden this)",
+  "rva": 1530736
+ },
+ {
+  "demangled": "public: virtual GAME::HeartbeatPacket::~HeartbeatPacket(void)",
+  "name": "??1HeartbeatPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::HeartbeatPacket *__hidden this)",
+  "rva": 1530784
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::RemoveClientPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@RemoveClientPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::RemoveClientPacket *__hidden this)",
+  "rva": 1530800
+ },
+ {
+  "demangled": "public: virtual void GAME::RemoveClientPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@RemoveClientPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::RemoveClientPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 1530912
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::HeartbeatPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@HeartbeatPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1531024
+ },
+ {
+  "demangled": "public: GAME::HeartbeatResponsePacket::HeartbeatResponsePacket(void)",
+  "name": "??0HeartbeatResponsePacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::HeartbeatResponsePacket *__hidden this)",
+  "rva": 1531216
+ },
+ {
+  "demangled": "public: virtual GAME::HeartbeatResponsePacket::~HeartbeatResponsePacket(void)",
+  "name": "??1HeartbeatResponsePacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::HeartbeatResponsePacket *__hidden this)",
+  "rva": 1531264
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::HeartbeatResponsePacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@HeartbeatResponsePacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::HeartbeatResponsePacket *__hidden this)",
+  "rva": 1531280
+ },
+ {
+  "demangled": "public: virtual void GAME::HeartbeatResponsePacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@HeartbeatResponsePacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::HeartbeatResponsePacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 1531424
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::HeartbeatResponsePacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@HeartbeatResponsePacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1531568
+ },
+ {
+  "demangled": "public: GAME::PingPacket::PingPacket(void)",
+  "name": "??0PingPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::PingPacket *__hidden this)",
+  "rva": 1532048
+ },
+ {
+  "demangled": "public: virtual GAME::PingPacket::~PingPacket(void)",
+  "name": "??1PingPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::PingPacket *__hidden this)",
+  "rva": 1532096
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::PingPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@PingPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1532112
+ },
+ {
+  "demangled": "public: GAME::DebugMessagePacket::DebugMessagePacket(void)",
+  "name": "??0DebugMessagePacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::DebugMessagePacket *__hidden this)",
+  "rva": 1532304
+ },
+ {
+  "demangled": "public: virtual GAME::DebugMessagePacket::~DebugMessagePacket(void)",
+  "name": "??1DebugMessagePacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::DebugMessagePacket *__hidden this)",
+  "rva": 1532384
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::DebugMessagePacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@DebugMessagePacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1532496
+ },
+ {
+  "demangled": "public: GAME::ClientDisconnectPacket::ClientDisconnectPacket(void)",
+  "name": "??0ClientDisconnectPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ClientDisconnectPacket *__hidden this)",
+  "rva": 1532688
+ },
+ {
+  "demangled": "public: GAME::RemoveClientPacket::RemoveClientPacket(void)",
+  "name": "??0RemoveClientPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::RemoveClientPacket *__hidden this)",
+  "rva": 1532736
+ },
+ {
+  "demangled": "public: virtual GAME::RemoveClientPacket::~RemoveClientPacket(void)",
+  "name": "??1RemoveClientPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::RemoveClientPacket *__hidden this)",
+  "rva": 1532784
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::RemoveClientPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@RemoveClientPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1532800
+ },
+ {
+  "demangled": "public: GAME::ChatPacket::ChatPacket(void)",
+  "name": "??0ChatPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ChatPacket *__hidden this)",
+  "rva": 1532992
+ },
+ {
+  "demangled": "public: virtual GAME::ChatPacket::~ChatPacket(void)",
+  "name": "??1ChatPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ChatPacket *__hidden this)",
+  "rva": 1533136
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::ChatPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@ChatPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::ChatPacket *__hidden this)",
+  "rva": 1533376
+ },
+ {
+  "demangled": "public: virtual void GAME::ChatPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@ChatPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::ChatPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 1534688
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::ChatPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@ChatPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1535440
+ },
+ {
+  "demangled": "public: GAME::CharacterActionPacket::CharacterActionPacket(enum GAME::PACKET_TYPE)",
+  "name": "??0CharacterActionPacket@GAME@@QEAA@W4PACKET_TYPE@1@@Z",
+  "rva": 1535712
+ },
+ {
+  "demangled": "public: virtual GAME::CharacterActionPacket::~CharacterActionPacket(void)",
+  "name": "??1CharacterActionPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::CharacterActionPacket *__hidden this)",
+  "rva": 1535792
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::CharacterActionPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@CharacterActionPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::CharacterActionPacket *__hidden this)",
+  "rva": 1535808
+ },
+ {
+  "demangled": "public: virtual void GAME::CharacterActionPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@CharacterActionPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::CharacterActionPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 1536064
+ },
+ {
+  "demangled": "public: GAME::RequestResendPacket::RequestResendPacket(void)",
+  "name": "??0RequestResendPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::RequestResendPacket *__hidden this)",
+  "rva": 1536336
+ },
+ {
+  "demangled": "public: virtual GAME::RequestResendPacket::~RequestResendPacket(void)",
+  "name": "??1RequestResendPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::RequestResendPacket *__hidden this)",
+  "rva": 1536400
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::RequestResendPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@RequestResendPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::RequestResendPacket *__hidden this)",
+  "rva": 1536416
+ },
+ {
+  "demangled": "public: virtual void GAME::RequestResendPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@RequestResendPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::RequestResendPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 1536544
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::RequestResendPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@RequestResendPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1536672
+ },
+ {
+  "demangled": "public: GAME::LinkControlAckPacket::LinkControlAckPacket(void)",
+  "name": "??0LinkControlAckPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::LinkControlAckPacket *__hidden this)",
+  "rva": 1536944
+ },
+ {
+  "demangled": "public: virtual GAME::LinkControlAckPacket::~LinkControlAckPacket(void)",
+  "name": "??1LinkControlAckPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::LinkControlAckPacket *__hidden this)",
+  "rva": 1537008
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::LinkControlAckPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@LinkControlAckPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1537024
+ },
+ {
+  "demangled": "public: GAME::LinkMTUTestPacket::LinkMTUTestPacket(void)",
+  "name": "??0LinkMTUTestPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::LinkMTUTestPacket *__hidden this)",
+  "rva": 1537216
+ },
+ {
+  "demangled": "public: virtual GAME::LinkMTUTestPacket::~LinkMTUTestPacket(void)",
+  "name": "??1LinkMTUTestPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::LinkMTUTestPacket *__hidden this)",
+  "rva": 1537296
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::LinkMTUTestPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@LinkMTUTestPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::LinkMTUTestPacket *__hidden this)",
+  "rva": 1537392
+ },
+ {
+  "demangled": "public: virtual void GAME::LinkMTUTestPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@LinkMTUTestPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::LinkMTUTestPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 1537616
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::LinkMTUTestPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@LinkMTUTestPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1537776
+ },
+ {
+  "demangled": "public: GAME::FragmentPacket::FragmentPacket(void)",
+  "name": "??0FragmentPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::FragmentPacket *__hidden this)",
+  "rva": 1538160
+ },
+ {
+  "demangled": "public: virtual GAME::FragmentPacket::~FragmentPacket(void)",
+  "name": "??1FragmentPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::FragmentPacket *__hidden this)",
+  "rva": 1538240
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::FragmentPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@FragmentPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::FragmentPacket *__hidden this)",
+  "rva": 1538336
+ },
+ {
+  "demangled": "public: virtual void GAME::FragmentPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@FragmentPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::FragmentPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 1538592
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::FragmentPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@FragmentPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1538784
+ },
+ {
+  "demangled": "public: unsigned int GAME::FragmentPacket::GetOverhead(void)",
+  "name": "?GetOverhead@FragmentPacket@GAME@@QEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::FragmentPacket *__hidden this)",
+  "rva": 1539280
+ },
+ {
+  "demangled": "public: GAME::CDKeyPacket::CDKeyPacket(void)",
+  "name": "??0CDKeyPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::CDKeyPacket *__hidden this)",
+  "rva": 1539296
+ },
+ {
+  "demangled": "public: virtual GAME::CDKeyPacket::~CDKeyPacket(void)",
+  "name": "??1CDKeyPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::CDKeyPacket *__hidden this)",
+  "rva": 1539408
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::CDKeyPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@CDKeyPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::CDKeyPacket *__hidden this)",
+  "rva": 1539584
+ },
+ {
+  "demangled": "public: virtual void GAME::CDKeyPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@CDKeyPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::CDKeyPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 1539952
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::CDKeyPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@CDKeyPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1540272
+ },
+ {
+  "demangled": "public: GAME::SpawnActorPacket::SpawnActorPacket(void)",
+  "name": "??0SpawnActorPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::SpawnActorPacket *__hidden this)",
+  "rva": 1540640
+ },
+ {
+  "demangled": "public: virtual GAME::SpawnActorPacket::~SpawnActorPacket(void)",
+  "name": "??1SpawnActorPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::SpawnActorPacket *__hidden this)",
+  "rva": 1540784
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::SpawnActorPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@SpawnActorPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::SpawnActorPacket *__hidden this)",
+  "rva": 1540816
+ },
+ {
+  "demangled": "public: virtual void GAME::SpawnActorPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@SpawnActorPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::SpawnActorPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 1540944
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::SpawnActorPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@SpawnActorPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1541120
+ },
+ {
+  "demangled": "public: GAME::RemoveEntityPacket::RemoveEntityPacket(void)",
+  "name": "??0RemoveEntityPacket@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::RemoveEntityPacket *__hidden this)",
+  "rva": 1541312
+ },
+ {
+  "demangled": "public: virtual GAME::RemoveEntityPacket::~RemoveEntityPacket(void)",
+  "name": "??1RemoveEntityPacket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::RemoveEntityPacket *__hidden this)",
+  "rva": 1541376
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::RemoveEntityPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@RemoveEntityPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int __fastcall(GAME::RemoveEntityPacket *__hidden this)",
+  "rva": 1541472
+ },
+ {
+  "demangled": "public: virtual void GAME::RemoveEntityPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@RemoveEntityPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void __fastcall(GAME::RemoveEntityPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 1542000
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::RemoveEntityPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@RemoveEntityPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "proto": "__int64 __fastcall(struct GAME::NetPacket *)",
+  "rva": 1542160
+ },
+ {
+  "demangled": "class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::FormatNetworkErrorMessage(int)",
+  "name": "?FormatNetworkErrorMessage@GAME@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H@Z",
+  "rva": 1544752
+ },
+ {
+  "demangled": "class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::GetPacketTypeAsText(enum GAME::PACKET_TYPE)",
+  "name": "?GetPacketTypeAsText@GAME@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@W4PACKET_TYPE@1@@Z",
+  "proto": "__int64 __fastcall(void *)",
+  "rva": 1545088
+ },
+ {
+  "demangled": "bool GAME::GetPacketTypeIsExcludedFromLog(enum GAME::PACKET_TYPE)",
+  "name": "?GetPacketTypeIsExcludedFromLog@GAME@@YA_NW4PACKET_TYPE@1@@Z",
+  "rva": 1551936
+ },
+ {
+  "demangled": "public: GAME::SmartObjectId::SmartObjectId(class GAME::ObjectInteractionPacket *)",
+  "name": "??0SmartObjectId@GAME@@QEAA@PEAVObjectInteractionPacket@1@@Z",
+  "proto": "__int64 __fastcall(GAME::SmartObjectId *__hidden this, struct GAME::ObjectInteractionPacket *)",
+  "rva": 1768080
+ },
+ {
+  "demangled": "public: GAME::SmartObjectIdNullable::SmartObjectIdNullable(class GAME::ObjectInteractionPacket *)",
+  "name": "??0SmartObjectIdNullable@GAME@@QEAA@PEAVObjectInteractionPacket@1@@Z",
+  "proto": "__int64 __fastcall(GAME::SmartObjectIdNullable *__hidden this, struct GAME::ObjectInteractionPacket *)",
+  "rva": 1769008
+ },
+ {
+  "demangled": "public: GAME::SmartObjectIdList::SmartObjectIdList(class GAME::ObjectInteractionPacket *)",
+  "name": "??0SmartObjectIdList@GAME@@QEAA@PEAVObjectInteractionPacket@1@@Z",
+  "proto": "__int64 __fastcall(GAME::SmartObjectIdList *__hidden this, struct GAME::ObjectInteractionPacket *)",
+  "rva": 1769104
+ },
+ {
+  "demangled": "public: GAME::SmartObjectIdListNullable::SmartObjectIdListNullable(class GAME::ObjectInteractionPacket *)",
+  "name": "??0SmartObjectIdListNullable@GAME@@QEAA@PEAVObjectInteractionPacket@1@@Z",
+  "proto": "__int64 __fastcall(GAME::SmartObjectIdListNullable *__hidden this, struct GAME::ObjectInteractionPacket *)",
+  "rva": 1770160
+ },
+ {
+  "demangled": "public: virtual void GAME::Socket::Update(void)",
+  "name": "?Update@Socket@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::Socket *__hidden this)",
+  "rva": 1770512
+ },
+ {
+  "demangled": "protected: void GAME::Socket::LogError(int)",
+  "name": "?LogError@Socket@GAME@@IEAAXH@Z",
+  "proto": "void __fastcall(GAME::Socket *__hidden this, int)",
+  "rva": 1770576
+ },
+ {
+  "demangled": "public: GAME::Socket::Socket(enum GAME::Socket::Type)",
+  "name": "??0Socket@GAME@@QEAA@W4Type@01@@Z",
+  "rva": 1770624
+ },
+ {
+  "demangled": "public: virtual GAME::Socket::~Socket(void)",
+  "name": "??1Socket@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::Socket *__hidden this)",
+  "rva": 1770832
+ },
+ {
+  "demangled": "public: enum GAME::Socket::Type GAME::Socket::GetSocketType(void)const",
+  "name": "?GetSocketType@Socket@GAME@@QEBA?AW4Type@12@XZ",
+  "rva": 1771008
+ },
+ {
+  "demangled": "public: int GAME::Socket::Send(char const *, int, int, bool)",
+  "name": "?Send@Socket@GAME@@QEAAHPEBDHH_N@Z",
+  "proto": "int(GAME::Socket *__hidden this, const char *, int, int, bool)",
+  "rva": 1771024
+ },
+ {
+  "demangled": "public: void GAME::Socket::SetNetworkLogging(bool)",
+  "name": "?SetNetworkLogging@Socket@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Socket *__hidden this, bool)",
+  "rva": 1771424
+ },
+ {
+  "demangled": "public: unsigned int GAME::Socket::GetMTU(void)const",
+  "name": "?GetMTU@Socket@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Socket *__hidden this)",
+  "rva": 1771440
+ },
+ {
+  "demangled": "public: bool GAME::Socket::IsShutdown(void)const",
+  "name": "?IsShutdown@Socket@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Socket *__hidden this)",
+  "rva": 1771456
+ },
+ {
+  "demangled": "public: unsigned __int64 GAME::Socket::GetBytesSentUncompressed(void)const",
+  "name": "?GetBytesSentUncompressed@Socket@GAME@@QEBA_KXZ",
+  "proto": "unsigned __int64 __fastcall(GAME::Socket *__hidden this)",
+  "rva": 1771472
+ },
+ {
+  "demangled": "public: unsigned __int64 GAME::Socket::GetBytesRecvUncompressed(void)const",
+  "name": "?GetBytesRecvUncompressed@Socket@GAME@@QEBA_KXZ",
+  "proto": "unsigned __int64 __fastcall(GAME::Socket *__hidden this)",
+  "rva": 1771504
+ },
+ {
+  "demangled": "public: long GAME::Socket::GetErrorCount(void)",
+  "name": "?GetErrorCount@Socket@GAME@@QEAAJXZ",
+  "proto": "__int64 __fastcall(GAME::Socket *__hidden this)",
+  "rva": 1771536
+ },
+ {
+  "demangled": "public: void GAME::Socket::GetErrors(class mem::vector<int> &)",
+  "name": "?GetErrors@Socket@GAME@@QEAAXAEAV?$vector@H@mem@@@Z",
+  "rva": 1771552
+ },
+ {
+  "demangled": "public: void GAME::Socket::ClearErrors(void)",
+  "name": "?ClearErrors@Socket@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Socket *__hidden this)",
+  "rva": 1771584
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "name": "?GetUpdateTime@PhysicsEngine2@GAME@@QEBAHXZ",
+  "rva": 2704896
+ },
+ {
+  "name": "?GetPhysicsEngine@Engine@GAME@@QEAAPEAVPhysicsEngine2@2@XZ",
+  "rva": 2704904
+ },
+ {
+  "name": "?SetDebug@PhysicsEngine2@GAME@@QEAAX_N@Z",
+  "rva": 2705120
+ },
+ {
+  "name": "??0Intersection@GAME@@QEAA@XZ",
+  "rva": 2707264
+ },
+ {
+  "name": "aPhysics",
+  "rva": 2889888
+ },
+ {
+  "name": "aDebugPhysics",
+  "rva": 2889976
+ }
+]

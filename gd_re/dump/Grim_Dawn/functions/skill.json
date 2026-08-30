@@ -1,0 +1,279 @@
+[
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?QuestCommandUseSkill@GameEngine@GAME@@QEAAXIAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@II_N@Z",
+  "name": "w_GameEngine_QuestCommandUseSkill",
+  "rva": 328688
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1SkillTargetResultConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_SkillTargetResultConfigCmd_SkillTargetResultConf",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 928016
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1ResetAttributePointsConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_ResetAttributePointsConfigCmd_ResetAttributePoin",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 928720
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1SkillStateUpdateConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_SkillStateUpdateConfigCmd_SkillStateUpdateConfig",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 929232
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1SkillActiveStateUpdateConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_SkillActiveStateUpdateConfigCmd_SkillActiveState",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 929296
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1SkillAugmentUpdateConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_SkillAugmentUpdateConfigCmd_SkillAugmentUpdateCo",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 929360
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1CreateRemoveSkillBuffConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_CreateRemoveSkillBuffConfigCmd_CreateRemoveSkill",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 929424
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1StartStopDamageEffectConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_StartStopDamageEffectConfigCmd_StartStopDamageEf",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 931472
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1ActivateSkillConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_ActivateSkillConfigCmd_ActivateSkillConfigCmd",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 931536
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tab1DisruptionResistanceRollover'",
+  "name": "s_tab1DisruptionResistanceRollover",
+  "rva": 1128976
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'ElementalResistanceReductionAbsolute'",
+  "name": "s_ElementalResistanceReductionAbsolute",
+  "rva": 1232848
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'greatestDamageInflicted'",
+  "name": "s_greatestDamageInflicted",
+  "rva": 1261520
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagConfirmSkillChanges'",
+  "name": "s_tagConfirmSkillChanges",
+  "rva": 1453248
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1HotSlotOptionSkill@GAME@@UEAA@XZ",
+  "name": "w_HotSlotOptionSkill_HotSlotOptionSkill",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 1726320
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagSkillReclamationMode'",
+  "name": "s_tagSkillReclamationMode",
+  "rva": 1858208
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'UISkillPane: Skill button (%s) has no skill name'",
+  "name": "s_UISkillPane_Skill_button_s_has_no_skill_name",
+  "rva": 2166208
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?IsBaseSkillEnabled@Skill@GAME@@QEBA?B_NXZ",
+  "name": "w_Skill_IsBaseSkillEnabled",
+  "rva": 2174224
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'player not found in UISkillPane::OnHide'",
+  "name": "s_player_not_found_in_UISkillPane_OnHide",
+  "rva": 2177952
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1HotSlotOptionPotionSkill@GAME@@UEAA@XZ",
+  "name": "w_HotSlotOptionPotionSkill_HotSlotOptionPotionSkil",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 2332336
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagConfirmSkillChanges'",
+  "name": "s_tagConfirmSkillChanges_2",
+  "rva": 2368704
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'WidgetConsole::AddTextToOutputBuffer'",
+  "name": "s_WidgetConsole_AddTextToOutputBuffer",
+  "rva": 2496576
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillTargetResultConfigCmd::Execute(void)",
+  "name": "?Execute@SkillTargetResultConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::SkillTargetResultConfigCmd *__hidden this)",
+  "rva": 2565162
+ },
+ {
+  "demangled": "public: virtual void GAME::ResetAttributePointsConfigCmd::Execute(void)",
+  "name": "?Execute@ResetAttributePointsConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::ResetAttributePointsConfigCmd *__hidden this)",
+  "rva": 2565294
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillStateUpdateConfigCmd::Execute(void)",
+  "name": "?Execute@SkillStateUpdateConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::SkillStateUpdateConfigCmd *__hidden this)",
+  "rva": 2565390
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillActiveStateUpdateConfigCmd::Execute(void)",
+  "name": "?Execute@SkillActiveStateUpdateConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::SkillActiveStateUpdateConfigCmd *__hidden this)",
+  "rva": 2565402
+ },
+ {
+  "demangled": "public: virtual void GAME::SkillAugmentUpdateConfigCmd::Execute(void)",
+  "name": "?Execute@SkillAugmentUpdateConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::SkillAugmentUpdateConfigCmd *__hidden this)",
+  "rva": 2565414
+ },
+ {
+  "demangled": "public: virtual void GAME::CreateRemoveSkillBuffConfigCmd::Execute(void)",
+  "name": "?Execute@CreateRemoveSkillBuffConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::CreateRemoveSkillBuffConfigCmd *__hidden this)",
+  "rva": 2565534
+ },
+ {
+  "demangled": "public: virtual void GAME::StartStopDamageEffectConfigCmd::Execute(void)",
+  "name": "?Execute@StartStopDamageEffectConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::StartStopDamageEffectConfigCmd *__hidden this)",
+  "rva": 2565606
+ },
+ {
+  "demangled": "public: virtual void GAME::ActivateSkillConfigCmd::Execute(void)",
+  "name": "?Execute@ActivateSkillConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::ActivateSkillConfigCmd *__hidden this)",
+  "rva": 2565618
+ },
+ {
+  "demangled": "public: virtual enum GAME::HotSlotOption::ValidationResult GAME::HotSlotOptionSkill::Validate(void)",
+  "name": "?Validate@HotSlotOptionSkill@GAME@@UEAA?AW4ValidationResult@HotSlotOption@2@XZ",
+  "rva": 2569530
+ },
+ {
+  "demangled": "public: virtual bool GAME::HotSlotOptionSkill::operator==(class GAME::HotSlotOption const &)const",
+  "name": "??8HotSlotOptionSkill@GAME@@UEBA_NAEBVHotSlotOption@1@@Z",
+  "rva": 2569536
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOptionSkill::Activate(bool, bool, bool &, bool &, bool)",
+  "name": "?Activate@HotSlotOptionSkill@GAME@@UEAAX_N0AEA_N10@Z",
+  "proto": "void(GAME::HotSlotOptionSkill *__hidden this, bool, bool, bool *, bool *, bool)",
+  "rva": 2569542
+ },
+ {
+  "demangled": "public: virtual float GAME::HotSlotOptionSkill::GetCooldownCompletion(void)",
+  "name": "?GetCooldownCompletion@HotSlotOptionSkill@GAME@@UEAAMXZ",
+  "proto": "float(GAME::HotSlotOptionSkill *__hidden this)",
+  "rva": 2569548
+ },
+ {
+  "demangled": "public: virtual int GAME::HotSlotOptionSkill::GetCooldownRemaining(void)",
+  "name": "?GetCooldownRemaining@HotSlotOptionSkill@GAME@@UEAAHXZ",
+  "proto": "int(GAME::HotSlotOptionSkill *__hidden this)",
+  "rva": 2569554
+ },
+ {
+  "demangled": "public: virtual enum GAME::HotSlotOptionStatus GAME::HotSlotOptionSkill::GetStatus(void)",
+  "name": "?GetStatus@HotSlotOptionSkill@GAME@@UEAA?AW4HotSlotOptionStatus@2@XZ",
+  "rva": 2569560
+ },
+ {
+  "demangled": "public: virtual int GAME::HotSlotOptionSkill::GetNumberAvailable(void)",
+  "name": "?GetNumberAvailable@HotSlotOptionSkill@GAME@@UEAAHXZ",
+  "proto": "int(GAME::HotSlotOptionSkill *__hidden this)",
+  "rva": 2569590
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOptionSkill::GetRolloverText(class mem::vector<struct GAME::GameTextLine> &)const",
+  "name": "?GetRolloverText@HotSlotOptionSkill@GAME@@UEBAXAEAV?$vector@UGameTextLine@GAME@@@mem@@@Z",
+  "rva": 2569596
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOptionSkill::GetDisplayName(class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> &, bool)const",
+  "name": "?GetDisplayName@HotSlotOptionSkill@GAME@@UEBAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N@Z",
+  "rva": 2569602
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOptionSkill::ReadProperties(class GAME::CheckedReader &)",
+  "name": "?ReadProperties@HotSlotOptionSkill@GAME@@UEAAXAEAVCheckedReader@2@@Z",
+  "proto": "void(GAME::HotSlotOptionSkill *__hidden this, struct GAME::CheckedReader *)",
+  "rva": 2569614
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOptionSkill::WriteProperties(class GAME::CheckedWriter &)const",
+  "name": "?WriteProperties@HotSlotOptionSkill@GAME@@UEBAXAEAVCheckedWriter@2@@Z",
+  "proto": "void(GAME::HotSlotOptionSkill *__hidden this, struct GAME::CheckedWriter *)",
+  "rva": 2569620
+ },
+ {
+  "demangled": "public: virtual bool GAME::HotSlotOptionSkill::IsRepeatable(void)const",
+  "name": "?IsRepeatable@HotSlotOptionSkill@GAME@@UEBA_NXZ",
+  "proto": "bool(GAME::HotSlotOptionSkill *__hidden this)",
+  "rva": 2569626
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOptionSkill::PlayCooldownVox(void)",
+  "name": "?PlayCooldownVox@HotSlotOptionSkill@GAME@@UEAAXXZ",
+  "proto": "void(GAME::HotSlotOptionSkill *__hidden this)",
+  "rva": 2569632
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::HotSlotOptionSkill::GetSkillId(void)const",
+  "name": "?GetSkillId@HotSlotOptionSkill@GAME@@UEBAIXZ",
+  "proto": "unsigned int(GAME::HotSlotOptionSkill *__hidden this)",
+  "rva": 2569638
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::HotSlotOption::GetSkillId(void)const",
+  "name": "?GetSkillId@HotSlotOption@GAME@@UEBAIXZ",
+  "proto": "unsigned int(GAME::HotSlotOption *__hidden this)",
+  "rva": 2569740
+ },
+ {
+  "demangled": "public: virtual enum GAME::HotSlotOption::ValidationResult GAME::HotSlotOptionPotionSkill::Validate(void)",
+  "name": "?Validate@HotSlotOptionPotionSkill@GAME@@UEAA?AW4ValidationResult@HotSlotOption@2@XZ",
+  "rva": 2569788
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOptionPotionSkill::Activate(bool, bool, bool &, bool &, bool)",
+  "name": "?Activate@HotSlotOptionPotionSkill@GAME@@UEAAX_N0AEA_N10@Z",
+  "proto": "void(GAME::HotSlotOptionPotionSkill *__hidden this, bool, bool, bool *, bool *, bool)",
+  "rva": 2569794
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOptionPotionSkill::ReadProperties(class GAME::CheckedReader &)",
+  "name": "?ReadProperties@HotSlotOptionPotionSkill@GAME@@UEAAXAEAVCheckedReader@2@@Z",
+  "proto": "void(GAME::HotSlotOptionPotionSkill *__hidden this, struct GAME::CheckedReader *)",
+  "rva": 2569806
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOptionPotionSkill::WriteProperties(class GAME::CheckedWriter &)const",
+  "name": "?WriteProperties@HotSlotOptionPotionSkill@GAME@@UEBAXAEAVCheckedWriter@2@@Z",
+  "proto": "void(GAME::HotSlotOptionPotionSkill *__hidden this, struct GAME::CheckedWriter *)",
+  "rva": 2569812
+ },
+ {
+  "demangled": "public: virtual void GAME::HotSlotOptionPotionSkill::PlayCooldownVox(void)",
+  "name": "?PlayCooldownVox@HotSlotOptionPotionSkill@GAME@@UEAAXXZ",
+  "proto": "void(GAME::HotSlotOptionPotionSkill *__hidden this)",
+  "rva": 2569818
+ }
+]

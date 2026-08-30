@@ -1,0 +1,1102 @@
+[
+ {
+  "name": "?Networking@api@galaxy@@YAPEAVINetworking@12@XZ",
+  "rva": 3133816
+ },
+ {
+  "name": "GetClientRect",
+  "rva": 3135224,
+  "type": "BOOL (__stdcall *)(HWND hWnd, LPRECT lpRect)"
+ },
+ {
+  "name": "aSocketset",
+  "rva": 3164896
+ },
+ {
+  "name": "aNetworkconnect",
+  "rva": 3181760
+ },
+ {
+  "name": "aHDServerAddedS",
+  "rva": 3188088
+ },
+ {
+  "name": "aClientIHasUNet",
+  "rva": 3188168
+ },
+ {
+  "name": "aGrimDawnServer_0",
+  "rva": 3192912
+ },
+ {
+  "name": "aGrimDawnServer",
+  "rva": 3192992
+ },
+ {
+  "name": "aGogLeftLobbyLl",
+  "rva": 3194776
+ },
+ {
+  "name": "aGogJoinedLobby",
+  "rva": 3194800
+ },
+ {
+  "name": "aGogLeftLobbyLl_0",
+  "rva": 3194896
+ },
+ {
+  "name": "aGogJoinedLobby_0",
+  "rva": 3195032
+ },
+ {
+  "name": "aInvalidPacketR",
+  "rva": 3195720
+ },
+ {
+  "name": "aServer",
+  "rva": 3207076
+ },
+ {
+  "name": "aClient",
+  "rva": 3207100
+ },
+ {
+  "name": "aInvalidPacketR_0",
+  "rva": 3211072
+ },
+ {
+  "name": "aInvalidPacketR_1",
+  "rva": 3211096
+ },
+ {
+  "name": "aSendingServerC",
+  "rva": 3211960
+ },
+ {
+  "name": "aConnectionVeri",
+  "rva": 3212072
+ },
+ {
+  "name": "aClientIsAssign",
+  "rva": 3212320
+ },
+ {
+  "name": "aReceivedServer",
+  "rva": 3212352
+ },
+ {
+  "name": "aConnectionReje",
+  "rva": 3212568
+ },
+ {
+  "name": "aRouterservices_1",
+  "rva": 3213248
+ },
+ {
+  "name": "aRouterservices_0",
+  "rva": 3213296
+ },
+ {
+  "name": "aRouterservices",
+  "rva": 3213344
+ },
+ {
+  "name": "aRouterservices_3",
+  "rva": 3213392
+ },
+ {
+  "name": "aRouterservices_2",
+  "rva": 3213448
+ },
+ {
+  "name": "aErrorInLobbyLi",
+  "rva": 3214168
+ },
+ {
+  "name": "aReceivedDLobby",
+  "rva": 3214200
+ },
+ {
+  "name": "aServerBrowserA",
+  "rva": 3214224
+ },
+ {
+  "name": "aXpackMenuLobby",
+  "rva": 3229024
+ },
+ {
+  "name": "aXpackMenuLobby_4",
+  "rva": 3229104
+ },
+ {
+  "name": "aXpackMenuLobby_5",
+  "rva": 3229184
+ },
+ {
+  "name": "aXpackMenuLobby_0",
+  "rva": 3229280
+ },
+ {
+  "name": "aXpackMenuLobby_1",
+  "rva": 3229392
+ },
+ {
+  "name": "aXpackMenuLobby_2",
+  "rva": 3229520
+ },
+ {
+  "name": "aXpackMenuLobby_3",
+  "rva": 3229600
+ },
+ {
+  "name": "aConnectionVeri_0",
+  "rva": 3232024
+ },
+ {
+  "name": "aCreatedClientC",
+  "rva": 3232440
+ },
+ {
+  "name": "aClientIsAssign_0",
+  "rva": 3232552
+ },
+ {
+  "name": "aReceivedServer_0",
+  "rva": 3232624
+ },
+ {
+  "name": "aConnectionComp",
+  "rva": 3232760
+ },
+ {
+  "name": "aConnectionReje_0",
+  "rva": 3232880
+ },
+ {
+  "name": "aConnectionComp_0",
+  "rva": 3232920
+ },
+ {
+  "name": "aConnectionDRaw",
+  "rva": 3233008
+ },
+ {
+  "name": "aPacketTossedDu",
+  "rva": 3233056
+ },
+ {
+  "name": "aConnectionDReR",
+  "rva": 3233136
+ },
+ {
+  "name": "aConnectionDReR_0",
+  "rva": 3233184
+ },
+ {
+  "name": "aNetworkconnect_0",
+  "rva": 3233248
+ },
+ {
+  "name": "aConnectionDPro",
+  "rva": 3233288
+ },
+ {
+  "name": "aConnectionDSen",
+  "rva": 3233336
+ },
+ {
+  "name": "aConnectionDSen_0",
+  "rva": 3233392
+ },
+ {
+  "name": "aPacketSExceeds",
+  "rva": 3233448
+ },
+ {
+  "name": "aConnectionDIns",
+  "rva": 3233512
+ },
+ {
+  "name": "aConnectionDIns_0",
+  "rva": 3233640
+ },
+ {
+  "name": "aConnectionDReR_1",
+  "rva": 3233704
+ },
+ {
+  "name": "aConnectionDRes",
+  "rva": 3233768
+ },
+ {
+  "name": "aConnectionDNet",
+  "rva": 3233824
+ },
+ {
+  "name": "aPacketAuthenti",
+  "rva": 3233904
+ },
+ {
+  "name": "aConnectionDRes_0",
+  "rva": 3233936
+ },
+ {
+  "name": "aNetworkconnect_1",
+  "rva": 3234016
+ },
+ {
+  "name": "aConnectionDDro",
+  "rva": 3234096
+ },
+ {
+  "name": "aYsendingPacket",
+  "rva": 3234680
+ },
+ {
+  "name": "aPublicIpRouter",
+  "rva": 3234872
+ },
+ {
+  "name": "aNetworkconnect_2",
+  "rva": 3234944
+ },
+ {
+  "name": "aNetworkproblem",
+  "rva": 3235112
+ },
+ {
+  "name": "aConnectionmana_0",
+  "rva": 3235192
+ },
+ {
+  "name": "aNetworkconnect_3",
+  "rva": 3235248
+ },
+ {
+  "name": "aServerInitiali",
+  "rva": 3235352
+ },
+ {
+  "name": "aConnectionmana",
+  "rva": 3235488
+ },
+ {
+  "name": "aLanNetworkConn",
+  "rva": 3235584
+ },
+ {
+  "name": "aLostConnection",
+  "rva": 3235616
+ },
+ {
+  "name": "aFatalSocketErr",
+  "rva": 3235672
+ },
+ {
+  "name": "aServerReceived",
+  "rva": 3236192
+ },
+ {
+  "name": "aYsendingPacket_0",
+  "rva": 3236256
+ },
+ {
+  "name": "aUnknownPacketT",
+  "rva": 3236288
+ },
+ {
+  "name": "aPacketTypeText",
+  "rva": 3236312
+ },
+ {
+  "name": "aSentServerResp",
+  "rva": 3236352
+ },
+ {
+  "name": "aServerHostTabl",
+  "rva": 3236472
+ },
+ {
+  "name": "aConnectionmana_1",
+  "rva": 3236688
+ },
+ {
+  "name": "aServer_0",
+  "rva": 3236800
+ },
+ {
+  "name": "aServer_1",
+  "rva": 3236816
+ },
+ {
+  "name": "aLostConnection_0",
+  "rva": 3236880
+ },
+ {
+  "name": "aConnectionmana_2",
+  "rva": 3236944
+ },
+ {
+  "name": "aInternetServer",
+  "rva": 3237000
+ },
+ {
+  "name": "aServerDisconne",
+  "rva": 3237088
+ },
+ {
+  "name": "aServerDisconne_1",
+  "rva": 3237168
+ },
+ {
+  "name": "aYsendingPacket_1",
+  "rva": 3237256
+ },
+ {
+  "name": "aServerDisconne_0",
+  "rva": 3237312
+ },
+ {
+  "name": "aSendingServerQ",
+  "rva": 3237384
+ },
+ {
+  "name": "aServerConnectF",
+  "rva": 3237832
+ },
+ {
+  "name": "aNetworkproblem_0",
+  "rva": 3237856
+ },
+ {
+  "name": "aNetworkproblem_1",
+  "rva": 3237872
+ },
+ {
+  "name": "aServerConnectF_0",
+  "rva": 3237928
+ },
+ {
+  "name": "aClientHostTabl",
+  "rva": 3237952
+ },
+ {
+  "name": "aServerConnecti",
+  "rva": 3238152
+ },
+ {
+  "name": "aServerConnecti_0",
+  "rva": 3238176
+ },
+ {
+  "name": "aNetworkentityl_1",
+  "rva": 3239120
+ },
+ {
+  "name": "aNetworkentityl_2",
+  "rva": 3239216
+ },
+ {
+  "name": "aNetworkentityl_3",
+  "rva": 3239296
+ },
+ {
+  "name": "aNetworkentityl",
+  "rva": 3239392
+ },
+ {
+  "name": "aNetworkentityl_0",
+  "rva": 3239472
+ },
+ {
+  "name": "aClientIUEntiti",
+  "rva": 3239576,
+  "type": "const char[]"
+ },
+ {
+  "name": "aClientDDEntiti",
+  "rva": 3239680,
+  "type": "const char[]"
+ },
+ {
+  "name": "aOnlyOnClientDN",
+  "rva": 3239744,
+  "type": "const char[]"
+ },
+ {
+  "name": "aNetworkentityl_4",
+  "rva": 3239856
+ },
+ {
+  "name": "aNetworkentityl_5",
+  "rva": 3239928
+ },
+ {
+  "name": "aClientDEntityO",
+  "rva": 3239984,
+  "type": "const char[]"
+ },
+ {
+  "name": "aOnlyOnServerDS",
+  "rva": 3240016,
+  "type": "const char[]"
+ },
+ {
+  "name": "aOnlyOnServerDN",
+  "rva": 3240048,
+  "type": "const char[]"
+ },
+ {
+  "name": "aOnlyOnClientDS",
+  "rva": 3240080,
+  "type": "const char[]"
+ },
+ {
+  "name": "aNetworkentityl_6",
+  "rva": 3240112
+ },
+ {
+  "name": "aPacketsReceive",
+  "rva": 3240408
+ },
+ {
+  "name": "aAveragePacketS",
+  "rva": 3240656
+ },
+ {
+  "name": "aAveragePacketR",
+  "rva": 3240688
+ },
+ {
+  "name": "aMaxPacketRecei_2",
+  "rva": 3240768
+ },
+ {
+  "name": "aMaxPacketRecei",
+  "rva": 3240896
+ },
+ {
+  "name": "aMaxPacketRecei_0",
+  "rva": 3240952
+ },
+ {
+  "name": "aMaxPacketRecei_1",
+  "rva": 3241008
+ },
+ {
+  "name": "aPacketsTransmi",
+  "rva": 3241168
+ },
+ {
+  "name": "aPacketReceptio",
+  "rva": 3241200
+ },
+ {
+  "name": "aMaxPacketTrans",
+  "rva": 3241256
+ },
+ {
+  "name": "aMaxPacketTrans_0",
+  "rva": 3241312
+ },
+ {
+  "name": "aMaxPacketTrans_1",
+  "rva": 3241368
+ },
+ {
+  "name": "aMaxPacketTrans_2",
+  "rva": 3241424
+ },
+ {
+  "name": "aAveragePacketS_0",
+  "rva": 3241504
+ },
+ {
+  "name": "aAveragePacketT",
+  "rva": 3241544
+ },
+ {
+  "name": "aPacketTransmis",
+  "rva": 3241752
+ },
+ {
+  "name": "aPacketCount",
+  "rva": 3242032
+ },
+ {
+  "name": "aPacketCount_0",
+  "rva": 3242104
+ },
+ {
+  "name": "aPacketTypeCoun",
+  "rva": 3242192
+ },
+ {
+  "name": "aPacketTypeCoun_0",
+  "rva": 3242376
+ },
+ {
+  "name": "aPacketheader",
+  "rva": 3243360
+ },
+ {
+  "name": "aPacketsize",
+  "rva": 3243376
+ },
+ {
+  "name": "aPackettype",
+  "rva": 3243392
+ },
+ {
+  "name": "aNetworkqueueBu",
+  "rva": 3243864
+ },
+ {
+  "name": "aVerbosePacketD",
+  "rva": 3244504
+ },
+ {
+  "name": "aSocketBindErro",
+  "rva": 3244688
+ },
+ {
+  "name": "aClientIpAddres",
+  "rva": 3245096
+ },
+ {
+  "name": "aServerAddress",
+  "rva": 3245224
+ },
+ {
+  "name": "aClientTag",
+  "rva": 3245312
+ },
+ {
+  "name": "aClientAddress",
+  "rva": 3245328
+ },
+ {
+  "name": "aNetworkVersion",
+  "rva": 3245368
+ },
+ {
+  "name": "aClientControlP",
+  "rva": 3245448
+ },
+ {
+  "name": "aServerAddress_0",
+  "rva": 3245672
+ },
+ {
+  "name": "aClientHostid",
+  "rva": 3245704
+ },
+ {
+  "name": "aClientTag_0",
+  "rva": 3245728
+ },
+ {
+  "name": "aClientIpAddres_0",
+  "rva": 3245856
+ },
+ {
+  "name": "aClientTag_1",
+  "rva": 3245920
+ },
+ {
+  "name": "aClientTag_2",
+  "rva": 3245952
+ },
+ {
+  "name": "aClientHostid_0",
+  "rva": 3246000
+ },
+ {
+  "name": "aFragmentCount",
+  "rva": 3246192
+ },
+ {
+  "name": "aFragmentNumber",
+  "rva": 3246256
+ },
+ {
+  "name": "aClienttag",
+  "rva": 3246440
+ },
+ {
+  "name": "aServerannounce",
+  "rva": 3247384
+ },
+ {
+  "name": "aClientserverqu",
+  "rva": 3247408
+ },
+ {
+  "name": "aServerconnecta",
+  "rva": 3247432
+ },
+ {
+  "name": "aServerconnectr",
+  "rva": 3247456
+ },
+ {
+  "name": "aHeartbeatpacke",
+  "rva": 3247584
+ },
+ {
+  "name": "aConnectionveri",
+  "rva": 3247640
+ },
+ {
+  "name": "aServerconnectr_0",
+  "rva": 3247664
+ },
+ {
+  "name": "aClientreadypac",
+  "rva": 3247728
+ },
+ {
+  "name": "aFragmentpacket",
+  "rva": 3247832
+ },
+ {
+  "name": "aClientdisconne",
+  "rva": 3247848
+ },
+ {
+  "name": "aHeartbeatrespo",
+  "rva": 3247872
+ },
+ {
+  "name": "aServerspawncom",
+  "rva": 3248304
+ },
+ {
+  "name": "aUnknownPacketT_0",
+  "rva": 3254336
+ },
+ {
+  "name": "aNetworkadapter",
+  "rva": 3258592
+ },
+ {
+  "name": "aNetworkmtu",
+  "rva": 3258648
+ },
+ {
+  "name": "aSendingServerA",
+  "rva": 3266920
+ },
+ {
+  "name": "aServerPublishe_0",
+  "rva": 3267520
+ },
+ {
+  "name": "aServerPublishe",
+  "rva": 3267568
+ },
+ {
+  "name": "aServerPublishe_1",
+  "rva": 3267648
+ },
+ {
+  "name": "aSocketSendTrie",
+  "rva": 3269000
+ },
+ {
+  "name": "aSocketSendAtte_0",
+  "rva": 3269088
+ },
+ {
+  "name": "aSocketSendSend",
+  "rva": 3269192
+ },
+ {
+  "name": "aSocketSendAtte",
+  "rva": 3269232
+ },
+ {
+  "name": "aTcpSocketConne",
+  "rva": 3273272
+ },
+ {
+  "name": "aInvalidPacketR_2",
+  "rva": 3284120
+ },
+ {
+  "name": "??_7RemoveEntityPacket@GAME@@6B@",
+  "rva": 3361392
+ },
+ {
+  "name": "??_7SpawnActorPacket@GAME@@6B@",
+  "rva": 3361456
+ },
+ {
+  "name": "??_7CDKeyPacket@GAME@@6B@",
+  "rva": 3361520
+ },
+ {
+  "name": "??_7FragmentPacket@GAME@@6B@",
+  "rva": 3361584
+ },
+ {
+  "name": "??_7LinkMTUTestPacket@GAME@@6B@",
+  "rva": 3361648
+ },
+ {
+  "name": "??_7LinkControlAckPacket@GAME@@6B@",
+  "rva": 3361712
+ },
+ {
+  "name": "??_7RequestResendPacket@GAME@@6B@",
+  "rva": 3361776
+ },
+ {
+  "name": "??_7CharacterActionPacket@GAME@@6B@",
+  "rva": 3361840
+ },
+ {
+  "name": "??_7ChatPacket@GAME@@6B@",
+  "rva": 3361920
+ },
+ {
+  "name": "??_7RemoveClientPacket@GAME@@6B@",
+  "rva": 3361984
+ },
+ {
+  "name": "??_7DebugMessagePacket@GAME@@6B@",
+  "rva": 3362048
+ },
+ {
+  "name": "??_7PingPacket@GAME@@6B@",
+  "rva": 3362112
+ },
+ {
+  "name": "??_7HeartbeatResponsePacket@GAME@@6B@",
+  "rva": 3362176
+ },
+ {
+  "name": "??_7HeartbeatPacket@GAME@@6B@",
+  "rva": 3362240
+ },
+ {
+  "name": "??_7DisconnectClientPacket@GAME@@6B@",
+  "rva": 3362304
+ },
+ {
+  "name": "??_7ClientReadyPacket@GAME@@6B@",
+  "rva": 3362368
+ },
+ {
+  "name": "??_7ConnectionVerifyPacket@GAME@@6B@",
+  "rva": 3362432
+ },
+ {
+  "name": "??_7ServerConnectRejectPacket@GAME@@6B@",
+  "rva": 3362496
+ },
+ {
+  "name": "??_7ServerConnectAckPacket@GAME@@6B@",
+  "rva": 3362560
+ },
+ {
+  "name": "??_7ServerConnectRequestPacket@GAME@@6B@",
+  "rva": 3362624
+ },
+ {
+  "name": "??_7ServerAnnouncePacket@GAME@@6B@",
+  "rva": 3362688
+ },
+ {
+  "name": "??_7ClientServerQueryPacket@GAME@@6B@",
+  "rva": 3362752
+ },
+ {
+  "name": "??_7ClientConnectionManager@GAME@@6B@",
+  "rva": 3362816
+ },
+ {
+  "name": "??_7ServerConnectionManager@GAME@@6B@",
+  "rva": 3363040
+ },
+ {
+  "name": "??_7StubConnectionManager@GAME@@6B@",
+  "rva": 3363240
+ },
+ {
+  "name": "??_7ConnectionManager@GAME@@6B@",
+  "rva": 3363432
+ },
+ {
+  "name": "??_7NetworkServerBrowser@GAME@@6B@",
+  "rva": 3363616
+ },
+ {
+  "name": "??_7NetworkLinkStats@GAME@@6B@",
+  "rva": 3363624
+ },
+ {
+  "name": "??_7NetworkRateCounter@GAME@@6B@",
+  "rva": 3363632
+ },
+ {
+  "name": "??_7NetworkSocket@GAME@@6B@",
+  "rva": 3363640
+ },
+ {
+  "name": "??_7Socket@GAME@@6B@",
+  "rva": 3363736
+ },
+ {
+  "name": "?kSendQueueSize@Socket@GAME@@1IB",
+  "rva": 3363832
+ },
+ {
+  "name": "??_7ObjectContainerPacket@GAME@@6B@",
+  "rva": 3364568
+ },
+ {
+  "name": "??_7ObjectInteractionPacket@GAME@@6B@",
+  "rva": 3364632
+ },
+ {
+  "name": "??_7NetPacket@GAME@@6B@",
+  "rva": 3366616
+ },
+ {
+  "name": "??_7IPVNetworkAddress@GAME@@6B@",
+  "rva": 3366680
+ },
+ {
+  "name": "??_7NetworkControllerBase@GAME@@6B@",
+  "rva": 3368360
+ },
+ {
+  "name": "??_7ServerNetworkShim@GAME@@6B@",
+  "rva": 3368448
+ },
+ {
+  "name": "??_7StubNetworkShim@GAME@@6B@",
+  "rva": 3368472
+ },
+ {
+  "name": "??_7NetworkShim@GAME@@6B@",
+  "rva": 3368496
+ },
+ {
+  "name": "??_7ClientEntityList@GAME@@6B@",
+  "rva": 3383928
+ },
+ {
+  "name": "??_7ServerEntityList@GAME@@6B@",
+  "rva": 3384072
+ },
+ {
+  "name": "??_7NetworkEntityList@GAME@@6B@",
+  "rva": 3384216
+ },
+ {
+  "name": "aBindNetworksoc",
+  "rva": 3962275
+ },
+ {
+  "name": "aConnectNetwork",
+  "rva": 3970595
+ },
+ {
+  "name": "aConnectionatte",
+  "rva": 3971088
+ },
+ {
+  "name": "aGetmtuSocketGa",
+  "rva": 4051231
+ },
+ {
+  "name": "aGetpingClientc",
+  "rva": 4067026
+ },
+ {
+  "name": "aGetpingNetwork",
+  "rva": 4067114
+ },
+ {
+  "name": "aGetrateNetwork",
+  "rva": 4072207
+ },
+ {
+  "name": "aInsertNetworkq",
+  "rva": 4108752
+ },
+ {
+  "name": "aIsmineRouterse",
+  "rva": 4113947
+ },
+ {
+  "name": "aLogerrorSocket",
+  "rva": 4125923
+ },
+ {
+  "name": "aLogpingNetwork",
+  "rva": 4126629
+ },
+ {
+  "name": "aMapportRouters",
+  "rva": 4127663
+ },
+ {
+  "name": "aNetworkfrustum",
+  "rva": 4129472
+ },
+ {
+  "name": "aNetworkindexto",
+  "rva": 4129516
+ },
+ {
+  "name": "aPeekNetworkque",
+  "rva": 4133241
+ },
+ {
+  "name": "aRemoveNetworkq",
+  "rva": 4151280
+ },
+ {
+  "name": "aSendSocketGame",
+  "rva": 4172429
+ },
+ {
+  "name": "aServerlistupda",
+  "rva": 4174936
+ },
+ {
+  "name": "aShutdownClient",
+  "rva": 4208015
+ },
+ {
+  "name": "aShutdownServer",
+  "rva": 4208328
+ },
+ {
+  "name": "aSizeNetworkser",
+  "rva": 4208750
+ },
+ {
+  "name": "aUpdateClientco",
+  "rva": 4221076
+ },
+ {
+  "name": "aUpdateNetworke",
+  "rva": 4221966
+ },
+ {
+  "name": "aUpdateNetworks",
+  "rva": 4222007
+ },
+ {
+  "name": "aUpdateServerco",
+  "rva": 4222284
+ },
+ {
+  "name": "aUpdateServeren",
+  "rva": 4222331
+ },
+ {
+  "name": "aUpdateSocketGa",
+  "rva": 4222411
+ },
+ {
+  "name": "aSocket",
+  "rva": 4275028
+ },
+ {
+  "name": "aSocketErrorSD",
+  "rva": 4275040,
+  "type": "char[]"
+ },
+ {
+  "name": "aSocketErrorSD_0",
+  "rva": 4275344,
+  "type": "char[]"
+ },
+ {
+  "name": "aSocketErrorSD_1",
+  "rva": 4275400,
+  "type": "char[]"
+ },
+ {
+  "name": "aSocketErrorSD_2",
+  "rva": 4275464,
+  "type": "char[]"
+ },
+ {
+  "name": "aSocketErrorSD_3",
+  "rva": 4275528,
+  "type": "char[]"
+ },
+ {
+  "name": "aSocketErrorSD_4",
+  "rva": 4275656,
+  "type": "char[]"
+ },
+ {
+  "name": "aSocketErrorSD_5",
+  "rva": 4275760,
+  "type": "char[]"
+ },
+ {
+  "name": "aSocketErrorSD_6",
+  "rva": 4276024,
+  "type": "char[]"
+ },
+ {
+  "name": "aSocketErrorSD_7",
+  "rva": 4276840,
+  "type": "char[]"
+ },
+ {
+  "name": "aSocketErrorSD_8",
+  "rva": 4277264,
+  "type": "char[]"
+ },
+ {
+  "name": "aSocketErrorSD_9",
+  "rva": 4277304,
+  "type": "char[]"
+ },
+ {
+  "name": "aSocket_0",
+  "rva": 4277328
+ },
+ {
+  "name": "aSocketErrorSD_10",
+  "rva": 4277336,
+  "type": "char[]"
+ },
+ {
+  "name": "aSocketErrorSD_11",
+  "rva": 4277368,
+  "type": "char[]"
+ },
+ {
+  "name": "aSocketErrorSD_12",
+  "rva": 4277400,
+  "type": "char[]"
+ },
+ {
+  "name": "aSocketErrorSD_13",
+  "rva": 4277432,
+  "type": "char[]"
+ },
+ {
+  "name": "?checksumTable@?1??IsCDKeyValid@Engine@GAME@@QEAA_NXZ@4PAGA",
+  "rva": 4277632
+ },
+ {
+  "name": "?s_criticalSection@?$Singleton@VRouterServices@GAME@@@GAME@@0PEAVCriticalSection@2@EA",
+  "rva": 4297472
+ },
+ {
+  "name": "?s_instance@?$Singleton@VRouterServices@GAME@@@GAME@@0PEAVRouterServices@2@EA",
+  "rva": 4297480,
+  "type": "GAME::RouterServices *"
+ }
+]

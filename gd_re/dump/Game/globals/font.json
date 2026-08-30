@@ -1,0 +1,22 @@
+[
+ {
+  "name": "?ProcessCharacter@GraphicsFont2@GAME@@AEBAIGGAEAW4FontStyleFlag@2@AEAVColor@2@1@Z",
+  "rva": 5290344
+ },
+ {
+  "name": "?GetStyle@GraphicsFont2@GAME@@QEBAPEBUStyle@12@IW4FontStyleFlag@2@@Z",
+  "rva": 5290352
+ },
+ {
+  "name": "?GetMetric@GraphicsFont2@GAME@@QEBAPEBUFNTMetric@12@PEBUStyle@12@G@Z",
+  "rva": 5290360
+ },
+ {
+  "name": "?GetKerningAmount@GraphicsFont2@GAME@@QEBAHPEBUStyle@12@GG@Z",
+  "rva": 5290376
+ },
+ {
+  "name": "?RenderText2d@GraphicsCanvas@GAME@@QEAAXHHAEBVColor@2@PEBGPEBVGraphicsFont2@2@HW4GraphicsXAlign@2@W4GraphicsYAlign@2@W4FontStyleFlag@2@W4FontLayout@2@@Z",
+  "rva": 5292792
+ }
+]

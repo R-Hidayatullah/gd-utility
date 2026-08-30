@@ -1,0 +1,90 @@
+[
+ {
+  "lvars": [],
+  "name": "?SaveState@Actor@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 174288,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@Entity@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 514576,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DestroyObjectEx@ObjectManager@GAME@@QEAAXPEAVObject@2@PEBDH@Z",
+  "rva": 1558928,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 256
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DestroyPendingObjects@ObjectManager@GAME@@QEAAXI@Z",
+  "rva": 1559952,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DumpObjectList@ObjectManager@GAME@@QEAAXXZ",
+  "rva": 1562432,
+  "stkvars": [
+   {
+    "name": "Stream",
+    "off": 168
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DumpDetailedObjectList@ObjectManager@GAME@@QEAAXXZ",
+  "rva": 1563392,
+  "stkvars": [
+   {
+    "name": "Stream",
+    "off": 384
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FinishReplication@SmartObjectId@GAME@@QEAAXXZ",
+  "rva": 1768240,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddEntity@UniqueIdMap@GAME@@QEAAXAEBVUniqueId@2@PEAVEntity@2@@Z",
+  "rva": 2008352,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ }
+]

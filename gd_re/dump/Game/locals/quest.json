@@ -1,0 +1,116 @@
+[
+ {
+  "lvars": [],
+  "name": "?Build@Conversation@GAME@@AEAAX_N@Z",
+  "rva": 1302064,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LogState@ConversationStep@GAME@@QEBAXI@Z",
+  "rva": 1310672,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 104
+   },
+   {
+    "name": "Buffer",
+    "off": 176
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?QuestCommandUiNotify@GameEngineOutboundInterface@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2515056,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?QuestCommandUiNotify@GameEngineInboundInterface@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2527392,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?IsPlayerNpcDialog@Npc@GAME@@AEBA_NXZ",
+  "rva": 3174576,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetPlayerNpcDialog@Npc@GAME@@AEBAXAEAUNpcDialogData@2@@Z",
+  "rva": 3174912,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@Quest2@GAME@@QEAA_NAEAVBinaryReader@2@W4Language@2@@Z",
+  "rva": 3571088,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 296
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadQuests@Quest2Repository@GAME@@AEAAXXZ",
+  "rva": 3579648,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Read@Quest2Task@GAME@@QEAAXAEAVBinaryReader@2@AEAHH@Z",
+  "rva": 3591520,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 272
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AdjustRewards@Quest2Task@GAME@@QEAAXXZ",
+  "rva": 3599872,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ }
+]

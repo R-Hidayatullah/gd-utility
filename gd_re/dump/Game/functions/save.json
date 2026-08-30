@@ -1,0 +1,230 @@
+[
+ {
+  "demangled": "public: virtual void GAME::BindingInteractable::SaveState(class GAME::BinaryWriter &)const",
+  "name": "?SaveState@BindingInteractable@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::BindingInteractable *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 229744
+ },
+ {
+  "demangled": "public: virtual void GAME::Ormenos::SaveState(class GAME::BinaryWriter &)const",
+  "name": "?SaveState@Ormenos@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::Ormenos *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 1190688
+ },
+ {
+  "demangled": "public: virtual void GAME::Destructible::SaveState(class GAME::BinaryWriter &)const",
+  "name": "?SaveState@Destructible@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::Destructible *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 1901744
+ },
+ {
+  "demangled": "public: virtual void GAME::DynamicTeleporter::SaveState(class GAME::BinaryWriter &)const",
+  "name": "?SaveState@DynamicTeleporter@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::DynamicTeleporter *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 2015552
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::FactionPack::SerializeToString(void)",
+  "name": "?SerializeToString@FactionPack@GAME@@QEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2145216
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedDoor::SaveState(class GAME::BinaryWriter &)const",
+  "name": "?SaveState@FixedDoor@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::FixedDoor *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 2158496
+ },
+ {
+  "demangled": "public: virtual void GAME::FixedLever::SaveState(class GAME::BinaryWriter &)const",
+  "name": "?SaveState@FixedLever@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::FixedLever *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 2224416
+ },
+ {
+  "demangled": "public: static class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::GameEngine::GetRootSavePath(void)",
+  "name": "?GetRootSavePath@GameEngine@GAME@@SA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2280144
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::GetSharedSavePath(enum GAME::GameEngine::SharedSave, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &, bool, bool, bool, bool)const",
+  "name": "?GetSharedSavePath@GameEngine@GAME@@QEBAXW4SharedSave@12@AEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N222@Z",
+  "rva": 2280240
+ },
+ {
+  "demangled": "public: bool GAME::GameEngine::SaveGame(void)",
+  "name": "?SaveGame@GameEngine@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2342864
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::SaveTransferStash(void)",
+  "name": "?SaveTransferStash@GameEngine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2342896
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::EnableTransmuteSave(void)",
+  "name": "?EnableTransmuteSave@GameEngine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2343168
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::SaveTransmutes(void)",
+  "name": "?SaveTransmutes@GameEngine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2343184
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::SaveFormulas(void)",
+  "name": "?SaveFormulas@GameEngine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2343472
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::SetAutoSave(bool)",
+  "name": "?SetAutoSave@GameEngine@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this, bool)",
+  "rva": 2368016
+ },
+ {
+  "demangled": "public: bool GAME::GameEngine::GetAutoSave(void)const",
+  "name": "?GetAutoSave@GameEngine@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2368032
+ },
+ {
+  "demangled": "public: bool GAME::GameEngine::AutoSave(void)",
+  "name": "?AutoSave@GameEngine@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2368048
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::SetSaveEnabled(bool)",
+  "name": "?SetSaveEnabled@GameEngine@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this, bool)",
+  "rva": 2368096
+ },
+ {
+  "demangled": "public: bool GAME::GameEngine::IsSaveEnabled(void)const",
+  "name": "?IsSaveEnabled@GameEngine@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2368112
+ },
+ {
+  "demangled": "public: bool GAME::GameEngine::SaveGame(enum GAME::GameDifficulty)",
+  "name": "?SaveGame@GameEngine@GAME@@QEAA_NW4GameDifficulty@2@@Z",
+  "rva": 2368144
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::GameEngine::GetUserSaveDataFolder(void)const",
+  "name": "?GetUserSaveDataFolder@GameEngine@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2368704
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::GameEngine::GetFullSaveFolder(class GAME::Player *)const",
+  "name": "?GetFullSaveFolder@GameEngine@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAVPlayer@2@@Z",
+  "rva": 2369168
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::SaveSurvivalScore(void)",
+  "name": "?SaveSurvivalScore@GameEngine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2437664
+ },
+ {
+  "demangled": "public: virtual bool GAME::Monster::ShouldSaveState(void)const",
+  "name": "?ShouldSaveState@Monster@GAME@@UEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Monster *__hidden this)",
+  "rva": 2915968
+ },
+ {
+  "demangled": "public: virtual void GAME::Monster::SaveState(class GAME::BinaryWriter &)const",
+  "name": "?SaveState@Monster@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::Monster *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 2916288
+ },
+ {
+  "demangled": "public: virtual void GAME::Npc::SaveState(class GAME::BinaryWriter &)const",
+  "name": "?SaveState@Npc@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::Npc *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 3177328
+ },
+ {
+  "demangled": "public: virtual bool GAME::OneShot_EndlessDungeon::ShouldSaveState(void)const",
+  "name": "?ShouldSaveState@OneShot_EndlessDungeon@GAME@@UEBA_NXZ",
+  "proto": "bool __fastcall(GAME::OneShot_EndlessDungeon *__hidden this)",
+  "rva": 3202320
+ },
+ {
+  "demangled": "public: void GAME::Player::ForceSave(void)",
+  "name": "?ForceSave@Player@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Player *__hidden this)",
+  "rva": 3280336
+ },
+ {
+  "demangled": "public: void GAME::Player::SaveNewFormatData(class GAME::CheckedWriter &)const",
+  "name": "?SaveNewFormatData@Player@GAME@@QEBAXAEAVCheckedWriter@2@@Z",
+  "proto": "void __fastcall(GAME::Player *__hidden this, struct GAME::CheckedWriter *)",
+  "rva": 3302592
+ },
+ {
+  "demangled": "public: void GAME::Player::GetUISettings(struct GAME::PlayerSave_UISetting &)const",
+  "name": "?GetUISettings@Player@GAME@@QEBAXAEAUPlayerSave_UISetting@2@@Z",
+  "proto": "void __fastcall(GAME::Player *__hidden this, struct GAME::PlayerSave_UISetting *)",
+  "rva": 3321024
+ },
+ {
+  "demangled": "public: void GAME::Player::RestoreUISettings(struct GAME::PlayerSave_UISetting &)",
+  "name": "?RestoreUISettings@Player@GAME@@QEAAXAEAUPlayerSave_UISetting@2@@Z",
+  "proto": "void __fastcall(GAME::Player *__hidden this, struct GAME::PlayerSave_UISetting *)",
+  "rva": 3321488
+ },
+ {
+  "demangled": "private: void GAME::Player::AutoSave(void)",
+  "name": "?AutoSave@Player@GAME@@AEAAXXZ",
+  "proto": "void __fastcall(GAME::Player *__hidden this)",
+  "rva": 3326080
+ },
+ {
+  "demangled": "public: class GAME::UniqueId const & GAME::Player::GetUniqueSaveId(void)const",
+  "name": "?GetUniqueSaveId@Player@GAME@@QEBAAEBVUniqueId@2@XZ",
+  "proto": "const struct GAME::UniqueId *__fastcall(GAME::Player *__hidden this)",
+  "rva": 3340736
+ },
+ {
+  "demangled": "public: virtual void GAME::Proxy::SaveState(class GAME::BinaryWriter &)const",
+  "name": "?SaveState@Proxy@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::Proxy *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 3528000
+ },
+ {
+  "demangled": "public: virtual void GAME::ProxyAmbush::SaveState(class GAME::BinaryWriter &)const",
+  "name": "?SaveState@ProxyAmbush@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::ProxyAmbush *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 3537120
+ },
+ {
+  "demangled": "public: virtual void GAME::ProxyEndless::SaveState(class GAME::BinaryWriter &)const",
+  "name": "?SaveState@ProxyEndless@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::ProxyEndless *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 3546272
+ },
+ {
+  "demangled": "public: virtual void GAME::SetPiece::SaveState(class GAME::BinaryWriter &)const",
+  "name": "?SaveState@SetPiece@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::SetPiece *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 3855744
+ },
+ {
+  "demangled": "public: virtual void GAME::StaticShrine::SaveState(class GAME::BinaryWriter &)const",
+  "name": "?SaveState@StaticShrine@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::StaticShrine *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 4660688
+ },
+ {
+  "demangled": "public: virtual void GAME::StaticTeleporter::SaveState(class GAME::BinaryWriter &)const",
+  "name": "?SaveState@StaticTeleporter@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::StaticTeleporter *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 4668656
+ }
+]

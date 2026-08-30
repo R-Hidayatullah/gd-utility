@@ -1,0 +1,94 @@
+[
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?QuestCommandDestroyDestructible@GameEngine@GAME@@QEAAXIAEBVVec3@2@M_N@Z",
+  "name": "w_GameEngine_QuestCommandDestroyDestructible",
+  "rva": 231168
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?Get@?$Singleton@VQuest2Repository@GAME@@@GAME@@SAPEAVQuest2Repository@2@XZ",
+  "name": "w_Quest2Repository_Get",
+  "rva": 392176
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'QuestGlobalEvent'",
+  "name": "s_QuestGlobalEvent",
+  "rva": 534128
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1QuestMoveCompletedConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_QuestMoveCompletedConfigCmd_QuestMoveCompletedCo",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 931600
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagCodexJournalNoNotes'",
+  "name": "s_tagCodexJournalNoNotes",
+  "rva": 1310848
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagEndConversation'",
+  "name": "s_tagEndConversation",
+  "rva": 1338448
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?GetSortOrder@ConversationStep@GAME@@QEBAHXZ",
+  "name": "w_ConversationStep_GetSortOrder",
+  "rva": 1352864
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?GetSortOrder@ConversationStep@GAME@@QEBAHXZ",
+  "name": "w_ConversationStep_GetSortOrder_2",
+  "rva": 1353152
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagDevotionJournalTitle'",
+  "name": "s_tagDevotionJournalTitle",
+  "rva": 1417824
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?UnlockTutorialPage@GameEngine@GAME@@QEAAXI_N@Z",
+  "name": "w_GameEngine_UnlockTutorialPage",
+  "rva": 1654960
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagQuestBlockedDescription'",
+  "name": "s_tagQuestBlockedDescription",
+  "rva": 2016464
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagQuestJournalNoComplete'",
+  "name": "s_tagQuestJournalNoComplete",
+  "rva": 2020496
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagQuestRewardWindowTitle'",
+  "name": "s_tagQuestRewardWindowTitle",
+  "rva": 2045584
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagQuestRewardWindowInterim'",
+  "name": "s_tagQuestRewardWindowInterim",
+  "rva": 2045856
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?GetFlags@Quest2@GAME@@QEBA?AW4Flag@12@XZ",
+  "name": "w_Quest2_GetFlags",
+  "rva": 2068064
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?GetFlags@Quest2@GAME@@QEBA?AW4Flag@12@XZ",
+  "name": "w_Quest2_GetFlags_2",
+  "rva": 2068272
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?GetFlags@Quest2@GAME@@QEBA?AW4Flag@12@XZ",
+  "name": "w_Quest2_GetFlags_3",
+  "rva": 2068448
+ },
+ {
+  "demangled": "public: virtual void GAME::QuestMoveCompletedConfigCmd::Execute(void)",
+  "name": "?Execute@QuestMoveCompletedConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::QuestMoveCompletedConfigCmd *__hidden this)",
+  "rva": 2565630
+ }
+]

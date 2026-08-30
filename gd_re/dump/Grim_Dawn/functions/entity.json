@@ -1,0 +1,290 @@
+[
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'CharacterList::DestroyCharacters'",
+  "name": "s_CharacterList_DestroyCharacters",
+  "rva": 27888
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'CharacterList::GetCharacters'",
+  "name": "s_CharacterList_GetCharacters",
+  "rva": 28320
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'CharacterList::GetNotLoadedCharacters'",
+  "name": "s_CharacterList_GetNotLoadedCharacters",
+  "rva": 28672
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?DestroyObjectEx@ObjectManager@GAME@@QEAAXPEAVObject@2@PEBDH@Z",
+  "name": "w_ObjectManager_DestroyObjectEx",
+  "rva": 31616
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'ObjectManager::GetObject'",
+  "name": "s_ObjectManager_GetObject",
+  "rva": 41088
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?AddDevotionPoints@Character@GAME@@QEAAXI@Z",
+  "name": "w_Character_AddDevotionPoints",
+  "rva": 69664
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?RemoveDevotionPoints@Character@GAME@@QEAAXI@Z",
+  "name": "w_Character_RemoveDevotionPoints",
+  "rva": 69744
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'streamSpawnCoords'",
+  "name": "s_streamSpawnCoords",
+  "rva": 84656
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?GetCurrentMoney@Character@GAME@@QEBA?BIXZ",
+  "name": "w_Character_GetCurrentMoney",
+  "rva": 97952
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?GetCurrentTribute@Character@GAME@@QEBA?BIXZ",
+  "name": "w_Character_GetCurrentTribute",
+  "rva": 98048
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?DestroyObjectEx@ObjectManager@GAME@@QEAAXPEAVObject@2@PEBDH@Z",
+  "name": "w_ObjectManager_DestroyObjectEx_2",
+  "rva": 112944
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'Actor'",
+  "name": "s_Actor",
+  "rva": 202656
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?DestroyObjectEx@ObjectManager@GAME@@QEAAXPEAVObject@2@PEBDH@Z",
+  "name": "w_ObjectManager_DestroyObjectEx_3",
+  "rva": 209488
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?DestroyObjectEx@ObjectManager@GAME@@QEAAXPEAVObject@2@PEBDH@Z",
+  "name": "w_ObjectManager_DestroyObjectEx_4",
+  "rva": 254096
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'Entity'",
+  "name": "s_Entity",
+  "rva": 254304
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?Get@?$Singleton@VObjectManager@GAME@@@GAME@@SAPEAVObjectManager@2@XZ",
+  "name": "w_ObjectManager_Get",
+  "rva": 305904
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?Get@?$Singleton@VObjectManager@GAME@@@GAME@@SAPEAVObjectManager@2@XZ",
+  "name": "w_ObjectManager_Get_2",
+  "rva": 305952
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?GetCurrentTribute@Character@GAME@@QEBA?BIXZ",
+  "name": "w_Character_GetCurrentTribute_2",
+  "rva": 324432
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'Failed to find space for Character! (%s)'",
+  "name": "s_Failed_to_find_space_for_Character_s",
+  "rva": 327648
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'Character'",
+  "name": "s_Character",
+  "rva": 329744
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?TakeItemFromCharacter@Character@GAME@@QEAAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H_N111@Z",
+  "name": "w_Character_TakeItemFromCharacter",
+  "rva": 393248
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?GetPlayStats@Character@GAME@@QEAAAEAVPlayStats@2@XZ",
+  "name": "w_Character_GetPlayStats",
+  "rva": 393440
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?DestroyObjectEx@ObjectManager@GAME@@QEAAXPEAVObject@2@PEBDH@Z",
+  "name": "w_ObjectManager_DestroyObjectEx_5",
+  "rva": 640128
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?DestroyObjectEx@ObjectManager@GAME@@QEAAXPEAVObject@2@PEBDH@Z",
+  "name": "w_ObjectManager_DestroyObjectEx_6",
+  "rva": 667280
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?Get@?$Singleton@VObjectManager@GAME@@@GAME@@SAPEAVObjectManager@2@XZ",
+  "name": "w_ObjectManager_Get_3",
+  "rva": 828064
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1SpawnAction@GAME@@UEAA@XZ",
+  "name": "w_SpawnAction_SpawnAction",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 920912
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1SpawnObjectConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_SpawnObjectConfigCmd_SpawnObjectConfigCmd",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 929168
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1ShowCharacterConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_ShowCharacterConfigCmd_ShowCharacterConfigCmd",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 931408
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?Get@?$Singleton@VObjectManager@GAME@@@GAME@@SAPEAVObjectManager@2@XZ",
+  "name": "w_ObjectManager_Get_4",
+  "rva": 1038448
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?Get@?$Singleton@VObjectManager@GAME@@@GAME@@SAPEAVObjectManager@2@XZ",
+  "name": "w_ObjectManager_Get_5",
+  "rva": 1039520
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?Get@?$Singleton@VObjectManager@GAME@@@GAME@@SAPEAVObjectManager@2@XZ",
+  "name": "w_ObjectManager_Get_6",
+  "rva": 1041520
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?DestroyObjectEx@ObjectManager@GAME@@QEAAXPEAVObject@2@PEBDH@Z",
+  "name": "w_ObjectManager_DestroyObjectEx_7",
+  "rva": 1541488
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?DestroyObjectEx@ObjectManager@GAME@@QEAAXPEAVObject@2@PEBDH@Z",
+  "name": "w_ObjectManager_DestroyObjectEx_8",
+  "rva": 1576448
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?DestroyObjectEx@ObjectManager@GAME@@QEAAXPEAVObject@2@PEBDH@Z",
+  "name": "w_ObjectManager_DestroyObjectEx_9",
+  "rva": 1576656
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?DestroyObjectEx@ObjectManager@GAME@@QEAAXPEAVObject@2@PEBDH@Z",
+  "name": "w_ObjectManager_DestroyObjectEx_10",
+  "rva": 1589152
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?Get@?$Singleton@VObjectManager@GAME@@@GAME@@SAPEAVObjectManager@2@XZ",
+  "name": "w_ObjectManager_Get_7",
+  "rva": 1598464
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?Get@?$Singleton@VObjectManager@GAME@@@GAME@@SAPEAVObjectManager@2@XZ",
+  "name": "w_ObjectManager_Get_8",
+  "rva": 1631024
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?Get@?$Singleton@VObjectManager@GAME@@@GAME@@SAPEAVObjectManager@2@XZ",
+  "name": "w_ObjectManager_Get_9",
+  "rva": 1633824
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?Get@?$Singleton@VObjectManager@GAME@@@GAME@@SAPEAVObjectManager@2@XZ",
+  "name": "w_ObjectManager_Get_10",
+  "rva": 1684128
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?Get@?$Singleton@VObjectManager@GAME@@@GAME@@SAPEAVObjectManager@2@XZ",
+  "name": "w_ObjectManager_Get_11",
+  "rva": 1772544
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'character.MoveToEntity'",
+  "name": "s_character_MoveToEntity",
+  "rva": 2503344
+ },
+ {
+  "demangled": "public: virtual enum GAME::CharacterActionPermission GAME::CharacterAction::QueryActionPermission(class GAME::CharacterAction *, class GAME::CharacterAction *)const",
+  "name": "?QueryActionPermission@CharacterAction@GAME@@UEBA?AW4CharacterActionPermission@2@PEAV12@0@Z",
+  "rva": 2563896
+ },
+ {
+  "demangled": "public: virtual void GAME::CharacterActionBase::Finish(void)",
+  "name": "?Finish@CharacterActionBase@GAME@@UEAAXXZ",
+  "proto": "void(GAME::CharacterActionBase *__hidden this)",
+  "rva": 2564388
+ },
+ {
+  "demangled": "public: virtual void GAME::CharacterActionBase::PendingActionAborted(void)",
+  "name": "?PendingActionAborted@CharacterActionBase@GAME@@UEAAXXZ",
+  "proto": "void(GAME::CharacterActionBase *__hidden this)",
+  "rva": 2564394
+ },
+ {
+  "demangled": "public: virtual void GAME::CharacterActionBase::ActionAborted(void)",
+  "name": "?ActionAborted@CharacterActionBase@GAME@@UEAAXXZ",
+  "proto": "void(GAME::CharacterActionBase *__hidden this)",
+  "rva": 2564400
+ },
+ {
+  "demangled": "public: virtual bool GAME::CharacterActionBase::IsActive(void)const",
+  "name": "?IsActive@CharacterActionBase@GAME@@UEBA_NXZ",
+  "proto": "bool(GAME::CharacterActionBase *__hidden this)",
+  "rva": 2564406
+ },
+ {
+  "demangled": "public: virtual enum GAME::CharacterActionType GAME::CharacterActionBase::GetType(void)",
+  "name": "?GetType@CharacterActionBase@GAME@@UEAA?AW4CharacterActionType@2@XZ",
+  "rva": 2564436
+ },
+ {
+  "demangled": "public: virtual class GAME::CharacterAction * GAME::CharacterActionBase::GetPreAction(void)",
+  "name": "?GetPreAction@CharacterActionBase@GAME@@UEAAPEAVCharacterAction@2@XZ",
+  "proto": "struct GAME::CharacterAction *(GAME::CharacterActionBase *__hidden this)",
+  "rva": 2564442
+ },
+ {
+  "demangled": "public: virtual float GAME::CharacterActionBase::GetBlendTime(void)",
+  "name": "?GetBlendTime@CharacterActionBase@GAME@@UEAAMXZ",
+  "proto": "float(GAME::CharacterActionBase *__hidden this)",
+  "rva": 2564448
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::CharacterActionBase::GetParentId(void)",
+  "name": "?GetParentId@CharacterActionBase@GAME@@UEAAIXZ",
+  "proto": "unsigned int(GAME::CharacterActionBase *__hidden this)",
+  "rva": 2564454
+ },
+ {
+  "demangled": "public: virtual enum GAME::CharacterActionPermission GAME::AttackAction::QueryActionPermission(class GAME::CharacterAction *, class GAME::CharacterAction *)const",
+  "name": "?QueryActionPermission@AttackAction@GAME@@UEBA?AW4CharacterActionPermission@2@PEAVCharacterAction@2@0@Z",
+  "rva": 2564628
+ },
+ {
+  "demangled": "public: virtual void GAME::SpawnAction::Execute(void)",
+  "name": "?Execute@SpawnAction@GAME@@UEAAXXZ",
+  "proto": "void(GAME::SpawnAction *__hidden this)",
+  "rva": 2564988
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::SpawnAction::ToString(void)const",
+  "name": "?ToString@SpawnAction@GAME@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2565006
+ },
+ {
+  "demangled": "public: virtual void GAME::SpawnObjectConfigCmd::Execute(void)",
+  "name": "?Execute@SpawnObjectConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::SpawnObjectConfigCmd *__hidden this)",
+  "rva": 2565378
+ },
+ {
+  "demangled": "public: virtual void GAME::ShowCharacterConfigCmd::Execute(void)",
+  "name": "?Execute@ShowCharacterConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::ShowCharacterConfigCmd *__hidden this)",
+  "rva": 2565594
+ }
+]

@@ -1,0 +1,627 @@
+[
+ {
+  "name": "?out@?$codecvt@DDU_Mbstatet@@@std@@QEBAHAEAU_Mbstatet@@PEBD1AEAPEBDPEAD3AEAPEAD@Z",
+  "rva": 2732912
+ },
+ {
+  "name": "?in@?$codecvt@DDU_Mbstatet@@@std@@QEBAHAEAU_Mbstatet@@PEBD1AEAPEBDPEAD3AEAPEAD@Z",
+  "rva": 2732920
+ },
+ {
+  "name": "?_Xbad_alloc@std@@YAXXZ",
+  "rva": 2732928
+ },
+ {
+  "name": "?_Xlength_error@std@@YAXPEBD@Z",
+  "rva": 2732936
+ },
+ {
+  "name": "?_Xout_of_range@std@@YAXPEBD@Z",
+  "rva": 2732944
+ },
+ {
+  "name": "??1?$basic_ios@DU?$char_traits@D@std@@@std@@UEAA@XZ",
+  "rva": 2732952
+ },
+ {
+  "name": "??1?$basic_istream@DU?$char_traits@D@std@@@std@@UEAA@XZ",
+  "rva": 2732960
+ },
+ {
+  "name": "?_BADOFF@std@@3_JB",
+  "rva": 2732968
+ },
+ {
+  "name": "??1?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAA@XZ",
+  "rva": 2732976
+ },
+ {
+  "name": "?always_noconv@codecvt_base@std@@QEBA_NXZ",
+  "rva": 2732984
+ },
+ {
+  "name": "?_Fiopen@std@@YAPEAU_iobuf@@PEBDHH@Z",
+  "rva": 2732992
+ },
+ {
+  "name": "??1_Lockit@std@@QEAA@XZ",
+  "rva": 2733000
+ },
+ {
+  "name": "??0_Lockit@std@@QEAA@H@Z",
+  "rva": 2733008
+ },
+ {
+  "name": "?_Getgloballocale@locale@std@@CAPEAV_Locimp@12@XZ",
+  "rva": 2733016
+ },
+ {
+  "name": "??Bid@locale@std@@QEAA_KXZ",
+  "rva": 2733024
+ },
+ {
+  "name": "?id@?$codecvt@DDU_Mbstatet@@@std@@2V0locale@2@A",
+  "rva": 2733032
+ },
+ {
+  "name": "__imp_?showmanyc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JXZ",
+  "rva": 2733040
+ },
+ {
+  "name": "__imp_?xsgetn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JPEAD_J@Z",
+  "rva": 2733048
+ },
+ {
+  "name": "__imp_?xsputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JPEBD_J@Z",
+  "rva": 2733056
+ },
+ {
+  "name": "?_Getcat@?$codecvt@DDU_Mbstatet@@@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z",
+  "rva": 2733064
+ },
+ {
+  "name": "??0?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAA@XZ",
+  "rva": 2733072
+ },
+ {
+  "name": "?getloc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEBA?AVlocale@2@XZ",
+  "rva": 2733080
+ },
+ {
+  "name": "?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXXZ",
+  "rva": 2733088
+ },
+ {
+  "name": "?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXPEAPEAD0PEAH001@Z",
+  "rva": 2733096
+ },
+ {
+  "name": "?unshift@?$codecvt@DDU_Mbstatet@@@std@@QEBAHAEAU_Mbstatet@@PEAD1AEAPEAD@Z",
+  "rva": 2733104
+ },
+ {
+  "name": "?setstate@?$basic_ios@DU?$char_traits@D@std@@@std@@QEAAXH_N@Z",
+  "rva": 2733112
+ },
+ {
+  "name": "??0?$basic_ios@DU?$char_traits@D@std@@@std@@IEAA@XZ",
+  "rva": 2733120
+ },
+ {
+  "name": "??0?$basic_istream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@_N@Z",
+  "rva": 2733128
+ },
+ {
+  "name": "__imp_memcpy",
+  "rva": 2733368,
+  "type": "void *(__cdecl *)(void *, const void *Src, size_t Size)"
+ },
+ {
+  "name": "__imp_memset",
+  "rva": 2733376,
+  "type": "void *(__cdecl *)(void *, int Val, size_t Size)"
+ },
+ {
+  "name": "__imp__CxxThrowException",
+  "rva": 2733384,
+  "type": "void (__stdcall __noreturn *)(void *pExceptionObject, _ThrowInfo *pThrowInfo)"
+ },
+ {
+  "name": "__imp___C_specific_handler",
+  "rva": 2733400,
+  "type": "EXCEPTION_DISPOSITION (__cdecl *)(struct _EXCEPTION_RECORD *ExceptionRecord, void *EstablisherFrame, struct _CONTEXT *ContextRecord, struct _DISPATCHER_CONTEXT *DispatcherContext)"
+ },
+ {
+  "name": "__imp___CxxFrameHandler3",
+  "rva": 2733408
+ },
+ {
+  "name": "__imp__purecall",
+  "rva": 2733440
+ },
+ {
+  "name": "__imp___std_exception_destroy",
+  "rva": 2733448
+ },
+ {
+  "name": "__imp___std_exception_copy",
+  "rva": 2733456
+ },
+ {
+  "name": "__std_type_info_name",
+  "rva": 2733472
+ },
+ {
+  "name": "__imp___std_terminate",
+  "rva": 2733488
+ },
+ {
+  "name": "__imp_memcmp",
+  "rva": 2733496,
+  "type": "int (__cdecl *)(const void *Buf1, const void *Buf2, size_t Size)"
+ },
+ {
+  "name": "__imp_timeGetTime",
+  "rva": 2733576,
+  "type": "DWORD (__stdcall *)()"
+ },
+ {
+  "name": "_itow_s",
+  "rva": 2733624,
+  "type": "errno_t (__cdecl *)(int Value, wchar_t *Buffer, size_t BufferCount, int Radix)"
+ },
+ {
+  "name": "_itow",
+  "rva": 2733640,
+  "type": "wchar_t *(__cdecl *)(int Value, wchar_t *Buffer, int Radix)"
+ },
+ {
+  "name": "_itoa",
+  "rva": 2733648,
+  "type": "char *(__cdecl *)(int Value, char *Buffer, int Radix)"
+ },
+ {
+  "name": "_wtoi",
+  "rva": 2733664,
+  "type": "int (__cdecl *)(const wchar_t *String)"
+ },
+ {
+  "name": "_itoa_s",
+  "rva": 2733672,
+  "type": "errno_t (__cdecl *)(int Value, char *Buffer, size_t BufferCount, int Radix)"
+ },
+ {
+  "name": "_findnext64i32",
+  "rva": 2733688,
+  "type": "int (__cdecl *)(intptr_t FindHandle, struct _finddata64i32_t *FindData)"
+ },
+ {
+  "name": "_findclose",
+  "rva": 2733696,
+  "type": "int (__cdecl *)(intptr_t FindHandle)"
+ },
+ {
+  "name": "_lock_file",
+  "rva": 2733704,
+  "type": "void (__cdecl *)(FILE *Stream)"
+ },
+ {
+  "name": "_unlock_file",
+  "rva": 2733712,
+  "type": "void (__cdecl *)(FILE *Stream)"
+ },
+ {
+  "name": "_findfirst64i32",
+  "rva": 2733728,
+  "type": "intptr_t (__cdecl *)(const char *FileName, struct _finddata64i32_t *FindData)"
+ },
+ {
+  "name": "_chmod",
+  "rva": 2733736,
+  "type": "int (__cdecl *)(const char *FileName, int Mode)"
+ },
+ {
+  "name": "__imp__callnewh",
+  "rva": 2733752,
+  "type": "int (__cdecl *)(size_t Size)"
+ },
+ {
+  "name": "__imp_free",
+  "rva": 2733760,
+  "type": "void (__cdecl *)(void *Block)"
+ },
+ {
+  "name": "__imp__set_new_mode",
+  "rva": 2733776,
+  "type": "int (__cdecl *)(int NewMode)"
+ },
+ {
+  "name": "__imp_malloc",
+  "rva": 2733784,
+  "type": "void *(__cdecl *)(size_t Size)"
+ },
+ {
+  "name": "__imp__configthreadlocale",
+  "rva": 2733808,
+  "type": "int (__cdecl *)(int Flag)"
+ },
+ {
+  "name": "__imp_cosf",
+  "rva": 2733824,
+  "type": "float (__cdecl *)(float X)"
+ },
+ {
+  "name": "__imp_fmodf",
+  "rva": 2733832,
+  "type": "float (__cdecl *)(float X, float Y)"
+ },
+ {
+  "name": "_finite",
+  "rva": 2733840,
+  "type": "int (__cdecl *)(double X)"
+ },
+ {
+  "name": "__imp___setusermatherr",
+  "rva": 2733848,
+  "type": "void (__cdecl *)(_UserMathErrorFunctionPointer UserMathErrorFunction)"
+ },
+ {
+  "name": "__imp_powf",
+  "rva": 2733856,
+  "type": "float (__cdecl *)(float X, float Y)"
+ },
+ {
+  "name": "__imp_sinf",
+  "rva": 2733864,
+  "type": "float (__cdecl *)(float X)"
+ },
+ {
+  "name": "__imp_atan2f",
+  "rva": 2733872,
+  "type": "float (__cdecl *)(float Y, float X)"
+ },
+ {
+  "name": "_errno",
+  "rva": 2733896,
+  "type": "int *(__cdecl *)()"
+ },
+ {
+  "name": "__p___argv",
+  "rva": 2733904,
+  "type": "char ***(__cdecl *)()"
+ },
+ {
+  "name": "__imp__configure_narrow_argv",
+  "rva": 2733912,
+  "type": "errno_t (__cdecl *)(_crt_argv_mode mode)"
+ },
+ {
+  "name": "__imp__initialize_narrow_environment",
+  "rva": 2733920,
+  "type": "int (__cdecl *)()"
+ },
+ {
+  "name": "__imp__initialize_onexit_table",
+  "rva": 2733928,
+  "type": "int (__cdecl *)(_onexit_table_t *Table)"
+ },
+ {
+  "name": "__imp__register_onexit_function",
+  "rva": 2733936,
+  "type": "int (__cdecl *)(_onexit_table_t *Table, _onexit_t Function)"
+ },
+ {
+  "name": "__imp__crt_atexit",
+  "rva": 2733944,
+  "type": "int (__cdecl *)(_PVFV Function)"
+ },
+ {
+  "name": "__imp__cexit",
+  "rva": 2733952,
+  "type": "void (__cdecl *)()"
+ },
+ {
+  "name": "__imp__seh_filter_exe",
+  "rva": 2733960,
+  "type": "int (__cdecl *)(unsigned int ExceptionNum, struct _EXCEPTION_POINTERS *ExceptionPtr)"
+ },
+ {
+  "name": "__imp__set_app_type",
+  "rva": 2733968,
+  "type": "void (__cdecl *)(_crt_app_type Type)"
+ },
+ {
+  "name": "_invalid_parameter_noinfo",
+  "rva": 2733976,
+  "type": "void (__cdecl *)()"
+ },
+ {
+  "name": "__imp__get_narrow_winmain_command_line",
+  "rva": 2733984,
+  "type": "char *(__cdecl *)()"
+ },
+ {
+  "name": "__imp__initterm",
+  "rva": 2733992,
+  "type": "void (__cdecl *)(_PVFV *First, _PVFV *Last)"
+ },
+ {
+  "name": "__imp__initterm_e",
+  "rva": 2734000,
+  "type": "int (__cdecl *)(_PIFV *First, _PIFV *Last)"
+ },
+ {
+  "name": "__imp__exit",
+  "rva": 2734008,
+  "type": "void (__cdecl __noreturn *)(int Code)"
+ },
+ {
+  "name": "_invalid_parameter_noinfo_noreturn",
+  "rva": 2734016,
+  "type": "void (__cdecl __noreturn *)()"
+ },
+ {
+  "name": "__imp__c_exit",
+  "rva": 2734024,
+  "type": "void (__cdecl *)()"
+ },
+ {
+  "name": "__imp__register_thread_local_exe_atexit_callback",
+  "rva": 2734032,
+  "type": "void (__cdecl *)(_tls_callback_type Callback)"
+ },
+ {
+  "name": "__imp_exit",
+  "rva": 2734040,
+  "type": "void (__cdecl __noreturn *)(int Code)"
+ },
+ {
+  "name": "__imp_terminate",
+  "rva": 2734048
+ },
+ {
+  "name": "__p___argc",
+  "rva": 2734056,
+  "type": "int *(__cdecl *)()"
+ },
+ {
+  "name": "__stdio_common_vfprintf",
+  "rva": 2734072,
+  "type": "int (__cdecl *)(unsigned __int64 Options, FILE *Stream, const char *Format, _locale_t Locale, va_list ArgList)"
+ },
+ {
+  "name": "__imp___p__commode",
+  "rva": 2734080,
+  "type": "int *(__cdecl *)()"
+ },
+ {
+  "name": "_flushall",
+  "rva": 2734088,
+  "type": "int (__cdecl *)()"
+ },
+ {
+  "name": "__stdio_common_vsprintf",
+  "rva": 2734120,
+  "type": "int (__cdecl *)(unsigned __int64 Options, char *Buffer, size_t BufferCount, const char *Format, _locale_t Locale, va_list ArgList)"
+ },
+ {
+  "name": "__stdio_common_vswscanf",
+  "rva": 2734144,
+  "type": "int (__cdecl *)(unsigned __int64 Options, const wchar_t *Buffer, size_t BufferCount, const wchar_t *Format, _locale_t Locale, va_list ArgList)"
+ },
+ {
+  "name": "_fseeki64",
+  "rva": 2734160,
+  "type": "int (__cdecl *)(FILE *Stream, __int64 Offset, int Origin)"
+ },
+ {
+  "name": "__stdio_common_vfscanf",
+  "rva": 2734176,
+  "type": "int (__cdecl *)(unsigned __int64 Options, FILE *Stream, const char *Format, _locale_t Locale, va_list Arglist)"
+ },
+ {
+  "name": "__imp__set_fmode",
+  "rva": 2734192,
+  "type": "errno_t (__cdecl *)(int Mode)"
+ },
+ {
+  "name": "_get_stream_buffer_pointers",
+  "rva": 2734224,
+  "type": "errno_t (__cdecl *)(FILE *Stream, char ***Base, char ***Pointer, int **Count)"
+ },
+ {
+  "name": "__stdio_common_vswprintf",
+  "rva": 2734240,
+  "type": "int (__cdecl *)(unsigned __int64 Options, wchar_t *Buffer, size_t BufferCount, const wchar_t *Format, _locale_t Locale, va_list ArgList)"
+ },
+ {
+  "name": "_towlower_l",
+  "rva": 2734280,
+  "type": "wint_t (__cdecl *)(wint_t C, _locale_t Locale)"
+ },
+ {
+  "name": "_wcsnicmp",
+  "rva": 2734288,
+  "type": "int (__cdecl *)(const wchar_t *String1, const wchar_t *String2, size_t MaxCount)"
+ },
+ {
+  "name": "_wcsicmp",
+  "rva": 2734344,
+  "type": "int (__cdecl *)(const wchar_t *String1, const wchar_t *String2)"
+ },
+ {
+  "name": "_stricmp",
+  "rva": 2734352,
+  "type": "int (__cdecl *)(const char *String1, const char *String2)"
+ },
+ {
+  "name": "_strdate",
+  "rva": 2734376,
+  "type": "char *(__cdecl *)(char *Buffer)"
+ },
+ {
+  "name": "_time64",
+  "rva": 2734384,
+  "type": "__time64_t (__cdecl *)(__time64_t *Time)"
+ },
+ {
+  "name": "__guard_check_icall_fptr",
+  "rva": 2734440
+ },
+ {
+  "name": "__guard_dispatch_icall_fptr",
+  "rva": 2734448
+ },
+ {
+  "name": "_load_config_used",
+  "rva": 3052704
+ },
+ {
+  "name": "??_R3exception@std@@8",
+  "rva": 3053056
+ },
+ {
+  "name": "??_R2exception@std@@8",
+  "rva": 3053080
+ },
+ {
+  "name": "??_R1A@?0A@EA@exception@std@@8",
+  "rva": 3053096
+ },
+ {
+  "name": "??_R3bad_alloc@std@@8",
+  "rva": 3053176
+ },
+ {
+  "name": "??_R2bad_alloc@std@@8",
+  "rva": 3053200
+ },
+ {
+  "name": "??_R1A@?0A@EA@bad_alloc@std@@8",
+  "rva": 3053224
+ },
+ {
+  "name": "??_R3bad_array_new_length@std@@8",
+  "rva": 3053304
+ },
+ {
+  "name": "??_R2bad_array_new_length@std@@8",
+  "rva": 3053328
+ },
+ {
+  "name": "??_R1A@?0A@EA@bad_array_new_length@std@@8",
+  "rva": 3053360
+ },
+ {
+  "name": "__TI2?AVbad_alloc@std@@",
+  "rva": 3356896,
+  "type": "const _ThrowInfo"
+ },
+ {
+  "name": "__CTA2?AVbad_alloc@std@@",
+  "rva": 3356928
+ },
+ {
+  "name": "__CT??_R0?AVbad_alloc@std@@@8_1402741BC",
+  "rva": 3356952
+ },
+ {
+  "name": "__TI3?AVbad_array_new_length@std@@",
+  "rva": 3356992,
+  "type": "const _ThrowInfo"
+ },
+ {
+  "name": "__CTA3?AVbad_array_new_length@std@@",
+  "rva": 3357024
+ },
+ {
+  "name": "__CT??_R0?AVbad_array_new_length@std@@@8_14027421C",
+  "rva": 3357056
+ },
+ {
+  "name": "__CT??_R0?AVexception@std@@@8_14001C470",
+  "rva": 3357096
+ },
+ {
+  "name": "__CT??_R0?AVbad_cast@std@@@8_14001C410",
+  "rva": 3357136
+ },
+ {
+  "name": "__CTA2?AVbad_cast@std@@",
+  "rva": 3357176
+ },
+ {
+  "name": "__TI2?AVbad_cast@std@@",
+  "rva": 3357200,
+  "type": "const _ThrowInfo"
+ },
+ {
+  "name": "__IMPORT_DESCRIPTOR_WINMM",
+  "rva": 3358152
+ },
+ {
+  "name": "__IMPORT_DESCRIPTOR_lua51",
+  "rva": 3358172
+ },
+ {
+  "name": "__IMPORT_DESCRIPTOR_KERNEL32",
+  "rva": 3358212
+ },
+ {
+  "name": "__IMPORT_DESCRIPTOR_USER32",
+  "rva": 3358232
+ },
+ {
+  "name": "__IMPORT_DESCRIPTOR_ADVAPI32",
+  "rva": 3358252
+ },
+ {
+  "name": "__IMPORT_DESCRIPTOR_SHELL32",
+  "rva": 3358272
+ },
+ {
+  "name": "__IMPORT_DESCRIPTOR_Engine",
+  "rva": 3358292
+ },
+ {
+  "name": "__IMPORT_DESCRIPTOR_Game",
+  "rva": 3358312
+ },
+ {
+  "name": "__IMPORT_DESCRIPTOR_MSVCP140",
+  "rva": 3358332
+ },
+ {
+  "name": "__IMPORT_DESCRIPTOR_WS2_32",
+  "rva": 3358352
+ },
+ {
+  "name": "__IMPORT_DESCRIPTOR_WININET",
+  "rva": 3358372
+ },
+ {
+  "name": "__IMPORT_DESCRIPTOR_VCRUNTIME140",
+  "rva": 3358392
+ },
+ {
+  "name": "__security_cookie",
+  "rva": 3637264,
+  "type": "uintptr_t"
+ },
+ {
+  "name": "??_R0?AVbad_alloc@std@@@8",
+  "rva": 3638720
+ },
+ {
+  "name": "??_R0?AVbad_array_new_length@std@@@8",
+  "rva": 3638760
+ },
+ {
+  "name": "??_R0?AVexception@std@@@8",
+  "rva": 3638808
+ },
+ {
+  "name": "??_R0?AVbad_cast@std@@@8",
+  "rva": 3638880
+ }
+]

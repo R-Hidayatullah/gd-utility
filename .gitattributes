@@ -1,0 +1,12 @@
+# Normalise to LF in the repository. Checkouts still get the platform's native
+# endings; without this the whole tree churns between CRLF and LF on Windows.
+* text=auto eol=lf
+
+# Research dumps are large and generated -- collapse them in diffs and keep
+# them out of language statistics, but they are still tracked and searchable.
+gd_re/dump/**    linguist-generated=true
+gd_re/reports/** linguist-documentation=true
+
+# Vendored third-party, not ours to be judged on.
+gd_arc_browser/src/third_party/** linguist-vendored=true
+gd_arc_browser/tools/stb_image_write.h linguist-vendored=true

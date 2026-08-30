@@ -1,0 +1,234 @@
+[
+ {
+  "lvars": [],
+  "name": "??0Profile@GAME@@QEAA@PEBDI@Z",
+  "rva": 47568,
+  "stkvars": [
+   {
+    "name": "PerformanceCount",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "??0Profile@GAME@@QEAA@PEBD@Z",
+  "rva": 47712,
+  "stkvars": [
+   {
+    "name": "PerformanceCount",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "??0Profile@GAME@@QEAA@PEBDH_N@Z",
+  "rva": 47840,
+  "stkvars": [
+   {
+    "name": "PerformanceCount",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?StartCycleCount@Profile@GAME@@SAXAEA_K@Z",
+  "rva": 48048,
+  "stkvars": [
+   {
+    "name": "PerformanceCount",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?EndCycleCount@Profile@GAME@@SAXAEA_K@Z",
+  "rva": 48096,
+  "stkvars": [
+   {
+    "name": "PerformanceCount",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DumpProfiler@Engine@GAME@@QEAAXXZ",
+  "rva": 479808,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddJob@SaveManager@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBXI_N2@Z",
+  "rva": 1068192,
+  "stkvars": [
+   {
+    "name": "PerformanceCount",
+    "off": 96
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Save@ImpassableData@GAME@@QEAAXAEAVBinaryWriter@2@@Z",
+  "rva": 1178320,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1088
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Save@Options@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1575600,
+  "stkvars": [
+   {
+    "name": "lpFileName",
+    "off": 40
+   },
+   {
+    "name": "FileInformation",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "??6Serializer@GAME@@QEAAXAEAI@Z",
+  "rva": 1720816,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FastWritePropertyID@Serializer@GAME@@AEBAXI@Z",
+  "rva": 1721184,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FastWriteTerminator@Serializer@GAME@@AEBAXXZ",
+  "rva": 1721280,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?VerboseWritePropertyID@Serializer@GAME@@AEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 1721472,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?VerboseWriteTerminator@Serializer@GAME@@AEBAXXZ",
+  "rva": 1721824,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 96
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?VerboseGetProperty@Serializer@GAME@@AEAAPEAVProperty@2@AEA_N@Z",
+  "rva": 1722048,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Save@Water@GAME@@QEAAXAEAVBinaryWriter@2@@Z",
+  "rva": 2019328,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   },
+   {
+    "name": "Buffer",
+    "off": 1160
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Save@WaterLayer@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 2041120,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1088
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Save@WaterPath@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 2053456,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1152
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Save@WaterType@GAME@@QEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 2080480,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Save@WaterWaveSet@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 2101360,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1152
+   }
+  ]
+ }
+]

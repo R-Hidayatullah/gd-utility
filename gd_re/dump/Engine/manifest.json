@@ -1,0 +1,43 @@
+{
+ "categories": [
+  "animation",
+  "archive",
+  "database",
+  "entity",
+  "font",
+  "input",
+  "item",
+  "localize",
+  "misc",
+  "model3d",
+  "network",
+  "particle",
+  "physics",
+  "platform",
+  "quest",
+  "render",
+  "runtime",
+  "save",
+  "script",
+  "shader",
+  "skill",
+  "sound",
+  "texture",
+  "ui",
+  "video",
+  "world"
+ ],
+ "counts": {
+  "comments": 0,
+  "functions": 6052,
+  "globals": 17755,
+  "lvars": 0,
+  "stkvars": 1168,
+  "types": 487
+ },
+ "format": 1,
+ "imagebase": 6442450944,
+ "input_file": "C:\\Users\\Ridwan Hidayatullah\\Documents\\GDDev\\bin\\Engine.dll",
+ "md5": "8c119216fa486a18b968a8e8f95b226d",
+ "module": "Engine"
+}

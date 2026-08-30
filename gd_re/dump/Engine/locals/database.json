@@ -1,0 +1,388 @@
+[
+ {
+  "lvars": [],
+  "name": "?Load@Actor@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 170944,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 112
+   },
+   {
+    "name": "Size",
+    "off": 128
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@EffectEntity@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 406512,
+  "stkvars": [
+   {
+    "name": "Str1",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadMainDatabase@Engine@GAME@@AEAAXXZ",
+  "rva": 469776,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadSurvival1Database@Engine@GAME@@QEAAXXZ",
+  "rva": 470416,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadSurvival2Database@Engine@GAME@@QEAAXXZ",
+  "rva": 470592,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadSurvival3Database@Engine@GAME@@QEAAXXZ",
+  "rva": 470768,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadAdditionalDatabases@Engine@GAME@@QEAAXAEBV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 470944,
+  "stkvars": [
+   {
+    "name": "lpSearchFilter",
+    "off": 40
+   },
+   {
+    "name": "dwAdditionalFlags",
+    "off": 48
+   },
+   {
+    "name": "Src",
+    "off": 56
+   },
+   {
+    "name": "lpFileName",
+    "off": 88
+   },
+   {
+    "name": "FindFileData",
+    "off": 168
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadDatabase@Engine@GAME@@AEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 471856,
+  "stkvars": [
+   {
+    "name": "dwNumberOfBytesToMap",
+    "off": 32
+   },
+   {
+    "name": "hObject",
+    "off": 56
+   },
+   {
+    "name": "hFileMappingObject",
+    "off": 64
+   },
+   {
+    "name": "SystemInfo",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Deserialize@LoadTable@GAME@@UEAAXAEAV?$BasicTextParser@D@2@@Z",
+  "rva": 1288768,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetValue@LoadTable@GAME@@UEBAPEBDPEBD0@Z",
+  "rva": 1289696,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetInt@LoadTable@GAME@@UEBAHPEBDH@Z",
+  "rva": 1290112,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetFloat@LoadTable@GAME@@UEBAMPEBDM@Z",
+  "rva": 1290544,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetBool@LoadTable@GAME@@UEBA_NPEBD_N@Z",
+  "rva": 1290992,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetArrayInt@LoadTable@GAME@@UEBAHPEBDIH@Z",
+  "rva": 1291424,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 80
+   },
+   {
+    "name": "Size",
+    "off": 96
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetArrayInt@LoadTable@GAME@@UEBAXPEBDAEAV?$vector@H@mem@@@Z",
+  "rva": 1292080,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 40
+   },
+   {
+    "name": "Buf1",
+    "off": 64
+   },
+   {
+    "name": "Size",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetArrayFloat@LoadTable@GAME@@UEBAMPEBDIM@Z",
+  "rva": 1292736,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 72
+   },
+   {
+    "name": "Size",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetArrayFloat@LoadTable@GAME@@UEBAXPEBDAEAV?$vector@M@mem@@@Z",
+  "rva": 1293392,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 40
+   },
+   {
+    "name": "Buf1",
+    "off": 64
+   },
+   {
+    "name": "Size",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetArrayValue@LoadTable@GAME@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBDI0@Z",
+  "rva": 1294064,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 80
+   },
+   {
+    "name": "Size",
+    "off": 96
+   },
+   {
+    "name": "Src",
+    "off": 208
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetArrayValue@LoadTable@GAME@@UEBAXPEBDAEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 1294832,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetNumElementsForField@LoadTable@GAME@@UEBAIPEBD@Z",
+  "rva": 1295264,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?MakeTokens@LoadTable@GAME@@AEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 1295712,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadResourceEffect@LoadTable@GAME@@QEBAPEBVEffectResource@2@PEBDI@Z",
+  "rva": 1296512,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadTexture@LoadTable@GAME@@QEBAPEBVGraphicsTexture@2@PEBDI@Z",
+  "rva": 1297040,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Serialize@Serializer@GAME@@QEBAXAEBVLoadTable@2@PEAVBinaryWriter@2@_N@Z",
+  "rva": 1720000,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 104
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@SoundPak@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 1801552,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   },
+   {
+    "name": "Buffer",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@TerrainType@GAME@@UEAAXAEBVLoadTable@2@@Z",
+  "rva": 1928096,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 48
+   },
+   {
+    "name": "Size",
+    "off": 64
+   }
+  ]
+ }
+]

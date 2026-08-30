@@ -1,0 +1,39 @@
+[
+ {
+  "lvars": [],
+  "name": "?PostLuaInitialize@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2420864,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GenerateItem@ScriptableAction_GiveRandomItem@GAME@@MEAAPEAVItem@2@XZ",
+  "rva": 3795264,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 80
+   },
+   {
+    "name": "Size",
+    "off": 96
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetDescription@ScriptableCondition_HasFaction@GAME@@QEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 3808288,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 96
+   }
+  ]
+ }
+]

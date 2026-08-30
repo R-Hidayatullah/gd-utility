@@ -1,0 +1,635 @@
+[
+ {
+  "name": "?RegisterProvider@LuaManager@GAME@@QEAAXPEAVLuaProvider@2@@Z",
+  "rva": 2704688
+ },
+ {
+  "name": "?Shutdown@LuaManager@GAME@@QEAAXXZ",
+  "rva": 2705200
+ },
+ {
+  "name": "?Initialize@LuaManager@GAME@@QEAA_N_N0@Z",
+  "rva": 2705704
+ },
+ {
+  "name": "?Load@LuaManager@GAME@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2705712
+ },
+ {
+  "name": "?PreLuaShutdown@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2712144
+ },
+ {
+  "name": "?PostLuaInitialize@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2712856
+ },
+ {
+  "name": "?ScriptEvent@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2714688
+ },
+ {
+  "name": "?LuaCommandGlobalEvent@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2714936
+ },
+ {
+  "name": "?GetConditions@ScriptableConditionCollection@GAME@@QEBAAEBV?$vector@PEAVScriptableCondition@GAME@@@mem@@XZ",
+  "rva": 2728424
+ },
+ {
+  "name": "?GetType@ScriptableCondition@GAME@@QEBA?AW4Type@12@XZ",
+  "rva": 2728432
+ },
+ {
+  "name": "?GetFactionType@ScriptableCondition_HasFaction@GAME@@QEBA?AW4FactionType@2@XZ",
+  "rva": 2728440
+ },
+ {
+  "name": "?GetFactionRequirement@ScriptableCondition_HasFaction@GAME@@QEBAHXZ",
+  "rva": 2728448
+ },
+ {
+  "name": "?Evaluate@ScriptableConditionCollection@GAME@@QEBA_NPEAVEntity@2@_N@Z",
+  "rva": 2728480
+ },
+ {
+  "name": "?OnActivate@ScriptableActionCollection@GAME@@QEAAXXZ",
+  "rva": 2728528
+ },
+ {
+  "name": "?Execute@ScriptableActionCollection@GAME@@QEBAXPEAVEntity@2@@Z",
+  "rva": 2728536
+ },
+ {
+  "name": "?OnDeactivate@ScriptableActionCollection@GAME@@QEAAXXZ",
+  "rva": 2728544
+ },
+ {
+  "name": "?GetActions@ScriptableActionCollection@GAME@@QEBAAEBV?$vector@PEAVScriptableAction@GAME@@@mem@@XZ",
+  "rva": 2731696
+ },
+ {
+  "name": "?GetType@ScriptableAction@GAME@@QEBA?AW4Type@12@XZ",
+  "rva": 2731704
+ },
+ {
+  "name": "?GetItemIds@ScriptableAction_GiveItem@GAME@@QEBAXAEAV?$vector@I@mem@@@Z",
+  "rva": 2731712
+ },
+ {
+  "name": "?GetAmount@ScriptableAction_GiveFaction@GAME@@QEAAHXZ",
+  "rva": 2731832
+ },
+ {
+  "name": "?GetFactionTag@ScriptableAction_GiveFaction@GAME@@QEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2731840
+ },
+ {
+  "name": "?GetFactionTag@ScriptableAction_UnlockFaction@GAME@@QEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2731848
+ },
+ {
+  "name": "?GetAmount@ScriptableAction_GiveExperience@GAME@@QEAAIXZ",
+  "rva": 2731864
+ },
+ {
+  "name": "?GetAmount@ScriptableAction_GiveMoney@GAME@@QEAAHXZ",
+  "rva": 2731872
+ },
+ {
+  "name": "?GetCount@ScriptableAction_GiveItem@GAME@@QEBAHXZ",
+  "rva": 2731888
+ },
+ {
+  "name": "?GetNumItems@ScriptableAction_GiveItem@GAME@@QEBAIXZ",
+  "rva": 2731896
+ },
+ {
+  "name": "?GetInfoItem@ScriptableAction_GiveItem@GAME@@QEBAPEAVItem@2@I@Z",
+  "rva": 2731904
+ },
+ {
+  "name": "?GetAmount@ScriptableAction_GiveSkillPoint@GAME@@QEAAIXZ",
+  "rva": 2731920
+ },
+ {
+  "name": "?GetAmount@ScriptableAction_GiveAttribPoint@GAME@@QEAAIXZ",
+  "rva": 2731928
+ },
+ {
+  "name": "?GetAmount@ScriptableAction_GiveDevotion@GAME@@QEAAHXZ",
+  "rva": 2731936
+ },
+ {
+  "name": "?IsReward@ScriptableAction@GAME@@QEAA_NXZ",
+  "rva": 2731960
+ },
+ {
+  "name": "__imp_lua_newstate",
+  "rva": 2734424
+ },
+ {
+  "name": "aScriptsMainLua",
+  "rva": 2739544
+ },
+ {
+  "name": "aLuaclassAreatr",
+  "rva": 2742896,
+  "type": "const char[]"
+ },
+ {
+  "name": "aLuaclassEntity",
+  "rva": 2743432,
+  "type": "const char[]"
+ },
+ {
+  "name": "aLuaclassItemCr",
+  "rva": 2743640,
+  "type": "const char[]"
+ },
+ {
+  "name": "aScript",
+  "rva": 2747724
+ },
+ {
+  "name": "aLuaglobalevent",
+  "rva": 2747848
+ },
+ {
+  "name": "aLuaglueBindcla",
+  "rva": 2893864
+ },
+ {
+  "name": "aLuaglueBindfun",
+  "rva": 2893912
+ },
+ {
+  "name": "aLuaglueFunctio",
+  "rva": 2894008
+ },
+ {
+  "name": "aLuaglueBindvar",
+  "rva": 2894440
+ },
+ {
+  "name": "aLuaglueBindvar_0",
+  "rva": 2894504
+ },
+ {
+  "name": "aLuaglueWarning",
+  "rva": 2894536
+ },
+ {
+  "name": "aLuaglueWarning_0",
+  "rva": 2894592
+ },
+ {
+  "name": "aLuaglueWarning_1",
+  "rva": 2894648
+ },
+ {
+  "name": "aLuaglueBindenu",
+  "rva": 2896024
+ },
+ {
+  "name": "aLuaglueBindenu_0",
+  "rva": 2896064
+ },
+ {
+  "name": "aLuaglueFunctio_0",
+  "rva": 2971120
+ },
+ {
+  "name": "aLua51Dll_0",
+  "rva": 2971424
+ },
+ {
+  "name": "aLua51Dll_1",
+  "rva": 2971440
+ },
+ {
+  "name": "aLua51Dll_2",
+  "rva": 2971464
+ },
+ {
+  "name": "aLua51Dll_3",
+  "rva": 2971480
+ },
+ {
+  "name": "aLua52Dll",
+  "rva": 2971504
+ },
+ {
+  "name": "aLua52Dll_0",
+  "rva": 2971520
+ },
+ {
+  "name": "aLuaGettop",
+  "rva": 2971544,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaSettop",
+  "rva": 2971560,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaGetglobal",
+  "rva": 2971576,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuajitSetmode",
+  "rva": 2971592,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaIsuserdata",
+  "rva": 2971608,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaIscfunction",
+  "rva": 2971624,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaIsnumber",
+  "rva": 2971640,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaIsstring",
+  "rva": 2971656,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaTothread",
+  "rva": 2971672,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaTocfunction",
+  "rva": 2971688,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaToboolean",
+  "rva": 2971704,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaTolstring",
+  "rva": 2971720,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaTypename",
+  "rva": 2971736,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaCreatetable",
+  "rva": 2971752,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaTouserdata",
+  "rva": 2971768,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaType",
+  "rva": 2971784,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPushnil",
+  "rva": 2971800,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPushboolean",
+  "rva": 2971816,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLualNewmetatab",
+  "rva": 2971832,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaNewuserdata",
+  "rva": 2971856,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPushstring",
+  "rva": 2971872,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPushlightus",
+  "rva": 2971888,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPushnumber",
+  "rva": 2971912,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPushinteger",
+  "rva": 2971928,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPushvalue",
+  "rva": 2971944,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaRemove",
+  "rva": 2971960,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPushcclosur",
+  "rva": 2971976,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPushthread",
+  "rva": 2972000,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaSetfield",
+  "rva": 2972016,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaRawget",
+  "rva": 2972032,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaReplace",
+  "rva": 2972048,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaGetfield",
+  "rva": 2972064,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaRawseti",
+  "rva": 2972080,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaGettable",
+  "rva": 2972096,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaRawset",
+  "rva": 2972112,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaRawgeti",
+  "rva": 2972128,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaSetmetatabl",
+  "rva": 2972144,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaGetupvalue",
+  "rva": 2972168,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaSettable",
+  "rva": 2972184,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaGetmetatabl",
+  "rva": 2972200,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLualLoadstring",
+  "rva": 2972224,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenBase",
+  "rva": 2972240,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaNewstate",
+  "rva": 2972256,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLualNewstate",
+  "rva": 2972272,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenMath",
+  "rva": 2972288,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenOs",
+  "rva": 2972304,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenDebug",
+  "rva": 2972320,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenIo",
+  "rva": 2972336,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenTable",
+  "rva": 2972352,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaClose",
+  "rva": 2972368,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenPackage",
+  "rva": 2972384,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenString",
+  "rva": 2972400,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaGetstack",
+  "rva": 2972416,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaGetlocal",
+  "rva": 2972432,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaAtpanic",
+  "rva": 2972448,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaGc",
+  "rva": 2972460,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaObjlen",
+  "rva": 2972472,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaSetglobal",
+  "rva": 2972488,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaGetinfo",
+  "rva": 2972504,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaRawlen",
+  "rva": 2972520
+ },
+ {
+  "name": "aLuaCompare",
+  "rva": 2972536,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaTonumberx",
+  "rva": 2972552,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenBit32",
+  "rva": 2972568,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenCorouti",
+  "rva": 2972584,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaCallk",
+  "rva": 2972608,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPcallk",
+  "rva": 2972624,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaTointegerx",
+  "rva": 2972640,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLualLoadbuffer_0",
+  "rva": 2972656,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaTointeger",
+  "rva": 2972680,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLualLoadbuffer",
+  "rva": 2972696,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaEqual",
+  "rva": 2972712,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaTonumber",
+  "rva": 2972728,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenBit",
+  "rva": 2972744,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaopenJit",
+  "rva": 2972760,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaCall",
+  "rva": 2972776,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuaPcall",
+  "rva": 2972792,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLualUnref",
+  "rva": 2972808,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLuajit2",
+  "rva": 2972824
+ },
+ {
+  "name": "aLuaopenFfi",
+  "rva": 2972832,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLualRef",
+  "rva": 2972848,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aLua52",
+  "rva": 2972860
+ },
+ {
+  "name": "aLua51",
+  "rva": 2972868
+ },
+ {
+  "name": "aLua51Dll",
+  "rva": 3390428
+ }
+]

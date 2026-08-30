@@ -1,0 +1,13 @@
+[
+ {
+  "lvars": [],
+  "name": "s_SpecialAttackSound4",
+  "rva": 319840,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 272
+   }
+  ]
+ }
+]

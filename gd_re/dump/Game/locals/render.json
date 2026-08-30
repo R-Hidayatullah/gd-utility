@@ -1,0 +1,72 @@
+[
+ {
+  "lvars": [],
+  "name": "?DebugRender@Character@GAME@@UEAAXXZ",
+  "rva": 347008,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DebugRender@ControllerBaseCharacter@GAME@@UEAAXXZ",
+  "rva": 973904,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DebugRender@ControllerNpc2@GAME@@UEAAXXZ",
+  "rva": 1152784,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ActivateWorld@CursorHandlerItemMove@GAME@@UEAAXXZ",
+  "rva": 1343408,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ActivateNow@Skill_AktaiosLightOfRa@GAME@@UEAAXAEAVCharacter@2@AEBVName@2@IAEBVWorldVec3@2@@Z",
+  "rva": 4016432,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 104
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SpawnPet@Skill_AttackRadiusLightningSpawnPet@GAME@@IEAAXAEAVCharacter@2@AEBVWorldCoords@2@II@Z",
+  "rva": 4084688,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 80
+   }
+  ]
+ }
+]

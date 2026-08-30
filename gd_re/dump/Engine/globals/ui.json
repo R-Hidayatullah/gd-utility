@@ -1,0 +1,163 @@
+[
+ {
+  "name": "DefWindowProcA",
+  "rva": 3135128,
+  "type": "LRESULT (__stdcall *)(HWND hWnd, UINT Msg, WPARAM wParam, LPARAM lParam)"
+ },
+ {
+  "name": "GetWindowLongPtrA",
+  "rva": 3135144,
+  "type": "LONG_PTR (__stdcall *)(HWND hWnd, int nIndex)"
+ },
+ {
+  "name": "SetWindowLongPtrA",
+  "rva": 3135152,
+  "type": "LONG_PTR (__stdcall *)(HWND hWnd, int nIndex, LONG_PTR dwNewLong)"
+ },
+ {
+  "name": "CreateWindowExA",
+  "rva": 3135184,
+  "type": "HWND (__stdcall *)(DWORD dwExStyle, LPCSTR lpClassName, LPCSTR lpWindowName, DWORD dwStyle, int X, int Y, int nWidth, int nHeight, HWND hWndParent, HMENU hMenu, HINSTANCE hInstance, LPVOID lpParam)"
+ },
+ {
+  "name": "CloseWindow",
+  "rva": 3135216,
+  "type": "BOOL (__stdcall *)(HWND hWnd)"
+ },
+ {
+  "name": "IsWindowVisible",
+  "rva": 3135240,
+  "type": "BOOL (__stdcall *)(HWND hWnd)"
+ },
+ {
+  "name": "GetForegroundWindow",
+  "rva": 3135248,
+  "type": "HWND (__stdcall *)()"
+ },
+ {
+  "name": "SetForegroundWindow",
+  "rva": 3135256,
+  "type": "BOOL (__stdcall *)(HWND hWnd)"
+ },
+ {
+  "name": "GetWindowRect",
+  "rva": 3135272,
+  "type": "BOOL (__stdcall *)(HWND hWnd, LPRECT lpRect)"
+ },
+ {
+  "name": "ShowWindow",
+  "rva": 3135280,
+  "type": "BOOL (__stdcall *)(HWND hWnd, int nCmdShow)"
+ },
+ {
+  "name": "SetWindowPos",
+  "rva": 3135288,
+  "type": "BOOL (__stdcall *)(HWND hWnd, HWND hWndInsertAfter, int X, int Y, int cx, int cy, UINT uFlags)"
+ },
+ {
+  "name": "SetWindowLongA",
+  "rva": 3135296,
+  "type": "LONG (__stdcall *)(HWND hWnd, int nIndex, LONG dwNewLong)"
+ },
+ {
+  "name": "AdjustWindowRectEx",
+  "rva": 3135304,
+  "type": "BOOL (__stdcall *)(LPRECT lpRect, DWORD dwStyle, BOOL bMenu, DWORD dwExStyle)"
+ },
+ {
+  "name": "SetWindowTextA",
+  "rva": 3135336,
+  "type": "BOOL (__stdcall *)(HWND hWnd, LPCSTR lpString)"
+ },
+ {
+  "name": "DestroyWindow",
+  "rva": 3135344,
+  "type": "BOOL (__stdcall *)(HWND hWnd)"
+ },
+ {
+  "name": "MonitorFromWindow",
+  "rva": 3135384,
+  "type": "HMONITOR (__stdcall *)(HWND hwnd, DWORD dwFlags)"
+ },
+ {
+  "name": "aScreensize",
+  "rva": 3200528
+ },
+ {
+  "name": "aScreentocamera",
+  "rva": 3202336
+ },
+ {
+  "name": "aScreentocamera_0",
+  "rva": 3202728
+ },
+ {
+  "name": "aScreentocamera_1",
+  "rva": 3203000
+ },
+ {
+  "name": "aScreentexture",
+  "rva": 3208808
+ },
+ {
+  "name": "aScreentextures",
+  "rva": 3208824
+ },
+ {
+  "name": "aScreentocamera_2",
+  "rva": 3208896
+ },
+ {
+  "name": "aScreeneffects",
+  "rva": 3257704
+ },
+ {
+  "name": "aScreenmode",
+  "rva": 3258072
+ },
+ {
+  "name": "aWindowposition",
+  "rva": 3258192
+ },
+ {
+  "name": "??_7DisplayWidget@GAME@@6B@",
+  "rva": 3382112
+ },
+ {
+  "name": "??_7WindowEventHandler@GAME@@6B@",
+  "rva": 3388376
+ },
+ {
+  "name": "??_7WinWindow@GAME@@6B@",
+  "rva": 3388408
+ },
+ {
+  "name": "??_7HwndWindow@GAME@@6B@",
+  "rva": 3390184
+ },
+ {
+  "name": "??_7InterfaceSkin@GAME@@6B@",
+  "rva": 3394968
+ },
+ {
+  "name": "aGettextButtone",
+  "rva": 4090158
+ },
+ {
+  "name": "aScreensaverwin",
+  "rva": 4171909
+ },
+ {
+  "name": "aWindowprocWinw",
+  "rva": 4229665
+ },
+ {
+  "name": "?s_criticalSection@?$Singleton@VStyleManager@GAME@@@GAME@@0PEAVCriticalSection@2@EA",
+  "rva": 4303056
+ },
+ {
+  "name": "?s_instance@?$Singleton@VStyleManager@GAME@@@GAME@@0PEAVStyleManager@2@EA",
+  "rva": 4303080,
+  "type": "GAME::StyleManager *"
+ }
+]

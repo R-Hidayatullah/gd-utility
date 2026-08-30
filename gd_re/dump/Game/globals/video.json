@@ -1,0 +1,38 @@
+[
+ {
+  "name": "?ShowCinematicText@Engine@GAME@@QEAAXAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@0W4CinematicTextType@2@AEBVColor@2@_N@Z",
+  "rva": 5283912
+ },
+ {
+  "name": "aVideoPath",
+  "rva": 5760840
+ },
+ {
+  "name": "aAllowVideoSkip",
+  "rva": 5761032
+ },
+ {
+  "name": "aVideoPath_0",
+  "rva": 5761056
+ },
+ {
+  "name": "aAllowVideoSkip_0",
+  "rva": 5761072
+ },
+ {
+  "name": "??_7StopVideoRequestPacket@GAME@@6B@",
+  "rva": 6428384
+ },
+ {
+  "name": "??_7PlayVideoCommandPacket@GAME@@6B@",
+  "rva": 6428448
+ },
+ {
+  "name": "??_7PlayVideoRequestPacket@GAME@@6B@",
+  "rva": 6428512
+ },
+ {
+  "name": "??_7ScriptableAction_PlayVideo@GAME@@6B@",
+  "rva": 6620240
+ }
+]

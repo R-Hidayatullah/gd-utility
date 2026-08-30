@@ -1,0 +1,1681 @@
+[
+ {
+  "name": "??_7btHeightfieldTerrainShape@@6B@",
+  "rva": 3139360
+ },
+ {
+  "name": "??_7ConvexResultCallback@btCollisionWorld@@6B@",
+  "rva": 3153576
+ },
+ {
+  "name": "??_7btDynamicsWorld@@6B@",
+  "rva": 3153608
+ },
+ {
+  "name": "??_7btDiscreteDynamicsWorld@@6B@",
+  "rva": 3153888
+ },
+ {
+  "name": "??_7RayResultCallback@btCollisionWorld@@6B@",
+  "rva": 3168392
+ },
+ {
+  "name": "??_7btCollisionWorld@@6B@",
+  "rva": 3168424
+ },
+ {
+  "name": "??_7BridgeTriangleRaycastCallback@?BG@??rayTestSingleInternal@btCollisionWorld@@SAXAEBVbtTransform@@0PEBUbtCollisionObjectWrapper@@AEAURayResultCallback@2@@Z@6B@",
+  "rva": 3168872
+ },
+ {
+  "name": "??_7BridgeTriangleRaycastCallback@?BL@??rayTestSingleInternal@btCollisionWorld@@SAXAEBVbtTransform@@0PEBUbtCollisionObjectWrapper@@AEAURayResultCallback@2@@Z@6B@",
+  "rva": 3168904
+ },
+ {
+  "name": "??_7LocalInfoAdder2@?CA@??rayTestSingleInternal@btCollisionWorld@@SAXAEBVbtTransform@@0PEBUbtCollisionObjectWrapper@@AEAURayResultCallback@2@@Z@6B@",
+  "rva": 3168936
+ },
+ {
+  "name": "??_7BridgeTriangleConvexcastCallback@?BG@??objectQuerySingleInternal@btCollisionWorld@@SAXPEBVbtConvexShape@@AEBVbtTransform@@1PEBUbtCollisionObjectWrapper@@AEAUConvexResultCallback@2@M@Z@6B@",
+  "rva": 3168968
+ },
+ {
+  "name": "??_7BridgeTriangleConvexcastCallback@?CG@??objectQuerySingleInternal@btCollisionWorld@@SAXPEBVbtConvexShape@@AEBVbtTransform@@1PEBUbtCollisionObjectWrapper@@AEAUConvexResultCallback@2@M@Z@6B@",
+  "rva": 3169000
+ },
+ {
+  "name": "??_7LocalInfoAdder@?CN@??objectQuerySingleInternal@btCollisionWorld@@SAXPEBVbtConvexShape@@AEBVbtTransform@@1PEBUbtCollisionObjectWrapper@@AEAUConvexResultCallback@2@M@Z@6B@",
+  "rva": 3169032
+ },
+ {
+  "name": "aUNavAgentsUAct",
+  "rva": 3172472,
+  "type": "const char[]"
+ },
+ {
+  "name": "aWeatherRelated",
+  "rva": 3172984,
+  "type": "const char[]"
+ },
+ {
+  "name": "aGridbase",
+  "rva": 3178088,
+  "type": "const char[]"
+ },
+ {
+  "name": "aGridregion",
+  "rva": 3178176,
+  "type": "const char[]"
+ },
+ {
+  "name": "aGridsystem",
+  "rva": 3178192,
+  "type": "const char[]"
+ },
+ {
+  "name": "?kScale@FogOfWar@GAME@@2MB",
+  "rva": 3178404
+ },
+ {
+  "name": "?kVisibleRange@FogOfWar@GAME@@2MB",
+  "rva": 3178420
+ },
+ {
+  "name": "aTerraintype",
+  "rva": 3178424,
+  "type": "const char[]"
+ },
+ {
+  "name": "?kInvScale@FogOfWar@GAME@@2MB",
+  "rva": 3178436
+ },
+ {
+  "name": "aTerrainblock",
+  "rva": 3178440,
+  "type": "const char[]"
+ },
+ {
+  "name": "aTerrainobject",
+  "rva": 3178488,
+  "type": "const char[]"
+ },
+ {
+  "name": "aTerrainonly",
+  "rva": 3180728
+ },
+ {
+  "name": "aRegionSU",
+  "rva": 3185152
+ },
+ {
+  "name": "aRegionNull",
+  "rva": 3185216
+ },
+ {
+  "name": "aRegionSU_0",
+  "rva": 3189016
+ },
+ {
+  "name": "aRegionNull_0",
+  "rva": 3189104
+ },
+ {
+  "name": "aUnknownRegion",
+  "rva": 3194152
+ },
+ {
+  "name": "aWorldtoscreenm",
+  "rva": 3206504
+ },
+ {
+  "name": "aRegionSpaceBou",
+  "rva": 3206640
+ },
+ {
+  "name": "aWorldtoshadowm",
+  "rva": 3208728
+ },
+ {
+  "name": "aLevelLoadingTh",
+  "rva": 3210896
+ },
+ {
+  "name": "aLevelloadingth",
+  "rva": 3210920
+ },
+ {
+  "name": "aLevelloadingth_0",
+  "rva": 3210944
+ },
+ {
+  "name": "aLevelloadingth_1",
+  "rva": 3210968
+ },
+ {
+  "name": "aLevelloadingth_2",
+  "rva": 3211000
+ },
+ {
+  "name": "aNavmanagerFail",
+  "rva": 3216384
+ },
+ {
+  "name": "aNavmanagerPath_1",
+  "rva": 3216480
+ },
+ {
+  "name": "aNavmanagerPath",
+  "rva": 3216528
+ },
+ {
+  "name": "aNavmanagerPath_0",
+  "rva": 3216784
+ },
+ {
+  "name": "aUNavmeshUpdate",
+  "rva": 3217408,
+  "type": "const char[]"
+ },
+ {
+  "name": "aRegion",
+  "rva": 3220892
+ },
+ {
+  "name": "aLevelFileTrunc",
+  "rva": 3224216
+ },
+ {
+  "name": "aLevelPlayerDAd",
+  "rva": 3224512
+ },
+ {
+  "name": "aLevelPlayerDAd_0",
+  "rva": 3224560
+ },
+ {
+  "name": "aLevelPlayerDRe",
+  "rva": 3224624
+ },
+ {
+  "name": "aLevelAttemptTo",
+  "rva": 3224720
+ },
+ {
+  "name": "aNavmanagerRequ",
+  "rva": 3231872
+ },
+ {
+  "name": "aRegion_0",
+  "rva": 3243552
+ },
+ {
+  "name": "aInvalidRegion",
+  "rva": 3243576
+ },
+ {
+  "name": "aWorldvec3Class",
+  "rva": 3243592
+ },
+ {
+  "name": "aWorldcoordsCla",
+  "rva": 3243648
+ },
+ {
+  "name": "aLevelName",
+  "rva": 3245280
+ },
+ {
+  "name": "aLevel",
+  "rva": 3245796
+ },
+ {
+  "name": "aLevels",
+  "rva": 3245804
+ },
+ {
+  "name": "aPlayerLevel",
+  "rva": 3245816
+ },
+ {
+  "name": "aWorldinitpacke",
+  "rva": 3248264
+ },
+ {
+  "name": "aWeatherenabled",
+  "rva": 3258040
+ },
+ {
+  "name": "aWeatherquality",
+  "rva": 3258056
+ },
+ {
+  "name": "aLocationRegion",
+  "rva": 3259728,
+  "type": "const char[]"
+ },
+ {
+  "name": "aRegionPredevic",
+  "rva": 3261472
+ },
+ {
+  "name": "aRegionPostdevi",
+  "rva": 3261640
+ },
+ {
+  "name": "aUnloadingLevel",
+  "rva": 3261872
+ },
+ {
+  "name": "aRegionUnloadle",
+  "rva": 3261896
+ },
+ {
+  "name": "aRegionGetlevel",
+  "rva": 3261976
+ },
+ {
+  "name": "aRegionInternal",
+  "rva": 3262112
+ },
+ {
+  "name": "aRegionLoadfow",
+  "rva": 3262144
+ },
+ {
+  "name": "aRegionGetfogof",
+  "rva": 3262184
+ },
+ {
+  "name": "aRegionDestroyl",
+  "rva": 3262208
+ },
+ {
+  "name": "aRegionPostload",
+  "rva": 3262296
+ },
+ {
+  "name": "aSavedLevelStat",
+  "rva": 3262352
+ },
+ {
+  "name": "aRegionSavefow",
+  "rva": 3262488
+ },
+ {
+  "name": "aNewSectorStyle",
+  "rva": 3266416
+ },
+ {
+  "name": "aInWorld",
+  "rva": 3268400
+ },
+ {
+  "name": "aNotInWorld",
+  "rva": 3268680
+ },
+ {
+  "name": "aTerrainpatch",
+  "rva": 3275176
+ },
+ {
+  "name": "aTerrainpatch_0",
+  "rva": 3275336
+ },
+ {
+  "name": "aTerrainoffset",
+  "rva": 3275368
+ },
+ {
+  "name": "aTerrainpatchgr",
+  "rva": 3275440
+ },
+ {
+  "name": "aTerrainoffset_0",
+  "rva": 3275512
+ },
+ {
+  "name": "aTerrainrenderb",
+  "rva": 3276216
+ },
+ {
+  "name": "aWorldOffsetIII",
+  "rva": 3276448
+ },
+ {
+  "name": "aRegiontosceneo",
+  "rva": 3276584
+ },
+ {
+  "name": "aRegiontosceneo_0",
+  "rva": 3276736
+ },
+ {
+  "name": "aTerrainground",
+  "rva": 3276760
+ },
+ {
+  "name": "aTerraingrass",
+  "rva": 3276864
+ },
+ {
+  "name": "aTerraingrassBa",
+  "rva": 3276880
+ },
+ {
+  "name": "aTerrainoffset_1",
+  "rva": 3276904
+ },
+ {
+  "name": "aTerrainclutter",
+  "rva": 3276920
+ },
+ {
+  "name": "aTerraingrounds",
+  "rva": 3277048
+ },
+ {
+  "name": "aTerrainground_0",
+  "rva": 3277680
+ },
+ {
+  "name": "aRegiontosceneo_1",
+  "rva": 3277728
+ },
+ {
+  "name": "aTerraingrounds_0",
+  "rva": 3277928
+ },
+ {
+  "name": "aRegiontosceneo_2",
+  "rva": 3277976
+ },
+ {
+  "name": "aTerraingrassBa_0",
+  "rva": 3278072
+ },
+ {
+  "name": "aTerrainclutter_0",
+  "rva": 3278120
+ },
+ {
+  "name": "aTerraingrass_0",
+  "rva": 3278136
+ },
+ {
+  "name": "aTerrainoffset_2",
+  "rva": 3278152
+ },
+ {
+  "name": "aTerrainparams",
+  "rva": 3279288
+ },
+ {
+  "name": "aRegionName",
+  "rva": 3281288
+ },
+ {
+  "name": "aLevel_0",
+  "rva": 3281328
+ },
+ {
+  "name": "aWorldOffsetIII_0",
+  "rva": 3286680
+ },
+ {
+  "name": "aLevelArtWaterE",
+  "rva": 3287568
+ },
+ {
+  "name": "aLevelArtWaterW_0",
+  "rva": 3287704
+ },
+ {
+  "name": "aLevelArtWaterW",
+  "rva": 3287752
+ },
+ {
+  "name": "aLevelArtWaterW_1",
+  "rva": 3287784
+ },
+ {
+  "name": "aRecordsLevelAr",
+  "rva": 3287816
+ },
+ {
+  "name": "aRecordsLevelAr_0",
+  "rva": 3287864
+ },
+ {
+  "name": "aWeathermanager",
+  "rva": 3289208
+ },
+ {
+  "name": "aIWeatherSystem",
+  "rva": 3289448,
+  "type": "const char[]"
+ },
+ {
+  "name": "aWeatherUpdateE",
+  "rva": 3289472,
+  "type": "const char[]"
+ },
+ {
+  "name": "aWorldtoscreenm_0",
+  "rva": 3290728
+ },
+ {
+  "name": "aWeather",
+  "rva": 3290832
+ },
+ {
+  "name": "aWeather_0",
+  "rva": 3292400
+ },
+ {
+  "name": "aWorldtoscreenm_1",
+  "rva": 3292424
+ },
+ {
+  "name": "aWorldRemovereg",
+  "rva": 3293328
+ },
+ {
+  "name": "aWorldAddregion",
+  "rva": 3293368
+ },
+ {
+  "name": "aWorldPostloadp",
+  "rva": 3293400
+ },
+ {
+  "name": "aRegionStates",
+  "rva": 3293456
+ },
+ {
+  "name": "aBcurrentRegion",
+  "rva": 3293520,
+  "type": "const char[]"
+ },
+ {
+  "name": "aWorldLockmapfi",
+  "rva": 3293672
+ },
+ {
+  "name": "aUURegionsLoade",
+  "rva": 3293832
+ },
+ {
+  "name": "aCLevelcompilat",
+  "rva": 3294568
+ },
+ {
+  "name": "aRegion002zonel",
+  "rva": 3295232
+ },
+ {
+  "name": "aRegion001zonel_0",
+  "rva": 3295256
+ },
+ {
+  "name": "aRegion001zonel",
+  "rva": 3295280
+ },
+ {
+  "name": "aRegion004zonel_0",
+  "rva": 3295368
+ },
+ {
+  "name": "aRegion004zonel",
+  "rva": 3295392
+ },
+ {
+  "name": "aRegion003zonel_0",
+  "rva": 3295416
+ },
+ {
+  "name": "aRegion003zonel",
+  "rva": 3295440
+ },
+ {
+  "name": "aZonenametag",
+  "rva": 3295520
+ },
+ {
+  "name": "aRegion005zonel_0",
+  "rva": 3295536
+ },
+ {
+  "name": "aRegion005zonel",
+  "rva": 3295560
+ },
+ {
+  "name": "??_7Terrain@GAME@@6B@",
+  "rva": 3360408
+ },
+ {
+  "name": "?maxGrassBufferCacheSize@Terrain@GAME@@0HB",
+  "rva": 3360792
+ },
+ {
+  "name": "?useGrassBufferCache@Terrain@GAME@@0_NB",
+  "rva": 3360796
+ },
+ {
+  "name": "??_7TerrainBase@GAME@@6B@",
+  "rva": 3360800
+ },
+ {
+  "name": "?blockSize@TerrainBase@GAME@@2IB",
+  "rva": 3361176
+ },
+ {
+  "name": "?maxNumGrassPlanes@TerrainBase@GAME@@2IB",
+  "rva": 3361180
+ },
+ {
+  "name": "?kMaxTileCacheMemUsage@NavManager@GAME@@0IB",
+  "rva": 3363836
+ },
+ {
+  "name": "??_7GridBase@GAME@@6B@",
+  "rva": 3364272
+ },
+ {
+  "name": "??_7ViewDistanceSectorData@GAME@@6B@",
+  "rva": 3366496
+ },
+ {
+  "name": "??_7LevelLimitSectorData@GAME@@6B@",
+  "rva": 3366504
+ },
+ {
+  "name": "??_7AdjustmentSectorData@GAME@@6B@",
+  "rva": 3366512
+ },
+ {
+  "name": "??_7DamageSectorData@GAME@@6B@",
+  "rva": 3366520
+ },
+ {
+  "name": "??_7ClimateSectorData@GAME@@6B@",
+  "rva": 3366536
+ },
+ {
+  "name": "??_7BloomSectorData@GAME@@6B@",
+  "rva": 3366544
+ },
+ {
+  "name": "??_7RiftgateSectorData@GAME@@6B@",
+  "rva": 3366552
+ },
+ {
+  "name": "??_7AmbientSectorData@GAME@@6B@",
+  "rva": 3366560
+ },
+ {
+  "name": "??_7NameSectorData@GAME@@6B@",
+  "rva": 3366568
+ },
+ {
+  "name": "??_7FogSectorData@GAME@@6B@",
+  "rva": 3366576
+ },
+ {
+  "name": "??_7SectorData@GAME@@6B@",
+  "rva": 3366584
+ },
+ {
+  "name": "??_7ZoneManager@GAME@@6B@",
+  "rva": 3366864
+ },
+ {
+  "name": "?kVersion@FOWManager@GAME@@0IB",
+  "rva": 3368544
+ },
+ {
+  "name": "?kMagic@FOWManager@GAME@@0IB",
+  "rva": 3368548
+ },
+ {
+  "name": "??_7TerrainType@GAME@@6B@",
+  "rva": 3379944
+ },
+ {
+  "name": "??_7GridSystem@GAME@@6B@",
+  "rva": 3380024
+ },
+ {
+  "name": "??_7WeatherManager@GAME@@6B@",
+  "rva": 3383824
+ },
+ {
+  "name": "??_7FogOfWar@GAME@@6B@",
+  "rva": 3387776
+ },
+ {
+  "name": "?maxNumGrassPlanes@TerrainPatch@GAME@@2HB",
+  "rva": 3394320
+ },
+ {
+  "name": "??_7TerrainPatch@GAME@@6BGrassObject@1@@",
+  "rva": 3394328
+ },
+ {
+  "name": "??_7GridRegion@GAME@@6B@",
+  "rva": 3394432
+ },
+ {
+  "name": "??_7GridRegionRandom@GAME@@6B@",
+  "rva": 3394632
+ },
+ {
+  "name": "?kVersion@FogOfWar@GAME@@0IB",
+  "rva": 3394832
+ },
+ {
+  "name": "??_7TerrainPatchRT@GAME@@6BGrassObject@1@@",
+  "rva": 3403688
+ },
+ {
+  "name": "??_R4btHeightfieldTerrainShape@@6B@",
+  "rva": 3503592
+ },
+ {
+  "name": "??_R3btHeightfieldTerrainShape@@8",
+  "rva": 3503632
+ },
+ {
+  "name": "??_R2btHeightfieldTerrainShape@@8",
+  "rva": 3503656
+ },
+ {
+  "name": "??_R1A@?0A@EA@btHeightfieldTerrainShape@@8",
+  "rva": 3503688
+ },
+ {
+  "name": "??_R4ConvexResultCallback@btCollisionWorld@@6B@",
+  "rva": 3516112
+ },
+ {
+  "name": "??_R3ConvexResultCallback@btCollisionWorld@@8",
+  "rva": 3516152
+ },
+ {
+  "name": "??_R2ConvexResultCallback@btCollisionWorld@@8",
+  "rva": 3516176
+ },
+ {
+  "name": "??_R1A@?0A@EA@ConvexResultCallback@btCollisionWorld@@8",
+  "rva": 3516192
+ },
+ {
+  "name": "??_R3ClosestConvexResultCallback@btCollisionWorld@@8",
+  "rva": 3516232
+ },
+ {
+  "name": "??_R2ClosestConvexResultCallback@btCollisionWorld@@8",
+  "rva": 3516256
+ },
+ {
+  "name": "??_R1A@?0A@EA@ClosestConvexResultCallback@btCollisionWorld@@8",
+  "rva": 3516280
+ },
+ {
+  "name": "??_R4btDynamicsWorld@@6B@",
+  "rva": 3516320
+ },
+ {
+  "name": "??_R3btDynamicsWorld@@8",
+  "rva": 3516360
+ },
+ {
+  "name": "??_R2btDynamicsWorld@@8",
+  "rva": 3516384
+ },
+ {
+  "name": "??_R1A@?0A@EA@btDynamicsWorld@@8",
+  "rva": 3516408
+ },
+ {
+  "name": "??_R1A@?0A@EA@btCollisionWorld@@8",
+  "rva": 3516448
+ },
+ {
+  "name": "??_R3btCollisionWorld@@8",
+  "rva": 3516488
+ },
+ {
+  "name": "??_R2btCollisionWorld@@8",
+  "rva": 3516512
+ },
+ {
+  "name": "??_R4btDiscreteDynamicsWorld@@6B@",
+  "rva": 3516736
+ },
+ {
+  "name": "??_R3btDiscreteDynamicsWorld@@8",
+  "rva": 3516776
+ },
+ {
+  "name": "??_R2btDiscreteDynamicsWorld@@8",
+  "rva": 3516800
+ },
+ {
+  "name": "??_R1A@?0A@EA@btDiscreteDynamicsWorld@@8",
+  "rva": 3516832
+ },
+ {
+  "name": "??_R4btCollisionWorld@@6B@",
+  "rva": 3517760
+ },
+ {
+  "name": "??_R4RayResultCallback@btCollisionWorld@@6B@",
+  "rva": 3517800
+ },
+ {
+  "name": "??_R3RayResultCallback@btCollisionWorld@@8",
+  "rva": 3517840
+ },
+ {
+  "name": "??_R2RayResultCallback@btCollisionWorld@@8",
+  "rva": 3517864
+ },
+ {
+  "name": "??_R1A@?0A@EA@RayResultCallback@btCollisionWorld@@8",
+  "rva": 3517880
+ },
+ {
+  "name": "??_R4BridgeTriangleRaycastCallback@?BG@??rayTestSingleInternal@btCollisionWorld@@SAXAEBVbtTransform@@0PEBUbtCollisionObjectWrapper@@AEAURayResultCallback@2@@Z@6B@",
+  "rva": 3517920
+ },
+ {
+  "name": "??_R3BridgeTriangleRaycastCallback@?BG@??rayTestSingleInternal@btCollisionWorld@@SAXAEBVbtTransform@@0PEBUbtCollisionObjectWrapper@@AEAURayResultCallback@2@@Z@8",
+  "rva": 3517960
+ },
+ {
+  "name": "??_R2BridgeTriangleRaycastCallback@?BG@??rayTestSingleInternal@btCollisionWorld@@SAXAEBVbtTransform@@0PEBUbtCollisionObjectWrapper@@AEAURayResultCallback@2@@Z@8",
+  "rva": 3517984
+ },
+ {
+  "name": "??_R1A@?0A@EA@BridgeTriangleRaycastCallback@?BG@??rayTestSingleInternal@btCollisionWorld@@SAXAEBVbtTransform@@0PEBUbtCollisionObjectWrapper@@AEAURayResultCallback@2@@Z@8",
+  "rva": 3518016
+ },
+ {
+  "name": "??_R4BridgeTriangleRaycastCallback@?BL@??rayTestSingleInternal@btCollisionWorld@@SAXAEBVbtTransform@@0PEBUbtCollisionObjectWrapper@@AEAURayResultCallback@2@@Z@6B@",
+  "rva": 3518144
+ },
+ {
+  "name": "??_R3BridgeTriangleRaycastCallback@?BL@??rayTestSingleInternal@btCollisionWorld@@SAXAEBVbtTransform@@0PEBUbtCollisionObjectWrapper@@AEAURayResultCallback@2@@Z@8",
+  "rva": 3518184
+ },
+ {
+  "name": "??_R2BridgeTriangleRaycastCallback@?BL@??rayTestSingleInternal@btCollisionWorld@@SAXAEBVbtTransform@@0PEBUbtCollisionObjectWrapper@@AEAURayResultCallback@2@@Z@8",
+  "rva": 3518208
+ },
+ {
+  "name": "??_R1A@?0A@EA@BridgeTriangleRaycastCallback@?BL@??rayTestSingleInternal@btCollisionWorld@@SAXAEBVbtTransform@@0PEBUbtCollisionObjectWrapper@@AEAURayResultCallback@2@@Z@8",
+  "rva": 3518240
+ },
+ {
+  "name": "??_R4LocalInfoAdder2@?CA@??rayTestSingleInternal@btCollisionWorld@@SAXAEBVbtTransform@@0PEBUbtCollisionObjectWrapper@@AEAURayResultCallback@2@@Z@6B@",
+  "rva": 3518280
+ },
+ {
+  "name": "??_R3LocalInfoAdder2@?CA@??rayTestSingleInternal@btCollisionWorld@@SAXAEBVbtTransform@@0PEBUbtCollisionObjectWrapper@@AEAURayResultCallback@2@@Z@8",
+  "rva": 3518320
+ },
+ {
+  "name": "??_R2LocalInfoAdder2@?CA@??rayTestSingleInternal@btCollisionWorld@@SAXAEBVbtTransform@@0PEBUbtCollisionObjectWrapper@@AEAURayResultCallback@2@@Z@8",
+  "rva": 3518344
+ },
+ {
+  "name": "??_R1A@?0A@EA@LocalInfoAdder2@?CA@??rayTestSingleInternal@btCollisionWorld@@SAXAEBVbtTransform@@0PEBUbtCollisionObjectWrapper@@AEAURayResultCallback@2@@Z@8",
+  "rva": 3518368
+ },
+ {
+  "name": "??_R4BridgeTriangleConvexcastCallback@?BG@??objectQuerySingleInternal@btCollisionWorld@@SAXPEBVbtConvexShape@@AEBVbtTransform@@1PEBUbtCollisionObjectWrapper@@AEAUConvexResultCallback@2@M@Z@6B@",
+  "rva": 3518408
+ },
+ {
+  "name": "??_R3BridgeTriangleConvexcastCallback@?BG@??objectQuerySingleInternal@btCollisionWorld@@SAXPEBVbtConvexShape@@AEBVbtTransform@@1PEBUbtCollisionObjectWrapper@@AEAUConvexResultCallback@2@M@Z@8",
+  "rva": 3518448
+ },
+ {
+  "name": "??_R2BridgeTriangleConvexcastCallback@?BG@??objectQuerySingleInternal@btCollisionWorld@@SAXPEBVbtConvexShape@@AEBVbtTransform@@1PEBUbtCollisionObjectWrapper@@AEAUConvexResultCallback@2@M@Z@8",
+  "rva": 3518472
+ },
+ {
+  "name": "??_R1A@?0A@EA@BridgeTriangleConvexcastCallback@?BG@??objectQuerySingleInternal@btCollisionWorld@@SAXPEBVbtConvexShape@@AEBVbtTransform@@1PEBUbtCollisionObjectWrapper@@AEAUConvexResultCallback@2@M@Z@8",
+  "rva": 3518504
+ },
+ {
+  "name": "??_R4BridgeTriangleConvexcastCallback@?CG@??objectQuerySingleInternal@btCollisionWorld@@SAXPEBVbtConvexShape@@AEBVbtTransform@@1PEBUbtCollisionObjectWrapper@@AEAUConvexResultCallback@2@M@Z@6B@",
+  "rva": 3518632
+ },
+ {
+  "name": "??_R3BridgeTriangleConvexcastCallback@?CG@??objectQuerySingleInternal@btCollisionWorld@@SAXPEBVbtConvexShape@@AEBVbtTransform@@1PEBUbtCollisionObjectWrapper@@AEAUConvexResultCallback@2@M@Z@8",
+  "rva": 3518672
+ },
+ {
+  "name": "??_R2BridgeTriangleConvexcastCallback@?CG@??objectQuerySingleInternal@btCollisionWorld@@SAXPEBVbtConvexShape@@AEBVbtTransform@@1PEBUbtCollisionObjectWrapper@@AEAUConvexResultCallback@2@M@Z@8",
+  "rva": 3518696
+ },
+ {
+  "name": "??_R1A@?0A@EA@BridgeTriangleConvexcastCallback@?CG@??objectQuerySingleInternal@btCollisionWorld@@SAXPEBVbtConvexShape@@AEBVbtTransform@@1PEBUbtCollisionObjectWrapper@@AEAUConvexResultCallback@2@M@Z@8",
+  "rva": 3518728
+ },
+ {
+  "name": "??_R4LocalInfoAdder@?CN@??objectQuerySingleInternal@btCollisionWorld@@SAXPEBVbtConvexShape@@AEBVbtTransform@@1PEBUbtCollisionObjectWrapper@@AEAUConvexResultCallback@2@M@Z@6B@",
+  "rva": 3518768
+ },
+ {
+  "name": "??_R3LocalInfoAdder@?CN@??objectQuerySingleInternal@btCollisionWorld@@SAXPEBVbtConvexShape@@AEBVbtTransform@@1PEBUbtCollisionObjectWrapper@@AEAUConvexResultCallback@2@M@Z@8",
+  "rva": 3518808
+ },
+ {
+  "name": "??_R2LocalInfoAdder@?CN@??objectQuerySingleInternal@btCollisionWorld@@SAXPEBVbtConvexShape@@AEBVbtTransform@@1PEBUbtCollisionObjectWrapper@@AEAUConvexResultCallback@2@M@Z@8",
+  "rva": 3518832
+ },
+ {
+  "name": "??_R1A@?0A@EA@LocalInfoAdder@?CN@??objectQuerySingleInternal@btCollisionWorld@@SAXPEBVbtConvexShape@@AEBVbtTransform@@1PEBUbtCollisionObjectWrapper@@AEAUConvexResultCallback@2@M@Z@8",
+  "rva": 3518856
+ },
+ {
+  "name": "aAddboxNavmeshb",
+  "rva": 3950551
+ },
+ {
+  "name": "aAdddataNavmana",
+  "rva": 3950830
+ },
+ {
+  "name": "aAddentityLevel",
+  "rva": 3951590
+ },
+ {
+  "name": "aAddentityWorld",
+  "rva": 3951839
+ },
+ {
+  "name": "aAddobjectNavma",
+  "rva": 3953312
+ },
+ {
+  "name": "aAddquadxzNavme",
+  "rva": 3953961
+ },
+ {
+  "name": "aAddregionWorld",
+  "rva": 3954651
+ },
+ {
+  "name": "aAddregionWorld_0",
+  "rva": 3954708
+ },
+ {
+  "name": "aAddregionWorld_1",
+  "rva": 3954757
+ },
+ {
+  "name": "aAddtosceneGrid",
+  "rva": 3956410
+ },
+ {
+  "name": "aAddtosceneGrid_0",
+  "rva": 3956486
+ },
+ {
+  "name": "aBlockpointNavm",
+  "rva": 3962373
+ },
+ {
+  "name": "aChecklosLevelG",
+  "rva": 3966765
+ },
+ {
+  "name": "aChecklosWorldG",
+  "rva": 3966807
+ },
+ {
+  "name": "aCleanupNavmana",
+  "rva": 3967397
+ },
+ {
+  "name": "aContainsWorlda",
+  "rva": 3971749
+ },
+ {
+  "name": "aCreateNavmeshb",
+  "rva": 3973756
+ },
+ {
+  "name": "aCreateNavmeshb_0",
+  "rva": 3973826
+ },
+ {
+  "name": "aCreateNavmeshb_1",
+  "rva": 3973893
+ },
+ {
+  "name": "aDebugrenderNav",
+  "rva": 3980809
+ },
+ {
+  "name": "aDestroySectorl",
+  "rva": 3985174
+ },
+ {
+  "name": "aDestroyZoneman",
+  "rva": 3985395
+ },
+ {
+  "name": "aEditSectorlaye",
+  "rva": 3994079
+ },
+ {
+  "name": "aFillSectorlaye",
+  "rva": 3999874
+ },
+ {
+  "name": "aFindpathNavman",
+  "rva": 4001319
+ },
+ {
+  "name": "aGetZonemanager",
+  "rva": 4006700
+ },
+ {
+  "name": "aGetcellGridreg",
+  "rva": 4019198
+ },
+ {
+  "name": "aGetcellGridreg_0",
+  "rva": 4019246
+ },
+ {
+  "name": "aGetcoordsWorld",
+  "rva": 4022747
+ },
+ {
+  "name": "aGetdataRegioni",
+  "rva": 4024120
+ },
+ {
+  "name": "aGetdebugNavman",
+  "rva": 4024898
+ },
+ {
+  "name": "aGetdepthGridba",
+  "rva": 4026046
+ },
+ {
+  "name": "aGetdepthGridre",
+  "rva": 4026079
+ },
+ {
+  "name": "aGetgridLevelGa",
+  "rva": 4037631
+ },
+ {
+  "name": "aGetgridLevelGa_0",
+  "rva": 4037674
+ },
+ {
+  "name": "aGetheightGridb",
+  "rva": 4039055
+ },
+ {
+  "name": "aGetheightGridr",
+  "rva": 4039089
+ },
+ {
+  "name": "aGeticonRegionG",
+  "rva": 4040457
+ },
+ {
+  "name": "aGetidPortalGam",
+  "rva": 4040659
+ },
+ {
+  "name": "aGetidRegionGam",
+  "rva": 4040701
+ },
+ {
+  "name": "aGetidRegionGam_0",
+  "rva": 4040743
+ },
+ {
+  "name": "aGetlevelRegion",
+  "rva": 4048067
+ },
+ {
+  "name": "aGetmaxWorldabb",
+  "rva": 4052058
+ },
+ {
+  "name": "aGetminWorldabb",
+  "rva": 4052924
+ },
+ {
+  "name": "aGetnameRegionG",
+  "rva": 4054430
+ },
+ {
+  "name": "aGetplanePortal",
+  "rva": 4067337
+ },
+ {
+  "name": "aGetregionGridb",
+  "rva": 4073145
+ },
+ {
+  "name": "aGetregionLevel",
+  "rva": 4073191
+ },
+ {
+  "name": "aGetregionWorld",
+  "rva": 4073471
+ },
+ {
+  "name": "aGetregionWorld_0",
+  "rva": 4073515
+ },
+ {
+  "name": "aGetregionWorld_1",
+  "rva": 4073564
+ },
+ {
+  "name": "aGetregionWorld_2",
+  "rva": 4073613
+ },
+ {
+  "name": "aGetregionWorld_3",
+  "rva": 4073663
+ },
+ {
+  "name": "aGetsystemGridr",
+  "rva": 4088687
+ },
+ {
+  "name": "aGetwaterLevelG",
+  "rva": 4096317
+ },
+ {
+  "name": "aGetwaterLevelG_0",
+  "rva": 4096358
+ },
+ {
+  "name": "aGetwidthGridba",
+  "rva": 4097281
+ },
+ {
+  "name": "aGetwidthGridre",
+  "rva": 4097314
+ },
+ {
+  "name": "aGetwidthSector",
+  "rva": 4097452
+ },
+ {
+  "name": "aGetwindWeather",
+  "rva": 4097675
+ },
+ {
+  "name": "aHasdataTerrain",
+  "rva": 4101323
+ },
+ {
+  "name": "aHasentityLevel",
+  "rva": 4101505
+ },
+ {
+  "name": "aHasobjectNavma",
+  "rva": 4102354
+ },
+ {
+  "name": "aInitializeNavm",
+  "rva": 4106424
+ },
+ {
+  "name": "aIsblockedNavma",
+  "rva": 4110666
+ },
+ {
+  "name": "aIsinfogRegionG",
+  "rva": 4113003
+ },
+ {
+  "name": "aIsinfogWorldGa",
+  "rva": 4113050
+ },
+ {
+  "name": "aIsloadedLevelG",
+  "rva": 4113738
+ },
+ {
+  "name": "aIsrandomGridre",
+  "rva": 4115250
+ },
+ {
+  "name": "aIsrandomGridre_0",
+  "rva": 4115286
+ },
+ {
+  "name": "aLengthWorldvec",
+  "rva": 4117954
+ },
+ {
+  "name": "aLoadGridbaseGa",
+  "rva": 4119033
+ },
+ {
+  "name": "aLoadGridregion",
+  "rva": 4119082
+ },
+ {
+  "name": "aLoadGridregion_0",
+  "rva": 4119133
+ },
+ {
+  "name": "aLoadGridsystem",
+  "rva": 4119190
+ },
+ {
+  "name": "aLoadLevelGameQ",
+  "rva": 4119516
+ },
+ {
+  "name": "aLoadLevelGameQ_0",
+  "rva": 4119550
+ },
+ {
+  "name": "aLoadSectordata",
+  "rva": 4120149
+ },
+ {
+  "name": "aLoadSectordata_0",
+  "rva": 4120207
+ },
+ {
+  "name": "aLoadSectorlaye",
+  "rva": 4120250
+ },
+ {
+  "name": "aLoadTerrainGam",
+  "rva": 4120408
+ },
+ {
+  "name": "aLoadTerraintyp",
+  "rva": 4120457
+ },
+ {
+  "name": "aLoadWorldGameQ",
+  "rva": 4120806
+ },
+ {
+  "name": "aLoaddbrZoneman",
+  "rva": 4121618
+ },
+ {
+  "name": "aLoadmapWorldGa",
+  "rva": 4122968
+ },
+ {
+  "name": "aLoginfoTerrain",
+  "rva": 4126359
+ },
+ {
+  "name": "aLookatWorldcoo",
+  "rva": 4126980
+ },
+ {
+  "name": "aLookinWorldcoo",
+  "rva": 4127116
+ },
+ {
+  "name": "aMoveobjectNavm",
+  "rva": 4129288
+ },
+ {
+  "name": "aNewTerrainGame",
+  "rva": 4129614
+ },
+ {
+  "name": "aNewgridLevelGa",
+  "rva": 4129643
+ },
+ {
+  "name": "aNewspaceLevelG",
+  "rva": 4129736
+ },
+ {
+  "name": "aNewwaterLevelG",
+  "rva": 4129811
+ },
+ {
+  "name": "aPostloadGridba",
+  "rva": 4138146
+ },
+ {
+  "name": "aPostloadGridre",
+  "rva": 4138179
+ },
+ {
+  "name": "aPostloadLevelG",
+  "rva": 4138214
+ },
+ {
+  "name": "aPreloadGridbas",
+  "rva": 4139340
+ },
+ {
+  "name": "aPreloadGridsys",
+  "rva": 4139374
+ },
+ {
+  "name": "aPreloadLevelGa",
+  "rva": 4139408
+ },
+ {
+  "name": "aPreloadRegionG",
+  "rva": 4139478
+ },
+ {
+  "name": "aPreloadTerrain",
+  "rva": 4139662
+ },
+ {
+  "name": "aPreloadTerrain_0",
+  "rva": 4139695
+ },
+ {
+  "name": "aProjectWorldca",
+  "rva": 4142691
+ },
+ {
+  "name": "aRttiNewGridbas",
+  "rva": 4144022
+ },
+ {
+  "name": "aRttiNewGridreg",
+  "rva": 4144056
+ },
+ {
+  "name": "aRttiNewGridsys",
+  "rva": 4144092
+ },
+ {
+  "name": "aRttiNewTerrain",
+  "rva": 4144487
+ },
+ {
+  "name": "aRandomizeGridr",
+  "rva": 4144598
+ },
+ {
+  "name": "aReadRegionidGa",
+  "rva": 4145420
+ },
+ {
+  "name": "aReadTerrainpat",
+  "rva": 4145468
+ },
+ {
+  "name": "aReadWorldcoord",
+  "rva": 4145520
+ },
+ {
+  "name": "aReadWorldfileG",
+  "rva": 4145571
+ },
+ {
+  "name": "aReadWorldvec3G",
+  "rva": 4145621
+ },
+ {
+  "name": "aRegionsloadedW",
+  "rva": 4147941
+ },
+ {
+  "name": "aRemovedataNavm",
+  "rva": 4151843
+ },
+ {
+  "name": "aResetNavmeshbu",
+  "rva": 4168167
+ },
+ {
+  "name": "aResetWeatherma",
+  "rva": 4168264
+ },
+ {
+  "name": "aResetobjectNav",
+  "rva": 4168596
+ },
+ {
+  "name": "aResizeGridbase",
+  "rva": 4168805
+ },
+ {
+  "name": "aResizeGridregi",
+  "rva": 4168839
+ },
+ {
+  "name": "aRotateGridregi",
+  "rva": 4169870
+ },
+ {
+  "name": "aSaveGridbaseGa",
+  "rva": 4170122
+ },
+ {
+  "name": "aSaveGridregion",
+  "rva": 4170170
+ },
+ {
+  "name": "aSaveGridregion_0",
+  "rva": 4170220
+ },
+ {
+  "name": "aSaveLevelGameQ",
+  "rva": 4170515
+ },
+ {
+  "name": "aSaveRegionGame",
+  "rva": 4170641
+ },
+ {
+  "name": "aSaveSectordata",
+  "rva": 4170694
+ },
+ {
+  "name": "aSaveSectordata_0",
+  "rva": 4170751
+ },
+ {
+  "name": "aSaveSectorlaye",
+  "rva": 4170794
+ },
+ {
+  "name": "aSaveTerrainGam",
+  "rva": 4170846
+ },
+ {
+  "name": "aSaveWorldGameQ",
+  "rva": 4171232
+ },
+ {
+  "name": "aSavestateLevel",
+  "rva": 4171776
+ },
+ {
+  "name": "aSetcoordsWorld",
+  "rva": 4180291
+ },
+ {
+  "name": "aSetdebugNavman",
+  "rva": 4180795
+ },
+ {
+  "name": "aSetfacedataNav",
+  "rva": 4184179
+ },
+ {
+  "name": "aSetidPortalGam",
+  "rva": 4187622
+ },
+ {
+  "name": "aSetidRegionGam",
+  "rva": 4187665
+ },
+ {
+  "name": "aSetlevelRegion",
+  "rva": 4189059
+ },
+ {
+  "name": "aSetnameRegionG",
+  "rva": 4191977
+ },
+ {
+  "name": "aSetoriginWorld",
+  "rva": 4193749
+ },
+ {
+  "name": "aSetsystemGridr",
+  "rva": 4201991
+ },
+ {
+  "name": "aStopobjectNavm",
+  "rva": 4210497
+ },
+ {
+  "name": "aTranslateWorld",
+  "rva": 4217532
+ },
+ {
+  "name": "aTranslateWorld_0",
+  "rva": 4217580
+ },
+ {
+  "name": "aUnloadLevelGam",
+  "rva": 4218455
+ },
+ {
+  "name": "aUnloadSectorda",
+  "rva": 4218486
+ },
+ {
+  "name": "aUnloadTerrainG",
+  "rva": 4218583
+ },
+ {
+  "name": "aUnloadTerrainb",
+  "rva": 4218613
+ },
+ {
+  "name": "aUnloadWorldGam",
+  "rva": 4218647
+ },
+ {
+  "name": "aUpdateGridbase",
+  "rva": 4221727
+ },
+ {
+  "name": "aUpdateGridregi",
+  "rva": 4221774
+ },
+ {
+  "name": "aUpdateLevelGam",
+  "rva": 4221854
+ },
+ {
+  "name": "aUpdateNavmanag",
+  "rva": 4221932
+ },
+ {
+  "name": "aUpdateRegionGa",
+  "rva": 4222130
+ },
+ {
+  "name": "aUpdateRegionGa_0",
+  "rva": 4222160
+ },
+ {
+  "name": "aUpdateRegionlo",
+  "rva": 4222211
+ },
+ {
+  "name": "aUpdateTerrainG",
+  "rva": 4222602
+ },
+ {
+  "name": "aUpdateTerrainp",
+  "rva": 4222648
+ },
+ {
+  "name": "aUpdateTerrainp_0",
+  "rva": 4222684
+ },
+ {
+  "name": "aUpdateWeatherm",
+  "rva": 4223025
+ },
+ {
+  "name": "aUpdateWorldGam",
+  "rva": 4223079
+ },
+ {
+  "name": "aUpdateWorldcam",
+  "rva": 4223176
+ },
+ {
+  "name": "aUpdatecellGrid",
+  "rva": 4224220
+ },
+ {
+  "name": "aWorldgroupsele",
+  "rva": 4229717
+ },
+ {
+  "name": "aWriteRegionidG",
+  "rva": 4230234
+ },
+ {
+  "name": "aWriteRegionidG_0",
+  "rva": 4230283
+ },
+ {
+  "name": "aWriteTerrainpa",
+  "rva": 4230339
+ },
+ {
+  "name": "aWriteWorldcoor",
+  "rva": 4230392
+ },
+ {
+  "name": "aWriteWorldcoor_0",
+  "rva": 4230444
+ },
+ {
+  "name": "aWriteWorldvec3",
+  "rva": 4230503
+ },
+ {
+  "name": "aWriteWorldvec3_0",
+  "rva": 4230553
+ },
+ {
+  "name": "aClassinfoGridb",
+  "rva": 4233313
+ },
+ {
+  "name": "aClassinfoGridr",
+  "rva": 4233360
+ },
+ {
+  "name": "aClassinfoGrids",
+  "rva": 4233409
+ },
+ {
+  "name": "aInstanceZonema",
+  "rva": 4234548
+ },
+ {
+  "name": "aIttRegionBegin",
+  "rva": 4259576
+ },
+ {
+  "name": "aIttRegionEnd",
+  "rva": 4259600
+ },
+ {
+  "name": "?classInfo@GridRegion@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 4278608
+ },
+ {
+  "name": "?classInfo@GridSystem@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 4278704
+ },
+ {
+  "name": "?classInfo@TerrainType@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 4279280
+ },
+ {
+  "name": "?classInfo@GridBase@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 4279856
+ },
+ {
+  "name": "?defaultCellSpacing@GridSystem@GAME@@0VVec3@2@B",
+  "rva": 4280512
+ },
+ {
+  "name": "??_R0?AVbtHeightfieldTerrainShape@@@8",
+  "rva": 4281600
+ },
+ {
+  "name": "??_R0?AUConvexResultCallback@btCollisionWorld@@@8",
+  "rva": 4287856
+ },
+ {
+  "name": "??_R0?AUClosestConvexResultCallback@btCollisionWorld@@@8",
+  "rva": 4287920
+ },
+ {
+  "name": "??_R0?AVbtDynamicsWorld@@@8",
+  "rva": 4287992
+ },
+ {
+  "name": "??_R0?AVbtCollisionWorld@@@8",
+  "rva": 4288032
+ },
+ {
+  "name": "??_R0?AVbtDiscreteDynamicsWorld@@@8",
+  "rva": 4288192
+ },
+ {
+  "name": "??_R0?AURayResultCallback@btCollisionWorld@@@8",
+  "rva": 4288480
+ },
+ {
+  "name": "??_R0?AUBridgeTriangleRaycastCallback@?BG@??rayTestSingleInternal@btCollisionWorld@@SAXAEBVbtTransform@@0PEBUbtCollisionObjectWrapper@@AEAURayResultCallback@2@@Z@@8",
+  "rva": 4288544
+ },
+ {
+  "name": "??_R0?AUBridgeTriangleRaycastCallback@?BL@??rayTestSingleInternal@btCollisionWorld@@SAXAEBVbtTransform@@0PEBUbtCollisionObjectWrapper@@AEAURayResultCallback@2@@Z@@8",
+  "rva": 4288768
+ },
+ {
+  "name": "??_R0?AULocalInfoAdder2@?CA@??rayTestSingleInternal@btCollisionWorld@@SAXAEBVbtTransform@@0PEBUbtCollisionObjectWrapper@@AEAURayResultCallback@2@@Z@@8",
+  "rva": 4288944
+ },
+ {
+  "name": "??_R0?AUBridgeTriangleConvexcastCallback@?BG@??objectQuerySingleInternal@btCollisionWorld@@SAXPEBVbtConvexShape@@AEBVbtTransform@@1PEBUbtCollisionObjectWrapper@@AEAUConvexResultCallback@2@M@Z@@8",
+  "rva": 4289120
+ },
+ {
+  "name": "??_R0?AUBridgeTriangleConvexcastCallback@?CG@??objectQuerySingleInternal@btCollisionWorld@@SAXPEBVbtConvexShape@@AEBVbtTransform@@1PEBUbtCollisionObjectWrapper@@AEAUConvexResultCallback@2@M@Z@@8",
+  "rva": 4289392
+ },
+ {
+  "name": "??_R0?AULocalInfoAdder@?CN@??objectQuerySingleInternal@btCollisionWorld@@SAXPEBVbtConvexShape@@AEBVbtTransform@@1PEBUbtCollisionObjectWrapper@@AEAUConvexResultCallback@2@M@Z@@8",
+  "rva": 4289600
+ },
+ {
+  "name": "?s_instance@?$Singleton@VNavManager@GAME@@@GAME@@0PEAVNavManager@2@EA",
+  "rva": 4297368,
+  "type": "GAME::NavManager *"
+ },
+ {
+  "name": "?s_criticalSection@?$Singleton@VNavManager@GAME@@@GAME@@0PEAVCriticalSection@2@EA",
+  "rva": 4297376
+ },
+ {
+  "name": "?manager@InstanceGroupManager@GAME@@0PEAV12@EA",
+  "rva": 4297544,
+  "type": "GAME::InstanceGroupManager *"
+ },
+ {
+  "name": "?instance@ZoneManager@GAME@@0PEAV12@EA",
+  "rva": 4298448
+ }
+]

@@ -1,0 +1,530 @@
+[
+ {
+  "name": "__imp_?GetBoneCoordsInRegion@Actor@GAME@@UEBA?AVWorldCoords@2@AEBVName@2@_N@Z",
+  "rva": 5284416
+ },
+ {
+  "name": "__imp_?RegisterAnimationCallback@Actor@GAME@@UEAAXAEBVName@2@@Z",
+  "rva": 5284480
+ },
+ {
+  "name": "__imp_?PlayAnimation@Actor@GAME@@UEAAXHPEBVGraphicsAnim@2@_NMH@Z",
+  "rva": 5284672
+ },
+ {
+  "name": "__imp_?GetPose@Actor@GAME@@UEAAXAEAVSkeletalPose@2@@Z",
+  "rva": 5284768
+ },
+ {
+  "name": "__imp_?SetPose@Actor@GAME@@UEAAXAEBVSkeletalPose@2@@Z",
+  "rva": 5284776
+ },
+ {
+  "name": "__imp_?ForcePoseUpdate@Actor@GAME@@UEAAXXZ",
+  "rva": 5284840
+ },
+ {
+  "name": "?UnloadAnimation@GraphicsEngine@GAME@@QEAAXPEBVGraphicsAnim@2@@Z",
+  "rva": 5285152
+ },
+ {
+  "name": "?LoadAnimation@GraphicsEngine@GAME@@QEAAPEBVGraphicsAnim@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5285160
+ },
+ {
+  "name": "?GetNumCallbackPoints@GraphicsAnim@GAME@@QEBAIXZ",
+  "rva": 5285176
+ },
+ {
+  "name": "?GetCallbackPoint@GraphicsAnim@GAME@@QEBAAEBUCallbackPoint@12@I@Z",
+  "rva": 5285184
+ },
+ {
+  "name": "?GetLength@GraphicsAnim@GAME@@QEBAIXZ",
+  "rva": 5285192
+ },
+ {
+  "name": "?GetFrameRate@GraphicsAnim@GAME@@QEBAHXZ",
+  "rva": 5285200
+ },
+ {
+  "name": "??0SkeletalPose@GAME@@QEAA@XZ",
+  "rva": 5285208
+ },
+ {
+  "name": "?GetFramePose@GraphicsAnim@GAME@@QEBAXAEAVSkeletalPose@2@M_N@Z",
+  "rva": 5285216
+ },
+ {
+  "name": "?GetAnimSpeed@GraphicsAnim@GAME@@QEBAMXZ",
+  "rva": 5285224
+ },
+ {
+  "name": "?SetAnimationSpeedMultiplier@Actor@GAME@@QEAAXHM@Z",
+  "rva": 5285232
+ },
+ {
+  "name": "??1SkeletalPose@GAME@@QEAA@XZ",
+  "rva": 5285240
+ },
+ {
+  "name": "__imp_?TweakPose@Actor@GAME@@UEAAXXZ",
+  "rva": 5285440
+ },
+ {
+  "name": "__imp_?PreAnimationUpdate@Actor@GAME@@MEAAXH@Z",
+  "rva": 5285472
+ },
+ {
+  "name": "__imp_?AnimationCallback@Actor@GAME@@MEAA_NAEBVName@2@@Z",
+  "rva": 5285632
+ },
+ {
+  "name": "__imp_?GetBoneCoordsInRegion@Entity@GAME@@UEBA?AVWorldCoords@2@AEBVName@2@_N@Z",
+  "rva": 5285960
+ },
+ {
+  "name": "__imp_?RegisterAnimationCallback@Entity@GAME@@UEAAXAEBVName@2@@Z",
+  "rva": 5286000
+ },
+ {
+  "name": "?GetBoneCoords@Actor@GAME@@QEBA?AVWorldCoords@2@AEBVName@2@@Z",
+  "rva": 5286472
+ },
+ {
+  "name": "?StopAnimations@Actor@GAME@@QEAAXXZ",
+  "rva": 5286568
+ },
+ {
+  "name": "?GetAnimationSpeedMultiplier@Actor@GAME@@QEBAMH@Z",
+  "rva": 5286656
+ },
+ {
+  "name": "?SetBoneCoords@SkeletalPose@GAME@@QEAAXAEBVName@2@AEBVCoords@2@@Z",
+  "rva": 5286792
+ },
+ {
+  "name": "?GetBoneCoords@SkeletalPose@GAME@@QEBAAEBVCoords@2@AEBVName@2@@Z",
+  "rva": 5286800
+ },
+ {
+  "name": "?CalculateJointCoords@PhysicsUtil@GAME@@SAXAEBUJointDescription@2@AEBURigidBodyDescription@2@AEBVCoords@2@12AEAV52@@Z",
+  "rva": 5286920
+ },
+ {
+  "name": "?ChangeConetwistBasis@PhysicsUtil@GAME@@SAXW4JointAxis@2@AEBVCoords@2@AEAV42@@Z",
+  "rva": 5286928
+ },
+ {
+  "name": "?GetCurrentFrame@AnimChannel@GAME@@QEBAHXZ",
+  "rva": 5286952
+ },
+ {
+  "name": "?GetBoneCoords@GraphicsAnim@GAME@@QEBAXAEBVName@2@AEAVVec3@2@_N@Z",
+  "rva": 5287144
+ },
+ {
+  "name": "?GetRemainingAnimationTime@AnimChannel@GAME@@QEBAHXZ",
+  "rva": 5287152
+ },
+ {
+  "name": "?SetEntity@AnimChannel@GAME@@QEAAXHPEAVEntity@2@@Z",
+  "rva": 5287184
+ },
+ {
+  "name": "?StorePose@AnimChannel@GAME@@QEAAXAEBVSkeletalPose@2@@Z",
+  "rva": 5288016
+ },
+ {
+  "name": "?PlayAnimation@AnimChannel@GAME@@QEAAXPEBVGraphicsAnim@2@_NMH@Z",
+  "rva": 5289328
+ },
+ {
+  "name": "?StopAnimation@AnimChannel@GAME@@QEAAXXZ",
+  "rva": 5289336
+ },
+ {
+  "name": "?StopAnimation@Actor@GAME@@QEAAXH@Z",
+  "rva": 5290608
+ },
+ {
+  "name": "?HasBone@Actor@GAME@@QEBA_NAEBVName@2@@Z",
+  "rva": 5291968
+ },
+ {
+  "name": "?GetRagDollEffectType@GraphicsAnim@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 5292368
+ },
+ {
+  "name": "?GetRagDollDirection@GraphicsAnim@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 5292376
+ },
+ {
+  "name": "?GetRagDollPush@GraphicsAnim@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 5292384
+ },
+ {
+  "name": "?GetRagDollElevation@GraphicsAnim@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 5292392
+ },
+ {
+  "name": "aAnimationselec",
+  "rva": 5337024
+ },
+ {
+  "name": "aAnimationselec_0",
+  "rva": 5337104
+ },
+ {
+  "name": "aBoneBoob",
+  "rva": 5358688
+ },
+ {
+  "name": "aAnimate_0",
+  "rva": 5550408
+ },
+ {
+  "name": "aAnimate_1",
+  "rva": 5550416
+ },
+ {
+  "name": "aAnimation",
+  "rva": 5617016
+ },
+ {
+  "name": "aAnimation1chan",
+  "rva": 5617552
+ },
+ {
+  "name": "aAnimation2chan",
+  "rva": 5617570
+ },
+ {
+  "name": "aAnimation3chan",
+  "rva": 5617588
+ },
+ {
+  "name": "aAnimation4chan",
+  "rva": 5617606
+ },
+ {
+  "name": "aAnimation5chan",
+  "rva": 5617624
+ },
+ {
+  "name": "aAnimation1",
+  "rva": 5617648
+ },
+ {
+  "name": "aAnimation2",
+  "rva": 5617660
+ },
+ {
+  "name": "aAnimation3",
+  "rva": 5617672
+ },
+ {
+  "name": "aAnimation4",
+  "rva": 5617684
+ },
+ {
+  "name": "aAnimation5",
+  "rva": 5617696
+ },
+ {
+  "name": "aAnimation_0",
+  "rva": 5646568
+ },
+ {
+  "name": "aAnimationname",
+  "rva": 5663616
+ },
+ {
+  "name": "aAnimation_1",
+  "rva": 5756864
+ },
+ {
+  "name": "aAnimType",
+  "rva": 5758808
+ },
+ {
+  "name": "aAnimType_0",
+  "rva": 5758984
+ },
+ {
+  "name": "aAnimationType",
+  "rva": 5759368
+ },
+ {
+  "name": "aAnimType_1",
+  "rva": 5761112
+ },
+ {
+  "name": "aAnimationsound",
+  "rva": 5778832
+ },
+ {
+  "name": "aAnimationFaile",
+  "rva": 5852824
+ },
+ {
+  "name": "aAnimateatwinds",
+  "rva": 5904976
+ },
+ {
+  "name": "??_7AnimationSet@GAME@@6B@",
+  "rva": 5910424
+ },
+ {
+  "name": "??_7SpawnMyBonesDeathHandler@GAME@@6B@",
+  "rva": 5961304
+ },
+ {
+  "name": "??_7QuestAnimationCompletedConfigCmd@GAME@@6B@",
+  "rva": 5962304
+ },
+ {
+  "name": "??_7PlayAnimationAction@GAME@@6B@",
+  "rva": 5966584
+ },
+ {
+  "name": "??_7Skill_PlayAttackAnimation@GAME@@6B@",
+  "rva": 6087440
+ },
+ {
+  "name": "??_7ControllerMonsterStateQuestPlayAnimation@GAME@@6B@",
+  "rva": 6211688
+ },
+ {
+  "name": "??_7ControllerSpiritStateAttackToAnimate@GAME@@6B@",
+  "rva": 6279664
+ },
+ {
+  "name": "??_7ControllerSpiritStatePursueToAnimate@GAME@@6B@",
+  "rva": 6280864
+ },
+ {
+  "name": "??_7ControllerNpcAnimalStateWiggle@GAME@@6B@",
+  "rva": 6288592
+ },
+ {
+  "name": "??_7?$ControllerAIStateT@VControllerNpcHerdAnimal@GAME@@VNpc@2@@GAME@@6B@",
+  "rva": 6289192
+ },
+ {
+  "name": "??_7ControllerNpcAnimalStateFollowHerd@GAME@@6B@",
+  "rva": 6289792
+ },
+ {
+  "name": "??_7?$ControllerAIStateT@VControllerNpcHerdAnimal@GAME@@VCharacter@2@@GAME@@6B@",
+  "rva": 6290392
+ },
+ {
+  "name": "??_7ControllerNpcStateQuestPlayAnimation@GAME@@6B@",
+  "rva": 6291592
+ },
+ {
+  "name": "aAnimate",
+  "rva": 6321464
+ },
+ {
+  "name": "??_7ControllerSpiritHostStateAnimate@GAME@@6B@",
+  "rva": 6324408
+ },
+ {
+  "name": "??_7QuestCommandPlayAnimationPacket@GAME@@6B@",
+  "rva": 6420712
+ },
+ {
+  "name": "??_7QuestAnimationCompletedConfigCmdPacket@GAME@@6B@",
+  "rva": 6510760
+ },
+ {
+  "name": "??_7PlayAnimationActionPacket@GAME@@6B@",
+  "rva": 6514680
+ },
+ {
+  "name": "aAnimationcallb",
+  "rva": 8117241
+ },
+ {
+  "name": "aAnimationcallb_0",
+  "rva": 8117298
+ },
+ {
+  "name": "aAnimationcallb_1",
+  "rva": 8117353
+ },
+ {
+  "name": "aAnimationcallb_2",
+  "rva": 8117417
+ },
+ {
+  "name": "aAnimationcallb_3",
+  "rva": 8117484
+ },
+ {
+  "name": "aAnimationcallb_4",
+  "rva": 8117539
+ },
+ {
+  "name": "aAnimationcallb_5",
+  "rva": 8117596
+ },
+ {
+  "name": "aAnimationcallb_6",
+  "rva": 8117652
+ },
+ {
+  "name": "aAnimationcallb_7",
+  "rva": 8117716
+ },
+ {
+  "name": "aAnimationcallb_8",
+  "rva": 8117770
+ },
+ {
+  "name": "aAnimationcallb_9",
+  "rva": 8117840
+ },
+ {
+  "name": "aAnimationcallb_10",
+  "rva": 8117896
+ },
+ {
+  "name": "aAnimationcallb_11",
+  "rva": 8117951
+ },
+ {
+  "name": "aAnimationcallb_12",
+  "rva": 8118006
+ },
+ {
+  "name": "aAnimationcallb_13",
+  "rva": 8118079
+ },
+ {
+  "name": "aAnimationcallb_14",
+  "rva": 8118138
+ },
+ {
+  "name": "aAnimationcallb_15",
+  "rva": 8118206
+ },
+ {
+  "name": "aAnimationcallb_16",
+  "rva": 8118272
+ },
+ {
+  "name": "aAnimationcallb_17",
+  "rva": 8118333
+ },
+ {
+  "name": "aAnimationcallb_18",
+  "rva": 8118403
+ },
+ {
+  "name": "aAnimationcallb_19",
+  "rva": 8118466
+ },
+ {
+  "name": "aAnimationcallb_20",
+  "rva": 8118533
+ },
+ {
+  "name": "aAnimationcallb_21",
+  "rva": 8118589
+ },
+ {
+  "name": "aAnimationcallb_22",
+  "rva": 8118637
+ },
+ {
+  "name": "aAnimationcallb_23",
+  "rva": 8118689
+ },
+ {
+  "name": "aAnimationcallb_24",
+  "rva": 8118744
+ },
+ {
+  "name": "aAnimationcallb_25",
+  "rva": 8118805
+ },
+ {
+  "name": "aAnimationcallb_26",
+  "rva": 8118864
+ },
+ {
+  "name": "aAnimationcallb_27",
+  "rva": 8118925
+ },
+ {
+  "name": "aAnimationcallb_28",
+  "rva": 8118982
+ },
+ {
+  "name": "aAnimationcallb_29",
+  "rva": 8119042
+ },
+ {
+  "name": "aAnimationcallb_30",
+  "rva": 8119094
+ },
+ {
+  "name": "aAnimationcallb_31",
+  "rva": 8119152
+ },
+ {
+  "name": "aAnimationcallb_32",
+  "rva": 8119209
+ },
+ {
+  "name": "aAnimationcallb_33",
+  "rva": 8119265
+ },
+ {
+  "name": "aAnimationcallb_34",
+  "rva": 8119332
+ },
+ {
+  "name": "aAnimationcallb_35",
+  "rva": 8119401
+ },
+ {
+  "name": "aAnimationcallb_36",
+  "rva": 8119459
+ },
+ {
+  "name": "aAnimationcallb_37",
+  "rva": 8119517
+ },
+ {
+  "name": "aAnimationcallb_38",
+  "rva": 8119581
+ },
+ {
+  "name": "aAnimationcallb_39",
+  "rva": 8119641
+ },
+ {
+  "name": "aAnimationcallb_40",
+  "rva": 8119700
+ },
+ {
+  "name": "aCancelAnimatio",
+  "rva": 8166522
+ },
+ {
+  "name": "aGetlengthAnima",
+  "rva": 8462762
+ },
+ {
+  "name": "aPreloadAnimati",
+  "rva": 8916861
+ },
+ {
+  "name": "?classInfo@Skill_PlayAttackAnimation@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9349648
+ }
+]

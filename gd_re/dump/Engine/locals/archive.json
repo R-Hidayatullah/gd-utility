@@ -1,0 +1,426 @@
+[
+ {
+  "lvars": [],
+  "name": "?OpenRead@Archive@GAME@@QEAA_NPEBD@Z",
+  "rva": 233456,
+  "stkvars": [
+   {
+    "name": "dwCreationDisposition",
+    "off": 32
+   },
+   {
+    "name": "dwFlagsAndAttributes",
+    "off": 40
+   },
+   {
+    "name": "hTemplateFile",
+    "off": 48
+   },
+   {
+    "name": "FileInformation",
+    "off": 64
+   },
+   {
+    "name": "FileSize",
+    "off": 136
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?UnloadAllResources@BaseResourceManager@GAME@@QEAA_NXZ",
+  "rva": 241408,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?UnloadUnreferencedResources@BaseResourceManager@GAME@@QEAAXXZ",
+  "rva": 243552,
+  "stkvars": [
+   {
+    "name": "PerformanceCount",
+    "off": 128
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?WriteResourceLog@BaseResourceManager@GAME@@QEAAXPEBDPEAU_iobuf@@@Z",
+  "rva": 245168,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   },
+   {
+    "name": "Stream",
+    "off": 208
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Save@EffectData@GAME@@QEAAXPEBDPEAVFileSystem@2@@Z",
+  "rva": 397488,
+  "stkvars": [
+   {
+    "name": "Stream",
+    "off": 40
+   },
+   {
+    "name": "Block",
+    "off": 112
+   },
+   {
+    "name": "lpText",
+    "off": 184
+   },
+   {
+    "name": "Src",
+    "off": 224
+   },
+   {
+    "name": "Buffer",
+    "off": 1848
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Load@EffectData@GAME@@QEAAXPEBDPEAVFileSystem@2@@Z",
+  "rva": 398976,
+  "stkvars": [
+   {
+    "name": "lpText",
+    "off": 40
+   },
+   {
+    "name": "lpCaption",
+    "off": 72
+   },
+   {
+    "name": "Buffer",
+    "off": 120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Initialize@Engine@GAME@@UEAAXPEAVEWindow@2@AEBVGraphicsEngineSettings@2@_NPEAVFileSystem@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N54555@Z",
+  "rva": 472192,
+  "stkvars": [
+   {
+    "name": "lpText",
+    "off": 72
+   },
+   {
+    "name": "Buffer",
+    "off": 104
+   },
+   {
+    "name": "Src",
+    "off": 200
+   },
+   {
+    "name": "FileName",
+    "off": 264
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Attach@FileSourceArchive@GAME@@QEAA_NPEBD0@Z",
+  "rva": 530768,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 152
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetArchiveRelativePath@FileSourceArchive@GAME@@AEBAPEBDPEBD@Z",
+  "rva": 531904,
+  "stkvars": [
+   {
+    "name": "String1",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetMatchingFiles@FileSourceArchive@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_NAEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 532592,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddSource@FileSystem@GAME@@QEAA_NW4Partition@12@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBD_N33@Z",
+  "rva": 541760,
+  "stkvars": [
+   {
+    "name": "lpSearchFilter",
+    "off": 40
+   },
+   {
+    "name": "dwAdditionalFlags",
+    "off": 48
+   },
+   {
+    "name": "lpFileName",
+    "off": 56
+   },
+   {
+    "name": "Src",
+    "off": 128
+   },
+   {
+    "name": "FindFileData",
+    "off": 200
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CompareFileTimes@FileSystem@GAME@@QEBAHPEBDAEBUFileTime@2@@Z",
+  "rva": 545360,
+  "stkvars": [
+   {
+    "name": "FileTime2",
+    "off": 48
+   },
+   {
+    "name": "FileTime1",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CompareFileTimes@FileSystem@GAME@@QEBAHPEBD0@Z",
+  "rva": 545440,
+  "stkvars": [
+   {
+    "name": "FileTime2",
+    "off": 32
+   },
+   {
+    "name": "FileTime1",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "??0IOAtomicRead@GAME@@QEAA@PEBDW4IOStreamType@IOStream@1@H@Z",
+  "rva": 969120,
+  "stkvars": [
+   {
+    "name": "FileName",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?BeginBlock@IOStreamRead@GAME@@UEAAXXZ",
+  "rva": 971552,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?EndBlock@IOStreamRead@GAME@@UEAAXXZ",
+  "rva": 971888,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   },
+   {
+    "name": "Buf2",
+    "off": 104
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?HandlePropertyTag@IOStreamRead@GAME@@UEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 972896,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAE@Z",
+  "rva": 974208,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAF@Z",
+  "rva": 974336,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAVName@2@@Z",
+  "rva": 974480,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?StreamPropertyEx@IOStreamWrite@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAVMD5Digest@2@@Z",
+  "rva": 975216,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Shutdown@IOStreamWrite@GAME@@UEAA_NXZ",
+  "rva": 975616,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 72
+   },
+   {
+    "name": "FileName",
+    "off": 104
+   },
+   {
+    "name": "Buffer",
+    "off": 152
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?StartThreads@ResourceLoader@GAME@@QEAAXXZ",
+  "rva": 1674064,
+  "stkvars": [
+   {
+    "name": "dwCreationFlags",
+    "off": 32
+   },
+   {
+    "name": "lpThreadId",
+    "off": 40
+   },
+   {
+    "name": "Buffer",
+    "off": 48
+   },
+   {
+    "name": "ThreadId",
+    "off": 320
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Update@ResourceLoader@GAME@@QEAAXXZ",
+  "rva": 1675520,
+  "stkvars": [
+   {
+    "name": "PerformanceCount",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateMarker@ResourceLoader@GAME@@QEAAIXZ",
+  "rva": 1676640,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "LZ4_compress_fast_continue",
+  "rva": 2537920,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "LZ4_decompress_safe_continue",
+  "rva": 2545792,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "LZ4_decompress_safe_usingDict",
+  "rva": 2549440,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   }
+  ]
+ }
+]

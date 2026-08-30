@@ -1,0 +1,110 @@
+[
+ {
+  "name": "?DirectRead@SaveManager@GAME@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAPEAXAEAI_N3@Z",
+  "rva": 2704016
+ },
+ {
+  "name": "?GetSaveManager@Engine@GAME@@QEAAAEAVSaveManager@2@XZ",
+  "rva": 2704024
+ },
+ {
+  "name": "?Save@Options@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2704608
+ },
+ {
+  "name": "?SetEnabled@SaveManager@GAME@@QEAAX_N@Z",
+  "rva": 2704632
+ },
+ {
+  "name": "?BeginFrame@Profile@GAME@@SAXXZ",
+  "rva": 2704824
+ },
+ {
+  "name": "?EndFrame@Profile@GAME@@SAXXZ",
+  "rva": 2704968
+ },
+ {
+  "name": "?WaitForCompletion@SaveManager@GAME@@QEAAXXZ",
+  "rva": 2705136
+ },
+ {
+  "name": "?Save@Tracker@GAME@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2705336
+ },
+ {
+  "name": "?AddJob@SaveManager@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBXI_N2@Z",
+  "rva": 2705600
+ },
+ {
+  "name": "?DirectWrite@SaveManager@GAME@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBXI_N22@Z",
+  "rva": 2705664
+ },
+ {
+  "name": "?SetSavePath@Engine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2705856
+ },
+ {
+  "name": "?CloudSaveClear@Engine@GAME@@QEAAXXZ",
+  "rva": 2708136
+ },
+ {
+  "name": "?GetRootSavePath@GameEngine@GAME@@SA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2711640
+ },
+ {
+  "name": "?GetUniqueSaveId@Player@GAME@@QEBAAEBVUniqueId@2@XZ",
+  "rva": 2712008
+ },
+ {
+  "name": "?GetFullSaveFolder@GameEngine@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAVPlayer@2@@Z",
+  "rva": 2712072
+ },
+ {
+  "name": "?GetUserSaveDataFolder@GameEngine@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2712784
+ },
+ {
+  "name": "?SaveNewFormatData@Player@GAME@@QEBAXAEAVCheckedWriter@2@@Z",
+  "rva": 2712824
+ },
+ {
+  "name": "?SaveSurvivalScore@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2714816
+ },
+ {
+  "name": "?AutoSave@GameEngine@GAME@@QEAA_NXZ",
+  "rva": 2714824
+ },
+ {
+  "name": "?GetSharedSavePath@GameEngine@GAME@@QEBAXW4SharedSave@12@AEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N222@Z",
+  "rva": 2715112
+ },
+ {
+  "name": "?SaveTransferStash@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2727304
+ },
+ {
+  "name": "?SetSaveEnabled@GameEngine@GAME@@QEAAX_N@Z",
+  "rva": 2727360
+ },
+ {
+  "name": "aSaveMain",
+  "rva": 2736368
+ },
+ {
+  "name": "aSaveUser",
+  "rva": 2736384
+ },
+ {
+  "name": "aSaveCrashThrea",
+  "rva": 2737136
+ },
+ {
+  "name": "aSavesurvivalsc",
+  "rva": 2747112
+ },
+ {
+  "name": "aLz4Savedict",
+  "rva": 3358007
+ }
+]

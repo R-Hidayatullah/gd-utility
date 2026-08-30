@@ -1,0 +1,128 @@
+[
+ {
+  "name": "TranslateMessage",
+  "rva": 3135168,
+  "type": "BOOL (__stdcall *)(const MSG *lpMsg)"
+ },
+ {
+  "name": "aLocalizationma_0",
+  "rva": 3228776
+ },
+ {
+  "name": "aLocalizationma",
+  "rva": 3228968
+ },
+ {
+  "name": "aLocalizationma_5",
+  "rva": 3229352
+ },
+ {
+  "name": "aLocalizationma_6",
+  "rva": 3229480
+ },
+ {
+  "name": "aLocalizationma_7",
+  "rva": 3229672
+ },
+ {
+  "name": "aLocalizationma_8",
+  "rva": 3229744
+ },
+ {
+  "name": "aLocalizationma_9",
+  "rva": 3230000
+ },
+ {
+  "name": "aLocalizationma_10",
+  "rva": 3230048
+ },
+ {
+  "name": "aLocalizationma_11",
+  "rva": 3230208
+ },
+ {
+  "name": "aLocalizationma_12",
+  "rva": 3230280
+ },
+ {
+  "name": "aLocalizationma_13",
+  "rva": 3230328
+ },
+ {
+  "name": "aLocalizationma_14",
+  "rva": 3230360
+ },
+ {
+  "name": "aLocalizationma_1",
+  "rva": 3230400
+ },
+ {
+  "name": "aLocalizationma_15",
+  "rva": 3230464
+ },
+ {
+  "name": "aLocalizationma_16",
+  "rva": 3230504
+ },
+ {
+  "name": "aLocalizationma_17",
+  "rva": 3230536
+ },
+ {
+  "name": "aLocalizationma_2",
+  "rva": 3230576
+ },
+ {
+  "name": "aLocalizationma_18",
+  "rva": 3230648
+ },
+ {
+  "name": "aLocalizationma_3",
+  "rva": 3230688
+ },
+ {
+  "name": "aLocalizationma_19",
+  "rva": 3230776
+ },
+ {
+  "name": "aLocalizationma_4",
+  "rva": 3230848
+ },
+ {
+  "name": "aLocalizationma_20",
+  "rva": 3230920
+ },
+ {
+  "name": "aLanguageDef",
+  "rva": 3230968
+ },
+ {
+  "name": "aLanguage",
+  "rva": 3258864
+ },
+ {
+  "name": "??_7LocalizationManager@GAME@@6B@",
+  "rva": 3360304
+ },
+ {
+  "name": "aLanguagefailed",
+  "rva": 4117860
+ },
+ {
+  "name": "aTranslateinreg",
+  "rva": 4217629
+ },
+ {
+  "name": "aTranslatetoflo",
+  "rva": 4217683
+ },
+ {
+  "name": "aTranslationWor",
+  "rva": 4217737
+ },
+ {
+  "name": "?noTag@PortableLocalization@GAME@@0V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@A",
+  "rva": 4302472,
+  "type": "GAME::WaterType"
+ }
+]

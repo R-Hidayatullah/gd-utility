@@ -1,0 +1,94 @@
+[
+ {
+  "name": "?GetWordMode@LocalizationManager@GAME@@QEBA_NXZ",
+  "rva": 2703608
+ },
+ {
+  "name": "?GetFormattedTime@LocalizationManager@GAME@@QEAA_NPEAGI@Z",
+  "rva": 2703792
+ },
+ {
+  "name": "?LocalizerFormatStrip@LocalizationManager@GAME@@QEBAXAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAV34@@Z",
+  "rva": 2703856
+ },
+ {
+  "name": "?Localize@LocalizationManager@GAME@@QEAAPEBGPEBDZZ",
+  "rva": 2704032
+ },
+ {
+  "name": "?Instance@LocalizationManager@GAME@@SAAEAV12@XZ",
+  "rva": 2704040
+ },
+ {
+  "name": "?LocalizeWithoutParams@LocalizationManager@GAME@@QEAAPEBGPEBD@Z",
+  "rva": 2704528
+ },
+ {
+  "name": "?ToChar@LocalizationManager@GAME@@SAPEADPEBGPEADI@Z",
+  "rva": 2705528
+ },
+ {
+  "name": "?ToChar@LocalizationManager@GAME@@SA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@4@@Z",
+  "rva": 2705576
+ },
+ {
+  "name": "?ToWChar@LocalizationManager@GAME@@SA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@4@@Z",
+  "rva": 2708112
+ },
+ {
+  "name": "?GetNumLanguages@LocalizationManager@GAME@@QEBAHXZ",
+  "rva": 2709016
+ },
+ {
+  "name": "?IsLanguageSupported@LocalizationManager@GAME@@QEBA_NH@Z",
+  "rva": 2709024
+ },
+ {
+  "name": "?GetLanguageTag@LocalizationManager@GAME@@QEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H@Z",
+  "rva": 2709032
+ },
+ {
+  "name": "?GetLanguageName@LocalizationManager@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@W4Language@2@@Z",
+  "rva": 2709040
+ },
+ {
+  "name": "?GetSupportedLanguageNumber@LocalizationManager@GAME@@QEAAHPEBD@Z",
+  "rva": 2709048
+ },
+ {
+  "name": "?ReloadLanguage@LocalizationManager@GAME@@QEAAXPEBD@Z",
+  "rva": 2709088
+ },
+ {
+  "name": "?LanguageFailedToLoad@LocalizationManager@GAME@@QEBA_NXZ",
+  "rva": 2709176
+ },
+ {
+  "name": "?SetLanguageOptionsToSystemDefaults@Options@GAME@@QEAAXXZ",
+  "rva": 2709184
+ },
+ {
+  "name": "?ToWChar@LocalizationManager@GAME@@SAPEAGPEBDPEAGI@Z",
+  "rva": 2710696
+ },
+ {
+  "name": "?GetLocale@LocalizationManager@GAME@@QEBAQEAU__crt_locale_pointers@@XZ",
+  "rva": 2710840
+ },
+ {
+  "name": "?TagFoundInMap@LocalizationManager@GAME@@QEAA_NPEBD@Z",
+  "rva": 2710856
+ },
+ {
+  "name": "?GenderizeText@LocalizationManager@GAME@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_NAEBV34@0@Z",
+  "rva": 2710960
+ },
+ {
+  "name": "?GetSentenceSeperators@LocalizationManager@GAME@@QEBAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ",
+  "rva": 2710976
+ },
+ {
+  "name": "aLocalizationWi",
+  "rva": 2891472
+ }
+]

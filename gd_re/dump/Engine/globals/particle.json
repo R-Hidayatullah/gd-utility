@@ -1,0 +1,82 @@
+[
+ {
+  "name": "aNewEmitter",
+  "rva": 3182528
+ },
+ {
+  "name": "aEmittertype",
+  "rva": 3182824
+ },
+ {
+  "name": "aEmitterHasRequ",
+  "rva": 3184640
+ },
+ {
+  "name": "aParticleUsingI",
+  "rva": 3184736
+ },
+ {
+  "name": "aEmitter_0",
+  "rva": 3184912
+ },
+ {
+  "name": "aEmitter",
+  "rva": 3184944
+ },
+ {
+  "name": "aParticlesize",
+  "rva": 3292992
+ },
+ {
+  "name": "aParticlelife",
+  "rva": 3293096
+ },
+ {
+  "name": "aParticlespeed",
+  "rva": 3293112
+ },
+ {
+  "name": "??_7Emitter@GAME@@6B@",
+  "rva": 3368640
+ },
+ {
+  "name": "??_7ColorPulse@GAME@@6B@",
+  "rva": 3380096
+ },
+ {
+  "name": "??_7EffectEntity@GAME@@6BObject@1@@",
+  "rva": 3382176
+ },
+ {
+  "name": "?maxParticles@WeatherManager@GAME@@2HB",
+  "rva": 3383848
+ },
+ {
+  "name": "aGetloopEmitter",
+  "rva": 4051051
+ },
+ {
+  "name": "aLoginfoEmitter",
+  "rva": 4126049
+ },
+ {
+  "name": "aPreloadEmitter",
+  "rva": 4139228
+ },
+ {
+  "name": "aResetEmitterGa",
+  "rva": 4168021
+ },
+ {
+  "name": "aSetloopEmitter",
+  "rva": 4190428
+ },
+ {
+  "name": "aUpdateEmitterG",
+  "rva": 4221384
+ },
+ {
+  "name": "?classInfo@EffectEntity@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 4279712
+ }
+]

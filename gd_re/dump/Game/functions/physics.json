@@ -1,0 +1,415 @@
+[
+ {
+  "demangled": "public: static class GAME::RTTI_ClassInfo const & GAME::PhysicsDecoration::GetStaticClassInfo(void)",
+  "name": "?GetStaticClassInfo@PhysicsDecoration@GAME@@SAAEBVRTTI_ClassInfo@2@XZ",
+  "proto": "const struct GAME::RTTI_ClassInfo *(void)",
+  "rva": 276800
+ },
+ {
+  "demangled": "public: virtual void GAME::Character::CollisionCallback(struct GAME::CollisionData const &)",
+  "name": "?CollisionCallback@Character@GAME@@UEAAXAEBUCollisionData@2@@Z",
+  "proto": "void __fastcall(GAME::Character *__hidden this, const struct GAME::CollisionData *)",
+  "rva": 349920
+ },
+ {
+  "demangled": "public: virtual void GAME::Character::SetPhysicsSimulation(enum GAME::PhysicsSimulation)",
+  "name": "?SetPhysicsSimulation@Character@GAME@@UEAAXW4PhysicsSimulation@2@@Z",
+  "rva": 350720
+ },
+ {
+  "demangled": "public: virtual bool GAME::Character::PhysicsSetup(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsSetup@Character@GAME@@UEAA_NPEAVPhysicsSystem2@2@@Z",
+  "proto": "bool __fastcall(GAME::Character *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 350816
+ },
+ {
+  "demangled": "public: virtual void GAME::Character::PhysicsSync(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsSync@Character@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "proto": "void __fastcall(GAME::Character *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 354736
+ },
+ {
+  "demangled": "public: virtual void GAME::Character::PhysicsUpdate(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsUpdate@Character@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "proto": "void __fastcall(GAME::Character *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 354848
+ },
+ {
+  "demangled": "public: virtual void GAME::Character::PhysicsPost(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsPost@Character@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "proto": "void __fastcall(GAME::Character *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 358160
+ },
+ {
+  "demangled": "public: virtual bool GAME::Character::PhysicsResponse(class GAME::PhysicsSystem2 *, class GAME::PhysicsObject2 *)",
+  "name": "?PhysicsResponse@Character@GAME@@UEAA_NPEAVPhysicsSystem2@2@PEAVPhysicsObject2@2@@Z",
+  "proto": "bool __fastcall(GAME::Character *__hidden this, struct GAME::PhysicsSystem2 *, struct GAME::PhysicsObject2 *)",
+  "rva": 361072
+ },
+ {
+  "demangled": "public: void GAME::Character::ProjectileCollisionCallback(struct GAME::ProjectileInfo const &, struct GAME::CollisionData const &)",
+  "name": "?ProjectileCollisionCallback@Character@GAME@@QEAAXAEBUProjectileInfo@2@AEBUCollisionData@2@@Z",
+  "proto": "void __fastcall(GAME::Character *__hidden this, const struct GAME::ProjectileInfo *, const struct GAME::CollisionData *)",
+  "rva": 363152
+ },
+ {
+  "demangled": "public: void GAME::Character::SetRagdollData(struct GAME::PhysicsMotion const &, bool)",
+  "name": "?SetRagdollData@Character@GAME@@QEAAXAEBUPhysicsMotion@2@_N@Z",
+  "proto": "void __fastcall(GAME::Character *__hidden this, const struct GAME::PhysicsMotion *, bool)",
+  "rva": 390256
+ },
+ {
+  "demangled": "public: int GAME::Character::GetPhysicsTimeLimit(void)const",
+  "name": "?GetPhysicsTimeLimit@Character@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::Character *__hidden this)",
+  "rva": 390528
+ },
+ {
+  "demangled": "public: virtual bool GAME::Character::GetCollisionBox(class GAME::OBBox &)const",
+  "name": "?GetCollisionBox@Character@GAME@@UEBA_NAEAVOBBox@2@@Z",
+  "proto": "bool __fastcall(GAME::Character *__hidden this, struct GAME::OBBox *)",
+  "rva": 402640
+ },
+ {
+  "demangled": "public: virtual class GAME::OBBox GAME::Character::GetCollisionRepresentation(void)const",
+  "name": "?GetCollisionRepresentation@Character@GAME@@UEBA?AVOBBox@2@XZ",
+  "rva": 406576
+ },
+ {
+  "demangled": "protected: static void * GAME::PhysicsDecoration::RTTI_new(void)",
+  "name": "?RTTI_new@PhysicsDecoration@GAME@@KAPEAXXZ",
+  "proto": "void *(void)",
+  "rva": 836704
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerAI::ProjectileCollisionCallback(struct GAME::ProjectileInfo const &, struct GAME::CollisionData const &)",
+  "name": "?ProjectileCollisionCallback@ControllerAI@GAME@@UEAAXAEBUProjectileInfo@2@AEBUCollisionData@2@@Z",
+  "proto": "void __fastcall(GAME::ControllerAI *__hidden this, const struct GAME::ProjectileInfo *, const struct GAME::CollisionData *)",
+  "rva": 958192
+ },
+ {
+  "demangled": "protected: virtual void GAME::ControllerMonsterStateAttack::ProjectileCollisionCallback(struct GAME::ProjectileInfo const &, struct GAME::CollisionData const &)",
+  "name": "?ProjectileCollisionCallback@ControllerMonsterStateAttack@GAME@@MEAAXAEBUProjectileInfo@2@AEBUCollisionData@2@@Z",
+  "proto": "void __fastcall(GAME::ControllerMonsterStateAttack *__hidden this, const struct GAME::ProjectileInfo *, const struct GAME::CollisionData *)",
+  "rva": 1081520
+ },
+ {
+  "demangled": "public: virtual bool GAME::Destructible::PhysicsSetup(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsSetup@Destructible@GAME@@UEAA_NPEAVPhysicsSystem2@2@@Z",
+  "proto": "bool __fastcall(GAME::Destructible *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 1887568
+ },
+ {
+  "demangled": "public: virtual void GAME::Destructible::PhysicsUpdate(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsUpdate@Destructible@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "proto": "void __fastcall(GAME::Destructible *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 1891136
+ },
+ {
+  "demangled": "public: virtual void GAME::Destructible::PhysicsPost(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsPost@Destructible@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "proto": "void __fastcall(GAME::Destructible *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 1892336
+ },
+ {
+  "demangled": "protected: virtual void GAME::Destructible::CollisionCallback(struct GAME::CollisionData const &)",
+  "name": "?CollisionCallback@Destructible@GAME@@MEAAXAEBUCollisionData@2@@Z",
+  "proto": "void __fastcall(GAME::Destructible *__hidden this, const struct GAME::CollisionData *)",
+  "rva": 1902176
+ },
+ {
+  "demangled": "public: virtual bool GAME::GMIActor::PhysicsSetup(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsSetup@GMIActor@GAME@@UEAA_NPEAVPhysicsSystem2@2@@Z",
+  "proto": "bool __fastcall(GAME::GMIActor *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 2553280
+ },
+ {
+  "demangled": "public: virtual void GAME::GMIActor::CollisionCallback(struct GAME::CollisionData const &)",
+  "name": "?CollisionCallback@GMIActor@GAME@@UEAAXAEBUCollisionData@2@@Z",
+  "proto": "void __fastcall(GAME::GMIActor *__hidden this, const struct GAME::CollisionData *)",
+  "rva": 2553360
+ },
+ {
+  "demangled": "public: virtual bool GAME::Item::PhysicsSetup(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsSetup@Item@GAME@@UEAA_NPEAVPhysicsSystem2@2@@Z",
+  "proto": "bool __fastcall(GAME::Item *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 2604080
+ },
+ {
+  "demangled": "public: virtual void GAME::Item::PhysicsUpdate(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsUpdate@Item@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "proto": "void __fastcall(GAME::Item *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 2604272
+ },
+ {
+  "demangled": "public: virtual void GAME::Item::PhysicsPost(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsPost@Item@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "proto": "void __fastcall(GAME::Item *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 2604704
+ },
+ {
+  "demangled": "public: virtual void GAME::Item::CollisionCallback(struct GAME::CollisionData const &)",
+  "name": "?CollisionCallback@Item@GAME@@UEAAXAEBUCollisionData@2@@Z",
+  "proto": "void __fastcall(GAME::Item *__hidden this, const struct GAME::CollisionData *)",
+  "rva": 2605152
+ },
+ {
+  "demangled": "public: GAME::PhysicsDecoration::PhysicsDecoration(void)",
+  "name": "??0PhysicsDecoration@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::PhysicsDecoration *__hidden this)",
+  "rva": 3238128
+ },
+ {
+  "demangled": "public: virtual GAME::PhysicsDecoration::~PhysicsDecoration(void)",
+  "name": "??1PhysicsDecoration@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::PhysicsDecoration *__hidden this)",
+  "rva": 3238256
+ },
+ {
+  "demangled": "public: virtual void GAME::PhysicsDecoration::UpdateSelf(int)",
+  "name": "?UpdateSelf@PhysicsDecoration@GAME@@UEAAXH@Z",
+  "proto": "void __fastcall(GAME::PhysicsDecoration *__hidden this, int)",
+  "rva": 3238304
+ },
+ {
+  "demangled": "public: bool GAME::PhysicsDecoration::TakeAttack(class GAME::ParametersCombat &)",
+  "name": "?TakeAttack@PhysicsDecoration@GAME@@QEAA_NAEAVParametersCombat@2@@Z",
+  "proto": "bool __fastcall(GAME::PhysicsDecoration *__hidden this, struct GAME::ParametersCombat *)",
+  "rva": 3238512
+ },
+ {
+  "demangled": "public: virtual bool GAME::PhysicsDecoration::PhysicsSetup(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsSetup@PhysicsDecoration@GAME@@UEAA_NPEAVPhysicsSystem2@2@@Z",
+  "proto": "bool __fastcall(GAME::PhysicsDecoration *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 3238720
+ },
+ {
+  "demangled": "public: virtual void GAME::PhysicsDecoration::PhysicsSync(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsSync@PhysicsDecoration@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "proto": "void __fastcall(GAME::PhysicsDecoration *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 3239216
+ },
+ {
+  "demangled": "public: virtual void GAME::Player::PhysicsUpdate(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsUpdate@Player@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "proto": "void __fastcall(GAME::Player *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 3346080
+ },
+ {
+  "demangled": "public: virtual void GAME::Player::PhysicsPost(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsPost@Player@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "proto": "void __fastcall(GAME::Player *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 3347808
+ },
+ {
+  "demangled": "public: virtual void GAME::ProjectileArrowLike::CollisionCallback(struct GAME::CollisionData const &)",
+  "name": "?CollisionCallback@ProjectileArrowLike@GAME@@UEAAXAEBUCollisionData@2@@Z",
+  "proto": "void __fastcall(GAME::ProjectileArrowLike *__hidden this, const struct GAME::CollisionData *)",
+  "rva": 3466448
+ },
+ {
+  "demangled": "public: virtual void GAME::ProjectileBase::CollisionCallback(struct GAME::CollisionData const &)",
+  "name": "?CollisionCallback@ProjectileBase@GAME@@UEAAXAEBUCollisionData@2@@Z",
+  "proto": "void(GAME::ProjectileBase *__hidden this, const struct GAME::CollisionData *)",
+  "rva": 3472064
+ },
+ {
+  "demangled": "public: virtual bool GAME::ProjectileBase::PhysicsSetup(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsSetup@ProjectileBase@GAME@@UEAA_NPEAVPhysicsSystem2@2@@Z",
+  "proto": "bool __fastcall(GAME::ProjectileBase *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 3472224
+ },
+ {
+  "demangled": "public: virtual void GAME::ProjectileBase::PhysicsUpdate(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsUpdate@ProjectileBase@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "proto": "void __fastcall(GAME::ProjectileBase *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 3472512
+ },
+ {
+  "demangled": "public: virtual enum GAME::Entity::CollisionType GAME::ProjectileBase::GetCollisionType(void)const",
+  "name": "?GetCollisionType@ProjectileBase@GAME@@UEBA?AW4CollisionType@Entity@2@XZ",
+  "rva": 3485152
+ },
+ {
+  "demangled": "public: virtual void GAME::ProjectileExploding::CollisionCallback(struct GAME::CollisionData const &)",
+  "name": "?CollisionCallback@ProjectileExploding@GAME@@UEAAXAEBUCollisionData@2@@Z",
+  "proto": "void __fastcall(GAME::ProjectileExploding *__hidden this, const struct GAME::CollisionData *)",
+  "rva": 3495072
+ },
+ {
+  "demangled": "public: virtual void GAME::ProjectileFireballLike::CollisionCallback(struct GAME::CollisionData const &)",
+  "name": "?CollisionCallback@ProjectileFireballLike@GAME@@UEAAXAEBUCollisionData@2@@Z",
+  "proto": "void __fastcall(GAME::ProjectileFireballLike *__hidden this, const struct GAME::CollisionData *)",
+  "rva": 3497440
+ },
+ {
+  "demangled": "public: virtual void GAME::ProjectileGrenade::CollisionCallback(struct GAME::CollisionData const &)",
+  "name": "?CollisionCallback@ProjectileGrenade@GAME@@UEAAXAEBUCollisionData@2@@Z",
+  "proto": "void __fastcall(GAME::ProjectileGrenade *__hidden this, const struct GAME::CollisionData *)",
+  "rva": 3500816
+ },
+ {
+  "demangled": "public: virtual void GAME::ProjectileGrenade::PhysicsPost(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsPost@ProjectileGrenade@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "proto": "void __fastcall(GAME::ProjectileGrenade *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 3501040
+ },
+ {
+  "demangled": "public: virtual void GAME::ProjectileTelekinesis::CollisionCallback(struct GAME::CollisionData const &)",
+  "name": "?CollisionCallback@ProjectileTelekinesis@GAME@@UEAAXAEBUCollisionData@2@@Z",
+  "proto": "void __fastcall(GAME::ProjectileTelekinesis *__hidden this, const struct GAME::CollisionData *)",
+  "rva": 3514336
+ },
+ {
+  "demangled": "public: virtual bool GAME::ProjectileTelekinesis::PhysicsSetup(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsSetup@ProjectileTelekinesis@GAME@@UEAA_NPEAVPhysicsSystem2@2@@Z",
+  "proto": "bool __fastcall(GAME::ProjectileTelekinesis *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 3514656
+ },
+ {
+  "demangled": "public: virtual void GAME::SpecialCharHandler_IcyCharacter::PhysicsUpdate(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsUpdate@SpecialCharHandler_IcyCharacter@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "proto": "void __fastcall(GAME::SpecialCharHandler_IcyCharacter *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 4638928
+ },
+ {
+  "demangled": "public: virtual enum GAME::PhysicsShape GAME::Actor::GetCollisionShape(void)const",
+  "name": "?GetCollisionShape@Actor@GAME@@UEBA?AW4PhysicsShape@2@XZ",
+  "rva": 5114610
+ },
+ {
+  "demangled": "public: virtual enum GAME::Entity::CollisionType GAME::Entity::GetCollisionType(void)const",
+  "name": "?GetCollisionType@Entity@GAME@@UEBA?AW4CollisionType@12@XZ",
+  "rva": 5114616
+ },
+ {
+  "demangled": "public: virtual float GAME::Actor::GetPhysicsMass(void)const",
+  "name": "?GetPhysicsMass@Actor@GAME@@UEBAMXZ",
+  "proto": "float(GAME::Actor *__hidden this)",
+  "rva": 5114622
+ },
+ {
+  "demangled": "public: virtual float GAME::Actor::GetPhysicsFriction(void)const",
+  "name": "?GetPhysicsFriction@Actor@GAME@@UEBAMXZ",
+  "proto": "float(GAME::Actor *__hidden this)",
+  "rva": 5114628
+ },
+ {
+  "demangled": "public: virtual float GAME::Actor::GetPhysicsRestitution(void)const",
+  "name": "?GetPhysicsRestitution@Actor@GAME@@UEBAMXZ",
+  "proto": "float(GAME::Actor *__hidden this)",
+  "rva": 5114634
+ },
+ {
+  "demangled": "public: virtual bool GAME::Entity::PhysicsTest(class GAME::PhysicsSystem2 *, class GAME::PhysicsObject2 *)",
+  "name": "?PhysicsTest@Entity@GAME@@UEAA_NPEAVPhysicsSystem2@2@PEAVPhysicsObject2@2@@Z",
+  "proto": "bool(GAME::Entity *__hidden this, struct GAME::PhysicsSystem2 *, struct GAME::PhysicsObject2 *)",
+  "rva": 5114838
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::PhysicsCollision(class GAME::PhysicsSystem2 *, struct GAME::PhysicsCollision2 const &)",
+  "name": "?PhysicsCollision@Entity@GAME@@UEAAXPEAVPhysicsSystem2@2@AEBUPhysicsCollision2@2@@Z",
+  "proto": "void(GAME::Entity *__hidden this, struct GAME::PhysicsSystem2 *, const struct GAME::PhysicsCollision2 *)",
+  "rva": 5114844
+ },
+ {
+  "demangled": "public: virtual bool GAME::Actor::GetCollisionBox(class GAME::OBBox &)const",
+  "name": "?GetCollisionBox@Actor@GAME@@UEBA_NAEAVOBBox@2@@Z",
+  "proto": "bool(GAME::Actor *__hidden this, struct GAME::OBBox *)",
+  "rva": 5114910
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::SetPhysicsSimulation(enum GAME::PhysicsSimulation)",
+  "name": "?SetPhysicsSimulation@Entity@GAME@@UEAAXW4PhysicsSimulation@2@@Z",
+  "rva": 5114922
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::CollisionCallback(struct GAME::CollisionData const &)",
+  "name": "?CollisionCallback@Actor@GAME@@UEAAXAEBUCollisionData@2@@Z",
+  "proto": "void(GAME::Actor *__hidden this, const struct GAME::CollisionData *)",
+  "rva": 5114928
+ },
+ {
+  "demangled": "public: virtual bool GAME::Actor::PhysicsSetup(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsSetup@Actor@GAME@@UEAA_NPEAVPhysicsSystem2@2@@Z",
+  "proto": "bool(GAME::Actor *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 5115018
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::PhysicsPost(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsPost@Actor@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "proto": "void(GAME::Actor *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 5115024
+ },
+ {
+  "demangled": "public: virtual void GAME::IPhysics2::PhysicsSync(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsSync@IPhysics2@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "proto": "void(GAME::IPhysics2 *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 5115030
+ },
+ {
+  "demangled": "public: virtual void GAME::Actor::PhysicsUpdate(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsUpdate@Actor@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "proto": "void(GAME::Actor *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 5115036
+ },
+ {
+  "demangled": "public: virtual bool GAME::Entity::PhysicsResponse(class GAME::PhysicsSystem2 *, class GAME::PhysicsObject2 *)",
+  "name": "?PhysicsResponse@Entity@GAME@@UEAA_NPEAVPhysicsSystem2@2@PEAVPhysicsObject2@2@@Z",
+  "proto": "bool(GAME::Entity *__hidden this, struct GAME::PhysicsSystem2 *, struct GAME::PhysicsObject2 *)",
+  "rva": 5115042
+ },
+ {
+  "demangled": "public: virtual bool GAME::Entity::GetCollisionBox(class GAME::OBBox &)const",
+  "name": "?GetCollisionBox@Entity@GAME@@UEBA_NAEAVOBBox@2@@Z",
+  "proto": "bool(GAME::Entity *__hidden this, struct GAME::OBBox *)",
+  "rva": 5115198
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::CollisionCallback(struct GAME::CollisionData const &)",
+  "name": "?CollisionCallback@Entity@GAME@@UEAAXAEBUCollisionData@2@@Z",
+  "proto": "void(GAME::Entity *__hidden this, const struct GAME::CollisionData *)",
+  "rva": 5115228
+ },
+ {
+  "demangled": "public: virtual enum GAME::PhysicsShape GAME::Entity::GetCollisionShape(void)const",
+  "name": "?GetCollisionShape@Entity@GAME@@UEBA?AW4PhysicsShape@2@XZ",
+  "rva": 5115342
+ },
+ {
+  "demangled": "public: virtual float GAME::Entity::GetPhysicsMass(void)const",
+  "name": "?GetPhysicsMass@Entity@GAME@@UEBAMXZ",
+  "proto": "float(GAME::Entity *__hidden this)",
+  "rva": 5115348
+ },
+ {
+  "demangled": "public: virtual float GAME::Entity::GetPhysicsFriction(void)const",
+  "name": "?GetPhysicsFriction@Entity@GAME@@UEBAMXZ",
+  "proto": "float(GAME::Entity *__hidden this)",
+  "rva": 5115354
+ },
+ {
+  "demangled": "public: virtual float GAME::Entity::GetPhysicsRestitution(void)const",
+  "name": "?GetPhysicsRestitution@Entity@GAME@@UEBAMXZ",
+  "proto": "float(GAME::Entity *__hidden this)",
+  "rva": 5115360
+ },
+ {
+  "demangled": "public: virtual bool GAME::Entity::PhysicsSetup(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsSetup@Entity@GAME@@UEAA_NPEAVPhysicsSystem2@2@@Z",
+  "proto": "bool(GAME::Entity *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 5115384
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::PhysicsPost(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsPost@Entity@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "proto": "void(GAME::Entity *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 5115390
+ },
+ {
+  "demangled": "public: virtual void GAME::Entity::PhysicsUpdate(class GAME::PhysicsSystem2 *)",
+  "name": "?PhysicsUpdate@Entity@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "proto": "void(GAME::Entity *__hidden this, struct GAME::PhysicsSystem2 *)",
+  "rva": 5115396
+ }
+]

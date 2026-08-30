@@ -1,0 +1,731 @@
+[
+ {
+  "lvars": [],
+  "name": "?CreateRangeText@CharAttributeVal_BaseAttackSpeed@GAME@@UEBAXPEBVCharAttribute@2@IAEAV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@mem@@1@Z",
+  "rva": 649888,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?MergeStore@CharAttributeStore@GAME@@QEAAXAEAV12@@Z",
+  "rva": 659024,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ConvertDamage@CombatAttributeAccumulator@GAME@@QEAAXPEBUData@ConversionAttributeAccumulator@2@@Z",
+  "rva": 918832,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetText@DamageAttributeAbs@GAME@@MEBAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@I_N1@Z",
+  "rva": 1378576,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetNextText@DamageAttributeAbs@GAME@@MEBAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@II_N@Z",
+  "rva": 1379376,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetRangeText@DamageAttributeAbs@GAME@@MEBAXPEBV12@AEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@I@Z",
+  "rva": 1380288,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateText@DamageAttribute_BasePhysical@GAME@@UEBAXAEAV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@mem@@00I_N1@Z",
+  "rva": 1450576,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateRangeText@DamageAttribute_BasePhysical@GAME@@UEBAXPEBVDamageAttribute@2@AEAV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@mem@@11I@Z",
+  "rva": 1451504,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateText@DamageAttribute_Physical@GAME@@UEBAXAEAV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@mem@@00I_N1@Z",
+  "rva": 1454720,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateNextText@DamageAttribute_Physical@GAME@@UEBAXAEAV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@mem@@00II_N@Z",
+  "rva": 1455952,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateRangeText@DamageAttribute_Physical@GAME@@UEBAXPEBVDamageAttribute@2@AEAV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@mem@@11I@Z",
+  "rva": 1457360,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?MergeStore@DamageAttributeStore@GAME@@QEAAXAEAV12@@Z",
+  "rva": 1470672,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ProcessText@DamageAttributeStore@GAME@@UEBAXIII@Z",
+  "rva": 1471712,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateText@DefenseAttribute_Typical@GAME@@UEBAXIAEAV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@mem@@0_N@Z",
+  "rva": 1685120,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateNextText@DefenseAttribute_Typical@GAME@@UEBAXIIAEAV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@mem@@0@Z",
+  "rva": 1685616,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateRangeText@DefenseAttribute_Typical@GAME@@UEBAXPEBVDefenseAttribute@2@IAEAV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@mem@@1@Z",
+  "rva": 1686176,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateText@DefenseAttributeAbsRestricted@GAME@@UEBAXIAEAV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@mem@@0_N@Z",
+  "rva": 1689024,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateNextText@DefenseAttributeAbsRestricted@GAME@@UEBAXIIAEAV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@mem@@0@Z",
+  "rva": 1689680,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateNextText@DefenseAttribute_SkillProtectionAbsorption@GAME@@UEBAXIIAEAV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@mem@@0@Z",
+  "rva": 1722336,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?MergeStore@DefenseAttributeStore@GAME@@QEAAXAEAV12@@Z",
+  "rva": 1723728,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@EndlessBuffShrine@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1921216,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ExecuteDamage@DurationDamageManager@GAME@@IEAAMAEAM@Z",
+  "rva": 1976560,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddDamage@DurationDamageManager@GAME@@UEAAXW4CombatAttributeType@2@MMIIM@Z",
+  "rva": 1978528,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 96
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddFixedDamage@DurationDamageManager@GAME@@UEAAXW4CombatAttributeType@2@MMII@Z",
+  "rva": 1979536,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 104
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetDamageReplica@DurationDamageManager@GAME@@QEBAXAEAV?$vector@UDurationDamageReplication@GAME@@@mem@@@Z",
+  "rva": 1980272,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetFixedDamageReplica@DurationDamageManager@GAME@@QEBAXAEAV?$vector@UFixedDurationDamageReplication@GAME@@@mem@@@Z",
+  "rva": 1980864,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddDamageReplication@DurationDamageManager@GAME@@IEAAXW4CombatAttributeType@2@IAEBV?$vector@V?$vector@UDurationDamageInfo@GAME@@@mem@@@mem@@@Z",
+  "rva": 1982608,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddFixedDamageReplication@DurationDamageManager@GAME@@IEAAXW4CombatAttributeType@2@AEBV?$vector@V?$vector@UDurationDamageInfo@GAME@@@mem@@@mem@@@Z",
+  "rva": 1983680,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 104
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?UpdateFxAndInfluence@DurationDamageManager@GAME@@IEAAXXZ",
+  "rva": 1985184,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddDamageEffect@DurationDamageManager@GAME@@IEAAXW4CombatAttributeType@2@@Z",
+  "rva": 1986480,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GenerateUIDevotionText@GameEngine@GAME@@SAXPEBVSkill@2@0AEAV?$vector@UGameTextLine@GAME@@@mem@@PEBUSkillReasons@2@_N3HHW4GameTextClass@2@@Z",
+  "rva": 2375568,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DispelEndlessShrineBuffs@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2414064,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DispelEndlessSoulBuffs@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2414336,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ProcessText@RetaliationAttributeStore@GAME@@UEBAXIII@Z",
+  "rva": 3645344,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateUISkillHeading@Skill@GAME@@UEBAXAEAV?$vector@UGameTextLine@GAME@@@mem@@W4GameTextClass@2@@Z",
+  "rva": 3878240,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 152
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateUISpecializedText2@Skill@GAME@@UEBAXW4GameTextClass@2@AEAV?$vector@UGameTextLine@GAME@@@mem@@@Z",
+  "rva": 3892864,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 328
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateUINextSpecializedText2@Skill@GAME@@UEBAXAEAV?$vector@UGameTextLine@GAME@@@mem@@HW4GameTextClass@2@@Z",
+  "rva": 3899712,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 344
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SetPetAutocast@Skill@GAME@@UEAAXPEAV12@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 3916288,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?UpdateMaxCooldownCharges@Skill@GAME@@MEAAXXZ",
+  "rva": 3927360,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 256
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddModifierOffensiveModifierAttributes@Skill@GAME@@QEBAXAEAVCombatAttributeAccumulator@2@I@Z",
+  "rva": 3935680,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddModifierRetaliationModifierAttributes@Skill@GAME@@QEBAXAEAVCombatAttributeAccumulator@2@I@Z",
+  "rva": 3937504,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetSkillModifierData@Skill@GAME@@UEBAXAEAVSkillProfile_Modifiers@2@H_N11@Z",
+  "rva": 3963376,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?RemovePetBonus@Skill@GAME@@IEAAXXZ",
+  "rva": 3981328,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?RemoveSelfBuff@Skill_Modifier@GAME@@UEAAXXZ",
+  "rva": 4266864,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetSkillModifierData@Skill_Modifier@GAME@@UEBAXAEAVSkillProfile_Modifiers@2@H_N11@Z",
+  "rva": 4269360,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateText@SkillAttribute@GAME@@UEBAXIAEAV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@mem@@_N@Z",
+  "rva": 4392208,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateNextText@SkillAttribute@GAME@@UEBAXIIAEAV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@mem@@@Z",
+  "rva": 4393648,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateRangeText@SkillAttribute@GAME@@UEBAXPEBV12@IAEAV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@mem@@@Z",
+  "rva": 4394336,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?MergeStore@SkillAttributeStore@GAME@@QEAAXAEAV12@@Z",
+  "rva": 4400704,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetParams@SkillAutoCastController@GAME@@SAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV34@AEAHAEAM@Z",
+  "rva": 4411344,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ReadProperties@SkillManager@GAME@@QEAAXAEAVCheckedReader@2@I@Z",
+  "rva": 4435568,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetOffensiveModifierAttributes@SkillManager@GAME@@QEBAXAEAVCombatAttributeAccumulator@2@I@Z",
+  "rva": 4451760,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   },
+   {
+    "name": "Block",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetRetaliationAttributes@SkillManager@GAME@@QEBAXAEAVCombatAttributeAccumulator@2@MI@Z",
+  "rva": 4452992,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   },
+   {
+    "name": "Block",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetRetaliationModifierAttributes@SkillManager@GAME@@QEBAXAEAVCombatAttributeAccumulator@2@I@Z",
+  "rva": 4454240,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   },
+   {
+    "name": "Block",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Update@SkillManager@GAME@@QEAAXH@Z",
+  "rva": 4461728,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 232
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetSkillServicesReplica@SkillManager@GAME@@QEAAXAEAV?$vector@USkillBuffTransfer@GAME@@@mem@@@Z",
+  "rva": 4496736,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DispelSkillBuffs@SkillManager@GAME@@QEAAXXZ",
+  "rva": 4502464,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DispelSkillDeBuffs@SkillManager@GAME@@QEAAXXZ",
+  "rva": 4502992,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DispelEndlessSoulBuffs@SkillManager@GAME@@QEAAXXZ",
+  "rva": 4503376,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DispelEndlessShrineBuffs@SkillManager@GAME@@QEAAXXZ",
+  "rva": 4503616,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetSkillProfile@SkillSecondary_PetModifier@GAME@@UEBAPEBVSkillProfile@2@XZ",
+  "rva": 4589168,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@SkillState@GAME@@QEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 4608080,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@SkillActiveState@GAME@@QEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 4608896,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ }
+]

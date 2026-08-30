@@ -1,0 +1,1335 @@
+[
+ {
+  "name": "IsDebuggerPresent",
+  "rva": 3134528,
+  "type": "BOOL (__stdcall *)()"
+ },
+ {
+  "name": "__imp_IsProcessorFeaturePresent",
+  "rva": 3134536,
+  "type": "BOOL (__stdcall *)(DWORD ProcessorFeature)"
+ },
+ {
+  "name": "SetCursor",
+  "rva": 3135136,
+  "type": "HCURSOR (__stdcall *)(HCURSOR hCursor)"
+ },
+ {
+  "name": "??_7btIntermediateResult@?1??calcPenDepth@btMinkowskiPenetrationDepthSolver@@UEAA_NAEAVbtVoronoiSimplexSolver@@PEBVbtConvexShape@@1AEBVbtTransform@@2AEAVbtVector3@@33PEAVbtIDebugDraw@@@Z@6B@",
+  "rva": 3149144
+ },
+ {
+  "name": "??_7DebugDrawcallback@@6B@",
+  "rva": 3169152
+ },
+ {
+  "name": "??_7DebugDrawcallback@@6B@_0",
+  "rva": 3169176
+ },
+ {
+  "name": "aCamerashake",
+  "rva": 3171840
+ },
+ {
+  "name": "aCamerashake11",
+  "rva": 3171872
+ },
+ {
+  "name": "aLightDirection",
+  "rva": 3173088,
+  "type": "const char[]"
+ },
+ {
+  "name": "aLightColor2f2f",
+  "rva": 3173136,
+  "type": "const char[]"
+ },
+ {
+  "name": "aLightModifier2",
+  "rva": 3173176,
+  "type": "const char[]"
+ },
+ {
+  "name": "aLight",
+  "rva": 3177876,
+  "type": "const char[]"
+ },
+ {
+  "name": "aLightning2",
+  "rva": 3178280,
+  "type": "const char[]"
+ },
+ {
+  "name": "aCamerashakedur",
+  "rva": 3183104
+ },
+ {
+  "name": "aCamerashakeamp",
+  "rva": 3183136
+ },
+ {
+  "name": "aLightP",
+  "rva": 3185064
+ },
+ {
+  "name": "aGraphics",
+  "rva": 3186672,
+  "type": "const char[]"
+ },
+ {
+  "name": "aRenderTime32f",
+  "rva": 3187064,
+  "type": "const char[]"
+ },
+ {
+  "name": "aRender",
+  "rva": 3194420
+ },
+ {
+  "name": "aRendererInitia",
+  "rva": 3196072
+ },
+ {
+  "name": "aCursorresource",
+  "rva": 3196208
+ },
+ {
+  "name": "aGraphicsEngine",
+  "rva": 3196496
+ },
+ {
+  "name": "aInvalidRenderG",
+  "rva": 3196624
+ },
+ {
+  "name": "aCursors",
+  "rva": 3197008
+ },
+ {
+  "name": "aCursors_0",
+  "rva": 3197144,
+  "type": "const char[]"
+ },
+ {
+  "name": "aDLightsDRDSc",
+  "rva": 3197208,
+  "type": "const char[]"
+ },
+ {
+  "name": "aUDrawCalls",
+  "rva": 3197272,
+  "type": "const char[]"
+ },
+ {
+  "name": "aDDrawCallsDRef",
+  "rva": 3197336,
+  "type": "const char[]"
+ },
+ {
+  "name": "aDisplayRender3",
+  "rva": 3197480,
+  "type": "const char[]"
+ },
+ {
+  "name": "aDLightsDRender",
+  "rva": 3197504,
+  "type": "const char[]"
+ },
+ {
+  "name": "aSsaoRender",
+  "rva": 3200624
+ },
+ {
+  "name": "aLighten",
+  "rva": 3200944
+ },
+ {
+  "name": "aLightcolor",
+  "rva": 3202248
+ },
+ {
+  "name": "aLightdirection",
+  "rva": 3202264
+ },
+ {
+  "name": "aCameratoshadow",
+  "rva": 3202440
+ },
+ {
+  "name": "aLightposition",
+  "rva": 3202552
+ },
+ {
+  "name": "aLightcolor_0",
+  "rva": 3202568
+ },
+ {
+  "name": "aLightmaxdistan",
+  "rva": 3202656
+ },
+ {
+  "name": "aCameratoshadow_0",
+  "rva": 3202816
+ },
+ {
+  "name": "aGraphicsmeshin",
+  "rva": 3206616
+ },
+ {
+  "name": "aRenderDeviceDo",
+  "rva": 3207896
+ },
+ {
+  "name": "aGraphicsmtrend_0",
+  "rva": 3207992
+ },
+ {
+  "name": "aGraphicsmtrend_1",
+  "rva": 3208024
+ },
+ {
+  "name": "aGraphicsmtrend_2",
+  "rva": 3208056
+ },
+ {
+  "name": "aGraphicsmtrend_3",
+  "rva": 3208096
+ },
+ {
+  "name": "aGraphicsmtrend_4",
+  "rva": 3208128
+ },
+ {
+  "name": "aForcingRenderG",
+  "rva": 3208208
+ },
+ {
+  "name": "aCameraorigin",
+  "rva": 3208408
+ },
+ {
+  "name": "aCameradirectio",
+  "rva": 3208424
+ },
+ {
+  "name": "aLightmaxdistan_0",
+  "rva": 3208640
+ },
+ {
+  "name": "aLightshadowint",
+  "rva": 3208672
+ },
+ {
+  "name": "aLightposition_0",
+  "rva": 3208696
+ },
+ {
+  "name": "aLightcolor_1",
+  "rva": 3208712
+ },
+ {
+  "name": "aLightdirection_0",
+  "rva": 3208768
+ },
+ {
+  "name": "aGraphicsmtrend",
+  "rva": 3208976
+ },
+ {
+  "name": "aGraphicsnoiseg_1",
+  "rva": 3209232
+ },
+ {
+  "name": "aGraphicsnoiseg_0",
+  "rva": 3209256
+ },
+ {
+  "name": "aGraphicsnoiseg",
+  "rva": 3209296
+ },
+ {
+  "name": "aCameraorigin_0",
+  "rva": 3209536
+ },
+ {
+  "name": "aGraphicsprimit",
+  "rva": 3209656
+ },
+ {
+  "name": "aRegionToSceneC",
+  "rva": 3210176
+ },
+ {
+  "name": "aLightning2_0",
+  "rva": 3225800
+ },
+ {
+  "name": "aCamerarelative",
+  "rva": 3226296
+ },
+ {
+  "name": "aClientDFrustum",
+  "rva": 3239096,
+  "type": "const char[]"
+ },
+ {
+  "name": "aMyFrustum",
+  "rva": 3239368,
+  "type": "const char[]"
+ },
+ {
+  "name": "aFrustumupdatep",
+  "rva": 3248280
+ },
+ {
+  "name": "aCamerashake_0",
+  "rva": 3256992
+ },
+ {
+  "name": "aLightingqualit",
+  "rva": 3258240
+ },
+ {
+  "name": "aRenderDebugger",
+  "rva": 3263760,
+  "type": "const char[]"
+ },
+ {
+  "name": "aRenderingDOutO",
+  "rva": 3264128,
+  "type": "const char[]"
+ },
+ {
+  "name": "aLightning",
+  "rva": 3289552
+ },
+ {
+  "name": "aLightning_0",
+  "rva": 3289832
+ },
+ {
+  "name": "??_7TerrainRenderInterface@GAME@@6B@",
+  "rva": 3361272
+ },
+ {
+  "name": "??_7TerrainRenderInterfaceBase@GAME@@6B@",
+  "rva": 3361336
+ },
+ {
+  "name": "??_7GraphicsScene@GAME@@6B@",
+  "rva": 3364760
+ },
+ {
+  "name": "??_7GraphicsRenderable@GAME@@6B@",
+  "rva": 3364768
+ },
+ {
+  "name": "??_7RenderDevice@GAME@@6B@",
+  "rva": 3364856
+ },
+ {
+  "name": "??_7RenderPass@GAME@@6B@",
+  "rva": 3365888
+ },
+ {
+  "name": "?lightningLife@Lightning2@GAME@@0HB",
+  "rva": 3368296
+ },
+ {
+  "name": "?kMaxSmallPointShadowTargets@GraphicsMTRenderer@GAME@@1IB",
+  "rva": 3368300
+ },
+ {
+  "name": "?texChangePeriodMax@Lightning2@GAME@@0HB",
+  "rva": 3379932
+ },
+ {
+  "name": "?texChangePeriodMin@Lightning2@GAME@@0HB",
+  "rva": 3379936
+ },
+ {
+  "name": "??_7DayNightLight@GAME@@6BObject@1@@",
+  "rva": 3380240
+ },
+ {
+  "name": "??_7DebugRenderManager@GAME@@6B@",
+  "rva": 3380960
+ },
+ {
+  "name": "??_7Decal@GAME@@6BGraphicsRenderable@1@@",
+  "rva": 3381232
+ },
+ {
+  "name": "??_7TerrainRenderInterfaceRT@GAME@@6B@",
+  "rva": 3383856
+ },
+ {
+  "name": "??_7FireLight@GAME@@6BObject@1@@",
+  "rva": 3385632
+ },
+ {
+  "name": "??_7FlickerLight@GAME@@6BObject@1@@",
+  "rva": 3386352
+ },
+ {
+  "name": "??_7GraphicsDeferredRenderer@GAME@@6B@",
+  "rva": 3389200
+ },
+ {
+  "name": "??_7GraphicsMTRenderer@GAME@@6B@",
+  "rva": 3389880
+ },
+ {
+  "name": "??_7TerrainPatch@GAME@@6BGraphicsRenderable@1@@",
+  "rva": 3394216
+ },
+ {
+  "name": "??_7Light@GAME@@6BObject@1@@",
+  "rva": 3395320
+ },
+ {
+  "name": "??_7Lightning2@GAME@@6B@",
+  "rva": 3396040
+ },
+ {
+  "name": "??_7Lightning2@GAME@@6BObject@1@@",
+  "rva": 3396128
+ },
+ {
+  "name": "??_7PulseLight@GAME@@6BObject@1@@",
+  "rva": 3401096
+ },
+ {
+  "name": "??_7TerrainPatchRT@GAME@@6BGraphicsRenderable@1@@",
+  "rva": 3403584
+ },
+ {
+  "name": "aLightuserdata",
+  "rva": 3410888
+ },
+ {
+  "name": "??_R4btIntermediateResult@?1??calcPenDepth@btMinkowskiPenetrationDepthSolver@@UEAA_NAEAVbtVoronoiSimplexSolver@@PEBVbtConvexShape@@1AEBVbtTransform@@2AEAVbtVector3@@33PEAVbtIDebugDraw@@@Z@6B@",
+  "rva": 3512368
+ },
+ {
+  "name": "??_R3btIntermediateResult@?1??calcPenDepth@btMinkowskiPenetrationDepthSolver@@UEAA_NAEAVbtVoronoiSimplexSolver@@PEBVbtConvexShape@@1AEBVbtTransform@@2AEAVbtVector3@@33PEAVbtIDebugDraw@@@Z@8",
+  "rva": 3512408
+ },
+ {
+  "name": "??_R2btIntermediateResult@?1??calcPenDepth@btMinkowskiPenetrationDepthSolver@@UEAA_NAEAVbtVoronoiSimplexSolver@@PEBVbtConvexShape@@1AEBVbtTransform@@2AEAVbtVector3@@33PEAVbtIDebugDraw@@@Z@8",
+  "rva": 3512432
+ },
+ {
+  "name": "??_R1A@?0A@EA@btIntermediateResult@?1??calcPenDepth@btMinkowskiPenetrationDepthSolver@@UEAA_NAEAVbtVoronoiSimplexSolver@@PEBVbtConvexShape@@1AEBVbtTransform@@2AEAVbtVector3@@33PEAVbtIDebugDraw@@@Z@8",
+  "rva": 3512456
+ },
+ {
+  "name": "??_R4DebugDrawcallback@@6B@",
+  "rva": 3519168
+ },
+ {
+  "name": "??_R3DebugDrawcallback@@8",
+  "rva": 3519208
+ },
+ {
+  "name": "??_R2DebugDrawcallback@@8",
+  "rva": 3519232
+ },
+ {
+  "name": "??_R1A@?0A@EA@DebugDrawcallback@@8",
+  "rva": 3519264
+ },
+ {
+  "name": "??_R4DebugDrawcallback@@6B@_0",
+  "rva": 3519344
+ },
+ {
+  "name": "aAddlightLightr",
+  "rva": 3953053
+ },
+ {
+  "name": "aBeginGraphicsp",
+  "rva": 3961231
+ },
+ {
+  "name": "aBeginGraphicss",
+  "rva": 3961295
+ },
+ {
+  "name": "aBeginGraphicss_0",
+  "rva": 3961332
+ },
+ {
+  "name": "aClearGraphicsc",
+  "rva": 3967563
+ },
+ {
+  "name": "aClearLightrigG",
+  "rva": 3967637
+ },
+ {
+  "name": "aCreateRenderde",
+  "rva": 3973961
+ },
+ {
+  "name": "aDestroyRenderd",
+  "rva": 3985130
+ },
+ {
+  "name": "aDisableLightGa",
+  "rva": 3988594
+ },
+ {
+  "name": "aDraw2ddirectio",
+  "rva": 3990128
+ },
+ {
+  "name": "aDraw2doriented",
+  "rva": 3990218
+ },
+ {
+  "name": "aDraw2drectangl",
+  "rva": 3990293
+ },
+ {
+  "name": "aDraw2drectangl_0",
+  "rva": 3990364
+ },
+ {
+  "name": "aDraw2drectangl_1",
+  "rva": 3990434
+ },
+ {
+  "name": "aDrawarcGameYax",
+  "rva": 3990505
+ },
+ {
+  "name": "aDrawarrowGameY",
+  "rva": 3990573
+ },
+ {
+  "name": "aDrawaxislinesG",
+  "rva": 3990652
+ },
+ {
+  "name": "aDrawaxissphere",
+  "rva": 3990721
+ },
+ {
+  "name": "aDrawaxissphere_0",
+  "rva": 3990794
+ },
+ {
+  "name": "aDrawcapsuleGam",
+  "rva": 3990865
+ },
+ {
+  "name": "aDrawcurveselec",
+  "rva": 3990936
+ },
+ {
+  "name": "aDrawdebuglines",
+  "rva": 3991048
+ },
+ {
+  "name": "aDrawdynamicrec",
+  "rva": 3991104
+ },
+ {
+  "name": "aDrawdynamicrec_0",
+  "rva": 3991175
+ },
+ {
+  "name": "aDraweditingWat",
+  "rva": 3991246
+ },
+ {
+  "name": "aDraweditingWat_0",
+  "rva": 3991325
+ },
+ {
+  "name": "aDrawlayercount",
+  "rva": 3991403
+ },
+ {
+  "name": "aDrawlayercount_0",
+  "rva": 3991500
+ },
+ {
+  "name": "aDrawlightbound",
+  "rva": 3991576
+ },
+ {
+  "name": "aDrawselectionp",
+  "rva": 3991683
+ },
+ {
+  "name": "aDrawsolidboxGa",
+  "rva": 3991770
+ },
+ {
+  "name": "aDrawsolidboxGa_0",
+  "rva": 3991838
+ },
+ {
+  "name": "aDrawsolidcircl",
+  "rva": 3991906
+ },
+ {
+  "name": "aDrawsolidtetra",
+  "rva": 3991978
+ },
+ {
+  "name": "aDrawwiretetrah",
+  "rva": 3992054
+ },
+ {
+  "name": "aDrawwireframeb",
+  "rva": 3992129
+ },
+ {
+  "name": "aDrawwireframeb_0",
+  "rva": 3992201
+ },
+ {
+  "name": "aDrawwireframec",
+  "rva": 3992273
+ },
+ {
+  "name": "aEnableLightGam",
+  "rva": 3994810
+ },
+ {
+  "name": "aEndGraphicspri",
+  "rva": 3997057
+ },
+ {
+  "name": "aEndGraphicssha",
+  "rva": 3997100
+ },
+ {
+  "name": "aFlushGraphicsp",
+  "rva": 4002507
+ },
+ {
+  "name": "aGenerateLightn",
+  "rva": 4003303
+ },
+ {
+  "name": "aGetcolorLightG",
+  "rva": 4021837
+ },
+ {
+  "name": "aGetfovCameraGa",
+  "rva": 4031745
+ },
+ {
+  "name": "aGetidGraphicsl",
+  "rva": 4040624
+ },
+ {
+  "name": "aGetradiusLight",
+  "rva": 4071591
+ },
+ {
+  "name": "aGettypeCameraG",
+  "rva": 4093078
+ },
+ {
+  "name": "aGettypeLightGa",
+  "rva": 4093212
+ },
+ {
+  "name": "aGraphicsalignG",
+  "rva": 4098933
+ },
+ {
+  "name": "aGraphicsalignG_0",
+  "rva": 4099017
+ },
+ {
+  "name": "aGraphicsalignG_1",
+  "rva": 4099109
+ },
+ {
+  "name": "aLightspacepers",
+  "rva": 4118140
+ },
+ {
+  "name": "aLoadLightGameU",
+  "rva": 4119585
+ },
+ {
+  "name": "aLoadLightning2",
+  "rva": 4119627
+ },
+ {
+  "name": "aLoginfoLightni",
+  "rva": 4126190
+ },
+ {
+  "name": "aPresentsurface",
+  "rva": 4141644
+ },
+ {
+  "name": "aPresentsurface_0",
+  "rva": 4141681
+ },
+ {
+  "name": "aPresentsurface_1",
+  "rva": 4141746
+ },
+ {
+  "name": "aProjectCameraG",
+  "rva": 4142626
+ },
+ {
+  "name": "aRttiNewLightGa",
+  "rva": 4144128
+ },
+ {
+  "name": "aRttiNewLightni",
+  "rva": 4144159
+ },
+ {
+  "name": "aRenderBoatover",
+  "rva": 4154658
+ },
+ {
+  "name": "aRenderDisplayG",
+  "rva": 4154721
+ },
+ {
+  "name": "aRenderEngineGa",
+  "rva": 4154772
+ },
+ {
+  "name": "aRenderGraphics",
+  "rva": 4154801
+ },
+ {
+  "name": "aRenderGraphics_0",
+  "rva": 4154919
+ },
+ {
+  "name": "aRenderGraphics_1",
+  "rva": 4154961
+ },
+ {
+  "name": "aRenderInstance",
+  "rva": 4155051
+ },
+ {
+  "name": "aRenderOverlaya",
+  "rva": 4155132
+ },
+ {
+  "name": "aRenderPieomati",
+  "rva": 4155198
+ },
+ {
+  "name": "aRenderPortalGa",
+  "rva": 4155263
+ },
+ {
+  "name": "aRenderSectorla",
+  "rva": 4155335
+ },
+ {
+  "name": "aRenderTransfor",
+  "rva": 4155440
+ },
+ {
+  "name": "aRenderarrowDeb",
+  "rva": 4155560
+ },
+ {
+  "name": "aRenderarrowTra",
+  "rva": 4155643
+ },
+ {
+  "name": "aRenderbackgrou",
+  "rva": 4155728
+ },
+ {
+  "name": "aRenderbaseTerr",
+  "rva": 4155794
+ },
+ {
+  "name": "aRenderbaseTerr_0",
+  "rva": 4155906
+ },
+ {
+  "name": "aRenderbaseTerr_1",
+  "rva": 4156053
+ },
+ {
+  "name": "aRenderblendedf",
+  "rva": 4156202
+ },
+ {
+  "name": "aRenderborderTe",
+  "rva": 4156290
+ },
+ {
+  "name": "aRenderbounding",
+  "rva": 4156356
+ },
+ {
+  "name": "aRenderboxDebug",
+  "rva": 4156421
+ },
+ {
+  "name": "aRenderboxDebug_0",
+  "rva": 4156502
+ },
+ {
+  "name": "aRenderboxDebug_1",
+  "rva": 4156583
+ },
+ {
+  "name": "aRendercameraGr",
+  "rva": 4156664
+ },
+ {
+  "name": "aRendercircleDe",
+  "rva": 4156802
+ },
+ {
+  "name": "aRendercircleGr",
+  "rva": 4156887
+ },
+ {
+  "name": "aRendercircleTr",
+  "rva": 4156958
+ },
+ {
+  "name": "aRendercircleTr_0",
+  "rva": 4157045
+ },
+ {
+  "name": "aRendercirclexz",
+  "rva": 4157131
+ },
+ {
+  "name": "aRendercoloredt",
+  "rva": 4157217
+ },
+ {
+  "name": "aRendercoloredt_0",
+  "rva": 4157362
+ },
+ {
+  "name": "aRendercoloredt_1",
+  "rva": 4157568
+ },
+ {
+  "name": "aRenderconeDebu",
+  "rva": 4157716
+ },
+ {
+  "name": "aRenderconeDebu_0",
+  "rva": 4157799
+ },
+ {
+  "name": "aRendercustomsc",
+  "rva": 4157883
+ },
+ {
+  "name": "aRendercylinder",
+  "rva": 4157958
+ },
+ {
+  "name": "aRenderdebugGra",
+  "rva": 4158046
+ },
+ {
+  "name": "aRenderdebugffd",
+  "rva": 4158092
+ },
+ {
+  "name": "aRenderdebugsur",
+  "rva": 4158131
+ },
+ {
+  "name": "aRenderdeferred",
+  "rva": 4158225
+ },
+ {
+  "name": "aRenderdeferred_0",
+  "rva": 4158312
+ },
+ {
+  "name": "aRenderdeferred_1",
+  "rva": 4158422
+ },
+ {
+  "name": "aRenderdepthGra",
+  "rva": 4158524
+ },
+ {
+  "name": "aRenderffdboxFf",
+  "rva": 4158631
+ },
+ {
+  "name": "aRenderfinalsce",
+  "rva": 4158708
+ },
+ {
+  "name": "aRenderfinalsce_0",
+  "rva": 4158785
+ },
+ {
+  "name": "aRenderfogGraph",
+  "rva": 4158856
+ },
+ {
+  "name": "aRenderfrustum3",
+  "rva": 4158926
+ },
+ {
+  "name": "aRenderfrustumD",
+  "rva": 4159011
+ },
+ {
+  "name": "aRenderfrustumG",
+  "rva": 4159098
+ },
+ {
+  "name": "aRendergrassTer",
+  "rva": 4159181
+ },
+ {
+  "name": "aRendergrassTer_0",
+  "rva": 4159294
+ },
+ {
+  "name": "aRendergrassTer_1",
+  "rva": 4159443
+ },
+ {
+  "name": "aRendergroundTe",
+  "rva": 4159594
+ },
+ {
+  "name": "aRendergroundTe_0",
+  "rva": 4159708
+ },
+ {
+  "name": "aRendergroundTe_1",
+  "rva": 4159857
+ },
+ {
+  "name": "aRenderhitboxes",
+  "rva": 4160008
+ },
+ {
+  "name": "aRenderhorizont",
+  "rva": 4160083
+ },
+ {
+  "name": "aRenderimpassab",
+  "rva": 4160162
+ },
+ {
+  "name": "aRenderkeyZonem",
+  "rva": 4160250
+ },
+ {
+  "name": "aRenderlatticeG",
+  "rva": 4160308
+ },
+ {
+  "name": "aRenderlatticeG_0",
+  "rva": 4160351
+ },
+ {
+  "name": "aRenderlineDebu",
+  "rva": 4160391
+ },
+ {
+  "name": "aRenderlineGrap",
+  "rva": 4160495
+ },
+ {
+  "name": "aRenderlinesDeb",
+  "rva": 4160560
+ },
+ {
+  "name": "aRenderpaintabl",
+  "rva": 4160684
+ },
+ {
+  "name": "aRenderpassBill",
+  "rva": 4160774
+ },
+ {
+  "name": "aRenderpassDeca",
+  "rva": 4160883
+ },
+ {
+  "name": "aRenderpassDeca_0",
+  "rva": 4160988
+ },
+ {
+  "name": "aRenderpassEmit",
+  "rva": 4161096
+ },
+ {
+  "name": "aRenderpassGrap",
+  "rva": 4161203
+ },
+ {
+  "name": "aRenderpassLigh",
+  "rva": 4161323
+ },
+ {
+  "name": "aRenderpassLine",
+  "rva": 4161433
+ },
+ {
+  "name": "aRenderpassLine_0",
+  "rva": 4161544
+ },
+ {
+  "name": "aRenderpassTerr",
+  "rva": 4161654
+ },
+ {
+  "name": "aRenderpassTrai",
+  "rva": 4161766
+ },
+ {
+  "name": "aRenderpathmesh",
+  "rva": 4161877
+ },
+ {
+  "name": "aRenderpathmesh_0",
+  "rva": 4161922
+ },
+ {
+  "name": "aRenderpathable",
+  "rva": 4162003
+ },
+ {
+  "name": "aRenderplaneDeb",
+  "rva": 4162045
+ },
+ {
+  "name": "aRenderposteffe",
+  "rva": 4162130
+ },
+ {
+  "name": "aRenderpostobje",
+  "rva": 4162223
+ },
+ {
+  "name": "aRenderradialwi",
+  "rva": 4162295
+ },
+ {
+  "name": "aRenderrectGrap",
+  "rva": 4162385
+ },
+ {
+  "name": "aRenderrectGrap_0",
+  "rva": 4162470
+ },
+ {
+  "name": "aRenderreflecti",
+  "rva": 4162534
+ },
+ {
+  "name": "aRendersceneGra",
+  "rva": 4162644
+ },
+ {
+  "name": "aRendersceneglo",
+  "rva": 4162710
+ },
+ {
+  "name": "aRenderscenepas",
+  "rva": 4162786
+ },
+ {
+  "name": "aRendershadedre",
+  "rva": 4162931
+ },
+ {
+  "name": "aRendershadowGr",
+  "rva": 4163056
+ },
+ {
+  "name": "aRendershadowdi",
+  "rva": 4163140
+ },
+ {
+  "name": "aRendershadowpo",
+  "rva": 4163235
+ },
+ {
+  "name": "aRendersphereDe",
+  "rva": 4163324
+ },
+ {
+  "name": "aRenderstencilb",
+  "rva": 4163409
+ },
+ {
+  "name": "aRenderstyledre",
+  "rva": 4163497
+ },
+ {
+  "name": "aRenderstyledre_0",
+  "rva": 4163600
+ },
+ {
+  "name": "aRendertext2dGr",
+  "rva": 4163681
+ },
+ {
+  "name": "aRendertext2dGr_0",
+  "rva": 4163835
+ },
+ {
+  "name": "aRendertext2dGr_1",
+  "rva": 4163989
+ },
+ {
+  "name": "aRendertext2dGr_2",
+  "rva": 4164142
+ },
+ {
+  "name": "aRendertext2dGr_3",
+  "rva": 4164295
+ },
+ {
+  "name": "aRendertext2dGr_4",
+  "rva": 4164463
+ },
+ {
+  "name": "aRendertext2dGr_5",
+  "rva": 4164632
+ },
+ {
+  "name": "aRendertext2dGr_6",
+  "rva": 4164800
+ },
+ {
+  "name": "aRendertext2dGr_7",
+  "rva": 4164960
+ },
+ {
+  "name": "aRendertext2dGr_8",
+  "rva": 4165120
+ },
+ {
+  "name": "aRendertext2dGr_9",
+  "rva": 4165279
+ },
+ {
+  "name": "aRendertext2dGr_10",
+  "rva": 4165438
+ },
+ {
+  "name": "aRendertext2dbo",
+  "rva": 4165612
+ },
+ {
+  "name": "aRendertext2dbo_0",
+  "rva": 4165739
+ },
+ {
+  "name": "aRendertext2dbo_1",
+  "rva": 4165878
+ },
+ {
+  "name": "aRendertext2dpa",
+  "rva": 4166005
+ },
+ {
+  "name": "aRendertext3dGr",
+  "rva": 4166220
+ },
+ {
+  "name": "aRendertext3dGr_0",
+  "rva": 4166381
+ },
+ {
+  "name": "aRendertextDebu",
+  "rva": 4166603
+ },
+ {
+  "name": "aRendertextDebu_0",
+  "rva": 4166675
+ },
+ {
+  "name": "aRenderthicklin",
+  "rva": 4166760
+ },
+ {
+  "name": "aRenderthicklin_0",
+  "rva": 4166871
+ },
+ {
+  "name": "aRendertranspar",
+  "rva": 4166981
+ },
+ {
+  "name": "aRendertriDebug",
+  "rva": 4167102
+ },
+ {
+  "name": "aRendertrifanGr",
+  "rva": 4167206
+ },
+ {
+  "name": "aRendervertical",
+  "rva": 4167292
+ },
+ {
+  "name": "aRenderwirefram",
+  "rva": 4167371
+ },
+ {
+  "name": "aRenderzonekeyZ",
+  "rva": 4167450
+ },
+ {
+  "name": "aResetGraphicsm",
+  "rva": 4168127
+ },
+ {
+  "name": "aResumeRenderde",
+  "rva": 4169514
+ },
+ {
+  "name": "aSetcolorLightG",
+  "rva": 4179646
+ },
+ {
+  "name": "aSetcolorLightn",
+  "rva": 4179688
+ },
+ {
+  "name": "aSetendLightnin",
+  "rva": 4183314
+ },
+ {
+  "name": "aSetfovCameraGa",
+  "rva": 4184098
+ },
+ {
+  "name": "aSetidGraphicsl",
+  "rva": 4187586
+ },
+ {
+  "name": "aSetintGraphics",
+  "rva": 4188193
+ },
+ {
+  "name": "aSetradiusLight",
+  "rva": 4196331
+ },
+ {
+  "name": "aSetstartLightn",
+  "rva": 4201102
+ },
+ {
+  "name": "aSettypeCameraG",
+  "rva": 4204403
+ },
+ {
+  "name": "aSettypeLightGa",
+  "rva": 4204536
+ },
+ {
+  "name": "aSetwidthCamera",
+  "rva": 4206100
+ },
+ {
+  "name": "aSuspendRenderd",
+  "rva": 4215853
+ },
+ {
+  "name": "aUpdateGraphics",
+  "rva": 4221631
+ },
+ {
+  "name": "aUpdateGraphics_0",
+  "rva": 4221670
+ },
+ {
+  "name": "aClassinfoLight",
+  "rva": 4233458
+ },
+ {
+  "name": "aClassinfoLight_0",
+  "rva": 4233502
+ },
+ {
+  "name": "aLightninglifeL",
+  "rva": 4237182
+ },
+ {
+  "name": "aMaxquadsLightn",
+  "rva": 4237430
+ },
+ {
+  "name": "aPresentationur",
+  "rva": 4274336,
+  "type": "char[]"
+ },
+ {
+  "name": "?classInfo@DayNightLight@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 4278752
+ },
+ {
+  "name": "?classInfo@FlickerLight@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 4278800
+ },
+ {
+  "name": "?classInfo@FireLight@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 4278848
+ },
+ {
+  "name": "?classInfo@PulseLight@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 4278896
+ },
+ {
+  "name": "?classInfo@Lightning2@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 4278944
+ },
+ {
+  "name": "?classInfo@Light@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 4279616
+ },
+ {
+  "name": "?kDirectionalShadowMatrix@GraphicsMTRenderer@GAME@@1VMat4@2@B",
+  "rva": 4280448
+ },
+ {
+  "name": "??_R0?AUbtIntermediateResult@?1??calcPenDepth@btMinkowskiPenetrationDepthSolver@@UEAA_NAEAVbtVoronoiSimplexSolver@@PEBVbtConvexShape@@1AEBVbtTransform@@2AEAVbtVector3@@33PEAVbtIDebugDraw@@@Z@@8",
+  "rva": 4285872
+ },
+ {
+  "name": "??_R0?AVDebugDrawcallback@@@8",
+  "rva": 4289888
+ },
+ {
+  "name": "?s_instance@?$Singleton@VDebugRenderManager@GAME@@@GAME@@0PEAVDebugRenderManager@2@EA",
+  "rva": 4297360
+ },
+ {
+  "name": "?s_criticalSection@?$Singleton@VDebugRenderManager@GAME@@@GAME@@0PEAVCriticalSection@2@EA",
+  "rva": 4297384
+ },
+ {
+  "name": "?gLogGraphics@GAME@@3IA",
+  "rva": 4297500
+ },
+ {
+  "name": "?kNullSphere@GraphicsMTRenderer@GAME@@1VSphere@2@B",
+  "rva": 4302848
+ }
+]

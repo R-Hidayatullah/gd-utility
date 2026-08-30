@@ -1,0 +1,2335 @@
+[
+ {
+  "name": "?Get@?$Singleton@VObjectManager@GAME@@@GAME@@SAPEAVObjectManager@2@XZ",
+  "rva": 5283992
+ },
+ {
+  "name": "?DestroyObjectEx@ObjectManager@GAME@@QEAAXPEAVObject@2@PEBDH@Z",
+  "rva": 5284112
+ },
+ {
+  "name": "?CreateObjectFromFile@ObjectManager@GAME@@QEAAPEAVObject@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I_N@Z",
+  "rva": 5284144
+ },
+ {
+  "name": "?CreateObjectID@ObjectManager@GAME@@QEAAIXZ",
+  "rva": 5284160
+ },
+ {
+  "name": "__imp_?Read@Actor@GAME@@UEAAXAEAVBinaryReader@2@@Z",
+  "rva": 5284184
+ },
+ {
+  "name": "__imp_?Write@Actor@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 5284192
+ },
+ {
+  "name": "__imp_?IsSavedByEditor@Entity@GAME@@UEBA_NXZ",
+  "rva": 5284200
+ },
+ {
+  "name": "__imp_?CanBePlacedInEditor@Entity@GAME@@UEBA_NXZ",
+  "rva": 5284208
+ },
+ {
+  "name": "__imp_?AppendDetailMapData@Actor@GAME@@UEAAXAEAV?$vector@UMinimapGameNugget@GAME@@@mem@@@Z",
+  "rva": 5284224
+ },
+ {
+  "name": "__imp_?OnUnload@Entity@GAME@@UEAAXXZ",
+  "rva": 5284240
+ },
+ {
+  "name": "__imp_?ForcedUpdate@Entity@GAME@@UEAAXH@Z",
+  "rva": 5284256
+ },
+ {
+  "name": "__imp_?SetDynamicObstacle@Entity@GAME@@UEAAX_N@Z",
+  "rva": 5284272
+ },
+ {
+  "name": "__imp_?DynamicPathingOccluder@Entity@GAME@@UEBA?AW4DynamicOccluderType@12@XZ",
+  "rva": 5284288
+ },
+ {
+  "name": "__imp_?GetNumHitBoxes@Actor@GAME@@UEBAIXZ",
+  "rva": 5284296
+ },
+ {
+  "name": "__imp_?GetHitBox@Actor@GAME@@UEBA?AVOBBox@2@H@Z",
+  "rva": 5284304
+ },
+ {
+  "name": "__imp_?GetCenterOfMass@Actor@GAME@@UEBA?AVVec3@2@XZ",
+  "rva": 5284312
+ },
+ {
+  "name": "__imp_?CrowdAgentUpdate@Entity@GAME@@UEAAXHAEAUCrowdAgentParams@CROWD@@@Z",
+  "rva": 5284320
+ },
+ {
+  "name": "__imp_?CrowdAgentMoved@Entity@GAME@@UEAAXAEBUCrowdAgentData@CROWD@@@Z",
+  "rva": 5284328
+ },
+ {
+  "name": "__imp_?CheckLOS@Actor@GAME@@UEBA_NAEBVRay@2@M@Z",
+  "rva": 5284352
+ },
+ {
+  "name": "__imp_?SetTransparent@Actor@GAME@@UEAAXXZ",
+  "rva": 5284368
+ },
+ {
+  "name": "__imp_?IsStatic@Entity@GAME@@UEBA_NXZ",
+  "rva": 5284376
+ },
+ {
+  "name": "__imp_?Attach@Actor@GAME@@UEAAXPEAVEntity@2@AEBVCoords@2@AEBVName@2@_N33@Z",
+  "rva": 5284384
+ },
+ {
+  "name": "__imp_?Attach@Actor@GAME@@UEAAXPEAVEntity@2@AEBVCoords@2@PEBD_N33@Z",
+  "rva": 5284392
+ },
+ {
+  "name": "__imp_?GetAttachedCoords@Actor@GAME@@UEBA?AVWorldCoords@2@AEBVName@2@@Z",
+  "rva": 5284400
+ },
+ {
+  "name": "__imp_?ApplyReplicationData@Entity@GAME@@UEAAXXZ",
+  "rva": 5284448
+ },
+ {
+  "name": "__imp_?GetRadius@Actor@GAME@@UEBAMXZ",
+  "rva": 5284456
+ },
+ {
+  "name": "__imp_?ShouldSaveState@Entity@GAME@@UEBA_NXZ",
+  "rva": 5284464
+ },
+ {
+  "name": "__imp_?SetSaveState@Entity@GAME@@UEAAX_N@Z",
+  "rva": 5284472
+ },
+ {
+  "name": "__imp_?SetVisibility@Actor@GAME@@UEAAX_N@Z",
+  "rva": 5284488
+ },
+ {
+  "name": "__imp_?SetVisibility@Actor@GAME@@UEAAXW4Visibility@2@@Z",
+  "rva": 5284496
+ },
+ {
+  "name": "__imp_?GetVisibility@Actor@GAME@@UEBA?AW4Visibility@2@XZ",
+  "rva": 5284504
+ },
+ {
+  "name": "__imp_?HasParentsUniqueID@Entity@GAME@@UEBA_NXZ",
+  "rva": 5284512
+ },
+ {
+  "name": "__imp_?LogInfo@Entity@GAME@@UEBAXXZ",
+  "rva": 5284520
+ },
+ {
+  "name": "__imp_?IncludeInMinimap@Entity@GAME@@UEBA_NXZ",
+  "rva": 5284528
+ },
+ {
+  "name": "__imp_?UseExistingObjectForRestore@Entity@GAME@@UEBA_NXZ",
+  "rva": 5284536
+ },
+ {
+  "name": "__imp_?BillboardPunctuation@Entity@GAME@@UEAAXXZ",
+  "rva": 5284592
+ },
+ {
+  "name": "__imp_?WriteSimulationInformation@Entity@GAME@@UEBAXXZ",
+  "rva": 5284600
+ },
+ {
+  "name": "__imp_?FastUpdate@Actor@GAME@@UEAAXH@Z",
+  "rva": 5284608
+ },
+ {
+  "name": "__imp_?OnMoved@Entity@GAME@@UEAAXAEBVVec3@2@00@Z",
+  "rva": 5284616
+ },
+ {
+  "name": "__imp_?OnReachedMovementGoal@Entity@GAME@@UEAAXXZ",
+  "rva": 5284624
+ },
+ {
+  "name": "__imp_?OnPathFailed@Entity@GAME@@UEAAXXZ",
+  "rva": 5284632
+ },
+ {
+  "name": "__imp_?IsCopy@Entity@GAME@@UEBA_NXZ",
+  "rva": 5284640
+ },
+ {
+  "name": "__imp_?ExecuteEventHook@Entity@GAME@@UEAAXIII@Z",
+  "rva": 5284648
+ },
+ {
+  "name": "__imp_?CreatePathObstacles@Actor@GAME@@MEAAXXZ",
+  "rva": 5284656
+ },
+ {
+  "name": "__imp_?RemovePathObstacles@Actor@GAME@@MEAAXXZ",
+  "rva": 5284664
+ },
+ {
+  "name": "__imp_?SetScale@Actor@GAME@@UEAAXAEBVVec3@2@@Z",
+  "rva": 5284688
+ },
+ {
+  "name": "__imp_?SetScale@Actor@GAME@@UEAAXM@Z",
+  "rva": 5284696
+ },
+ {
+  "name": "__imp_?SetHighlight@Actor@GAME@@UEAAX_N@Z",
+  "rva": 5284704
+ },
+ {
+  "name": "__imp_?GetNormal@Actor@GAME@@UEBAXAEBVRay@2@AEAVVec3@2@@Z",
+  "rva": 5284720
+ },
+ {
+  "name": "__imp_?EnableOutline@Actor@GAME@@UEAAX_N@Z",
+  "rva": 5284728
+ },
+ {
+  "name": "__imp_?GetGameDescription@Actor@GAME@@UEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N0@Z",
+  "rva": 5284736
+ },
+ {
+  "name": "__imp_?IsDescriptionVisible@Actor@GAME@@UEBA_NXZ",
+  "rva": 5284744
+ },
+ {
+  "name": "__imp_?Enqueue@Actor@GAME@@UEAA_NPEAVActorConfigCommand@2@@Z",
+  "rva": 5284752
+ },
+ {
+  "name": "__imp_?LocalEnqueue@Actor@GAME@@UEAA_NPEAVActorConfigCommand@2@@Z",
+  "rva": 5284760
+ },
+ {
+  "name": "__imp_?ShouldCastShadows@Actor@GAME@@UEBA_NXZ",
+  "rva": 5284792
+ },
+ {
+  "name": "__imp_?Detach@Actor@GAME@@UEAAXPEAVEntity@2@@Z",
+  "rva": 5284816
+ },
+ {
+  "name": "?GetCoords@Entity@GAME@@QEBA?AVWorldCoords@2@XZ",
+  "rva": 5285088
+ },
+ {
+  "name": "__imp_?CalculateMemoryUsage@Actor@GAME@@MEBAIXZ",
+  "rva": 5285272
+ },
+ {
+  "name": "__imp_?CalculateAllocatedMemory@Actor@GAME@@MEBAIXZ",
+  "rva": 5285280
+ },
+ {
+  "name": "__imp_?OnDestroy@Actor@GAME@@UEAAXXZ",
+  "rva": 5285320
+ },
+ {
+  "name": "__imp_?OccludesPathing@Actor@GAME@@UEBA_NXZ",
+  "rva": 5285352
+ },
+ {
+  "name": "__imp_?GetExtents@Actor@GAME@@UEBAMXZ",
+  "rva": 5285392
+ },
+ {
+  "name": "__imp_?SaveState@Actor@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 5285400
+ },
+ {
+  "name": "__imp_?RestoreState@Actor@GAME@@UEAAXAEAVBinaryReader@2@W4Restoration@Entity@2@@Z",
+  "rva": 5285408
+ },
+ {
+  "name": "__imp_?UpdatePunctuation@Entity@GAME@@UEAAXXZ",
+  "rva": 5285424
+ },
+ {
+  "name": "__imp_?IsCharacter@Actor@GAME@@UEAA_NXZ",
+  "rva": 5285432
+ },
+ {
+  "name": "__imp_?GetAmbientHighlight@Actor@GAME@@UEBAMXZ",
+  "rva": 5285456
+ },
+ {
+  "name": "__imp_?OnTeleported@Actor@GAME@@UEAAXXZ",
+  "rva": 5285464
+ },
+ {
+  "name": "__imp_?CrowdAgentCreated@Entity@GAME@@UEAAXAEAVVec3@2@0AEAUCrowdAgentParams@CROWD@@@Z",
+  "rva": 5285528
+ },
+ {
+  "name": "__imp_?CrowdAgentDestroyed@Entity@GAME@@UEAAXXZ",
+  "rva": 5285536
+ },
+ {
+  "name": "__imp_?CrowdAgentStopped@Entity@GAME@@UEAAXAEBUCrowdAgentData@CROWD@@@Z",
+  "rva": 5285544
+ },
+ {
+  "name": "__imp_?CrowdAgentReachedGoal@Entity@GAME@@UEAAXAEBUCrowdAgentData@CROWD@@@Z",
+  "rva": 5285552
+ },
+ {
+  "name": "__imp_?CrowdAgentError@Entity@GAME@@UEAAXAEBUCrowdAgentData@CROWD@@W4CrowdError@4@@Z",
+  "rva": 5285560
+ },
+ {
+  "name": "??0Actor@GAME@@QEAA@XZ",
+  "rva": 5285568
+ },
+ {
+  "name": "??1Actor@GAME@@UEAA@XZ",
+  "rva": 5285576
+ },
+ {
+  "name": "?SetTintColor@Actor@GAME@@QEAAXAEBVColor@2@@Z",
+  "rva": 5285592
+ },
+ {
+  "name": "__imp_?InitialUpdate@Actor@GAME@@UEAAXXZ",
+  "rva": 5285608
+ },
+ {
+  "name": "__imp_?PreLoad@Actor@GAME@@UEAA_N_N@Z",
+  "rva": 5285616
+ },
+ {
+  "name": "__imp_?UpdateSelf@Actor@GAME@@UEAAXH@Z",
+  "rva": 5285624
+ },
+ {
+  "name": "??0Entity@GAME@@QEAA@XZ",
+  "rva": 5285664
+ },
+ {
+  "name": "??1Entity@GAME@@UEAA@XZ",
+  "rva": 5285672
+ },
+ {
+  "name": "__imp_?UpdateSelf@Entity@GAME@@MEAAXH@Z",
+  "rva": 5285696
+ },
+ {
+  "name": "__imp_?CalculateMemoryUsage@Entity@GAME@@UEBAIXZ",
+  "rva": 5285744
+ },
+ {
+  "name": "__imp_?CalculateAllocatedMemory@Entity@GAME@@UEBAIXZ",
+  "rva": 5285752
+ },
+ {
+  "name": "__imp_?Read@Entity@GAME@@UEAAXAEAVBinaryReader@2@@Z",
+  "rva": 5285760
+ },
+ {
+  "name": "__imp_?Write@Entity@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 5285768
+ },
+ {
+  "name": "__imp_?PreLoad@Entity@GAME@@UEAA_N_N@Z",
+  "rva": 5285776
+ },
+ {
+  "name": "__imp_?AppendDetailMapData@Entity@GAME@@UEAAXAEAV?$vector@UMinimapGameNugget@GAME@@@mem@@@Z",
+  "rva": 5285784
+ },
+ {
+  "name": "__imp_?OnDestroy@Entity@GAME@@UEAAXXZ",
+  "rva": 5285816
+ },
+ {
+  "name": "__imp_?OccludesPathing@Entity@GAME@@UEBA_NXZ",
+  "rva": 5285848
+ },
+ {
+  "name": "__imp_?GetNumHitBoxes@Entity@GAME@@UEBAIXZ",
+  "rva": 5285856
+ },
+ {
+  "name": "__imp_?GetHitBox@Entity@GAME@@UEBA?AVOBBox@2@H@Z",
+  "rva": 5285864
+ },
+ {
+  "name": "__imp_?GetCenterOfMass@Entity@GAME@@UEBA?AVVec3@2@XZ",
+  "rva": 5285872
+ },
+ {
+  "name": "__imp_?CheckLOS@Entity@GAME@@UEBA_NAEBVRay@2@M@Z",
+  "rva": 5285896
+ },
+ {
+  "name": "__imp_?InitialUpdate@Entity@GAME@@UEAAXXZ",
+  "rva": 5285904
+ },
+ {
+  "name": "__imp_?SetTransparent@Entity@GAME@@UEAAXXZ",
+  "rva": 5285920
+ },
+ {
+  "name": "__imp_?Attach@Entity@GAME@@UEAAXPEAV12@AEBVCoords@2@AEBVName@2@_N33@Z",
+  "rva": 5285928
+ },
+ {
+  "name": "__imp_?Attach@Entity@GAME@@UEAAXPEAV12@AEBVCoords@2@PEBD_N33@Z",
+  "rva": 5285936
+ },
+ {
+  "name": "__imp_?GetAttachedCoords@Entity@GAME@@UEBA?AVWorldCoords@2@AEBVName@2@@Z",
+  "rva": 5285944
+ },
+ {
+  "name": "__imp_?GetExtents@Entity@GAME@@UEBAMXZ",
+  "rva": 5285968
+ },
+ {
+  "name": "__imp_?GetRadius@Entity@GAME@@UEBAMXZ",
+  "rva": 5285976
+ },
+ {
+  "name": "__imp_?SaveState@Entity@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 5285984
+ },
+ {
+  "name": "__imp_?RestoreState@Entity@GAME@@UEAAXAEAVBinaryReader@2@W4Restoration@12@@Z",
+  "rva": 5285992
+ },
+ {
+  "name": "__imp_?SetVisibility@Entity@GAME@@UEAAX_N@Z",
+  "rva": 5286008
+ },
+ {
+  "name": "__imp_?SetVisibility@Entity@GAME@@UEAAXW4Visibility@2@@Z",
+  "rva": 5286016
+ },
+ {
+  "name": "__imp_?GetVisibility@Entity@GAME@@UEBA?AW4Visibility@2@XZ",
+  "rva": 5286024
+ },
+ {
+  "name": "__imp_?FastUpdate@Entity@GAME@@UEAAXH@Z",
+  "rva": 5286064
+ },
+ {
+  "name": "__imp_?CreatePathObstacles@Entity@GAME@@MEAAXXZ",
+  "rva": 5286072
+ },
+ {
+  "name": "__imp_?RemovePathObstacles@Entity@GAME@@MEAAXXZ",
+  "rva": 5286080
+ },
+ {
+  "name": "?GetParent@Entity@GAME@@QEBAPEAV12@XZ",
+  "rva": 5286136
+ },
+ {
+  "name": "?ResetCreateAttachments@Actor@GAME@@QEAAXXZ",
+  "rva": 5286184
+ },
+ {
+  "name": "?SetOwner@Entity@GAME@@QEAAXI@Z",
+  "rva": 5286264
+ },
+ {
+  "name": "?classInfo@Entity@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 5286328
+ },
+ {
+  "name": "??1ActorConfigCommand@GAME@@UEAA@XZ",
+  "rva": 5286384
+ },
+ {
+  "name": "?Release@ObjectManager@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5286424
+ },
+ {
+  "name": "?AttachPunctuation@Entity@GAME@@QEAAXPEBD@Z",
+  "rva": 5286432
+ },
+ {
+  "name": "?CacheObjectEx@ObjectManager@GAME@@QEAAPEAVObject@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBDH@Z",
+  "rva": 5286440
+ },
+ {
+  "name": "?DisableCreateAttachements@Actor@GAME@@IEAAXXZ",
+  "rva": 5286576
+ },
+ {
+  "name": "?IsVisible@Entity@GAME@@QEBA_NXZ",
+  "rva": 5286584
+ },
+ {
+  "name": "?GetCoordsUnparented@Entity@GAME@@QEBAAEBVWorldCoords@2@XZ",
+  "rva": 5286632
+ },
+ {
+  "name": "?IsCharacterCommandLogEnabled@Engine@GAME@@QEAA_NXZ",
+  "rva": 5286728
+ },
+ {
+  "name": "?GetNumAttachedEntities@Entity@GAME@@QEAAHXZ",
+  "rva": 5286760
+ },
+ {
+  "name": "?GetAttachedEntity@Entity@GAME@@QEAAPEAV12@H@Z",
+  "rva": 5286768
+ },
+ {
+  "name": "?GetMotion@Entity@GAME@@QEBAAEBVVec3@2@XZ",
+  "rva": 5286936
+ },
+ {
+  "name": "?SetMotion@Entity@GAME@@QEAAXAEBVVec3@2@@Z",
+  "rva": 5286944
+ },
+ {
+  "name": "?GetCurrentScale@Actor@GAME@@QEBAAEBVVec3@2@XZ",
+  "rva": 5287024
+ },
+ {
+  "name": "?SetFellFaceDown@Actor@GAME@@QEAAX_N@Z",
+  "rva": 5287064
+ },
+ {
+  "name": "?GetHeight@Actor@GAME@@QEBAMXZ",
+  "rva": 5287088
+ },
+ {
+  "name": "?GetLastFrameUpdated@Entity@GAME@@QEBAIXZ",
+  "rva": 5287096
+ },
+ {
+  "name": "?DetachPunctuation@Entity@GAME@@QEAAXXZ",
+  "rva": 5287136
+ },
+ {
+  "name": "?GetEntity@UniqueIdMap@GAME@@QEBAPEAVEntity@2@AEBVUniqueId@2@@Z",
+  "rva": 5287384
+ },
+ {
+  "name": "?classInfo@Actor@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 5287400
+ },
+ {
+  "name": "??0ActorConfigCommand@GAME@@QEAA@AEBV01@@Z",
+  "rva": 5287432
+ },
+ {
+  "name": "??0CharacterAction@GAME@@QEAA@I@Z",
+  "rva": 5287440
+ },
+ {
+  "name": "??1CharacterAction@GAME@@UEAA@XZ",
+  "rva": 5287448
+ },
+ {
+  "name": "__imp_?QueryActionPermission@CharacterAction@GAME@@UEBA?AW4CharacterActionPermission@2@PEAV12@0@Z",
+  "rva": 5287456
+ },
+ {
+  "name": "??4SmartObjectId@GAME@@QEAAAEAIAEBI@Z",
+  "rva": 5287464
+ },
+ {
+  "name": "??0ActorConfigCommand@GAME@@QEAA@I@Z",
+  "rva": 5287616
+ },
+ {
+  "name": "??4SmartObjectIdListNullable@GAME@@QEAAAEBV?$vector@I@mem@@AEBV23@@Z",
+  "rva": 5287624
+ },
+ {
+  "name": "??4SmartObjectIdNullable@GAME@@QEAAAEAIAEBI@Z",
+  "rva": 5287632
+ },
+ {
+  "name": "?GetTintColor@Actor@GAME@@QEBAAEBVColor@2@XZ",
+  "rva": 5287656
+ },
+ {
+  "name": "?GetDescriptionTag@Actor@GAME@@QEBAPEBDXZ",
+  "rva": 5287800
+ },
+ {
+  "name": "?HasUniqueID@Entity@GAME@@QEBA_NXZ",
+  "rva": 5287816
+ },
+ {
+  "name": "?GetUniqueID@Entity@GAME@@QEAAAEBVUniqueId@2@XZ",
+  "rva": 5287840
+ },
+ {
+  "name": "?IsCharacterDataLogEnabled@Engine@GAME@@QEAA_NXZ",
+  "rva": 5287920
+ },
+ {
+  "name": "?GetFellFaceDown@Actor@GAME@@QEBA_NXZ",
+  "rva": 5288024
+ },
+ {
+  "name": "?GetIsDissolved@Actor@GAME@@QEBA_NXZ",
+  "rva": 5288376
+ },
+ {
+  "name": "?SetCastsShadows@Actor@GAME@@QEAAX_N@Z",
+  "rva": 5288456
+ },
+ {
+  "name": "?SetUniqueID@Entity@GAME@@QEAAXAEBVUniqueId@2@_N@Z",
+  "rva": 5288832
+ },
+ {
+  "name": "??4SmartObjectIdList@GAME@@QEAAAEBV?$vector@I@mem@@AEBV23@@Z",
+  "rva": 5289032
+ },
+ {
+  "name": "?SetPanicThresholdAndRate@ObjectManager@GAME@@QEAAXII@Z",
+  "rva": 5289680
+ },
+ {
+  "name": "?DestroyPendingObjects@ObjectManager@GAME@@QEAAXI@Z",
+  "rva": 5290224
+ },
+ {
+  "name": "__imp_?GetRTTIClassInfo@Actor@GAME@@UEBAAEBVRTTI_ClassInfo@2@XZ",
+  "rva": 5290464
+ },
+ {
+  "name": "?SetAttachOffset@Entity@GAME@@QEAAXAEBVCoords@2@@Z",
+  "rva": 5290592
+ },
+ {
+  "name": "?HasAttachPoint@Actor@GAME@@QEBA_NAEBVName@2@@Z",
+  "rva": 5290696
+ },
+ {
+  "name": "?IsRestored@Entity@GAME@@QEBA_NXZ",
+  "rva": 5291304
+ },
+ {
+  "name": "??1SmartObjectId@GAME@@UEAA@XZ",
+  "rva": 5291360
+ },
+ {
+  "name": "??1SmartObjectIdListNullable@GAME@@UEAA@XZ",
+  "rva": 5291400
+ },
+ {
+  "name": "??1SmartObjectIdList@GAME@@UEAA@XZ",
+  "rva": 5291408
+ },
+ {
+  "name": "?Size@SmartObjectIdList@GAME@@QEBA?BIXZ",
+  "rva": 5291416
+ },
+ {
+  "name": "??ASmartObjectIdList@GAME@@QEBAPEAVSmartObjectId@1@I@Z",
+  "rva": 5291440
+ },
+ {
+  "name": "?AddId@SmartObjectIdList@GAME@@QEAAXPEAVSmartObjectId@2@@Z",
+  "rva": 5291464
+ },
+ {
+  "name": "?GetIdList@SmartObjectIdList@GAME@@QEAA?AV?$vector@I@mem@@XZ",
+  "rva": 5291488
+ },
+ {
+  "name": "??1SmartObjectIdNullable@GAME@@UEAA@XZ",
+  "rva": 5291504
+ },
+ {
+  "name": "?GetId@SmartObjectId@GAME@@QEBAIXZ",
+  "rva": 5291560
+ },
+ {
+  "name": "?MarkForReplication@SmartObjectId@GAME@@QEAAX_N@Z",
+  "rva": 5291608
+ },
+ {
+  "name": "?Update@Entity@GAME@@QEAAXH@Z",
+  "rva": 5291752
+ },
+ {
+  "name": "?GetBaseScale@Actor@GAME@@QEBAAEBVVec3@2@XZ",
+  "rva": 5291760
+ },
+ {
+  "name": "?SetGravityEnabled@Entity@GAME@@QEAAX_N@Z",
+  "rva": 5292048
+ },
+ {
+  "name": "?GetOwner@Entity@GAME@@QEBAIXZ",
+  "rva": 5292088
+ },
+ {
+  "name": "?GetGravityEnabled@Entity@GAME@@QEBA_NXZ",
+  "rva": 5292096
+ },
+ {
+  "name": "?LoadObjectData@ObjectManager@GAME@@QEAA_NPEAVObject@2@@Z",
+  "rva": 5292128
+ },
+ {
+  "name": "?Detach@Entity@GAME@@QEAAXPEAV12@@Z",
+  "rva": 5292328
+ },
+ {
+  "name": "?SetDescriptionVisible@Actor@GAME@@QEAAX_N@Z",
+  "rva": 5292656
+ },
+ {
+  "name": "??0CharacterAction@GAME@@QEAA@AEBV01@@Z",
+  "rva": 5292696
+ },
+ {
+  "name": "??0SmartObjectIdNullable@GAME@@QEAA@AEBV01@@Z",
+  "rva": 5292704
+ },
+ {
+  "name": "??4SmartObjectIdList@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 5292712
+ },
+ {
+  "name": "??0SmartObjectIdList@GAME@@QEAA@AEBV01@@Z",
+  "rva": 5292720
+ },
+ {
+  "name": "??4SmartObjectIdListNullable@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 5292728
+ },
+ {
+  "name": "??0SmartObjectIdListNullable@GAME@@QEAA@AEBV01@@Z",
+  "rva": 5292736
+ },
+ {
+  "name": "??4SmartObjectId@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 5292744
+ },
+ {
+  "name": "??0SmartObjectId@GAME@@QEAA@AEBV01@@Z",
+  "rva": 5292760
+ },
+ {
+  "name": "aSpawn",
+  "rva": 5337400
+ },
+ {
+  "name": "?kAlreadyThereThreshold@CharacterMovementManager@GAME@@2MB",
+  "rva": 5338708
+ },
+ {
+  "name": "?kDefaultUsableRange@FixedActor@GAME@@0MB",
+  "rva": 5342276
+ },
+ {
+  "name": "aCharacterhooks",
+  "rva": 5352048
+ },
+ {
+  "name": "aCharactergende",
+  "rva": 5352320
+ },
+ {
+  "name": "aCharacterracia",
+  "rva": 5353384
+ },
+ {
+  "name": "aSpawneffect",
+  "rva": 5353408
+ },
+ {
+  "name": "aSpawnsoundeffe",
+  "rva": 5353440
+ },
+ {
+  "name": "aActortospawnfo",
+  "rva": 5353680
+ },
+ {
+  "name": "aCharacterInven",
+  "rva": 5358328
+ },
+ {
+  "name": "aCharacterattri",
+  "rva": 5361256
+ },
+ {
+  "name": "aCharacterstren",
+  "rva": 5361288
+ },
+ {
+  "name": "aCharacterbioEq",
+  "rva": 5361312
+ },
+ {
+  "name": "aCharacterdexte",
+  "rva": 5361400
+ },
+ {
+  "name": "aCharacterbioEq_0",
+  "rva": 5361424
+ },
+ {
+  "name": "aCharacterbioEq_1",
+  "rva": 5361504
+ },
+ {
+  "name": "aCharacterintel",
+  "rva": 5361592
+ },
+ {
+  "name": "aCharacterbioEq_2",
+  "rva": 5361616
+ },
+ {
+  "name": "aCharacterlife",
+  "rva": 5361688
+ },
+ {
+  "name": "aCharacterlifer",
+  "rva": 5361704
+ },
+ {
+  "name": "aCharacterbioEq_3",
+  "rva": 5361728
+ },
+ {
+  "name": "aCharactermana",
+  "rva": 5361816
+ },
+ {
+  "name": "aCharactermanar",
+  "rva": 5361832
+ },
+ {
+  "name": "aCharacterbioEq_4",
+  "rva": 5361856
+ },
+ {
+  "name": "aCharacterbioEq_5",
+  "rva": 5361968
+ },
+ {
+  "name": "aCharacterbioEq_6",
+  "rva": 5362048
+ },
+ {
+  "name": "aCharacterbioEq_7",
+  "rva": 5362112
+ },
+ {
+  "name": "aCharacterbioEq_8",
+  "rva": 5362192
+ },
+ {
+  "name": "aCharacteroffen",
+  "rva": 5362256
+ },
+ {
+  "name": "aCharacterbioEq_9",
+  "rva": 5362288
+ },
+ {
+  "name": "aCharacterbioEq_10",
+  "rva": 5362384
+ },
+ {
+  "name": "aCharacterdefen",
+  "rva": 5362464
+ },
+ {
+  "name": "aCharacterbioEq_11",
+  "rva": 5362496
+ },
+ {
+  "name": "aCharacterbioEq_12",
+  "rva": 5362592
+ },
+ {
+  "name": "aCharacterbioEq_13",
+  "rva": 5362672
+ },
+ {
+  "name": "aCharacterbioEq_14",
+  "rva": 5362784
+ },
+ {
+  "name": "aCharacterbioEq_15",
+  "rva": 5362880
+ },
+ {
+  "name": "aCharacterbioEq_17",
+  "rva": 5362968
+ },
+ {
+  "name": "aCharacterbioEq_16",
+  "rva": 5363040
+ },
+ {
+  "name": "aCharacterbioEq_18",
+  "rva": 5363112
+ },
+ {
+  "name": "aCharacterbasea",
+  "rva": 5494968
+ },
+ {
+  "name": "aCharacterstren_0",
+  "rva": 5495000
+ },
+ {
+  "name": "aCharacterdexte_0",
+  "rva": 5495040
+ },
+ {
+  "name": "aCharacterintel_0",
+  "rva": 5495088
+ },
+ {
+  "name": "aCharacterlife_0",
+  "rva": 5495136
+ },
+ {
+  "name": "aCharactermana_0",
+  "rva": 5495176
+ },
+ {
+  "name": "aCharacterlifer_0",
+  "rva": 5495216
+ },
+ {
+  "name": "aCharactermanar_0",
+  "rva": 5495264
+ },
+ {
+  "name": "aCharacterconst",
+  "rva": 5495312
+ },
+ {
+  "name": "aCharactermanal",
+  "rva": 5495360
+ },
+ {
+  "name": "aCharactermanal_0",
+  "rva": 5495416
+ },
+ {
+  "name": "aCharacterrunsp",
+  "rva": 5495480
+ },
+ {
+  "name": "aCharacterattac",
+  "rva": 5495544
+ },
+ {
+  "name": "aCharacterspell",
+  "rva": 5495584
+ },
+ {
+  "name": "aCharacteroffen_0",
+  "rva": 5495632
+ },
+ {
+  "name": "aCharacterdefen_0",
+  "rva": 5495688
+ },
+ {
+  "name": "aCharacteroffen_1",
+  "rva": 5495744
+ },
+ {
+  "name": "aCharacterdefen_1",
+  "rva": 5495808
+ },
+ {
+  "name": "aCharactergloba",
+  "rva": 5495880
+ },
+ {
+  "name": "aCharacterweapo",
+  "rva": 5495944
+ },
+ {
+  "name": "aCharacterweapo_0",
+  "rva": 5496016
+ },
+ {
+  "name": "aCharacterweapo_1",
+  "rva": 5496096
+ },
+ {
+  "name": "aCharacterweapo_2",
+  "rva": 5496176
+ },
+ {
+  "name": "aCharacterweapo_3",
+  "rva": 5496256
+ },
+ {
+  "name": "aCharacterweapo_4",
+  "rva": 5496336
+ },
+ {
+  "name": "aCharactermelee",
+  "rva": 5496424
+ },
+ {
+  "name": "aCharactermelee_0",
+  "rva": 5496504
+ },
+ {
+  "name": "aCharactermelee_1",
+  "rva": 5496584
+ },
+ {
+  "name": "aCharacterarmor",
+  "rva": 5496664
+ },
+ {
+  "name": "aCharacterarmor_0",
+  "rva": 5496744
+ },
+ {
+  "name": "aCharacterarmor_1",
+  "rva": 5496824
+ },
+ {
+  "name": "aCharacterjewel",
+  "rva": 5496904
+ },
+ {
+  "name": "aCharacterjewel_0",
+  "rva": 5496984
+ },
+ {
+  "name": "aCharacterjewel_1",
+  "rva": 5497064
+ },
+ {
+  "name": "aCharactershiel",
+  "rva": 5497152
+ },
+ {
+  "name": "aCharactershiel_0",
+  "rva": 5497232
+ },
+ {
+  "name": "aCharactershiel_1",
+  "rva": 5497312
+ },
+ {
+  "name": "aCharacterhunti",
+  "rva": 5497392
+ },
+ {
+  "name": "aCharacterhunti_0",
+  "rva": 5497472
+ },
+ {
+  "name": "aCharacterhunti_1",
+  "rva": 5497552
+ },
+ {
+  "name": "aCharacterstaff",
+  "rva": 5497640
+ },
+ {
+  "name": "aCharacterstaff_0",
+  "rva": 5497720
+ },
+ {
+  "name": "aCharacterstaff_1",
+  "rva": 5497800
+ },
+ {
+  "name": "aCharacterdefen_2",
+  "rva": 5497880
+ },
+ {
+  "name": "aCharacterenerg",
+  "rva": 5497968
+ },
+ {
+  "name": "aCharacterdodge",
+  "rva": 5498048
+ },
+ {
+  "name": "aCharacterdefle",
+  "rva": 5498104
+ },
+ {
+  "name": "aCharacterlevel",
+  "rva": 5498160
+ },
+ {
+  "name": "aCharacterincre",
+  "rva": 5498224
+ },
+ {
+  "name": "aCharacterlight",
+  "rva": 5498288
+ },
+ {
+  "name": "aCharacterstren_1",
+  "rva": 5498344
+ },
+ {
+  "name": "aCharacterdexte_1",
+  "rva": 5498400
+ },
+ {
+  "name": "aCharacterintel_1",
+  "rva": 5498464
+ },
+ {
+  "name": "aCharacterlifem",
+  "rva": 5498528
+ },
+ {
+  "name": "aCharacterlifem_0",
+  "rva": 5498584
+ },
+ {
+  "name": "aCharactermanam",
+  "rva": 5498648
+ },
+ {
+  "name": "aCharacterlifer_1",
+  "rva": 5498704
+ },
+ {
+  "name": "aCharactermanar_1",
+  "rva": 5498768
+ },
+ {
+  "name": "aCharacterconst_0",
+  "rva": 5498832
+ },
+ {
+  "name": "aCharacterheali",
+  "rva": 5498896
+ },
+ {
+  "name": "aCharacterperce",
+  "rva": 5498960
+ },
+ {
+  "name": "aCharactermanal_1",
+  "rva": 5499032
+ },
+ {
+  "name": "aCharactermanal_2",
+  "rva": 5499112
+ },
+ {
+  "name": "aCharactertotal",
+  "rva": 5499192
+ },
+ {
+  "name": "aCharacterrunsp_0",
+  "rva": 5499272
+ },
+ {
+  "name": "aCharacterattac_0",
+  "rva": 5499336
+ },
+ {
+  "name": "aCharacterspell_0",
+  "rva": 5499392
+ },
+ {
+  "name": "aCharacterrunsp_1",
+  "rva": 5499456
+ },
+ {
+  "name": "aCharacterattac_1",
+  "rva": 5499520
+ },
+ {
+  "name": "aCharacterspell_1",
+  "rva": 5499584
+ },
+ {
+  "name": "aCharacter",
+  "rva": 5501800,
+  "type": "const char[]"
+ },
+ {
+  "name": "aSkillSpawnpett",
+  "rva": 5506816,
+  "type": "const char[]"
+ },
+ {
+  "name": "aSkillSpawnpet",
+  "rva": 5507304,
+  "type": "const char[]"
+ },
+ {
+  "name": "aSkillSpawnques",
+  "rva": 5507344,
+  "type": "const char[]"
+ },
+ {
+  "name": "aSkillSpawnpetm",
+  "rva": 5507368,
+  "type": "const char[]"
+ },
+ {
+  "name": "aSkillSpawnmini",
+  "rva": 5507416,
+  "type": "const char[]"
+ },
+ {
+  "name": "aSkillSpawnmega",
+  "rva": 5508880,
+  "type": "const char[]"
+ },
+ {
+  "name": "aCharacterlevel_0",
+  "rva": 5515776,
+  "type": "const char[]"
+ },
+ {
+  "name": "aCharacterCostA",
+  "rva": 5561264
+ },
+ {
+  "name": "aSpawndeathacto",
+  "rva": 5614928
+ },
+ {
+  "name": "aSpawnmin",
+  "rva": 5616328
+ },
+ {
+  "name": "aSpawnmax",
+  "rva": 5616344
+ },
+ {
+  "name": "aCharactermodif",
+  "rva": 5651888
+ },
+ {
+  "name": "aSpawnminadj",
+  "rva": 5664240
+ },
+ {
+  "name": "aSpawnchampionm_0",
+  "rva": 5664256
+ },
+ {
+  "name": "aSpawnchampionm",
+  "rva": 5664280
+ },
+ {
+  "name": "aSpawnmaxadj",
+  "rva": 5664304
+ },
+ {
+  "name": "aEntityDIsNotLo",
+  "rva": 5664784
+ },
+ {
+  "name": "aAnyEntity",
+  "rva": 5685776
+ },
+ {
+  "name": "aSpawntime",
+  "rva": 5748384
+ },
+ {
+  "name": "aSpawnmode",
+  "rva": 5748432
+ },
+ {
+  "name": "aSpawnradius",
+  "rva": 5748488
+ },
+ {
+  "name": "aSpawnCoords",
+  "rva": 5751000
+ },
+ {
+  "name": "aSpawnIds",
+  "rva": 5751112
+ },
+ {
+  "name": "aCharacterId",
+  "rva": 5754776
+ },
+ {
+  "name": "aCharacterId_0",
+  "rva": 5755088
+ },
+ {
+  "name": "aCharacterId_2",
+  "rva": 5756768
+ },
+ {
+  "name": "aCharacterId_1",
+  "rva": 5756832
+ },
+ {
+  "name": "aCharacterId_4",
+  "rva": 5756920
+ },
+ {
+  "name": "aCharacterId_3",
+  "rva": 5756992
+ },
+ {
+  "name": "aEntityIds_0",
+  "rva": 5758208
+ },
+ {
+  "name": "aEntityIds",
+  "rva": 5758360
+ },
+ {
+  "name": "aEntityId",
+  "rva": 5758656
+ },
+ {
+  "name": "aEntityId_0",
+  "rva": 5758672
+ },
+ {
+  "name": "aEntityId_1",
+  "rva": 5758688
+ },
+ {
+  "name": "aEntityId_2",
+  "rva": 5758704
+ },
+ {
+  "name": "aEntityId_4",
+  "rva": 5758768
+ },
+ {
+  "name": "aEntityId_3",
+  "rva": 5758824
+ },
+ {
+  "name": "aEntityId_6",
+  "rva": 5758896
+ },
+ {
+  "name": "aEntityId_5",
+  "rva": 5758912
+ },
+ {
+  "name": "aEntityId_7",
+  "rva": 5759232
+ },
+ {
+  "name": "aEntityId_8",
+  "rva": 5759288
+ },
+ {
+  "name": "aEntityId_9",
+  "rva": 5759456
+ },
+ {
+  "name": "aEntityId_10",
+  "rva": 5759488
+ },
+ {
+  "name": "aEntityId_14",
+  "rva": 5759504
+ },
+ {
+  "name": "aEntityId_11",
+  "rva": 5759568
+ },
+ {
+  "name": "aEntityId_12",
+  "rva": 5759584
+ },
+ {
+  "name": "aEntityId_13",
+  "rva": 5759616
+ },
+ {
+  "name": "aEntityId_15",
+  "rva": 5760984
+ },
+ {
+  "name": "aEntityId_16",
+  "rva": 5761000
+ },
+ {
+  "name": "aFailedToSpawnP",
+  "rva": 5777176
+ },
+ {
+  "name": "aFailedToSpawnG_0",
+  "rva": 5777856
+ },
+ {
+  "name": "aFailedToSpawnG",
+  "rva": 5777936
+ },
+ {
+  "name": "aActorradius",
+  "rva": 5779000
+ },
+ {
+  "name": "aActorheight",
+  "rva": 5779024
+ },
+ {
+  "name": "aCharacterlevel_1",
+  "rva": 5780096,
+  "type": "const char[]"
+ },
+ {
+  "name": "aSpawnthreshold",
+  "rva": 5781456
+ },
+ {
+  "name": "aSpawnmax_0",
+  "rva": 5786256
+ },
+ {
+  "name": "aSpawnmin_0",
+  "rva": 5786272
+ },
+ {
+  "name": "aSpawnminequati",
+  "rva": 5786408
+ },
+ {
+  "name": "aSpawnmax_1",
+  "rva": 5786528
+ },
+ {
+  "name": "aSpawnmin_1",
+  "rva": 5786544
+ },
+ {
+  "name": "aSpawnmaxequati",
+  "rva": 5786560
+ },
+ {
+  "name": "aSpawnmaxmodifi",
+  "rva": 5786656
+ },
+ {
+  "name": "aSpawnminmodifi",
+  "rva": 5786680
+ },
+ {
+  "name": "aFailedToSpawnP_0",
+  "rva": 5827200
+ },
+ {
+  "name": "aFailedToSpawnP_1",
+  "rva": 5827432
+ },
+ {
+  "name": "aFailedToSpawnP_2",
+  "rva": 5830576
+ },
+ {
+  "name": "aFailedToSpawnP_3",
+  "rva": 5830720
+ },
+ {
+  "name": "aFailedToSpawnP_4",
+  "rva": 5830912
+ },
+ {
+  "name": "aFailedToSpawnP_5",
+  "rva": 5830952
+ },
+ {
+  "name": "aFailedToSpawnP_6",
+  "rva": 5831248
+ },
+ {
+  "name": "aFailedToSpawnP_7",
+  "rva": 5831600
+ },
+ {
+  "name": "aFailedToSpawnP_8",
+  "rva": 5831720
+ },
+ {
+  "name": "aFailedToSpawnP_9",
+  "rva": 5833208
+ },
+ {
+  "name": "aFailedToSpawnP_10",
+  "rva": 5833736
+ },
+ {
+  "name": "aFailedToSpawnP_11",
+  "rva": 5835936
+ },
+ {
+  "name": "aSpawnobjectsdi",
+  "rva": 5840928
+ },
+ {
+  "name": "aSpawnobjectssp",
+  "rva": 5840952
+ },
+ {
+  "name": "aSpawndirection",
+  "rva": 5840976
+ },
+ {
+  "name": "aSpawnobjectsco",
+  "rva": 5840992
+ },
+ {
+  "name": "aFailedToSpawnW",
+  "rva": 5841040
+ },
+ {
+  "name": "aFailedToSpawnP_12",
+  "rva": 5841080
+ },
+ {
+  "name": "aFailedToSpawnP_13",
+  "rva": 5841928
+ },
+ {
+  "name": "aFailedToSpawnP_14",
+  "rva": 5844232
+ },
+ {
+  "name": "aBspawnActorOnD",
+  "rva": 5844552
+ },
+ {
+  "name": "aFailedToSpawnO",
+  "rva": 5844576
+ },
+ {
+  "name": "aFailedToSpawnP_15",
+  "rva": 5847192
+ },
+ {
+  "name": "aBskillSpawnPet",
+  "rva": 5847672
+ },
+ {
+  "name": "aFailedToSpawnP_16",
+  "rva": 5847784
+ },
+ {
+  "name": "aBtargetedSpawn",
+  "rva": 5847816
+ },
+ {
+  "name": "aFailedToSpawnR",
+  "rva": 5849864
+ },
+ {
+  "name": "aActorscaletime",
+  "rva": 5883512
+ },
+ {
+  "name": "aActorscale",
+  "rva": 5883528
+ },
+ {
+  "name": "aSpawnobjectwei",
+  "rva": 5884496
+ },
+ {
+  "name": "aSpawnobjectwei_0",
+  "rva": 5884520
+ },
+ {
+  "name": "aSpawnobjects3",
+  "rva": 5884544
+ },
+ {
+  "name": "aSpawnobjects4",
+  "rva": 5884560
+ },
+ {
+  "name": "aSpawnobjects",
+  "rva": 5884576
+ },
+ {
+  "name": "aSpawnobjects2",
+  "rva": 5884592
+ },
+ {
+  "name": "aSpawnobjectsdi_0",
+  "rva": 5884648
+ },
+ {
+  "name": "aSpawnobjectsdi_1",
+  "rva": 5884680
+ },
+ {
+  "name": "aSpawnobjectsnu",
+  "rva": 5884712
+ },
+ {
+  "name": "aSpawnobjectssp_0",
+  "rva": 5884744
+ },
+ {
+  "name": "aSpawnobjectwei_1",
+  "rva": 5884776
+ },
+ {
+  "name": "aSpawnobjectwei_2",
+  "rva": 5884800
+ },
+ {
+  "name": "aSpawnobjectsti",
+  "rva": 5885768
+ },
+ {
+  "name": "aFailedToSpawnP_17",
+  "rva": 5890016
+ },
+ {
+  "name": "??_7AmbientCharacter@GAME@@6BObject@1@@",
+  "rva": 5906232
+ },
+ {
+  "name": "??_7ControllerBaseCharacter@GAME@@6B@",
+  "rva": 5908944
+ },
+ {
+  "name": "??_7ControllerCharacter@GAME@@6B@",
+  "rva": 5909160
+ },
+ {
+  "name": "??_7Character@GAME@@6BICrowdAgent@CROWD@@@",
+  "rva": 5944880
+ },
+ {
+  "name": "??_7Character@GAME@@6BObject@1@@",
+  "rva": 5944944
+ },
+ {
+  "name": "??_7SpecialCharHandler_IcyCharacter@GAME@@6BSpecialCharHandler@1@@",
+  "rva": 5948968
+ },
+ {
+  "name": "??_7FadeActorDeathHandler@GAME@@6B@",
+  "rva": 5961432
+ },
+ {
+  "name": "??_7SpawnActorDeathHandler@GAME@@6B@",
+  "rva": 5961696
+ },
+ {
+  "name": "??_7ShowCharacterConfigCmd@GAME@@6B@",
+  "rva": 5962400
+ },
+ {
+  "name": "??_7SpawnObjectConfigCmd@GAME@@6B@",
+  "rva": 5962832
+ },
+ {
+  "name": "??_7?$ControllerAIStateT@VControllerAI@GAME@@VCharacter@2@@GAME@@6B@",
+  "rva": 5964576
+ },
+ {
+  "name": "??_7CharacterActionHandler@GAME@@6B@",
+  "rva": 5965752
+ },
+ {
+  "name": "?RecursionLimitValue@CharacterActionHandler@GAME@@2HB",
+  "rva": 5965768
+ },
+ {
+  "name": "aSpawnaction",
+  "rva": 5966256
+ },
+ {
+  "name": "??_7SpawnAction@GAME@@6B@",
+  "rva": 5966272
+ },
+ {
+  "name": "??_7CharacterActionBase@GAME@@6B@",
+  "rva": 5969568
+ },
+ {
+  "name": "??_7DefenseAttributeStore_Character@GAME@@6B@",
+  "rva": 5975400
+ },
+ {
+  "name": "??_7CharacterBio@GAME@@6B@",
+  "rva": 5975528
+ },
+ {
+  "name": "??_7CharacterHookPack@GAME@@6B@",
+  "rva": 5975544
+ },
+ {
+  "name": "??_7SkillSecondary_PetSpawn@GAME@@6B@",
+  "rva": 6020104
+ },
+ {
+  "name": "??_7Skill_TargetedSpawnPet@GAME@@6B@",
+  "rva": 6075448
+ },
+ {
+  "name": "??_7Skill_SpawnQuestPet@GAME@@6B@",
+  "rva": 6077152
+ },
+ {
+  "name": "??_7Skill_SpawnPetMonster@GAME@@6B@",
+  "rva": 6078928
+ },
+ {
+  "name": "??_7Skill_SpawnMegalesiosSpirit@GAME@@6B@",
+  "rva": 6080704
+ },
+ {
+  "name": "??_7Skill_OnDeathSpawnActor@GAME@@6B@",
+  "rva": 6103432
+ },
+ {
+  "name": "??_7Skill_SpawnPetTransmuter@GAME@@6B@",
+  "rva": 6108048
+ },
+ {
+  "name": "??_7Skill_AttackSpellChaosSpawnPet@GAME@@6B@",
+  "rva": 6166984
+ },
+ {
+  "name": "??_7Skill_AttackProjectileSpawnPet@GAME@@6B@",
+  "rva": 6178864
+ },
+ {
+  "name": "??_7Skill_SpawnMiniPet@GAME@@6B@",
+  "rva": 6200960
+ },
+ {
+  "name": "??_7Skill_SpawnPet@GAME@@6B@",
+  "rva": 6202736
+ },
+ {
+  "name": "??_7FixedItemSkill_SpawnMonster@GAME@@6B@",
+  "rva": 6206640
+ },
+ {
+  "name": "??_7?$ControllerAIStateT@VControllerNpcHerder@GAME@@VCharacter@2@@GAME@@6B@",
+  "rva": 6287992
+ },
+ {
+  "name": "??_7ControllerPlayerStateMoveToActorBase@GAME@@6B@",
+  "rva": 6315648
+ },
+ {
+  "name": "??_7?$FilterFunction@VEntity@GAME@@@GAME@@6B@",
+  "rva": 6429152
+ },
+ {
+  "name": "??_7FilterMountedCharacterAction@GAME@@6B@",
+  "rva": 6429160
+ },
+ {
+  "name": "??_7FilterGetPlayerSpawnPoint@GAME@@6B@",
+  "rva": 6429176
+ },
+ {
+  "name": "??_7FixedActor@GAME@@6BObject@1@@",
+  "rva": 6429184
+ },
+ {
+  "name": "??_7GMIActor_Icy@GAME@@6B@",
+  "rva": 6451664
+ },
+ {
+  "name": "??_7GMIActor_Icy@GAME@@6BObject@1@@",
+  "rva": 6451744
+ },
+ {
+  "name": "??_7GMIActor@GAME@@6B@",
+  "rva": 6452696
+ },
+ {
+  "name": "??_7GMIActor@GAME@@6BObject@1@@",
+  "rva": 6452712
+ },
+ {
+  "name": "??_7PlayerSpawnPoint@GAME@@6BObject@1@@",
+  "rva": 6566008
+ },
+ {
+  "name": "??_7SkillServices_Character@GAME@@6B@",
+  "rva": 6640208
+ },
+ {
+  "name": "a0skillSpawnmeg",
+  "rva": 7826287
+ },
+ {
+  "name": "a0skillSpawnmeg_0",
+  "rva": 7826339
+ },
+ {
+  "name": "a0skillSpawnmin",
+  "rva": 7826384
+ },
+ {
+  "name": "a0skillSpawnmin_0",
+  "rva": 7826427
+ },
+ {
+  "name": "a0skillSpawnpet",
+  "rva": 7826463
+ },
+ {
+  "name": "a0skillSpawnpet_0",
+  "rva": 7826502
+ },
+ {
+  "name": "a0skillSpawnpet_1",
+  "rva": 7826534
+ },
+ {
+  "name": "a0skillSpawnpet_2",
+  "rva": 7826580
+ },
+ {
+  "name": "a0skillSpawnpet_3",
+  "rva": 7826619
+ },
+ {
+  "name": "a0skillSpawnpet_4",
+  "rva": 7826668
+ },
+ {
+  "name": "a0skillSpawnque",
+  "rva": 7826710
+ },
+ {
+  "name": "a0skillSpawnque_0",
+  "rva": 7826754
+ },
+ {
+  "name": "a1skillSpawnmeg",
+  "rva": 7890489
+ },
+ {
+  "name": "a1skillSpawnmin",
+  "rva": 7890534
+ },
+ {
+  "name": "a1skillSpawnpet",
+  "rva": 7890570
+ },
+ {
+  "name": "a1skillSpawnpet_0",
+  "rva": 7890602
+ },
+ {
+  "name": "a1skillSpawnpet_1",
+  "rva": 7890641
+ },
+ {
+  "name": "a1skillSpawnque",
+  "rva": 7890683
+ },
+ {
+  "name": "a4skillSpawnmeg",
+  "rva": 7984835
+ },
+ {
+  "name": "a4skillSpawnmin",
+  "rva": 7984893
+ },
+ {
+  "name": "a4skillSpawnpet",
+  "rva": 7984942
+ },
+ {
+  "name": "a4skillSpawnpet_0",
+  "rva": 7984987
+ },
+ {
+  "name": "a4skillSpawnpet_1",
+  "rva": 7985039
+ },
+ {
+  "name": "a4skillSpawnque",
+  "rva": 7985094
+ },
+ {
+  "name": "a7skillSpawnmeg",
+  "rva": 8057783
+ },
+ {
+  "name": "a7skillSpawnmin",
+  "rva": 8057825
+ },
+ {
+  "name": "a7skillSpawnpet",
+  "rva": 8057858
+ },
+ {
+  "name": "a7skillSpawnpet_0",
+  "rva": 8057887
+ },
+ {
+  "name": "a7skillSpawnpet_1",
+  "rva": 8057923
+ },
+ {
+  "name": "a7skillSpawnque",
+  "rva": 8057962
+ },
+ {
+  "name": "aCharacterexper",
+  "rva": 8168607
+ },
+ {
+  "name": "aCharacterhandl",
+  "rva": 8168663
+ },
+ {
+  "name": "aCharacterhasdi",
+  "rva": 8168726
+ },
+ {
+  "name": "aCharacterhasdi_0",
+  "rva": 8168768
+ },
+ {
+  "name": "aCharacterhasdi_1",
+  "rva": 8168825
+ },
+ {
+  "name": "aCharacterisdea",
+  "rva": 8168865
+ },
+ {
+  "name": "aCharacterisdea_0",
+  "rva": 8168951
+ },
+ {
+  "name": "aCharacterisdea_1",
+  "rva": 8169042
+ },
+ {
+  "name": "aCharacterisdea_2",
+  "rva": 8169137
+ },
+ {
+  "name": "aCharacterisdea_3",
+  "rva": 8169229
+ },
+ {
+  "name": "aCharacterisdea_4",
+  "rva": 8169318
+ },
+ {
+  "name": "aCharacterisdea_5",
+  "rva": 8169413
+ },
+ {
+  "name": "aCharacterisdea_6",
+  "rva": 8169509
+ },
+ {
+  "name": "aCharacterisdea_7",
+  "rva": 8169591
+ },
+ {
+  "name": "aCharacterisdea_8",
+  "rva": 8169688
+ },
+ {
+  "name": "aCharacterisdea_9",
+  "rva": 8169779
+ },
+ {
+  "name": "aCharacterisdea_10",
+  "rva": 8169872
+ },
+ {
+  "name": "aCharacterisdea_11",
+  "rva": 8169959
+ },
+ {
+  "name": "aCharacterisdea_12",
+  "rva": 8170047
+ },
+ {
+  "name": "aCharacterisdea_13",
+  "rva": 8170142
+ },
+ {
+  "name": "aCharacterisdea_14",
+  "rva": 8170241
+ },
+ {
+  "name": "aCharacterisdea_15",
+  "rva": 8170333
+ },
+ {
+  "name": "aCharacterisdea_16",
+  "rva": 8170428
+ },
+ {
+  "name": "aCharacterisdea_17",
+  "rva": 8170472
+ },
+ {
+  "name": "aCharacterisdea_18",
+  "rva": 8170520
+ },
+ {
+  "name": "aCharacterisdea_19",
+  "rva": 8170568
+ },
+ {
+  "name": "aCharacterisdea_20",
+  "rva": 8170626
+ },
+ {
+  "name": "aCharacterisdea_21",
+  "rva": 8170689
+ },
+ {
+  "name": "aCharacterisdyi",
+  "rva": 8170737
+ },
+ {
+  "name": "aCharacterisdyi_0",
+  "rva": 8170824
+ },
+ {
+  "name": "aCharacterisdyi_1",
+  "rva": 8170916
+ },
+ {
+  "name": "aCharacterisdyi_2",
+  "rva": 8171012
+ },
+ {
+  "name": "aCharacterisdyi_3",
+  "rva": 8171105
+ },
+ {
+  "name": "aCharacterisdyi_4",
+  "rva": 8171195
+ },
+ {
+  "name": "aCharacterisdyi_5",
+  "rva": 8171291
+ },
+ {
+  "name": "aCharacterisdyi_6",
+  "rva": 8171388
+ },
+ {
+  "name": "aCharacterisdyi_7",
+  "rva": 8171471
+ },
+ {
+  "name": "aCharacterisdyi_8",
+  "rva": 8171569
+ },
+ {
+  "name": "aCharacterisdyi_9",
+  "rva": 8171661
+ },
+ {
+  "name": "aCharacterisdyi_10",
+  "rva": 8171755
+ },
+ {
+  "name": "aCharacterisdyi_11",
+  "rva": 8171843
+ },
+ {
+  "name": "aCharacterisdyi_12",
+  "rva": 8171932
+ },
+ {
+  "name": "aCharacterisdyi_13",
+  "rva": 8172028
+ },
+ {
+  "name": "aCharacterisdyi_14",
+  "rva": 8172128
+ },
+ {
+  "name": "aCharacterisdyi_15",
+  "rva": 8172221
+ },
+ {
+  "name": "aCharacterisdyi_16",
+  "rva": 8172317
+ },
+ {
+  "name": "aCharacterisdyi_17",
+  "rva": 8172359
+ },
+ {
+  "name": "aCharacterisdyi_18",
+  "rva": 8172404
+ },
+ {
+  "name": "aCharacterisdyi_19",
+  "rva": 8172453
+ },
+ {
+  "name": "aCharacterisdyi_20",
+  "rva": 8172502
+ },
+ {
+  "name": "aCharacterisdyi_21",
+  "rva": 8172561
+ },
+ {
+  "name": "aCharacterisdyi_22",
+  "rva": 8172625
+ },
+ {
+  "name": "aCharacterisdyi_23",
+  "rva": 8172674
+ },
+ {
+  "name": "aCharacterisdyi_24",
+  "rva": 8172714
+ },
+ {
+  "name": "aCharacterisdyi_25",
+  "rva": 8172754
+ },
+ {
+  "name": "aCharacterstopC",
+  "rva": 8172793
+ },
+ {
+  "name": "aExecuteSpawnac",
+  "rva": 8337889
+ },
+ {
+  "name": "aExecuteSpawnac_0",
+  "rva": 8337924
+ },
+ {
+  "name": "aExecuteSpawnmy",
+  "rva": 8337972
+ },
+ {
+  "name": "aExecuteSpawnob",
+  "rva": 8338022
+ },
+ {
+  "name": "aFinishSpawnact",
+  "rva": 8352558
+ },
+ {
+  "name": "aIsgodCharacter",
+  "rva": 8788741
+ },
+ {
+  "name": "aLoadCharacterG",
+  "rva": 8818203
+ },
+ {
+  "name": "aLoadCharacterb",
+  "rva": 8818249
+ },
+ {
+  "name": "aLoadSkillSpawn",
+  "rva": 8827767
+ },
+ {
+  "name": "aLoadSkillSpawn_0",
+  "rva": 8827831
+ },
+ {
+  "name": "aPreloadSpawnac",
+  "rva": 8919840
+ },
+ {
+  "name": "aPreloadSpawnmy",
+  "rva": 8919886
+ },
+ {
+  "name": "aSerializeSpawn",
+  "rva": 9093530
+ },
+ {
+  "name": "aSpawnSetpieceG",
+  "rva": 9154787
+ },
+ {
+  "name": "aSpawnSetpieceG_0",
+  "rva": 9154850
+ },
+ {
+  "name": "aSpawnactionScr",
+  "rva": 9154896
+ },
+ {
+  "name": "aSpawnactorSkil",
+  "rva": 9154991
+ },
+ {
+  "name": "aSpawnactorSpaw",
+  "rva": 9155077
+ },
+ {
+  "name": "aSpawncondition",
+  "rva": 9155126
+ },
+ {
+  "name": "aSpawnpetSkills",
+  "rva": 9155230
+ },
+ {
+  "name": "aSpawnpetSkillA",
+  "rva": 9155314
+ },
+ {
+  "name": "aSpawnpetSkillA_0",
+  "rva": 9155405
+ },
+ {
+  "name": "aSpawnpetSkillA_1",
+  "rva": 9155501
+ },
+ {
+  "name": "aSpawnpetSkillS",
+  "rva": 9155592
+ },
+ {
+  "name": "aSpawnpetSkillS_0",
+  "rva": 9155665
+ },
+ {
+  "name": "aSpawnpetSkillT",
+  "rva": 9155743
+ },
+ {
+  "name": "aSpawnquestpets",
+  "rva": 9155826
+ },
+ {
+  "name": "aSpawnquestpets_0",
+  "rva": 9155872
+ },
+ {
+  "name": "aSpawnwallSkill",
+  "rva": 9155923
+ },
+ {
+  "name": "aStopCharactera",
+  "rva": 9161377
+ },
+ {
+  "name": "aStopCharacterm",
+  "rva": 9161420
+ },
+ {
+  "name": "aTostringSpawna",
+  "rva": 9190526
+ },
+ {
+  "name": "aUpdateSpawnact",
+  "rva": 9204338
+ },
+ {
+  "name": "?classInfo@FixedItemSkill_SpawnMonster@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9341824
+ },
+ {
+  "name": "?classInfo@GMIActor_Icy@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9342160
+ },
+ {
+  "name": "?classInfo@PlayerSpawnPoint@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9344464
+ },
+ {
+  "name": "?classInfo@Skill_AttackProjectileSpawnPet@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9346576
+ },
+ {
+  "name": "?classInfo@Skill_AttackSpellChaosSpawnPet@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9347104
+ },
+ {
+  "name": "?classInfo@Skill_SpawnPetTransmuter@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9348976
+ },
+ {
+  "name": "?classInfo@Skill_OnDeathSpawnActor@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9349072
+ },
+ {
+  "name": "?classInfo@Skill_SpawnPet@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9349840
+ },
+ {
+  "name": "?classInfo@Skill_SpawnPetMonster@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9349888
+ },
+ {
+  "name": "?classInfo@Skill_SpawnQuestPet@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9349936
+ },
+ {
+  "name": "?classInfo@Skill_SpawnMiniPet@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9349984
+ },
+ {
+  "name": "?classInfo@Skill_TargetedSpawnPet@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9350032
+ },
+ {
+  "name": "?classInfo@SkillSecondary_PetSpawn@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9351856
+ },
+ {
+  "name": "?classInfo@Skill_SpawnMegalesiosSpirit@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9352432
+ },
+ {
+  "name": "?classInfo@FixedActor@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9354256
+ },
+ {
+  "name": "?classInfo@AmbientCharacter@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9356560
+ },
+ {
+  "name": "?classInfo@ControllerCharacter@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9356704
+ },
+ {
+  "name": "?classInfo@ControllerBaseCharacter@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9356752
+ },
+ {
+  "name": "?classInfo@Character@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9357184
+ }
+]

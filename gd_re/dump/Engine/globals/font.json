@@ -1,0 +1,131 @@
+[
+ {
+  "name": "CreateFontIndirectA",
+  "rva": 3133648,
+  "type": "HFONT (__stdcall *)(const LOGFONTA *lplf)"
+ },
+ {
+  "name": "AddFontMemResourceEx",
+  "rva": 3133752,
+  "type": "HANDLE (__stdcall *)(PVOID pFileView, DWORD cjSize, PVOID pvResrved, DWORD *pNumFonts)"
+ },
+ {
+  "name": "aFontSize1FaceA",
+  "rva": 3186216,
+  "type": "const char[]"
+ },
+ {
+  "name": "aFontColor00000",
+  "rva": 3187472
+ },
+ {
+  "name": "aFontColor00000_0",
+  "rva": 3187512
+ },
+ {
+  "name": "aBFontColorFf00",
+  "rva": 3187552
+ },
+ {
+  "name": "aFontColor4400c",
+  "rva": 3187600
+ },
+ {
+  "name": "aFontColor0000f",
+  "rva": 3187640
+ },
+ {
+  "name": "aFontColor00fff",
+  "rva": 3187680
+ },
+ {
+  "name": "aFontColor00dd0",
+  "rva": 3187720
+ },
+ {
+  "name": "aFonts",
+  "rva": 3195852
+ },
+ {
+  "name": "aFonts_0",
+  "rva": 3195956,
+  "type": "const char[]"
+ },
+ {
+  "name": "aFontresourcema",
+  "rva": 3196376
+ },
+ {
+  "name": "aFontsJuraFnt",
+  "rva": 3196480
+ },
+ {
+  "name": "aFontFileSHasAn_0",
+  "rva": 3203416
+ },
+ {
+  "name": "aFontFileSHasAn",
+  "rva": 3203504
+ },
+ {
+  "name": "aFontFileSHasAn_1",
+  "rva": 3203544
+ },
+ {
+  "name": "aFonts_1",
+  "rva": 3230824,
+  "type": "const char[]"
+ },
+ {
+  "name": "aFontname",
+  "rva": 3272392
+ },
+ {
+  "name": "aFontsize",
+  "rva": 3272424
+ },
+ {
+  "name": "aFontsJuraFnt_0",
+  "rva": 3272456
+ },
+ {
+  "name": "aFontcolor1R",
+  "rva": 3272472
+ },
+ {
+  "name": "aFontattribbold",
+  "rva": 3272488
+ },
+ {
+  "name": "aFontcolor1B",
+  "rva": 3272504
+ },
+ {
+  "name": "aFontcolor1G",
+  "rva": 3272520
+ },
+ {
+  "name": "aFontcolor0G",
+  "rva": 3272536
+ },
+ {
+  "name": "aFontcolor0R",
+  "rva": 3272552
+ },
+ {
+  "name": "aFontcolor0B",
+  "rva": 3272592
+ },
+ {
+  "name": "aFontattribital",
+  "rva": 3272632
+ },
+ {
+  "name": "?styleMap@StyleManager@GAME@@0V?$hash_map@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAUFontStyle@GAME@@U?$hash@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@mem@@A",
+  "rva": 4302864
+ },
+ {
+  "name": "?unscaledStyleMap@StyleManager@GAME@@0V?$hash_map@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAUFontStyle@GAME@@U?$hash@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@mem@@A",
+  "rva": 4302928
+ }
+]

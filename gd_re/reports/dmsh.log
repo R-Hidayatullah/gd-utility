@@ -1,0 +1,39 @@
+
+  bytes   pages size description
+--------- ----- ---- --------------------------------------------
+ 26394624  3222 8192 allocating memory for b-tree...
+ 17743872  2166 8192 allocating memory for virtual array...
+   262144    32 8192 allocating memory for name pointers...
+-----------------------------------------------------------------
+ 44400640            total memory allocated
+
+Loading processor module C:\Program Files\IDA Professional 9.0\procs\pc64.dll for metapc...Initializing processor module metapc...OK
+Loading type libraries...
+Autoanalysis subsystem has been initialized.
+Database for file 'Engine.dll' has been loaded.
+Hex-Rays Decompiler plugin has been loaded (v9.0.0.240807)
+  License: 00-0000-0000-00  (0 user)
+  The hotkeys are F5: decompile, Ctrl-F5: decompile all.
+
+  Please check the Edit/Plugins menu for more information.
+Hex-rays version 9.0.0.240807 has been detected, gooMBA plugin ready to use
+[MCP] Plugin loaded (idalib mode, server managed externally)
+The decompiler assumes that the segment '.rdata' is read-only because of its NAME.
+All data references to the segment will be replaced by constant values.
+This may lead to drastic changes in the decompiler output.
+If the segment is not read-only, please change the segment NAME.
+
+In general, the decompiler checks the segment permissions, class, and name
+to determine if it is read-only.
+ -> OK
+The decompiler assumes that the segment '.idata' is read-only because of its NAME.
+All data references to the segment will be replaced by constant values.
+This may lead to drastic changes in the decompiler output.
+If the segment is not read-only, please change the segment NAME.
+
+In general, the decompiler checks the segment permissions, class, and name
+to determine if it is read-only.
+ -> OK
+[decomp] 6 functions -> C:\Users\Ridwan Hidayatullah\Documents\GDDev\gd_re\scripts\..\reports\decomp_Engine.c
+Flushing buffers, please wait...ok
+Unloading IDP module C:\Program Files\IDA Professional 9.0\procs\pc64.dll...

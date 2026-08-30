@@ -1,0 +1,28 @@
+[
+ {
+  "lvars": [],
+  "name": "s_baseTexture",
+  "rva": 121408,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "s_connectionInactiveTexture",
+  "rva": 1435712,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 48
+   },
+   {
+    "name": "Buffer",
+    "off": 256
+   }
+  ]
+ }
+]

@@ -1,0 +1,178 @@
+[
+ {
+  "name": "aProfileXml",
+  "rva": 3187296
+ },
+ {
+  "name": "aNoCloudSaveSup",
+  "rva": 3188128
+ },
+ {
+  "name": "aNoCloudSaveSup_0",
+  "rva": 3188208
+ },
+ {
+  "name": "aSavemanagerFai",
+  "rva": 3215760
+ },
+ {
+  "name": "aSavemanagerWro",
+  "rva": 3215808
+ },
+ {
+  "name": "aSavemanagerDow",
+  "rva": 3215872
+ },
+ {
+  "name": "aSavemanagerAdd",
+  "rva": 3215896
+ },
+ {
+  "name": "aSavemanagerAdd_0",
+  "rva": 3215952
+ },
+ {
+  "name": "aSavemanager",
+  "rva": 3215976
+ },
+ {
+  "name": "aSavemanagerDow_0",
+  "rva": 3215992
+ },
+ {
+  "name": "aProfile",
+  "rva": 3260408
+ },
+ {
+  "name": "aProfile_0",
+  "rva": 3260504
+ },
+ {
+  "name": "aTrackerSave",
+  "rva": 3281672
+ },
+ {
+  "name": "aAddjobSavemana",
+  "rva": 3952788
+ },
+ {
+  "name": "aDirectreadSave",
+  "rva": 3988171
+ },
+ {
+  "name": "aEnableProfileG",
+  "rva": 3994838
+ },
+ {
+  "name": "aSaveEffectdata",
+  "rva": 4170070
+ },
+ {
+  "name": "aSaveImpassable",
+  "rva": 4170334
+ },
+ {
+  "name": "aSaveInstancegr",
+  "rva": 4170388
+ },
+ {
+  "name": "aSaveInstancegr_0",
+  "rva": 4170448
+ },
+ {
+  "name": "aSaveOptionsGam",
+  "rva": 4170548
+ },
+ {
+  "name": "aSaveTrackerGam",
+  "rva": 4170893
+ },
+ {
+  "name": "aSaveWaterGameQ",
+  "rva": 4170987
+ },
+ {
+  "name": "aSaveWaterlayer",
+  "rva": 4171032
+ },
+ {
+  "name": "aSaveWaterpathG",
+  "rva": 4171082
+ },
+ {
+  "name": "aSaveWatertypeG",
+  "rva": 4171131
+ },
+ {
+  "name": "aSaveWaterwaves",
+  "rva": 4171180
+ },
+ {
+  "name": "aSaveregionicon",
+  "rva": 4171259
+ },
+ {
+  "name": "aSaverendersurf",
+  "rva": 4171322
+ },
+ {
+  "name": "aSaveruntimefor",
+  "rva": 4171416
+ },
+ {
+  "name": "aSavescreenshot",
+  "rva": 4171476
+ },
+ {
+  "name": "aSavescreenshot_0",
+  "rva": 4171539
+ },
+ {
+  "name": "aSavestateEntit",
+  "rva": 4171660
+ },
+ {
+  "name": "aSavestateGraph",
+  "rva": 4171711
+ },
+ {
+  "name": "aSavetomapWater",
+  "rva": 4171827
+ },
+ {
+  "name": "aSerializeChara",
+  "rva": 4174645
+ },
+ {
+  "name": "aSerializeLoadt",
+  "rva": 4174717
+ },
+ {
+  "name": "aSerializeLoadt_0",
+  "rva": 4174764
+ },
+ {
+  "name": "aSerializeNetpa",
+  "rva": 4174817
+ },
+ {
+  "name": "aSerializeSeria",
+  "rva": 4174863
+ },
+ {
+  "name": "aSetenabledSave",
+  "rva": 4183231
+ },
+ {
+  "name": "aLz4Savedict",
+  "rva": 4240193
+ },
+ {
+  "name": "aIttAvSavea",
+  "rva": 4261552
+ },
+ {
+  "name": "aIttAvSavew",
+  "rva": 4261568
+ }
+]

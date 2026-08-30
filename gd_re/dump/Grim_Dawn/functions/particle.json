@@ -1,0 +1,33 @@
+[
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?FadeIn@PieOmatic@GAME@@QEAAXXZ",
+  "name": "w_PieOmatic_FadeIn",
+  "rva": 561776
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?FadeIn@PieOmatic@GAME@@QEAAXXZ",
+  "name": "w_PieOmatic_FadeIn_2",
+  "rva": 561872
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?FadeIn@PieOmatic@GAME@@QEAAXXZ",
+  "name": "w_PieOmatic_FadeIn_3",
+  "rva": 561968
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?FadeIn@PieOmatic@GAME@@QEAAXXZ",
+  "name": "w_PieOmatic_FadeIn_4",
+  "rva": 562064
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!??1ColorPulse@GAME@@UEAA@XZ",
+  "name": "w_ColorPulse_ColorPulse",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 636880
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'pointsRemainingColorPulse'",
+  "name": "s_pointsRemainingColorPulse",
+  "rva": 1463888
+ }
+]

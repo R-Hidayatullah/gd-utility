@@ -1,0 +1,13 @@
+[
+ {
+  "lvars": [],
+  "name": "?PhysicsSetup@WaterLayer@GAME@@UEAA_NPEAVPhysicsSystem2@2@@Z",
+  "rva": 2048800,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 104
+   }
+  ]
+ }
+]

@@ -1,0 +1,150 @@
+Possible file format: MS-DOS executable (EXE) (C:\Program Files\IDA Professional 9.0\loaders\dos64.dll)
+Possible file format: Portable executable for AMD64 (PE) (C:\Program Files\IDA Professional 9.0\loaders\pe64.dll)
+
+  bytes   pages size description
+--------- ----- ---- --------------------------------------------
+ 17801216  2173 8192 allocating memory for b-tree...
+ 17801216  2173 8192 allocating memory for virtual array...
+   262144    32 8192 allocating memory for name pointers...
+-----------------------------------------------------------------
+ 35864576            total memory allocated
+
+Loading file 'C:\Users\Ridwan Hidayatullah\Documents\GDDev\bin\Engine.dll' into database...
+Detected file format: Portable executable for AMD64 (PE)
+Loading processor module C:\Program Files\IDA Professional 9.0\procs\pc64.dll for metapc...Initializing processor module metapc...OK
+Autoanalysis subsystem has been initialized.
+  0. Creating a new segment  (0000000180001000-00000001802FD000) ... ... OK
+  1. Creating a new segment  (00000001802FD000-000000018040F000) ... ... OK
+  2. Creating a new segment  (000000018040F000-000000018041C000) ... ... OK
+  3. Creating a new segment  (000000018041C000-0000000180440000) ... ... OK
+  4. Creating a new segment  (0000000180440000-0000000180441000) ... ... OK
+  5. Creating a new segment  (0000000180441000-0000000180442000) ... ... OK
+  6. Creating a new segment  (0000000180442000-0000000180443000) ... ... OK
+Reading exports directory...
+Reading imports directory...
+Reading exception directory (.pdata)...
+Parsing .pdata and creating 12027 functions...
+Applying fixups...
+  7. Creating a new segment  (00000001802FDDC8-000000018040F000) ... ... OK
+File c:\windows\system32\ws2_32.dll is used for module WS2_32...
+PDB: using PDBIDA provider
+PDB: downloading http://msdl.microsoft.com/download/symbols/Engine.pdb/C52BFA935C0A4B44BD99928198829A3B2/Engine.pdb => C:\Users\RIDWAN~1\AppData\Local\Temp\ida\Engine.pdb\C52BFA935C0A4B44BD99928198829A3B2\Engine.pdb
+Could not find PDB file 'Engine.pdb'.
+Please check _NT_SYMBOL_PATH
+C:\Users\Ridwan Hidayatullah\Documents\GDDev\bin\Engine.dll: failed to load pdb info.
+
+Do you want to browse for the pdb file on disk? -> ~Y~es
+Syntax error near: <END>
+Plan  FLIRT signature: Microsoft VisualC v7/14 64bit runtime
+autoload.cfg: vc64rtf.sig autoloads mssdk64_win7.til
+Type library 'mssdk64_win7' loaded. Applying types...
+Types applied to 323 names.
+Plan  FLIRT signature: Microsoft VisualC v14 64bit runtime
+Plan  FLIRT signature: Microsoft VisualC 64bit universal runtime
+main() function at 1802D879C, named "DllMain"
+Plan  FLIRT signature: SEH for vc64 7-14
+Marking typical code sequences...
+Flushing buffers, please wait...ok
+File 'C:\Users\Ridwan Hidayatullah\Documents\GDDev\bin\Engine.dll' has been successfully loaded into the database.
+Hex-Rays Decompiler plugin has been loaded (v9.0.0.240807)
+  License: 00-0000-0000-00  (0 user)
+  The hotkeys are F5: decompile, Ctrl-F5: decompile all.
+
+  Please check the Edit/Plugins menu for more information.
+Hex-rays version 9.0.0.240807 has been detected, gooMBA plugin ready to use
+[MCP] Plugin loaded (idalib mode, server managed externally)
+IDA is analysing the input file...
+You may start to explore the input file right now.
+Using FLIRT signature: Microsoft VisualC v7/14 64bit runtime
+Using FLIRT signature: Microsoft VisualC v14 64bit runtime
+Using FLIRT signature: Microsoft VisualC 64bit universal runtime
+Using FLIRT signature: SEH for vc64 7-14
+Propagating type information...
+18000DAC0: propagate_stkargs: function is already typed
+1800386B0: propagate_stkargs: function is already typed
+18004A650: propagate_stkargs: function is already typed
+180198390: propagate_stkargs: function is already typed
+18028BCD0: propagate_stkargs: function is already typed
+18000E520: propagate_stkargs: function is already typed
+18004A580: propagate_stkargs: function is already typed
+18004AB20: propagate_stkargs: function is already typed
+180084370: propagate_stkargs: function is already typed
+18008DE80: propagate_stkargs: function is already typed
+1800931C0: propagate_stkargs: function is already typed
+18009B6F0: propagate_stkargs: function is already typed
+1800D5420: propagate_stkargs: function is already typed
+1800EC1B0: propagate_stkargs: function is already typed
+1800F6480: propagate_stkargs: function is already typed
+18011C2B0: propagate_stkargs: function is already typed
+180128020: propagate_stkargs: function is already typed
+180163E60: propagate_stkargs: function is already typed
+180166270: propagate_stkargs: function is already typed
+180166A70: propagate_stkargs: function is already typed
+1801827E0: propagate_stkargs: function is already typed
+1801983C0: propagate_stkargs: function is already typed
+1801C7DE0: propagate_stkargs: function is already typed
+1801CD240: propagate_stkargs: function is already typed
+1801D0620: propagate_stkargs: function is already typed
+1801D6410: propagate_stkargs: function is already typed
+180221000: propagate_stkargs: function is already typed
+180013E20: propagate_stkargs: function is already typed
+180065320: propagate_stkargs: function is already typed
+180070C60: propagate_stkargs: function is already typed
+180090670: propagate_stkargs: function is already typed
+1800AF5D0: propagate_stkargs: function is already typed
+180102170: propagate_stkargs: function is already typed
+18013A9D0: propagate_stkargs: function is already typed
+18013DA60: propagate_stkargs: function is already typed
+18016F360: propagate_stkargs: function is already typed
+1801B7B70: propagate_stkargs: function is already typed
+18003ABA0: propagate_stkargs: function is already typed
+1800E6560: propagate_stkargs: function is already typed
+1801B13E0: propagate_stkargs: function is already typed
+1801BAED0: propagate_stkargs: function is already typed
+18020CC20: propagate_stkargs: function is already typed
+1800B1500: propagate_stkargs: function is already typed
+1801DE730: propagate_stkargs: function is already typed
+1800B3380: propagate_stkargs: function is already typed
+18007BD00: propagate_stkargs: function is already typed
+18010F610: propagate_stkargs: function is already typed
+180134720: propagate_stkargs: function is already typed
+1801350D0: propagate_stkargs: function is already typed
+180138220: propagate_stkargs: function is already typed
+180139620: propagate_stkargs: function is already typed
+1801B0B00: propagate_stkargs: function is already typed
+1801E3190: propagate_stkargs: function is already typed
+1802019A0: propagate_stkargs: function is already typed
+180026FD0: propagate_stkargs: function is already typed
+18003DFE0: propagate_stkargs: function is already typed
+180046320: propagate_stkargs: function is already typed
+1800496E0: propagate_stkargs: function is already typed
+180057CA0: propagate_stkargs: function is already typed
+1800891B0: propagate_stkargs: function is already typed
+18015C6E0: propagate_stkargs: function is already typed
+1800DE0C0: propagate_stkargs: function is already typed
+18000CE80: propagate_stkargs: function is already typed
+18005B0F0: propagate_stkargs: function is already typed
+180063040: propagate_stkargs: function is already typed
+180067B70: propagate_stkargs: function is already typed
+180072110: propagate_stkargs: function is already typed
+1800C06F0: propagate_stkargs: function is already typed
+180113A00: propagate_stkargs: function is already typed
+18011A860: propagate_stkargs: function is already typed
+180128250: propagate_stkargs: function is already typed
+180129900: propagate_stkargs: function is already typed
+18012A150: propagate_stkargs: function is already typed
+180159190: propagate_stkargs: function is already typed
+18018FE70: propagate_stkargs: function is already typed
+1801BB820: propagate_stkargs: function is already typed
+1801F1F80: propagate_stkargs: function is already typed
+1801F4A30: propagate_stkargs: function is already typed
+1801F4B80: propagate_stkargs: function is already typed
+180200C60: propagate_stkargs: function is already typed
+180201F20: propagate_stkargs: function is already typed
+Function argument information has been propagated
+lumina: getaddrinfo: No such host is known. 
+The initial autoanalysis has been finished.
+[gd_re] pinned ida_mcp port -> 13338
+Flushing buffers, please wait...ok
+Flushing buffers, please wait...ok
+Unloading IDP module C:\Program Files\IDA Professional 9.0\procs\pc64.dll...

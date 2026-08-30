@@ -1,0 +1,66 @@
+[
+ {
+  "name": "?EnqueueResource@ResourceLoader@GAME@@QEAAXPEBVResource@2@W4ResourcePriority@2@_N2@Z",
+  "rva": 5284904
+ },
+ {
+  "name": "?GetResourceLoader@Engine@GAME@@QEAAPEAVResourceLoader@2@XZ",
+  "rva": 5284912
+ },
+ {
+  "name": "?GetConversationResourceManager@Engine@GAME@@QEAAPEAV?$ResourceManager@VConversationResource@GAME@@@2@XZ",
+  "rva": 5288152
+ },
+ {
+  "name": "?UnloadResource@BaseResourceManager@GAME@@QEAAXPEBVResource@2@@Z",
+  "rva": 5288160
+ },
+ {
+  "name": "??0IOStreamWrite@GAME@@QEAA@PEBDW4IOStreamType@IOStream@1@H@Z",
+  "rva": 5289960
+ },
+ {
+  "name": "??1IOStreamWrite@GAME@@UEAA@XZ",
+  "rva": 5289968
+ },
+ {
+  "name": "?IsValid@IOStreamWrite@GAME@@UEBA_NXZ",
+  "rva": 5289976
+ },
+ {
+  "name": "?GetFileLength@IOStreamWrite@GAME@@QEBAIXZ",
+  "rva": 5289984
+ },
+ {
+  "name": "?GetFileBuffer@IOStreamWrite@GAME@@QEBAPEBDXZ",
+  "rva": 5289992
+ },
+ {
+  "name": "?Shutdown@IOStreamWrite@GAME@@UEAA_NXZ",
+  "rva": 5290000
+ },
+ {
+  "name": "??0IOStreamRead@GAME@@QEAA@PEBXI@Z",
+  "rva": 5290032
+ },
+ {
+  "name": "??1IOStreamRead@GAME@@UEAA@XZ",
+  "rva": 5290040
+ },
+ {
+  "name": "?IsValid@IOStreamRead@GAME@@UEBA_NXZ",
+  "rva": 5290048
+ },
+ {
+  "name": "?Shutdown@IOStreamRead@GAME@@UEAA_NXZ",
+  "rva": 5290056
+ },
+ {
+  "name": "??0RegionLoader@GAME@@QEAA@PEAVResourceLoader@1@AEBV?$vector@PEAVRegion@GAME@@@mem@@_N@Z",
+  "rva": 5291712
+ },
+ {
+  "name": "?GetFileSystem@Engine@GAME@@QEAAPEAVFileSystem@2@XZ",
+  "rva": 5292136
+ }
+]

@@ -1,0 +1,13 @@
+[
+ {
+  "lvars": [],
+  "name": "s_greatestDamageInflicted",
+  "rva": 1261520,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 80
+   }
+  ]
+ }
+]

@@ -1,0 +1,8 @@
+[
+ {
+  "demangled": "protected: void GAME::GameEngine::InitializeActionMatrix(void)",
+  "name": "?InitializeActionMatrix@GameEngine@GAME@@IEAAXXZ",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2415696
+ }
+]

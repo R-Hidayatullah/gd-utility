@@ -1,0 +1,197 @@
+[
+ {
+  "lvars": [],
+  "name": "?SaveState@BindingInteractable@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 229744,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@Ormenos@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1190688,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@Destructible@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 1901744,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@DynamicTeleporter@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 2015552,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SerializeToString@FactionPack@GAME@@QEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2145216,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@FixedDoor@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 2158496,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1072
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@FixedLever@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 2224416,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetSharedSavePath@GameEngine@GAME@@QEBAXW4SharedSave@12@AEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N222@Z",
+  "rva": 2280240,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveSurvivalScore@GameEngine@GAME@@QEAAXXZ",
+  "rva": 2437664,
+  "stkvars": [
+   {
+    "name": "Stream",
+    "off": 72
+   },
+   {
+    "name": "Block",
+    "off": 80
+   },
+   {
+    "name": "Buffer",
+    "off": 5432
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@Monster@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 2916288,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1144
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@Npc@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 3177328,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@Proxy@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 3528000,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@ProxyAmbush@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 3537120,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1168
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@ProxyEndless@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 3546272,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@SetPiece@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 3855744,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@StaticShrine@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 4660688,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SaveState@StaticTeleporter@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "rva": 4668656,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ }
+]

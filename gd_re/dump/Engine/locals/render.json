@@ -1,0 +1,239 @@
+[
+ {
+  "lvars": [],
+  "name": "?Render@Engine@GAME@@QEAAXXZ",
+  "rva": 479440,
+  "stkvars": [
+   {
+    "name": "PerformanceCount",
+    "off": 72
+   },
+   {
+    "name": "Frequency",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Update@GraphicsEngine@GAME@@QEAAX_N@Z",
+  "rva": 609872,
+  "stkvars": [
+   {
+    "name": "PerformanceCount",
+    "off": 112
+   },
+   {
+    "name": "Frequency",
+    "off": 120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SetOptionsToDefaults@GraphicsEngine@GAME@@QEAAXPEAVOptions@2@@Z",
+  "rva": 614144,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 72
+   },
+   {
+    "name": "mi",
+    "off": 96
+   },
+   {
+    "name": "DevMode",
+    "off": 144
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "??0GraphicsMTRenderer@GAME@@QEAA@AEAVGraphicsCanvas@1@@Z",
+  "rva": 872048,
+  "stkvars": [
+   {
+    "name": "dwCreationFlags",
+    "off": 32
+   },
+   {
+    "name": "lpThreadId",
+    "off": 40
+   },
+   {
+    "name": "ThreadId",
+    "off": 136
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DrawArc@GAME@@YAXAEAVGraphicsPrimitiveDrawer@1@AEBVVec3@1@11MMMI@Z",
+  "rva": 928880,
+  "stkvars": [
+   {
+    "name": "X",
+    "off": 376
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?RenderLattice@GridRegion@GAME@@QEBAXXZ",
+  "rva": 1144144,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 152
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?RenderLattice@GridRegion@GAME@@QEBAXHHH@Z",
+  "rva": 1145040,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 104
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?RenderPass@LineEffect@GAME@@UEBAXAEBURenderablePass@2@AEBVName@2@AEAVGraphicsCanvas@2@AEBVGraphicsScene@2@@Z",
+  "rva": 1279728,
+  "stkvars": [
+   {
+    "name": "X",
+    "off": 92
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DebugRender@NetworkEntityList@GAME@@QEAAXPEBVWorldFrustum@2@@Z",
+  "rva": 1460304,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 64
+   },
+   {
+    "name": "Buffer",
+    "off": 448
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "??0RegionLoader@GAME@@QEAA@AEBVWorldFrustum@1@_N@Z",
+  "rva": 1656448,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Create@RenderDevice@GAME@@SAPEAV12@PEBD_N@Z",
+  "rva": 1659424,
+  "stkvars": [
+   {
+    "name": "LibFileName",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?DrawLayerCountLabels@TerrainRenderInterface@GAME@@EEBAXPEBVTerrainRenderBatch@2@AEBVCoords@2@@Z",
+  "rva": 1893440,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?RenderCircle@TransformGizmo@GAME@@AEBAXAEAVGraphicsPrimitiveDrawer@2@AEBVVec3@2@11@Z",
+  "rva": 1999952,
+  "stkvars": [
+   {
+    "name": "X",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?RenderCircle@TransformGizmo@GAME@@AEBAXAEAVGraphicsPrimitiveDrawer@2@AEBVVec3@2@111@Z",
+  "rva": 2000800,
+  "stkvars": [
+   {
+    "name": "X",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetDistanceToCircle@TransformGizmo@GAME@@AEBAMAEBVVec2@2@AEBVVec3@2@11AEBVCamera@2@AEBVViewport@2@AEAV42@@Z",
+  "rva": 2003616,
+  "stkvars": [
+   {
+    "name": "X",
+    "off": 36
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?AddReflectionPlanes@Water@GAME@@QEBAXAEAVGraphicsMTRenderer@2@PEAVRegion@2@AEBVFrustum@2@@Z",
+  "rva": 2022256,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 80
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetRegionsInFrustum@World@GAME@@QEBAXAEAV?$vector@PEAVRegion@GAME@@@mem@@PEAVRegion@2@AEBVFrustum@2@_N@Z",
+  "rva": 2163280,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Update@World@GAME@@QEAAXAEBV?$vector@VSphere@GAME@@@mem@@AEBV?$vector@VWorldFrustum@GAME@@@4@@Z",
+  "rva": 2168656,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetEntitiesInFrustum@World@GAME@@QEBAXAEAV?$vector@PEAVEntity@GAME@@@mem@@AEBVWorldFrustum@2@_NW4EntityListType@2@22@Z",
+  "rva": 2177104,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 112
+   }
+  ]
+ }
+]

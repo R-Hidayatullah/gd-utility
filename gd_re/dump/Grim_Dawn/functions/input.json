@@ -1,0 +1,62 @@
+[
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?GetInputDevice@Engine@GAME@@QEAAPEAVInputDevice@2@XZ",
+  "name": "w_Engine_GetInputDevice",
+  "rva": 98288
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?GetInputDevice@Engine@GAME@@QEAAPEAVInputDevice@2@XZ",
+  "name": "w_Engine_GetInputDevice_2",
+  "rva": 98432
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?GetInputMode@GameEngine@GAME@@QEBA?AW4InputMode@2@XZ",
+  "name": "w_GameEngine_GetInputMode",
+  "rva": 183728
+ },
+ {
+  "cmt": "[gd_vtable] vtable 1402CB210 slot 3, 3/3 siblings agree",
+  "name": "vf_HandleMouseEvent_2CB210",
+  "rva": 200864
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?GetInputMode@GameEngine@GAME@@QEBA?AW4InputMode@2@XZ",
+  "name": "w_GameEngine_GetInputMode_2",
+  "rva": 678592
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?GetInputMode@GameEngine@GAME@@QEBA?AW4InputMode@2@XZ",
+  "name": "w_GameEngine_GetInputMode_3",
+  "rva": 737952
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?GetInputMode@GameEngine@GAME@@QEBA?AW4InputMode@2@XZ",
+  "name": "w_GameEngine_GetInputMode_4",
+  "rva": 738048
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagOnscreenKeyboardBackspace'",
+  "name": "s_tagOnscreenKeyboardBackspace",
+  "rva": 996832
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?GetInputMode@GameEngine@GAME@@QEBA?AW4InputMode@2@XZ",
+  "name": "w_GameEngine_GetInputMode_5",
+  "rva": 1293824
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?GetInputMode@GameEngine@GAME@@QEBA?AW4InputMode@2@XZ",
+  "name": "w_GameEngine_GetInputMode_6",
+  "rva": 1489680
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!?GetInputMode@GameEngine@GAME@@QEBA?AW4InputMode@2@XZ",
+  "name": "w_GameEngine_GetInputMode_7",
+  "rva": 1752560
+ },
+ {
+  "cmt": "[gd_vtable] vtable 1402D5428 slot 4, 3/3 siblings agree",
+  "name": "vf_HandleJoystickEvent_2D5428",
+  "rva": 2494816
+ }
+]

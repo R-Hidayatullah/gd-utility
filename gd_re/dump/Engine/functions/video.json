@@ -1,0 +1,94 @@
+[
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::GameInfo::GetPlayerCinematicStringTag(void)const",
+  "name": "?GetPlayerCinematicStringTag@GameInfo@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 35072
+ },
+ {
+  "demangled": "public: void GAME::Engine::ShowCinematicText(class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &, class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &, enum GAME::CinematicTextType, class GAME::Color const &, bool)",
+  "name": "?ShowCinematicText@Engine@GAME@@QEAAXAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@0W4CinematicTextType@2@AEBVColor@2@_N@Z",
+  "rva": 478544
+ },
+ {
+  "demangled": "public: void GAME::Engine::ClearCinematicText(void)",
+  "name": "?ClearCinematicText@Engine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Engine *__hidden this)",
+  "rva": 479184
+ },
+ {
+  "demangled": "public: class mem::deque<struct GAME::CinematicText> const & GAME::Engine::GetCinematicTextEvents(void)const",
+  "name": "?GetCinematicTextEvents@Engine@GAME@@QEBAAEBV?$deque@UCinematicText@GAME@@@mem@@XZ",
+  "rva": 479200
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::GraphicsFont2::GetVideoMemoryUsage(void)const",
+  "name": "?GetVideoMemoryUsage@GraphicsFont2@GAME@@UEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::GraphicsFont2 *__hidden this)",
+  "rva": 731264
+ },
+ {
+  "demangled": "public: GAME::VideoPlayer::VideoPlayer(void)",
+  "name": "??0VideoPlayer@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::VideoPlayer *__hidden this)",
+  "rva": 1935536
+ },
+ {
+  "demangled": "public: GAME::TheoraVideoPlayer::TheoraVideoPlayer(void)",
+  "name": "??0TheoraVideoPlayer@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::TheoraVideoPlayer *__hidden this)",
+  "rva": 1936080
+ },
+ {
+  "demangled": "public: virtual GAME::TheoraVideoPlayer::~TheoraVideoPlayer(void)",
+  "name": "??1TheoraVideoPlayer@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::TheoraVideoPlayer *__hidden this)",
+  "rva": 1936560
+ },
+ {
+  "demangled": "public: virtual bool GAME::TheoraVideoPlayer::Play(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?Play@TheoraVideoPlayer@GAME@@UEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1936784
+ },
+ {
+  "demangled": "public: virtual bool GAME::TheoraVideoPlayer::IsPlaying(void)const",
+  "name": "?IsPlaying@TheoraVideoPlayer@GAME@@UEBA_NXZ",
+  "proto": "bool __fastcall(GAME::TheoraVideoPlayer *__hidden this)",
+  "rva": 1939472
+ },
+ {
+  "demangled": "public: virtual void GAME::TheoraVideoPlayer::Stop(void)",
+  "name": "?Stop@TheoraVideoPlayer@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::TheoraVideoPlayer *__hidden this)",
+  "rva": 1939536
+ },
+ {
+  "demangled": "public: virtual void GAME::TheoraVideoPlayer::Pause(bool)",
+  "name": "?Pause@TheoraVideoPlayer@GAME@@UEAAX_N@Z",
+  "proto": "void __fastcall(GAME::TheoraVideoPlayer *__hidden this, bool)",
+  "rva": 1939680
+ },
+ {
+  "demangled": "public: virtual void GAME::TheoraVideoPlayer::Update(int)",
+  "name": "?Update@TheoraVideoPlayer@GAME@@UEAAXH@Z",
+  "proto": "void __fastcall(GAME::TheoraVideoPlayer *__hidden this, int)",
+  "rva": 1939712
+ },
+ {
+  "demangled": "public: virtual void GAME::TheoraVideoPlayer::Render(void)",
+  "name": "?Render@TheoraVideoPlayer@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::TheoraVideoPlayer *__hidden this)",
+  "rva": 1940768
+ },
+ {
+  "demangled": "public: virtual void GAME::TheoraVideoPlayer::PreDeviceReset(void)",
+  "name": "?PreDeviceReset@TheoraVideoPlayer@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::TheoraVideoPlayer *__hidden this)",
+  "rva": 1942112
+ },
+ {
+  "demangled": "public: virtual GAME::VideoPlayer::~VideoPlayer(void)",
+  "name": "??1VideoPlayer@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::VideoPlayer *__hidden this)",
+  "rva": 2010320
+ }
+]

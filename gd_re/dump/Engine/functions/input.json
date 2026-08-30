@@ -1,0 +1,82 @@
+[
+ {
+  "demangled": "public: GAME::InputDevice::JoystickEvent::JoystickEvent(void)",
+  "name": "??0JoystickEvent@InputDevice@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::InputDevice::JoystickEvent *__hidden this)",
+  "rva": 34256
+ },
+ {
+  "demangled": "public: GAME::InputDevice::ControllerEvent::ControllerEvent(void)",
+  "name": "??0ControllerEvent@InputDevice@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::InputDevice::ControllerEvent *__hidden this)",
+  "rva": 34288
+ },
+ {
+  "demangled": "public: struct GAME::InputDevice::MouseEvent & GAME::InputDevice::MouseEvent::operator=(struct GAME::InputDevice::MouseEvent const &)",
+  "name": "??4MouseEvent@InputDevice@GAME@@QEAAAEAU012@AEBU012@@Z",
+  "rva": 34320
+ },
+ {
+  "demangled": "public: struct GAME::InputDevice::MouseEvent & GAME::InputDevice::MouseEvent::operator=(struct GAME::InputDevice::MouseEvent &&)",
+  "name": "??4MouseEvent@InputDevice@GAME@@QEAAAEAU012@$$QEAU012@@Z",
+  "rva": 34352
+ },
+ {
+  "demangled": "public: struct GAME::InputDevice::JoystickEvent & GAME::InputDevice::JoystickEvent::operator=(struct GAME::InputDevice::JoystickEvent &&)",
+  "name": "??4JoystickEvent@InputDevice@GAME@@QEAAAEAU012@$$QEAU012@@Z",
+  "rva": 34496
+ },
+ {
+  "demangled": "public: struct GAME::InputDevice::ControllerEvent & GAME::InputDevice::ControllerEvent::operator=(struct GAME::InputDevice::ControllerEvent &&)",
+  "name": "??4ControllerEvent@InputDevice@GAME@@QEAAAEAU012@$$QEAU012@@Z",
+  "rva": 34576
+ },
+ {
+  "demangled": "public: void GAME::Display::HandleMouseEvent(struct GAME::InputDevice::MouseEvent const &)",
+  "name": "?HandleMouseEvent@Display@GAME@@QEAAXAEBUMouseEvent@InputDevice@2@@Z",
+  "proto": "void __fastcall(GAME::Display *__hidden this, const struct GAME::InputDevice::MouseEvent *)",
+  "rva": 386624
+ },
+ {
+  "demangled": "public: void GAME::Display::HandleJoystickEvent(struct GAME::InputDevice::JoystickEvent const &)",
+  "name": "?HandleJoystickEvent@Display@GAME@@QEAAXAEBUJoystickEvent@InputDevice@2@@Z",
+  "proto": "void __fastcall(GAME::Display *__hidden this, const struct GAME::InputDevice::JoystickEvent *)",
+  "rva": 386736
+ },
+ {
+  "demangled": "public: void GAME::Display::HandleControllerEvent(struct GAME::InputDevice::ControllerEvent const &)",
+  "name": "?HandleControllerEvent@Display@GAME@@QEAAXAEBUControllerEvent@InputDevice@2@@Z",
+  "proto": "void __fastcall(GAME::Display *__hidden this, const struct GAME::InputDevice::ControllerEvent *)",
+  "rva": 386848
+ },
+ {
+  "demangled": "public: int GAME::Engine::GetLastUserInputTime(void)const",
+  "name": "?GetLastUserInputTime@Engine@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::Engine *__hidden this)",
+  "rva": 475392
+ },
+ {
+  "demangled": "public: void GAME::Engine::ProcessUserInput(void)",
+  "name": "?ProcessUserInput@Engine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Engine *__hidden this)",
+  "rva": 490208
+ },
+ {
+  "demangled": "public: static class GAME::InputDevice * GAME::InputDevice::Create(void)",
+  "name": "?Create@InputDevice@GAME@@SAPEAV12@XZ",
+  "proto": "struct GAME::InputDevice *(void)",
+  "rva": 1190320
+ },
+ {
+  "demangled": "public: static void GAME::InputDevice::Destroy(class GAME::InputDevice * &)",
+  "name": "?Destroy@InputDevice@GAME@@SAXAEAPEAV12@@Z",
+  "proto": "void __fastcall(struct GAME::InputDevice **)",
+  "rva": 1190448
+ },
+ {
+  "demangled": "public: bool GAME::InputDevice::JoystickEvent::ConvertToMouseEvent(struct GAME::InputDevice::MouseEvent &, class GAME::Vec2 const &)const",
+  "name": "?ConvertToMouseEvent@JoystickEvent@InputDevice@GAME@@QEBA_NAEAUMouseEvent@23@AEBVVec2@3@@Z",
+  "proto": "bool __fastcall(GAME::InputDevice::JoystickEvent *__hidden this, struct GAME::InputDevice::MouseEvent *, const struct GAME::Vec2 *)",
+  "rva": 1191088
+ }
+]

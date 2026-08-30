@@ -1,0 +1,53 @@
+[
+ {
+  "demangled": "public: virtual class GAME::GraphicsShader2 const * GAME::AmbientShadow::GetShader2(int, class GAME::Name const &)const",
+  "name": "?GetShader2@AmbientShadow@GAME@@UEBAPEBVGraphicsShader2@2@HAEBVName@2@@Z",
+  "proto": "const struct GAME::GraphicsShader2 *__fastcall(GAME::AmbientShadow *__hidden this, int, const struct GAME::Name *)",
+  "rva": 116816
+ },
+ {
+  "demangled": "public: virtual class GAME::Name const & GAME::AmbientShadow::GetShaderStyle(int, class GAME::Name const &, enum GAME::RenderGenerationId, class GAME::GraphicsLight const *)const",
+  "name": "?GetShaderStyle@AmbientShadow@GAME@@UEBAAEBVName@2@HAEBV32@W4RenderGenerationId@2@PEBVGraphicsLight@2@@Z",
+  "rva": 116832
+ },
+ {
+  "demangled": "public: virtual bool GAME::RadiusMagic::GetShaderParam(class GAME::Name const &, unsigned int, unsigned int, float &)const",
+  "name": "?GetShaderParam@RadiusMagic@GAME@@UEBA_NAEBVName@2@IIAEAM@Z",
+  "proto": "bool __fastcall(GAME::RadiusMagic *__hidden this, const struct GAME::Name *, unsigned int, unsigned int, float *)",
+  "rva": 3614432
+ },
+ {
+  "demangled": "public: virtual bool GAME::RadiusMagic::GetShaderParamFloat4(class GAME::Name const &, unsigned int, unsigned int, float * const)const",
+  "name": "?GetShaderParamFloat4@RadiusMagic@GAME@@UEBA_NAEBVName@2@IIQEAM@Z",
+  "proto": "bool __fastcall(GAME::RadiusMagic *__hidden this, const struct GAME::Name *, unsigned int, unsigned int, float *const)",
+  "rva": 3614608
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsShader2 const * GAME::LineEffect2::GetShader2(int, class GAME::Name const &)const",
+  "name": "?GetShader2@LineEffect2@GAME@@UEBAPEBVGraphicsShader2@2@HAEBVName@2@@Z",
+  "proto": "const struct GAME::GraphicsShader2 *(GAME::LineEffect2 *__hidden this, int, const struct GAME::Name *)",
+  "rva": 5115582
+ },
+ {
+  "demangled": "public: virtual class GAME::Name const & GAME::LineEffect2::GetShaderStyle(int, class GAME::Name const &, enum GAME::RenderGenerationId, class GAME::GraphicsLight const *)const",
+  "name": "?GetShaderStyle@LineEffect2@GAME@@UEBAAEBVName@2@HAEBV32@W4RenderGenerationId@2@PEBVGraphicsLight@2@@Z",
+  "rva": 5115588
+ },
+ {
+  "demangled": "public: virtual void GAME::GMIEffectIcey::SetShaderParameters(class GAME::GraphicsShader2 const *)const",
+  "name": "?SetShaderParameters@GMIEffectIcey@GAME@@UEBAXPEBVGraphicsShader2@2@@Z",
+  "proto": "void(GAME::GMIEffectIcey *__hidden this, const struct GAME::GraphicsShader2 *)",
+  "rva": 5115624
+ },
+ {
+  "demangled": "public: virtual class GAME::GraphicsShader2 const * GAME::LineEffect::GetShader2(int, class GAME::Name const &)const",
+  "name": "?GetShader2@LineEffect@GAME@@UEBAPEBVGraphicsShader2@2@HAEBVName@2@@Z",
+  "proto": "const struct GAME::GraphicsShader2 *(GAME::LineEffect *__hidden this, int, const struct GAME::Name *)",
+  "rva": 5115684
+ },
+ {
+  "demangled": "public: virtual class GAME::Name const & GAME::LineEffect::GetShaderStyle(int, class GAME::Name const &, enum GAME::RenderGenerationId, class GAME::GraphicsLight const *)const",
+  "name": "?GetShaderStyle@LineEffect@GAME@@UEBAAEBVName@2@HAEBV32@W4RenderGenerationId@2@PEBVGraphicsLight@2@@Z",
+  "rva": 5115690
+ }
+]

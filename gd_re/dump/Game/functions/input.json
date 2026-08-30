@@ -1,0 +1,114 @@
+[
+ {
+  "demangled": "public: static class GAME::RTTI_ClassInfo const & GAME::BindingInteractable::GetStaticClassInfo(void)",
+  "name": "?GetStaticClassInfo@BindingInteractable@GAME@@SAAEBVRTTI_ClassInfo@2@XZ",
+  "proto": "const struct GAME::RTTI_ClassInfo *(void)",
+  "rva": 228560
+ },
+ {
+  "demangled": "public: GAME::BindingInteractable::BindingInteractable(void)",
+  "name": "??0BindingInteractable@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::BindingInteractable *__hidden this)",
+  "rva": 228848
+ },
+ {
+  "demangled": "public: virtual GAME::BindingInteractable::~BindingInteractable(void)",
+  "name": "??1BindingInteractable@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::BindingInteractable *__hidden this)",
+  "rva": 228944
+ },
+ {
+  "demangled": "public: virtual void GAME::BindingInteractable::UpdateSelf(int)",
+  "name": "?UpdateSelf@BindingInteractable@GAME@@UEAAXH@Z",
+  "proto": "void __fastcall(GAME::BindingInteractable *__hidden this, int)",
+  "rva": 229216
+ },
+ {
+  "demangled": "protected: static void * GAME::BindingInteractable::RTTI_new(void)",
+  "name": "?RTTI_new@BindingInteractable@GAME@@KAPEAXXZ",
+  "proto": "void *(void)",
+  "rva": 837184
+ },
+ {
+  "demangled": "public: void GAME::ControllerPlayer::SetNewMouseCommand(bool)",
+  "name": "?SetNewMouseCommand@ControllerPlayer@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::ControllerPlayer *__hidden this, bool)",
+  "rva": 1202256
+ },
+ {
+  "demangled": "public: bool GAME::ControllerPlayer::IsNewMouseCommand(void)const",
+  "name": "?IsNewMouseCommand@ControllerPlayer@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::ControllerPlayer *__hidden this)",
+  "rva": 1202272
+ },
+ {
+  "demangled": "public: bool GAME::GameEngine::IsMouseLocked(void)const",
+  "name": "?IsMouseLocked@GameEngine@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2263184
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::LockMouse(void)",
+  "name": "?LockMouse@GameEngine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2263200
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::UnlockMouse(void)",
+  "name": "?UnlockMouse@GameEngine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2263216
+ },
+ {
+  "demangled": "public: enum GAME::InputMode GAME::GameEngine::GetInputMode(void)const",
+  "name": "?GetInputMode@GameEngine@GAME@@QEBA?AW4InputMode@2@XZ",
+  "rva": 2399744
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::SetInputMode(enum GAME::InputMode)",
+  "name": "?SetInputMode@GameEngine@GAME@@QEAAXW4InputMode@2@@Z",
+  "rva": 2399760
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::SetDebugInputs(bool)",
+  "name": "?SetDebugInputs@GameEngine@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this, bool)",
+  "rva": 2404288
+ },
+ {
+  "demangled": "public: void GAME::PlayerHotSlotCtrl::DelayJoystickMovement(void)",
+  "name": "?DelayJoystickMovement@PlayerHotSlotCtrl@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::PlayerHotSlotCtrl *__hidden this)",
+  "rva": 3371664
+ },
+ {
+  "demangled": "public: void GAME::PlayerHotSlotCtrl::SetPreventJoystickMovement(bool)",
+  "name": "?SetPreventJoystickMovement@PlayerHotSlotCtrl@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::PlayerHotSlotCtrl *__hidden this, bool)",
+  "rva": 3371696
+ },
+ {
+  "demangled": "public: bool GAME::PlayerHotSlotCtrl::IsJoystickMovementAllowed(void)const",
+  "name": "?IsJoystickMovementAllowed@PlayerHotSlotCtrl@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::PlayerHotSlotCtrl *__hidden this)",
+  "rva": 3372144
+ },
+ {
+  "demangled": "private: virtual bool GAME::StaticRespawner::IsBindingEnabled(void)const",
+  "name": "?IsBindingEnabled@StaticRespawner@GAME@@EEBA_NXZ",
+  "proto": "bool __fastcall(GAME::StaticRespawner *__hidden this)",
+  "rva": 4643664
+ },
+ {
+  "demangled": "private: virtual bool GAME::StaticTeleporter::IsBindingEnabled(void)const",
+  "name": "?IsBindingEnabled@StaticTeleporter@GAME@@EEBA_NXZ",
+  "proto": "bool __fastcall(GAME::StaticTeleporter *__hidden this)",
+  "rva": 4664704
+ },
+ {
+  "demangled": "public: float GAME::GameEngine::GetSelectionBiasMouseDownOffset(void)const",
+  "name": "?GetSelectionBiasMouseDownOffset@GameEngine@GAME@@QEBAMXZ",
+  "proto": "float __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 4727360
+ }
+]

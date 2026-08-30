@@ -1,0 +1,61 @@
+[
+ {
+  "demangled": "public: void GAME::EffectData::BufferLoad(void const *, int)",
+  "name": "?BufferLoad@EffectData@GAME@@QEAAXPEBXH@Z",
+  "proto": "void(GAME::EffectData *__hidden this, const void *, int)",
+  "rva": 399408
+ },
+ {
+  "demangled": "public: float GAME::Engine::GetFxQualityModifier(void)const",
+  "name": "?GetFxQualityModifier@Engine@GAME@@QEBAMXZ",
+  "proto": "float __fastcall(GAME::Engine *__hidden this)",
+  "rva": 491648
+ },
+ {
+  "demangled": "public: void GAME::Engine::SetFxQualityModifier(enum GAME::Options::Quality)",
+  "name": "?SetFxQualityModifier@Engine@GAME@@QEAAXW4Quality@Options@2@@Z",
+  "rva": 491664
+ },
+ {
+  "demangled": "public: bool GAME::Engine::GetUseHighPrecisionDepthBuffer(void)const",
+  "name": "?GetUseHighPrecisionDepthBuffer@Engine@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Engine *__hidden this)",
+  "rva": 494592
+ },
+ {
+  "demangled": "public: char const * GAME::ImpassableData::GetTokBuffer(void)",
+  "name": "?GetTokBuffer@ImpassableData@GAME@@QEAAPEBDXZ",
+  "proto": "const char *__fastcall(GAME::ImpassableData *__hidden this)",
+  "rva": 1184288
+ },
+ {
+  "demangled": "public: int GAME::ImpassableData::GetTokBufferLength(void)",
+  "name": "?GetTokBufferLength@ImpassableData@GAME@@QEAAHXZ",
+  "proto": "__int64 __fastcall(GAME::ImpassableData *__hidden this)",
+  "rva": 1184352
+ },
+ {
+  "demangled": "public: void GAME::ImpassableData::SetTokBuffer(char *, int)",
+  "name": "?SetTokBuffer@ImpassableData@GAME@@QEAAXPEADH@Z",
+  "proto": "void(GAME::ImpassableData *__hidden this, char *, int)",
+  "rva": 1184416
+ },
+ {
+  "demangled": "public: char const * GAME::ImpassableData::GetPathBuffer(int)",
+  "name": "?GetPathBuffer@ImpassableData@GAME@@QEAAPEBDH@Z",
+  "proto": "const char *__fastcall(GAME::ImpassableData *__hidden this, int)",
+  "rva": 1184576
+ },
+ {
+  "demangled": "public: int GAME::ImpassableData::GetPathBufferLength(int)",
+  "name": "?GetPathBufferLength@ImpassableData@GAME@@QEAAHH@Z",
+  "proto": "__int64 __fastcall(GAME::ImpassableData *__hidden this, int)",
+  "rva": 1184640
+ },
+ {
+  "demangled": "public: void GAME::ImpassableData::SetPathBuffer(int, char *, int)",
+  "name": "?SetPathBuffer@ImpassableData@GAME@@QEAAXHPEADH@Z",
+  "proto": "void(GAME::ImpassableData *__hidden this, int, char *, int)",
+  "rva": 1184704
+ }
+]

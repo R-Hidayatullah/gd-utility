@@ -1,0 +1,414 @@
+[
+ {
+  "name": "?SyncToColorPulse@ColorPulse@GAME@@QEAAXPEBV12@@Z",
+  "rva": 2703744
+ },
+ {
+  "name": "?IsPulsing@ColorPulse@GAME@@QEAA_NXZ",
+  "rva": 2703848
+ },
+ {
+  "name": "?classInfo@EffectEntity@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 2703976
+ },
+ {
+  "name": "?StartEmitting@EffectEntity@GAME@@QEAAXXZ",
+  "rva": 2704080
+ },
+ {
+  "name": "??0PieOmatic@GAME@@QEAA@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0@Z",
+  "rva": 2707288
+ },
+ {
+  "name": "??1PieOmatic@GAME@@QEAA@XZ",
+  "rva": 2707296
+ },
+ {
+  "name": "?FadeIn@PieOmatic@GAME@@QEAAXXZ",
+  "rva": 2707312
+ },
+ {
+  "name": "?Update@PieOmatic@GAME@@QEAAXH@Z",
+  "rva": 2707320
+ },
+ {
+  "name": "?FadeOut@PieOmatic@GAME@@QEAAXXZ",
+  "rva": 2707344
+ },
+ {
+  "name": "?Render@PieOmatic@GAME@@QEBAXAEAVGraphicsCanvas@2@AEBVVec2@2@M@Z",
+  "rva": 2707360
+ },
+ {
+  "name": "?Update@ColorPulse@GAME@@QEAAAEBVColor@2@H@Z",
+  "rva": 2708448
+ },
+ {
+  "name": "??0ColorPulse@GAME@@QEAA@XZ",
+  "rva": 2708456
+ },
+ {
+  "name": "??1ColorPulse@GAME@@UEAA@XZ",
+  "rva": 2708472
+ },
+ {
+  "name": "??0ColorPulse@GAME@@QEAA@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2710864
+ },
+ {
+  "name": "aParticles",
+  "rva": 2741288
+ },
+ {
+  "name": "aParticlespawnr",
+  "rva": 2750360
+ },
+ {
+  "name": "aParticlespeed1",
+  "rva": 2750384
+ },
+ {
+  "name": "aParticledirect",
+  "rva": 2750400
+ },
+ {
+  "name": "aParticledirect_0",
+  "rva": 2750424
+ },
+ {
+  "name": "aParticlesizemi",
+  "rva": 2750448
+ },
+ {
+  "name": "aParticlesizemi_0",
+  "rva": 2750472
+ },
+ {
+  "name": "aParticlesizema",
+  "rva": 2750496
+ },
+ {
+  "name": "aParticlesizema_0",
+  "rva": 2750520
+ },
+ {
+  "name": "aParticlegrowth",
+  "rva": 2750544
+ },
+ {
+  "name": "aParticlelife1",
+  "rva": 2750568
+ },
+ {
+  "name": "aParticlecolors",
+  "rva": 2750584
+ },
+ {
+  "name": "aParticlecolors_0",
+  "rva": 2750608
+ },
+ {
+  "name": "aParticlecolors_1",
+  "rva": 2750632
+ },
+ {
+  "name": "aParticlecolors_2",
+  "rva": 2750656
+ },
+ {
+  "name": "aParticlecolore",
+  "rva": 2750680
+ },
+ {
+  "name": "aParticlecolore_0",
+  "rva": 2750704
+ },
+ {
+  "name": "aParticlecolore_1",
+  "rva": 2750728
+ },
+ {
+  "name": "aParticlecolore_2",
+  "rva": 2750752
+ },
+ {
+  "name": "aParticlerotati",
+  "rva": 2750776
+ },
+ {
+  "name": "aParticlerotati_0",
+  "rva": 2750800
+ },
+ {
+  "name": "aParticlerotati_1",
+  "rva": 2750824
+ },
+ {
+  "name": "aParticlegravit",
+  "rva": 2750848
+ },
+ {
+  "name": "aParticlespawnr_0",
+  "rva": 2750976
+ },
+ {
+  "name": "aParticlespeed2",
+  "rva": 2751000
+ },
+ {
+  "name": "aParticledirect_1",
+  "rva": 2751016
+ },
+ {
+  "name": "aParticledirect_2",
+  "rva": 2751040
+ },
+ {
+  "name": "aParticlesizemi_1",
+  "rva": 2751064
+ },
+ {
+  "name": "aParticlesizemi_2",
+  "rva": 2751088
+ },
+ {
+  "name": "aParticlesizema_1",
+  "rva": 2751112
+ },
+ {
+  "name": "aParticlesizema_2",
+  "rva": 2751136
+ },
+ {
+  "name": "aParticlegrowth_0",
+  "rva": 2751160
+ },
+ {
+  "name": "aParticlelife2",
+  "rva": 2751184
+ },
+ {
+  "name": "aParticlecolors_3",
+  "rva": 2751200
+ },
+ {
+  "name": "aParticlecolors_4",
+  "rva": 2751224
+ },
+ {
+  "name": "aParticlecolors_5",
+  "rva": 2751248
+ },
+ {
+  "name": "aParticlecolors_6",
+  "rva": 2751272
+ },
+ {
+  "name": "aParticlecolore_3",
+  "rva": 2751296
+ },
+ {
+  "name": "aParticlecolore_4",
+  "rva": 2751320
+ },
+ {
+  "name": "aParticlecolore_5",
+  "rva": 2751344
+ },
+ {
+  "name": "aParticlecolore_6",
+  "rva": 2751368
+ },
+ {
+  "name": "aParticlerotati_2",
+  "rva": 2751392
+ },
+ {
+  "name": "aParticlerotati_3",
+  "rva": 2751416
+ },
+ {
+  "name": "aParticlerotati_4",
+  "rva": 2751440
+ },
+ {
+  "name": "aParticlegravit_0",
+  "rva": 2751464
+ },
+ {
+  "name": "aParticlespawnr_1",
+  "rva": 2751592
+ },
+ {
+  "name": "aParticlespeed3",
+  "rva": 2751616
+ },
+ {
+  "name": "aParticledirect_3",
+  "rva": 2751632
+ },
+ {
+  "name": "aParticledirect_4",
+  "rva": 2751656
+ },
+ {
+  "name": "aParticlesizemi_3",
+  "rva": 2751680
+ },
+ {
+  "name": "aParticlesizemi_4",
+  "rva": 2751704
+ },
+ {
+  "name": "aParticlesizema_3",
+  "rva": 2751728
+ },
+ {
+  "name": "aParticlesizema_4",
+  "rva": 2751752
+ },
+ {
+  "name": "aParticlegrowth_1",
+  "rva": 2751776
+ },
+ {
+  "name": "aParticlelife3",
+  "rva": 2751800
+ },
+ {
+  "name": "aParticlecolors_7",
+  "rva": 2751816
+ },
+ {
+  "name": "aParticlecolors_8",
+  "rva": 2751840
+ },
+ {
+  "name": "aParticlecolors_9",
+  "rva": 2751864
+ },
+ {
+  "name": "aParticlecolors_10",
+  "rva": 2751888
+ },
+ {
+  "name": "aParticlecolore_7",
+  "rva": 2751912
+ },
+ {
+  "name": "aParticlecolore_8",
+  "rva": 2751936
+ },
+ {
+  "name": "aParticlecolore_9",
+  "rva": 2751960
+ },
+ {
+  "name": "aParticlecolore_10",
+  "rva": 2751984
+ },
+ {
+  "name": "aParticlerotati_5",
+  "rva": 2752008
+ },
+ {
+  "name": "aParticlerotati_6",
+  "rva": 2752032
+ },
+ {
+  "name": "aParticlerotati_7",
+  "rva": 2752056
+ },
+ {
+  "name": "aParticlegravit_1",
+  "rva": 2752080
+ },
+ {
+  "name": "aParticlespawnr_2",
+  "rva": 2752208
+ },
+ {
+  "name": "aParticlespeed4",
+  "rva": 2752232
+ },
+ {
+  "name": "aParticledirect_5",
+  "rva": 2752248
+ },
+ {
+  "name": "aParticledirect_6",
+  "rva": 2752272
+ },
+ {
+  "name": "aParticlesizemi_5",
+  "rva": 2752296
+ },
+ {
+  "name": "aParticlesizemi_6",
+  "rva": 2752320
+ },
+ {
+  "name": "aParticlesizema_5",
+  "rva": 2752344
+ },
+ {
+  "name": "aParticlesizema_6",
+  "rva": 2752368
+ },
+ {
+  "name": "aParticlegrowth_2",
+  "rva": 2752392
+ },
+ {
+  "name": "aParticlelife4",
+  "rva": 2752416
+ },
+ {
+  "name": "aParticlecolors_11",
+  "rva": 2752432
+ },
+ {
+  "name": "aParticlecolors_12",
+  "rva": 2752456
+ },
+ {
+  "name": "aParticlecolors_13",
+  "rva": 2752480
+ },
+ {
+  "name": "aParticlecolors_14",
+  "rva": 2752504
+ },
+ {
+  "name": "aParticlecolore_11",
+  "rva": 2752528
+ },
+ {
+  "name": "aParticlecolore_12",
+  "rva": 2752552
+ },
+ {
+  "name": "aParticlecolore_13",
+  "rva": 2752576
+ },
+ {
+  "name": "aParticlecolore_14",
+  "rva": 2752600
+ },
+ {
+  "name": "aParticlerotati_8",
+  "rva": 2752624
+ },
+ {
+  "name": "aParticlerotati_9",
+  "rva": 2752648
+ },
+ {
+  "name": "aParticlerotati_10",
+  "rva": 2752672
+ },
+ {
+  "name": "aParticlegravit_2",
+  "rva": 2752696
+ }
+]

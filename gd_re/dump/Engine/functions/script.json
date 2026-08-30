@@ -1,0 +1,86 @@
+[
+ {
+  "demangled": "public: void GAME::Engine::SetLuaGlueLogging(bool)",
+  "name": "?SetLuaGlueLogging@Engine@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Engine *__hidden this, bool)",
+  "rva": 472176
+ },
+ {
+  "demangled": "public: bool GAME::LuaManager::Load(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?Load@LuaManager@GAME@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z_0",
+  "rva": 992944
+ },
+ {
+  "demangled": "public: bool GAME::LuaManager::Initialize(bool, bool)",
+  "name": "?Initialize@LuaManager@GAME@@QEAA_N_N0@Z",
+  "proto": "bool __fastcall(GAME::LuaManager *__hidden this, bool, bool)",
+  "rva": 995312
+ },
+ {
+  "demangled": "public: void GAME::LuaManager::Shutdown(void)",
+  "name": "?Shutdown@LuaManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::LuaManager *__hidden this)",
+  "rva": 996112
+ },
+ {
+  "demangled": "public: void GAME::LuaManager::RegisterProvider(class GAME::LuaProvider *)",
+  "name": "?RegisterProvider@LuaManager@GAME@@QEAAXPEAVLuaProvider@2@@Z",
+  "proto": "void __fastcall(GAME::LuaManager *__hidden this, struct GAME::LuaProvider *)",
+  "rva": 996224
+ },
+ {
+  "demangled": "public: bool GAME::LuaManager::Load(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?Load@LuaManager@GAME@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 996448
+ },
+ {
+  "demangled": "public: bool GAME::LuaManager::RunCode(char const *)",
+  "name": "?RunCode@LuaManager@GAME@@QEAA_NPEBD@Z",
+  "proto": "bool __fastcall(GAME::LuaManager *__hidden this, const char *)",
+  "rva": 996464
+ },
+ {
+  "demangled": "public: void GAME::LuaManager::RegisterForUpdates(unsigned int, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, int)",
+  "name": "?RegisterForUpdates@LuaManager@GAME@@QEAAXIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H@Z",
+  "rva": 996544
+ },
+ {
+  "demangled": "public: void GAME::LuaManager::UnregisterForUpdates(unsigned int, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?UnregisterForUpdates@LuaManager@GAME@@QEAAXIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 997088
+ },
+ {
+  "demangled": "public: void GAME::LuaManager::Update(int)",
+  "name": "?Update@LuaManager@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::LuaManager *__hidden this, int)",
+  "rva": 997536
+ },
+ {
+  "demangled": "public: void GAME::LuaManager::CollectGarbage(void)",
+  "name": "?CollectGarbage@LuaManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::LuaManager *__hidden this)",
+  "rva": 997792
+ },
+ {
+  "demangled": "public: void GAME::LuaManager::EnableGarbageCollection(bool)",
+  "name": "?EnableGarbageCollection@LuaManager@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::LuaManager *__hidden this, bool)",
+  "rva": 997824
+ },
+ {
+  "demangled": "public: void GAME::LuaManager::DumpStack(void)",
+  "name": "?DumpStack@LuaManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::LuaManager *__hidden this)",
+  "rva": 997920
+ },
+ {
+  "demangled": "public: void GAME::LuaManager::LogInfo(void)",
+  "name": "?LogInfo@LuaManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::LuaManager *__hidden this)",
+  "rva": 998112
+ },
+ {
+  "name": "lua_newstate",
+  "rva": 2596658
+ }
+]

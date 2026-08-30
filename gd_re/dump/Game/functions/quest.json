@@ -1,0 +1,1757 @@
+[
+ {
+  "demangled": "public: unsigned int GAME::Quest2Objective::GetUid(void)const",
+  "name": "?GetUid@Quest2Objective@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Quest2Objective *__hidden this)",
+  "rva": 88288
+ },
+ {
+  "demangled": "public: class GAME::ConversationStep * GAME::ConversationStep::GetParent(void)const",
+  "name": "?GetParent@ConversationStep@GAME@@QEBAPEAV12@XZ",
+  "proto": "struct GAME::ConversationStep *__fastcall(GAME::ConversationStep *__hidden this)",
+  "rva": 131232
+ },
+ {
+  "demangled": "public: GAME::Quest2Objective::Quest2Objective(class GAME::Quest2Objective const &)",
+  "name": "??0Quest2Objective@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::Quest2Objective *__hidden this, const struct GAME::Quest2Objective *)",
+  "rva": 153088
+ },
+ {
+  "demangled": "public: class GAME::Quest2Objective & GAME::Quest2Objective::operator=(class GAME::Quest2Objective const &)",
+  "name": "??4Quest2Objective@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 153168
+ },
+ {
+  "demangled": "public: GAME::Quest2Event::Quest2Event(class GAME::Quest2Event const &)",
+  "name": "??0Quest2Event@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::Quest2Event *__hidden this, const struct GAME::Quest2Event *)",
+  "rva": 153376
+ },
+ {
+  "demangled": "public: class GAME::Quest2Event & GAME::Quest2Event::operator=(class GAME::Quest2Event const &)",
+  "name": "??4Quest2Event@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 153440
+ },
+ {
+  "demangled": "public: GAME::Quest2Task::Quest2Task(class GAME::Quest2Task const &)",
+  "name": "??0Quest2Task@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::Quest2Task *__hidden this, const struct GAME::Quest2Task *)",
+  "rva": 153632
+ },
+ {
+  "demangled": "public: class GAME::Quest2Task & GAME::Quest2Task::operator=(class GAME::Quest2Task const &)",
+  "name": "??4Quest2Task@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 153968
+ },
+ {
+  "demangled": "public: GAME::Quest2::Quest2(class GAME::Quest2 const &)",
+  "name": "??0Quest2@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::Quest2 *__hidden this, const struct GAME::Quest2 *)",
+  "rva": 154384
+ },
+ {
+  "demangled": "public: class GAME::Quest2 & GAME::Quest2::operator=(class GAME::Quest2 const &)",
+  "name": "??4Quest2@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 154640
+ },
+ {
+  "demangled": "public: static bool GAME::Singleton<class GAME::Quest2Repository>::HasInstantiated(void)",
+  "name": "?HasInstantiated@?$Singleton@VQuest2Repository@GAME@@@GAME@@SA_NXZ",
+  "rva": 159744
+ },
+ {
+  "demangled": "public: static class GAME::Quest2Repository * GAME::Singleton<class GAME::Quest2Repository>::Get(void)",
+  "name": "?Get@?$Singleton@VQuest2Repository@GAME@@@GAME@@SAPEAVQuest2Repository@2@XZ",
+  "rva": 161664
+ },
+ {
+  "demangled": "public: static void GAME::Singleton<class GAME::Quest2Repository>::Destroy(void)",
+  "name": "?Destroy@?$Singleton@VQuest2Repository@GAME@@@GAME@@SAXXZ",
+  "rva": 161824
+ },
+ {
+  "demangled": "public: class mem::vector<struct GAME::Conversation::Quest2Ref> const & GAME::Conversation::GetQuestReferences(void)const",
+  "name": "?GetQuestReferences@Conversation@GAME@@QEBAAEBV?$vector@UQuest2Ref@Conversation@GAME@@@mem@@XZ",
+  "rva": 220032
+ },
+ {
+  "demangled": "public: enum GAME::ConversationStep::Type GAME::ConversationStep::GetType(void)const",
+  "name": "?GetType@ConversationStep@GAME@@QEBA?AW4Type@12@XZ",
+  "rva": 247904
+ },
+ {
+  "demangled": "public: void GAME::ControllerAI::SetQuestMoveIdTag(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?SetQuestMoveIdTag@ControllerAI@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 248048
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::ControllerAI::GetQuestMoveIdTag(void)const",
+  "name": "?GetQuestMoveIdTag@ControllerAI@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 248080
+ },
+ {
+  "demangled": "public: void GAME::ControllerAI::SetQuestMoveIdTagNext(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?SetQuestMoveIdTagNext@ControllerAI@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 248096
+ },
+ {
+  "demangled": "public: bool GAME::ControllerAI::GetAllowQuestInterruptions(void)const",
+  "name": "?GetAllowQuestInterruptions@ControllerAI@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::ControllerAI *__hidden this)",
+  "rva": 248272
+ },
+ {
+  "demangled": "public: GAME::QuestMoveCompletedConfigCmd::QuestMoveCompletedConfigCmd(class GAME::QuestMoveCompletedConfigCmd const &)",
+  "name": "??0QuestMoveCompletedConfigCmd@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::QuestMoveCompletedConfigCmd *__hidden this, const struct GAME::QuestMoveCompletedConfigCmd *)",
+  "rva": 264576
+ },
+ {
+  "demangled": "public: class GAME::QuestMoveCompletedConfigCmd & GAME::QuestMoveCompletedConfigCmd::operator=(class GAME::QuestMoveCompletedConfigCmd const &)",
+  "name": "??4QuestMoveCompletedConfigCmd@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 264704
+ },
+ {
+  "demangled": "public: class GAME::Actor * GAME::Conversation::GetOwner(void)const",
+  "name": "?GetOwner@Conversation@GAME@@QEBAPEAVActor@2@XZ",
+  "proto": "struct GAME::Actor *__fastcall(GAME::Conversation *__hidden this)",
+  "rva": 409072
+ },
+ {
+  "demangled": "public: GAME::QuestMoveCompletedConfigCmd::QuestMoveCompletedConfigCmd(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int)",
+  "name": "??0QuestMoveCompletedConfigCmd@GAME@@QEAA@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 742944
+ },
+ {
+  "demangled": "public: virtual GAME::QuestMoveCompletedConfigCmd::~QuestMoveCompletedConfigCmd(void)",
+  "name": "??1QuestMoveCompletedConfigCmd@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::QuestMoveCompletedConfigCmd *__hidden this)",
+  "rva": 743072
+ },
+ {
+  "demangled": "public: virtual void GAME::QuestMoveCompletedConfigCmd::Execute(void)",
+  "name": "?Execute@QuestMoveCompletedConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::QuestMoveCompletedConfigCmd *__hidden this)",
+  "rva": 743184
+ },
+ {
+  "demangled": "public: GAME::ControllerMonsterStateQuestMove::ControllerMonsterStateQuestMove(class GAME::ControllerMonsterStateQuestMove const &)",
+  "name": "??0ControllerMonsterStateQuestMove@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ControllerMonsterStateQuestMove *__hidden this, const struct GAME::ControllerMonsterStateQuestMove *)",
+  "rva": 771296
+ },
+ {
+  "demangled": "public: GAME::ControllerMonsterStateQuestWalk::ControllerMonsterStateQuestWalk(class GAME::ControllerMonsterStateQuestWalk const &)",
+  "name": "??0ControllerMonsterStateQuestWalk@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ControllerMonsterStateQuestWalk *__hidden this, const struct GAME::ControllerMonsterStateQuestWalk *)",
+  "rva": 771344
+ },
+ {
+  "demangled": "public: bool GAME::ControllerAI::RequestConversation(unsigned int)",
+  "name": "?RequestConversation@ControllerAI@GAME@@QEAA_NI@Z",
+  "proto": "bool __fastcall(GAME::ControllerAI *__hidden this, unsigned int)",
+  "rva": 958000
+ },
+ {
+  "demangled": "public: bool GAME::ControllerAI::IsAvailableForSidelineConversations(void)",
+  "name": "?IsAvailableForSidelineConversations@ControllerAI@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::ControllerAI *__hidden this)",
+  "rva": 958064
+ },
+ {
+  "demangled": "public: void GAME::ControllerAI::NotifySidelineDialogThread(void)",
+  "name": "?NotifySidelineDialogThread@ControllerAI@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ControllerAI *__hidden this)",
+  "rva": 958512
+ },
+ {
+  "demangled": "public: void GAME::ControllerAI::NotifySidelineConversationEnd(void)",
+  "name": "?NotifySidelineConversationEnd@ControllerAI@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ControllerAI *__hidden this)",
+  "rva": 958576
+ },
+ {
+  "demangled": "public: void GAME::ControllerAI::SetConversationDisinterest(int)",
+  "name": "?SetConversationDisinterest@ControllerAI@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::ControllerAI *__hidden this, int)",
+  "rva": 966304
+ },
+ {
+  "demangled": "public: void GAME::ControllerAI::AddPreloadQuestAction(struct GAME::ControllerAI::PreloadQuestAction &)",
+  "name": "?AddPreloadQuestAction@ControllerAI@GAME@@QEAAXAEAUPreloadQuestAction@12@@Z",
+  "proto": "void __fastcall(GAME::ControllerAI *__hidden this, struct GAME::ControllerAI::PreloadQuestAction *)",
+  "rva": 966976
+ },
+ {
+  "demangled": "public: enum GAME::Quest2Objective::Satisfied GAME::Quest2Objective::IsSatisfied(void)const",
+  "name": "?IsSatisfied@Quest2Objective@GAME@@QEBA?AW4Satisfied@12@XZ",
+  "rva": 975136
+ },
+ {
+  "demangled": "protected: virtual bool GAME::ControllerMonsterStateIdle::RequestConversation(unsigned int)",
+  "name": "?RequestConversation@ControllerMonsterStateIdle@GAME@@MEAA_NI@Z",
+  "proto": "bool __fastcall(GAME::ControllerMonsterStateIdle *__hidden this, unsigned int)",
+  "rva": 1070432
+ },
+ {
+  "demangled": "public: GAME::ControllerMonsterStateQuestMove::ControllerMonsterStateQuestMove(class GAME::ControllerMonster *)",
+  "name": "??0ControllerMonsterStateQuestMove@GAME@@QEAA@PEAVControllerMonster@1@@Z",
+  "proto": "__int64 __fastcall(GAME::ControllerMonsterStateQuestMove *__hidden this, struct GAME::ControllerMonster *)",
+  "rva": 1120448
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerMonsterStateQuestMove::OnBegin(void)",
+  "name": "?OnBegin@ControllerMonsterStateQuestMove@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ControllerMonsterStateQuestMove *__hidden this)",
+  "rva": 1120480
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerMonsterStateQuestMove::OnEnd(void)",
+  "name": "?OnEnd@ControllerMonsterStateQuestMove@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ControllerMonsterStateQuestMove *__hidden this)",
+  "rva": 1120912
+ },
+ {
+  "demangled": "public: virtual bool GAME::ControllerMonsterStateQuestMove::ShouldFindEnemy(void)const",
+  "name": "?ShouldFindEnemy@ControllerMonsterStateQuestMove@GAME@@UEBA_NXZ",
+  "proto": "bool __fastcall(GAME::ControllerMonsterStateQuestMove *__hidden this)",
+  "rva": 1121216
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerMonsterStateQuestMove::EnemyFound(unsigned int)",
+  "name": "?EnemyFound@ControllerMonsterStateQuestMove@GAME@@UEAAXI@Z",
+  "proto": "void __fastcall(GAME::ControllerMonsterStateQuestMove *__hidden this, unsigned int)",
+  "rva": 1121232
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerMonsterStateQuestMove::ClosestEnemyFound(unsigned int, float)",
+  "name": "?ClosestEnemyFound@ControllerMonsterStateQuestMove@GAME@@UEAAXIM@Z",
+  "proto": "void __fastcall(GAME::ControllerMonsterStateQuestMove *__hidden this, unsigned int, float)",
+  "rva": 1121264
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerMonsterStateQuestMove::Attacked(unsigned int)",
+  "name": "?Attacked@ControllerMonsterStateQuestMove@GAME@@UEAAXI@Z",
+  "proto": "void __fastcall(GAME::ControllerMonsterStateQuestMove *__hidden this, unsigned int)",
+  "rva": 1121296
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerMonsterStateQuestMove::AllyAttacked(unsigned int, unsigned int)",
+  "name": "?AllyAttacked@ControllerMonsterStateQuestMove@GAME@@UEAAXII@Z",
+  "proto": "void __fastcall(GAME::ControllerMonsterStateQuestMove *__hidden this, unsigned int, unsigned int)",
+  "rva": 1121328
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerMonsterStateQuestMove::LowHealth(void)",
+  "name": "?LowHealth@ControllerMonsterStateQuestMove@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ControllerMonsterStateQuestMove *__hidden this)",
+  "rva": 1121360
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerMonsterStateQuestMove::AllyDied(unsigned int)",
+  "name": "?AllyDied@ControllerMonsterStateQuestMove@GAME@@UEAAXI@Z",
+  "proto": "void __fastcall(GAME::ControllerMonsterStateQuestMove *__hidden this, unsigned int)",
+  "rva": 1121392
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerMonsterStateQuestMove::AllyNeedsHelp(unsigned int, unsigned int)",
+  "name": "?AllyNeedsHelp@ControllerMonsterStateQuestMove@GAME@@UEAAXII@Z",
+  "proto": "void __fastcall(GAME::ControllerMonsterStateQuestMove *__hidden this, unsigned int, unsigned int)",
+  "rva": 1121488
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerMonsterStateQuestMove::EndOfPathReached(void)",
+  "name": "?EndOfPathReached@ControllerMonsterStateQuestMove@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ControllerMonsterStateQuestMove *__hidden this)",
+  "rva": 1121520
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerMonsterStateQuestMove::PathFailed(void)",
+  "name": "?PathFailed@ControllerMonsterStateQuestMove@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::ControllerMonsterStateQuestMove *__hidden this)",
+  "rva": 1121792
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerMonsterStateQuestMove::RequestAttack(unsigned int, unsigned int)",
+  "name": "?RequestAttack@ControllerMonsterStateQuestMove@GAME@@UEAAXII@Z",
+  "proto": "void __fastcall(GAME::ControllerMonsterStateQuestMove *__hidden this, unsigned int, unsigned int)",
+  "rva": 1121936
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerMonsterStateQuestMove::Confused(int)",
+  "name": "?Confused@ControllerMonsterStateQuestMove@GAME@@UEAAXH@Z",
+  "proto": "void __fastcall(GAME::ControllerMonsterStateQuestMove *__hidden this, int)",
+  "rva": 1122000
+ },
+ {
+  "demangled": "public: virtual void GAME::ControllerMonsterStateQuestMove::ProjectileNotification(unsigned int)",
+  "name": "?ProjectileNotification@ControllerMonsterStateQuestMove@GAME@@UEAAXI@Z",
+  "proto": "void __fastcall(GAME::ControllerMonsterStateQuestMove *__hidden this, unsigned int)",
+  "rva": 1122032
+ },
+ {
+  "demangled": "public: GAME::ControllerMonsterStateQuestWalk::ControllerMonsterStateQuestWalk(class GAME::ControllerMonster *)",
+  "name": "??0ControllerMonsterStateQuestWalk@GAME@@QEAA@PEAVControllerMonster@1@@Z",
+  "proto": "__int64 __fastcall(GAME::ControllerMonsterStateQuestWalk *__hidden this, struct GAME::ControllerMonster *)",
+  "rva": 1122064
+ },
+ {
+  "demangled": "protected: virtual void GAME::ControllerMonsterStateQuestWalk::OnBegin(void)",
+  "name": "?OnBegin@ControllerMonsterStateQuestWalk@GAME@@MEAAXXZ",
+  "proto": "void __fastcall(GAME::ControllerMonsterStateQuestWalk *__hidden this)",
+  "rva": 1122096
+ },
+ {
+  "demangled": "protected: bool GAME::ControllerMonsterState<class GAME::ControllerMonster, class GAME::Monster>::DefaultRequestConversationResponse(unsigned int)",
+  "name": "?DefaultRequestConversationResponse@?$ControllerMonsterState@VControllerMonster@GAME@@VMonster@2@@GAME@@IEAA_NI@Z",
+  "rva": 1129136
+ },
+ {
+  "demangled": "public: GAME::ControllerNpcStateQuestMove::ControllerNpcStateQuestMove(class GAME::ControllerNpcStateQuestMove const &)",
+  "name": "??0ControllerNpcStateQuestMove@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ControllerNpcStateQuestMove *__hidden this, const struct GAME::ControllerNpcStateQuestMove *)",
+  "rva": 1151744
+ },
+ {
+  "demangled": "public: GAME::ControllerNpcStateQuestWalk::ControllerNpcStateQuestWalk(class GAME::ControllerNpcStateQuestWalk const &)",
+  "name": "??0ControllerNpcStateQuestWalk@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ControllerNpcStateQuestWalk *__hidden this, const struct GAME::ControllerNpcStateQuestWalk *)",
+  "rva": 1151792
+ },
+ {
+  "demangled": "public: GAME::ControllerNpcStateQuestOrient::ControllerNpcStateQuestOrient(class GAME::ControllerNpcStateQuestOrient const &)",
+  "name": "??0ControllerNpcStateQuestOrient@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ControllerNpcStateQuestOrient *__hidden this, const struct GAME::ControllerNpcStateQuestOrient *)",
+  "rva": 1151840
+ },
+ {
+  "demangled": "public: GAME::ControllerNpcStateQuestMove::ControllerNpcStateQuestMove(class GAME::ControllerNpc2 *)",
+  "name": "??0ControllerNpcStateQuestMove@GAME@@QEAA@PEAVControllerNpc2@1@@Z",
+  "proto": "__int64 __fastcall(GAME::ControllerNpcStateQuestMove *__hidden this, struct GAME::ControllerNpc2 *)",
+  "rva": 1183616
+ },
+ {
+  "demangled": "protected: virtual void GAME::ControllerNpcStateQuestMove::OnBegin(void)",
+  "name": "?OnBegin@ControllerNpcStateQuestMove@GAME@@MEAAXXZ",
+  "proto": "void __fastcall(GAME::ControllerNpcStateQuestMove *__hidden this)",
+  "rva": 1183648
+ },
+ {
+  "demangled": "protected: virtual void GAME::ControllerNpcStateQuestMove::OnEnd(void)",
+  "name": "?OnEnd@ControllerNpcStateQuestMove@GAME@@MEAAXXZ",
+  "proto": "void __fastcall(GAME::ControllerNpcStateQuestMove *__hidden this)",
+  "rva": 1184016
+ },
+ {
+  "demangled": "protected: virtual void GAME::ControllerNpcStateQuestMove::EndOfPathReached(void)",
+  "name": "?EndOfPathReached@ControllerNpcStateQuestMove@GAME@@MEAAXXZ",
+  "proto": "void __fastcall(GAME::ControllerNpcStateQuestMove *__hidden this)",
+  "rva": 1184224
+ },
+ {
+  "demangled": "protected: virtual void GAME::ControllerNpcStateQuestMove::PathFailed(void)",
+  "name": "?PathFailed@ControllerNpcStateQuestMove@GAME@@MEAAXXZ",
+  "proto": "void __fastcall(GAME::ControllerNpcStateQuestMove *__hidden this)",
+  "rva": 1184368
+ },
+ {
+  "demangled": "public: GAME::ControllerNpcStateQuestWalk::ControllerNpcStateQuestWalk(class GAME::ControllerNpc2 *)",
+  "name": "??0ControllerNpcStateQuestWalk@GAME@@QEAA@PEAVControllerNpc2@1@@Z",
+  "proto": "__int64 __fastcall(GAME::ControllerNpcStateQuestWalk *__hidden this, struct GAME::ControllerNpc2 *)",
+  "rva": 1184608
+ },
+ {
+  "demangled": "protected: virtual void GAME::ControllerNpcStateQuestWalk::OnBegin(void)",
+  "name": "?OnBegin@ControllerNpcStateQuestWalk@GAME@@MEAAXXZ",
+  "proto": "void __fastcall(GAME::ControllerNpcStateQuestWalk *__hidden this)",
+  "rva": 1184640
+ },
+ {
+  "demangled": "protected: virtual void GAME::ControllerNpcStateQuestWalk::OnEnd(void)",
+  "name": "?OnEnd@ControllerNpcStateQuestWalk@GAME@@MEAAXXZ",
+  "proto": "void __fastcall(GAME::ControllerNpcStateQuestWalk *__hidden this)",
+  "rva": 1184912
+ },
+ {
+  "demangled": "protected: virtual void GAME::ControllerNpcStateQuestWalk::EndOfPathReached(void)",
+  "name": "?EndOfPathReached@ControllerNpcStateQuestWalk@GAME@@MEAAXXZ",
+  "proto": "void __fastcall(GAME::ControllerNpcStateQuestWalk *__hidden this)",
+  "rva": 1185072
+ },
+ {
+  "demangled": "protected: virtual void GAME::ControllerNpcStateQuestWalk::PathFailed(void)",
+  "name": "?PathFailed@ControllerNpcStateQuestWalk@GAME@@MEAAXXZ",
+  "proto": "void __fastcall(GAME::ControllerNpcStateQuestWalk *__hidden this)",
+  "rva": 1185216
+ },
+ {
+  "demangled": "public: GAME::ControllerNpcStateQuestOrient::ControllerNpcStateQuestOrient(class GAME::ControllerNpc2 *)",
+  "name": "??0ControllerNpcStateQuestOrient@GAME@@QEAA@PEAVControllerNpc2@1@@Z",
+  "proto": "__int64 __fastcall(GAME::ControllerNpcStateQuestOrient *__hidden this, struct GAME::ControllerNpc2 *)",
+  "rva": 1186976
+ },
+ {
+  "demangled": "protected: virtual void GAME::ControllerNpcStateQuestOrient::OnBegin(void)",
+  "name": "?OnBegin@ControllerNpcStateQuestOrient@GAME@@MEAAXXZ",
+  "proto": "void __fastcall(GAME::ControllerNpcStateQuestOrient *__hidden this)",
+  "rva": 1187008
+ },
+ {
+  "demangled": "protected: virtual void GAME::ControllerNpcStateQuestOrient::OnUpdate(int)",
+  "name": "?OnUpdate@ControllerNpcStateQuestOrient@GAME@@MEAAXH@Z",
+  "proto": "void __fastcall(GAME::ControllerNpcStateQuestOrient *__hidden this, int)",
+  "rva": 1187152
+ },
+ {
+  "demangled": "private: void GAME::Conversation::CollectQuestReferences(class GAME::ConversationStep *)",
+  "name": "?CollectQuestReferences@Conversation@GAME@@AEAAXPEAVConversationStep@2@@Z",
+  "proto": "void __fastcall(GAME::Conversation *__hidden this, struct GAME::ConversationStep *)",
+  "rva": 1301360
+ },
+ {
+  "demangled": "private: void GAME::Conversation::CollectQuestReferences(void)",
+  "name": "?CollectQuestReferences@Conversation@GAME@@AEAAXXZ",
+  "proto": "void __fastcall(GAME::Conversation *__hidden this)",
+  "rva": 1302032
+ },
+ {
+  "demangled": "private: void GAME::Conversation::Build(bool)",
+  "name": "?Build@Conversation@GAME@@AEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Conversation *__hidden this, bool)",
+  "rva": 1302064
+ },
+ {
+  "demangled": "public: GAME::Conversation::~Conversation(void)",
+  "name": "??1Conversation@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::Conversation *__hidden this)",
+  "rva": 1302512
+ },
+ {
+  "demangled": "public: bool GAME::Conversation::Build(class GAME::BinaryReader &)",
+  "name": "?Build@Conversation@GAME@@QEAA_NAEAVBinaryReader@2@@Z",
+  "proto": "bool __fastcall(GAME::Conversation *__hidden this, struct GAME::BinaryReader *)",
+  "rva": 1302672
+ },
+ {
+  "demangled": "public: void GAME::Conversation::Preload(void)",
+  "name": "?Preload@Conversation@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Conversation *__hidden this)",
+  "rva": 1303248
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::Conversation::GetName(void)const",
+  "name": "?GetName@Conversation@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 1303312
+ },
+ {
+  "demangled": "public: class GAME::ConversationStep * GAME::Conversation::GetRoot(void)",
+  "name": "?GetRoot@Conversation@GAME@@QEAAPEAVConversationStep@2@XZ",
+  "proto": "struct GAME::ConversationStep *__fastcall(GAME::Conversation *__hidden this)",
+  "rva": 1303792
+ },
+ {
+  "demangled": "private: void GAME::Conversation::GetSteps(class GAME::ConversationStep *, class mem::vector<class GAME::ConversationStep *> &)",
+  "name": "?GetSteps@Conversation@GAME@@AEAAXPEAVConversationStep@2@AEAV?$vector@PEAVConversationStep@GAME@@@mem@@@Z",
+  "rva": 1303840
+ },
+ {
+  "demangled": "private: void GAME::Conversation::EstablishLinks(void)",
+  "name": "?EstablishLinks@Conversation@GAME@@AEAAXXZ",
+  "proto": "void __fastcall(GAME::Conversation *__hidden this)",
+  "rva": 1304016
+ },
+ {
+  "demangled": "private: bool GAME::Conversation::GetQuestPunctuation(class GAME::ConversationStep *, enum GAME::Conversation::Punctuation &)const",
+  "name": "?GetQuestPunctuation@Conversation@GAME@@AEBA_NPEAVConversationStep@2@AEAW4Punctuation@12@@Z",
+  "proto": "bool __fastcall(GAME::Conversation *__hidden this, struct GAME::ConversationStep *, enum GAME::Conversation::Punctuation *)",
+  "rva": 1304272
+ },
+ {
+  "demangled": "public: enum GAME::Conversation::Punctuation GAME::Conversation::GetPunctuation(void)const",
+  "name": "?GetPunctuation@Conversation@GAME@@QEBA?AW4Punctuation@12@XZ",
+  "rva": 1304800
+ },
+ {
+  "demangled": "public: void GAME::Conversation::Update(int)",
+  "name": "?Update@Conversation@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::Conversation *__hidden this, int)",
+  "rva": 1305280
+ },
+ {
+  "demangled": "public: bool GAME::Conversation::HasAvailableSpeech(bool *)const",
+  "name": "?HasAvailableSpeech@Conversation@GAME@@QEBA_NPEA_N@Z",
+  "proto": "bool __fastcall(GAME::Conversation *__hidden this, bool *)",
+  "rva": 1305296
+ },
+ {
+  "demangled": "public: bool GAME::Conversation::ReferencesQuests(void)const",
+  "name": "?ReferencesQuests@Conversation@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Conversation *__hidden this)",
+  "rva": 1305568
+ },
+ {
+  "demangled": "public: void GAME::Conversation::LogStates(class GAME::ConversationStep const *)const",
+  "name": "?LogStates@Conversation@GAME@@QEBAXPEBVConversationStep@2@@Z",
+  "proto": "void __fastcall(GAME::Conversation *__hidden this, const struct GAME::ConversationStep *)",
+  "rva": 1305616
+ },
+ {
+  "demangled": "public: class GAME::MD5Digest const & GAME::Conversation::GetHash(void)const",
+  "name": "?GetHash@Conversation@GAME@@QEBAAEBVMD5Digest@2@XZ",
+  "proto": "const struct GAME::MD5Digest *__fastcall(GAME::Conversation *__hidden this)",
+  "rva": 1305808
+ },
+ {
+  "demangled": "public: void GAME::Conversation::GetQuestTokens(class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> &)const",
+  "name": "?GetQuestTokens@Conversation@GAME@@QEBAXAEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 1305824
+ },
+ {
+  "demangled": "public: GAME::ConversationStep::ConversationStep(class GAME::Conversation *, class GAME::ConversationStep *)",
+  "name": "??0ConversationStep@GAME@@QEAA@PEAVConversation@1@PEAV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ConversationStep *__hidden this, struct GAME::Conversation *, struct GAME::ConversationStep *)",
+  "rva": 1307392
+ },
+ {
+  "demangled": "public: GAME::ConversationStep::~ConversationStep(void)",
+  "name": "??1ConversationStep@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::ConversationStep *__hidden this)",
+  "rva": 1307488
+ },
+ {
+  "demangled": "public: class GAME::ScriptableActionCollection * GAME::ConversationStep::GetActions(void)const",
+  "name": "?GetActions@ConversationStep@GAME@@QEBAPEAVScriptableActionCollection@2@XZ",
+  "proto": "struct GAME::ScriptableActionCollection *__fastcall(GAME::ConversationStep *__hidden this)",
+  "rva": 1307856
+ },
+ {
+  "demangled": "public: int GAME::ConversationStep::GetLocalizationIndex(void)const",
+  "name": "?GetLocalizationIndex@ConversationStep@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::ConversationStep *__hidden this)",
+  "rva": 1307920
+ },
+ {
+  "demangled": "public: void GAME::ConversationStep::Read(class GAME::BinaryReader &, int, int &)",
+  "name": "?Read@ConversationStep@GAME@@QEAAXAEAVBinaryReader@2@HAEAH@Z",
+  "proto": "void __fastcall(GAME::ConversationStep *__hidden this, struct GAME::BinaryReader *, int, int *)",
+  "rva": 1308528
+ },
+ {
+  "demangled": "public: class mem::vector<class GAME::ConversationStep *> const & GAME::ConversationStep::GetSteps(void)const",
+  "name": "?GetSteps@ConversationStep@GAME@@QEBAAEBV?$vector@PEAVConversationStep@GAME@@@mem@@XZ",
+  "rva": 1309360
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::ConversationStep::GetTypeTag(void)const",
+  "name": "?GetTypeTag@ConversationStep@GAME@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 1309424
+ },
+ {
+  "demangled": "public: int GAME::ConversationStep::GetLinkId(void)const",
+  "name": "?GetLinkId@ConversationStep@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::ConversationStep *__hidden this)",
+  "rva": 1309744
+ },
+ {
+  "demangled": "public: void GAME::ConversationStep::SetLink(class GAME::ConversationStep *)",
+  "name": "?SetLink@ConversationStep@GAME@@QEAAXPEAV12@@Z",
+  "proto": "void __fastcall(GAME::ConversationStep *__hidden this, struct GAME::ConversationStep *)",
+  "rva": 1309760
+ },
+ {
+  "demangled": "public: class GAME::ConversationStep * GAME::ConversationStep::GetLink(void)const",
+  "name": "?GetLink@ConversationStep@GAME@@QEBAPEAV12@XZ",
+  "proto": "struct GAME::ConversationStep *__fastcall(GAME::ConversationStep *__hidden this)",
+  "rva": 1309776
+ },
+ {
+  "demangled": "public: int GAME::ConversationStep::GetSortOrder(void)const",
+  "name": "?GetSortOrder@ConversationStep@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::ConversationStep *__hidden this)",
+  "rva": 1309792
+ },
+ {
+  "demangled": "public: bool GAME::ConversationStep::IsAvailable(void)const",
+  "name": "?IsAvailable@ConversationStep@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::ConversationStep *__hidden this)",
+  "rva": 1309888
+ },
+ {
+  "demangled": "public: void GAME::ConversationStep::SetUsed(bool)",
+  "name": "?SetUsed@ConversationStep@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::ConversationStep *__hidden this, bool)",
+  "rva": 1310144
+ },
+ {
+  "demangled": "public: bool GAME::ConversationStep::IsUsed(void)const",
+  "name": "?IsUsed@ConversationStep@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::ConversationStep *__hidden this)",
+  "rva": 1310160
+ },
+ {
+  "demangled": "public: void GAME::ConversationStep::GetQuestTokens(class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> &)const",
+  "name": "?GetQuestTokens@ConversationStep@GAME@@QEBAXAEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@@Z",
+  "rva": 1310176
+ },
+ {
+  "demangled": "public: void GAME::ConversationStep::PlayVO(void)",
+  "name": "?PlayVO@ConversationStep@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ConversationStep *__hidden this)",
+  "rva": 1310576
+ },
+ {
+  "demangled": "public: void GAME::ConversationStep::StopVO(void)",
+  "name": "?StopVO@ConversationStep@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ConversationStep *__hidden this)",
+  "rva": 1310624
+ },
+ {
+  "demangled": "public: void GAME::ConversationStep::LogState(unsigned int)const",
+  "name": "?LogState@ConversationStep@GAME@@QEBAXI@Z",
+  "proto": "void __fastcall(GAME::ConversationStep *__hidden this, unsigned int)",
+  "rva": 1310672
+ },
+ {
+  "demangled": "public: void GAME::ConversationStore::AddSpeechToConversations(unsigned int, unsigned int)",
+  "name": "?AddSpeechToConversations@ConversationStore@GAME@@QEAAXII@Z",
+  "proto": "void __fastcall(GAME::ConversationStore *__hidden this, unsigned int, unsigned int)",
+  "rva": 1312880
+ },
+ {
+  "demangled": "public: GAME::DialogManager::DialogManager(void)",
+  "name": "??0DialogManager@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::DialogManager *__hidden this)",
+  "rva": 1911120
+ },
+ {
+  "demangled": "public: GAME::DialogManager::~DialogManager(void)",
+  "name": "??1DialogManager@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::DialogManager *__hidden this)",
+  "rva": 1911152
+ },
+ {
+  "demangled": "public: void GAME::DialogManager::AddDialog(enum GAME::DialogManager::DialogType, bool, enum GAME::DialogManager::InterestedParty, class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const &, bool, bool)",
+  "name": "?AddDialog@DialogManager@GAME@@QEAAXW4DialogType@12@_NW4InterestedParty@12@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@11@Z",
+  "rva": 1911232
+ },
+ {
+  "demangled": "public: void GAME::DialogManager::AddDialog(enum GAME::DialogManager::DialogType, bool, enum GAME::DialogManager::InterestedParty, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool, unsigned int, bool)",
+  "name": "?AddDialog@DialogManager@GAME@@QEAAXW4DialogType@12@_NW4InterestedParty@12@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@1I1@Z",
+  "rva": 1911424
+ },
+ {
+  "demangled": "public: int GAME::DialogManager::GetNumDialog(void)const",
+  "name": "?GetNumDialog@DialogManager@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::DialogManager *__hidden this)",
+  "rva": 1911856
+ },
+ {
+  "demangled": "public: enum GAME::DialogManager::InterestedParty GAME::DialogManager::GetTopInterestedParty(void)const",
+  "name": "?GetTopInterestedParty@DialogManager@GAME@@QEBA?AW4InterestedParty@12@XZ",
+  "rva": 1911904
+ },
+ {
+  "demangled": "public: struct GAME::DialogManager::Dialog const & GAME::DialogManager::PeekTopDialog(void)",
+  "name": "?PeekTopDialog@DialogManager@GAME@@QEAAAEBUDialog@12@XZ",
+  "proto": "const struct GAME::DialogManager::Dialog *__fastcall(GAME::DialogManager *__hidden this)",
+  "rva": 1911968
+ },
+ {
+  "demangled": "public: void GAME::DialogManager::RemoveTopDialog(void)",
+  "name": "?RemoveTopDialog@DialogManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::DialogManager *__hidden this)",
+  "rva": 1911984
+ },
+ {
+  "demangled": "public: void GAME::DialogManager::AddResponse(struct GAME::DialogManager::YesNoResponse const &)",
+  "name": "?AddResponse@DialogManager@GAME@@QEAAXAEBUYesNoResponse@12@@Z",
+  "proto": "void __fastcall(GAME::DialogManager *__hidden this, const struct GAME::DialogManager::YesNoResponse *)",
+  "rva": 1912080
+ },
+ {
+  "demangled": "public: int GAME::DialogManager::GetNumResponsesFor(enum GAME::DialogManager::InterestedParty)const",
+  "name": "?GetNumResponsesFor@DialogManager@GAME@@QEBAHW4InterestedParty@12@@Z",
+  "rva": 1912096
+ },
+ {
+  "demangled": "public: struct GAME::DialogManager::YesNoResponse GAME::DialogManager::GetResponseFor(enum GAME::DialogManager::InterestedParty)",
+  "name": "?GetResponseFor@DialogManager@GAME@@QEAA?AUYesNoResponse@12@W4InterestedParty@12@@Z",
+  "rva": 1912192
+ },
+ {
+  "demangled": "public: void GAME::DialogManager::Clear(void)",
+  "name": "?Clear@DialogManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::DialogManager *__hidden this)",
+  "rva": 1912352
+ },
+ {
+  "demangled": "public: bool GAME::FactionPack::GetQuestEnabled(void)const",
+  "name": "?GetQuestEnabled@FactionPack@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::FactionPack *__hidden this)",
+  "rva": 2141280
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::UnlockAllTutorials(void)",
+  "name": "?UnlockAllTutorials@GameEngine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2325856
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::ResetTutorialState(void)",
+  "name": "?ResetTutorialState@GameEngine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2342320
+ },
+ {
+  "demangled": "public: class mem::vector<int> & GAME::GameEngine::GetTutorialUnlockList(void)",
+  "name": "?GetTutorialUnlockList@GameEngine@GAME@@QEAAAEAV?$vector@H@mem@@XZ",
+  "rva": 2342496
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::UnlockTutorialPage(unsigned int, bool)",
+  "name": "?UnlockTutorialPage@GameEngine@GAME@@QEAAXI_N@Z",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this, unsigned int, bool)",
+  "rva": 2342512
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::ShowTutorialPage(unsigned int)",
+  "name": "?ShowTutorialPage@GameEngine@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this, unsigned int)",
+  "rva": 2342800
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::LoadQuestStatesFromFile(char const *)",
+  "name": "?LoadQuestStatesFromFile@GameEngine@GAME@@QEAAXPEBD@Z",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this, const char *)",
+  "rva": 2399504
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::SaveQuestStatesToFile(char const *)",
+  "name": "?SaveQuestStatesToFile@GameEngine@GAME@@QEAAXPEBD@Z",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this, const char *)",
+  "rva": 2399616
+ },
+ {
+  "demangled": "public: bool GAME::GameEngine::GetDebugQuestTokens(void)const",
+  "name": "?GetDebugQuestTokens@GameEngine@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2400528
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::SetDebugQuestTokens(bool)",
+  "name": "?SetDebugQuestTokens@GameEngine@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this, bool)",
+  "rva": 2400544
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::LogPlayerConversations(void)",
+  "name": "?LogPlayerConversations@GameEngine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2406720
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::ResetPlayerConversations(void)",
+  "name": "?ResetPlayerConversations@GameEngine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this)",
+  "rva": 2406752
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::QuestCommandDeclareTokens(unsigned int, class mem::vector<struct GAME::TriggerToken> const &)",
+  "name": "?QuestCommandDeclareTokens@GameEngine@GAME@@QEAAXIAEBV?$vector@UTriggerToken@GAME@@@mem@@@Z",
+  "rva": 2419184
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::QuestCommandLockDoor(unsigned int, bool)",
+  "name": "?QuestCommandLockDoor@GameEngine@GAME@@QEAAXI_N@Z",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this, unsigned int, bool)",
+  "rva": 2419440
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::QuestCommandOpenDoor(unsigned int, bool)",
+  "name": "?QuestCommandOpenDoor@GameEngine@GAME@@QEAAXI_N@Z",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this, unsigned int, bool)",
+  "rva": 2419472
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::QuestCommandLockChest(unsigned int, bool)",
+  "name": "?QuestCommandLockChest@GameEngine@GAME@@QEAAXI_N@Z",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this, unsigned int, bool)",
+  "rva": 2419504
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::QuestCommandBeginQuestTask(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int)",
+  "name": "?QuestCommandBeginQuestTask@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 2419600
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::QuestCommandCompleteQuestTask(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int)",
+  "name": "?QuestCommandCompleteQuestTask@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 2419632
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::QuestCommandCompleteQuest(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?QuestCommandCompleteQuest@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2419664
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::QuestCommandGiveToken(unsigned int, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?QuestCommandGiveToken@GameEngine@GAME@@QEAAXIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2419696
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::QuestCommandRemoveToken(unsigned int, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?QuestCommandRemoveToken@GameEngine@GAME@@QEAAXIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2419776
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::QuestCommandEvent(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?QuestCommandEvent@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2419856
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::QuestCommandGlobalEvent(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?QuestCommandGlobalEvent@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2419888
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::QuestCommandUiNotify(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?QuestCommandUiNotify@GameEngine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2419920
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::QuestCommandDestroyDestructible(unsigned int, class GAME::Vec3 const &, float, bool)",
+  "name": "?QuestCommandDestroyDestructible@GameEngine@GAME@@QEAAXIAEBVVec3@2@M_N@Z",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this, unsigned int, const struct GAME::Vec3 *, float, bool)",
+  "rva": 2419952
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::QuestCommandToggleInvincible(unsigned int, bool)",
+  "name": "?QuestCommandToggleInvincible@GameEngine@GAME@@QEAAXI_N@Z",
+  "proto": "void __fastcall(GAME::GameEngine *__hidden this, unsigned int, bool)",
+  "rva": 2420016
+ },
+ {
+  "demangled": "public: bool GAME::GameEngine::GetFactionQuestEnabled(enum GAME::FactionType)",
+  "name": "?GetFactionQuestEnabled@GameEngine@GAME@@QEAA_NW4FactionType@2@@Z",
+  "rva": 2423760
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::SyncObjectivesOutbound(class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> const &, bool, bool, unsigned int)",
+  "name": "?SyncObjectivesOutbound@GameEngine@GAME@@QEAAXAEBV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@_N1I@Z",
+  "rva": 2437328
+ },
+ {
+  "demangled": "public: void GAME::GameEngine::SyncObjectivesInbound(class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> const &, bool, bool)",
+  "name": "?SyncObjectivesInbound@GameEngine@GAME@@QEAAXAEBV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@_N1@Z",
+  "rva": 2437360
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineOutboundInterface::QuestCommandDeclareTokens(unsigned int, class mem::vector<struct GAME::TriggerToken> const &)",
+  "name": "?QuestCommandDeclareTokens@GameEngineOutboundInterface@GAME@@UEAAXIAEBV?$vector@UTriggerToken@GAME@@@mem@@@Z",
+  "rva": 2513264
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineOutboundInterface::QuestCommandLockDoor(unsigned int, bool)",
+  "name": "?QuestCommandLockDoor@GameEngineOutboundInterface@GAME@@UEAAXI_N@Z",
+  "proto": "void __fastcall(GAME::GameEngineOutboundInterface *__hidden this, unsigned int, bool)",
+  "rva": 2513872
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineOutboundInterface::QuestCommandOpenDoor(unsigned int, bool)",
+  "name": "?QuestCommandOpenDoor@GameEngineOutboundInterface@GAME@@UEAAXI_N@Z",
+  "proto": "void __fastcall(GAME::GameEngineOutboundInterface *__hidden this, unsigned int, bool)",
+  "rva": 2513936
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineOutboundInterface::QuestCommandLockChest(unsigned int, bool)",
+  "name": "?QuestCommandLockChest@GameEngineOutboundInterface@GAME@@UEAAXI_N@Z",
+  "proto": "void __fastcall(GAME::GameEngineOutboundInterface *__hidden this, unsigned int, bool)",
+  "rva": 2514000
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineOutboundInterface::QuestCommandBeginQuestTask(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int)",
+  "name": "?QuestCommandBeginQuestTask@GameEngineOutboundInterface@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 2514192
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineOutboundInterface::QuestCommandCompleteQuestTask(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int)",
+  "name": "?QuestCommandCompleteQuestTask@GameEngineOutboundInterface@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 2514240
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineOutboundInterface::QuestCommandCompleteQuest(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?QuestCommandCompleteQuest@GameEngineOutboundInterface@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2514432
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineOutboundInterface::QuestCommandGiveToken(unsigned int, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?QuestCommandGiveToken@GameEngineOutboundInterface@GAME@@UEAAXIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2514512
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineOutboundInterface::QuestCommandRemoveToken(unsigned int, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?QuestCommandRemoveToken@GameEngineOutboundInterface@GAME@@UEAAXIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2514608
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineOutboundInterface::QuestCommandEvent(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?QuestCommandEvent@GameEngineOutboundInterface@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2514704
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineOutboundInterface::QuestCommandGlobalEvent(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?QuestCommandGlobalEvent@GameEngineOutboundInterface@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2514784
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineOutboundInterface::QuestCommandUiNotify(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?QuestCommandUiNotify@GameEngineOutboundInterface@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2515056
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineOutboundInterface::QuestCommandDestroyDestructible(unsigned int, class GAME::Vec3 const &, float, bool)",
+  "name": "?QuestCommandDestroyDestructible@GameEngineOutboundInterface@GAME@@UEAAXIAEBVVec3@2@M_N@Z",
+  "proto": "void __fastcall(GAME::GameEngineOutboundInterface *__hidden this, unsigned int, const struct GAME::Vec3 *, float, bool)",
+  "rva": 2515456
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineOutboundInterface::SyncObjectives(class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> const &, bool, bool, unsigned int)",
+  "name": "?SyncObjectives@GameEngineOutboundInterface@GAME@@UEAAXAEBV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@_N1I@Z",
+  "rva": 2517424
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineInboundInterface::QuestCommandDeclareTokens(unsigned int, class mem::vector<struct GAME::TriggerToken> const &)",
+  "name": "?QuestCommandDeclareTokens@GameEngineInboundInterface@GAME@@UEAAXIAEBV?$vector@UTriggerToken@GAME@@@mem@@@Z",
+  "rva": 2525376
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineInboundInterface::QuestCommandLockDoor(unsigned int, bool)",
+  "name": "?QuestCommandLockDoor@GameEngineInboundInterface@GAME@@UEAAXI_N@Z",
+  "proto": "void __fastcall(GAME::GameEngineInboundInterface *__hidden this, unsigned int, bool)",
+  "rva": 2525984
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineInboundInterface::QuestCommandOpenDoor(unsigned int, bool)",
+  "name": "?QuestCommandOpenDoor@GameEngineInboundInterface@GAME@@UEAAXI_N@Z",
+  "proto": "void __fastcall(GAME::GameEngineInboundInterface *__hidden this, unsigned int, bool)",
+  "rva": 2526240
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineInboundInterface::QuestCommandLockChest(unsigned int, bool)",
+  "name": "?QuestCommandLockChest@GameEngineInboundInterface@GAME@@UEAAXI_N@Z",
+  "proto": "void __fastcall(GAME::GameEngineInboundInterface *__hidden this, unsigned int, bool)",
+  "rva": 2526704
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineInboundInterface::QuestCommandCompleteQuestTask(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int)",
+  "name": "?QuestCommandCompleteQuestTask@GameEngineInboundInterface@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 2526928
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineInboundInterface::QuestCommandGiveToken(unsigned int, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?QuestCommandGiveToken@GameEngineInboundInterface@GAME@@UEAAXIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2527120
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineInboundInterface::QuestCommandRemoveToken(unsigned int, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?QuestCommandRemoveToken@GameEngineInboundInterface@GAME@@UEAAXIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2527232
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineInboundInterface::QuestCommandEvent(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?QuestCommandEvent@GameEngineInboundInterface@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2527344
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineInboundInterface::QuestCommandGlobalEvent(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?QuestCommandGlobalEvent@GameEngineInboundInterface@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2527360
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineInboundInterface::QuestCommandUiNotify(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?QuestCommandUiNotify@GameEngineInboundInterface@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2527392
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineInboundInterface::QuestCommandDestroyDestructible(unsigned int, class GAME::Vec3 const &, float, bool)",
+  "name": "?QuestCommandDestroyDestructible@GameEngineInboundInterface@GAME@@UEAAXIAEBVVec3@2@M_N@Z",
+  "proto": "void(GAME::GameEngineInboundInterface *__hidden this, unsigned int, const struct GAME::Vec3 *, float, bool)",
+  "rva": 2527792
+ },
+ {
+  "demangled": "public: virtual void GAME::GameEngineInboundInterface::SyncObjectives(class mem::vector<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>> const &, bool, bool, unsigned int)",
+  "name": "?SyncObjectives@GameEngineInboundInterface@GAME@@UEAAXAEBV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@mem@@_N1I@Z",
+  "rva": 2528912
+ },
+ {
+  "demangled": "public: bool GAME::Monster::RequestConversation(class GAME::Monster const &)",
+  "name": "?RequestConversation@Monster@GAME@@QEAA_NAEBV12@@Z",
+  "proto": "bool __fastcall(GAME::Monster *__hidden this, const struct GAME::Monster *)",
+  "rva": 2921264
+ },
+ {
+  "demangled": "public: bool GAME::Npc::IsAvailableForConversations(void)const",
+  "name": "?IsAvailableForConversations@Npc@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Npc *__hidden this)",
+  "rva": 3171024
+ },
+ {
+  "demangled": "public: void GAME::Npc::SetIsAvailabeForConversations(bool)",
+  "name": "?SetIsAvailabeForConversations@Npc@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Npc *__hidden this, bool)",
+  "rva": 3171104
+ },
+ {
+  "demangled": "public: bool GAME::Npc::HasConversation(void)const",
+  "name": "?HasConversation@Npc@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Npc *__hidden this)",
+  "rva": 3172880
+ },
+ {
+  "demangled": "private: bool GAME::Npc::IsPlayerNpcDialog(void)const",
+  "name": "?IsPlayerNpcDialog@Npc@GAME@@AEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Npc *__hidden this)",
+  "rva": 3174576
+ },
+ {
+  "demangled": "private: void GAME::Npc::GetPlayerNpcDialog(struct GAME::NpcDialogData &)const",
+  "name": "?GetPlayerNpcDialog@Npc@GAME@@AEBAXAEAUNpcDialogData@2@@Z",
+  "proto": "void __fastcall(GAME::Npc *__hidden this, struct GAME::NpcDialogData *)",
+  "rva": 3174912
+ },
+ {
+  "demangled": "public: void GAME::Npc::OnConversationEnd(unsigned int)",
+  "name": "?OnConversationEnd@Npc@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::Npc *__hidden this, unsigned int)",
+  "rva": 3175360
+ },
+ {
+  "demangled": "public: float GAME::Npc::GetDialogFade(void)const",
+  "name": "?GetDialogFade@Npc@GAME@@QEBAMXZ",
+  "proto": "float __fastcall(GAME::Npc *__hidden this)",
+  "rva": 3175856
+ },
+ {
+  "demangled": "public: void GAME::Player::OnQuestUpdated(struct GAME::GameEvent_QuestUpdated const &)",
+  "name": "?OnQuestUpdated@Player@GAME@@QEAAXAEBUGameEvent_QuestUpdated@2@@Z",
+  "proto": "void __fastcall(GAME::Player *__hidden this, const struct GAME::GameEvent_QuestUpdated *)",
+  "rva": 3323408
+ },
+ {
+  "demangled": "public: void GAME::Player::LoadQuestStatesFromFile(char const *)",
+  "name": "?LoadQuestStatesFromFile@Player@GAME@@QEAAXPEBD@Z",
+  "proto": "void __fastcall(GAME::Player *__hidden this, const char *)",
+  "rva": 3330464
+ },
+ {
+  "demangled": "public: void GAME::Player::SaveQuestStatesToFile(char const *)",
+  "name": "?SaveQuestStatesToFile@Player@GAME@@QEAAXPEBD@Z",
+  "proto": "void __fastcall(GAME::Player *__hidden this, const char *)",
+  "rva": 3330480
+ },
+ {
+  "demangled": "public: class GAME::ConversationStore & GAME::Player::GetConversationStore(void)",
+  "name": "?GetConversationStore@Player@GAME@@QEAAAEAVConversationStore@2@XZ",
+  "proto": "struct GAME::ConversationStore *__fastcall(GAME::Player *__hidden this)",
+  "rva": 3337152
+ },
+ {
+  "demangled": "public: bool GAME::Player::IsInMainQuest(void)const",
+  "name": "?IsInMainQuest@Player@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Player *__hidden this)",
+  "rva": 3338368
+ },
+ {
+  "demangled": "public: void GAME::Player::SetIsInMainQuest(bool)",
+  "name": "?SetIsInMainQuest@Player@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Player *__hidden this, bool)",
+  "rva": 3338384
+ },
+ {
+  "demangled": "public: void GAME::Player::PlayLockedQuestObjectVox(void)",
+  "name": "?PlayLockedQuestObjectVox@Player@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Player *__hidden this)",
+  "rva": 3338640
+ },
+ {
+  "demangled": "public: void GAME::Player::AddNpcDialog(struct GAME::NpcDialogData const &)",
+  "name": "?AddNpcDialog@Player@GAME@@QEAAXAEBUNpcDialogData@2@@Z",
+  "proto": "void __fastcall(GAME::Player *__hidden this, const struct GAME::NpcDialogData *)",
+  "rva": 3341120
+ },
+ {
+  "demangled": "public: void GAME::Player::RemoveNpcDialog(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?RemoveNpcDialog@Player@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 3341168
+ },
+ {
+  "demangled": "public: bool GAME::Player::IsNpcDialog(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)const",
+  "name": "?IsNpcDialog@Player@GAME@@QEBA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 3341312
+ },
+ {
+  "demangled": "public: void GAME::Player::GetNpcDialog(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, struct GAME::NpcDialogData &)",
+  "name": "?GetNpcDialog@Player@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAUNpcDialogData@2@@Z",
+  "rva": 3341424
+ },
+ {
+  "demangled": "public: GAME::Quest2::Quest2(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "??0Quest2@GAME@@QEAA@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 3569824
+ },
+ {
+  "demangled": "public: GAME::Quest2::~Quest2(void)",
+  "name": "??1Quest2@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::Quest2 *__hidden this)",
+  "rva": 3569984
+ },
+ {
+  "demangled": "public: void GAME::Quest2::Update(void)",
+  "name": "?Update@Quest2@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Quest2 *__hidden this)",
+  "rva": 3570752
+ },
+ {
+  "demangled": "public: bool GAME::Quest2::Load(class GAME::BinaryReader &, enum GAME::Language)",
+  "name": "?Load@Quest2@GAME@@QEAA_NAEAVBinaryReader@2@W4Language@2@@Z",
+  "rva": 3571088
+ },
+ {
+  "demangled": "public: void GAME::Quest2::ReadProperties(class GAME::CheckedReader &, unsigned int, enum GAME::GameDifficulty)",
+  "name": "?ReadProperties@Quest2@GAME@@QEAAXAEAVCheckedReader@2@IW4GameDifficulty@2@@Z",
+  "rva": 3572336
+ },
+ {
+  "demangled": "public: void GAME::Quest2::WriteProperties(class GAME::CheckedWriter &, enum GAME::GameDifficulty)const",
+  "name": "?WriteProperties@Quest2@GAME@@QEBAXAEAVCheckedWriter@2@W4GameDifficulty@2@@Z",
+  "rva": 3573408
+ },
+ {
+  "demangled": "public: class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const & GAME::Quest2::GetGroup(void)const",
+  "name": "?GetGroup@Quest2@GAME@@QEBAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ",
+  "rva": 3574352
+ },
+ {
+  "demangled": "public: class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const & GAME::Quest2::GetName(void)const",
+  "name": "?GetName@Quest2@GAME@@QEBAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ",
+  "rva": 3574368
+ },
+ {
+  "demangled": "public: class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const & GAME::Quest2::GetText(int)const",
+  "name": "?GetText@Quest2@GAME@@QEBAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@H@Z",
+  "rva": 3574384
+ },
+ {
+  "demangled": "public: unsigned int GAME::Quest2::GetNumTasks(void)const",
+  "name": "?GetNumTasks@Quest2@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Quest2 *__hidden this)",
+  "rva": 3574400
+ },
+ {
+  "demangled": "public: unsigned int GAME::Quest2::GetNumInProgressTasks(void)const",
+  "name": "?GetNumInProgressTasks@Quest2@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Quest2 *__hidden this)",
+  "rva": 3574416
+ },
+ {
+  "demangled": "public: class GAME::Quest2Task * GAME::Quest2::GetTaskByIndex(int)const",
+  "name": "?GetTaskByIndex@Quest2@GAME@@QEBAPEAVQuest2Task@2@H@Z",
+  "proto": "struct GAME::Quest2Task *__fastcall(GAME::Quest2 *__hidden this, int)",
+  "rva": 3574592
+ },
+ {
+  "demangled": "public: class GAME::Quest2Task * GAME::Quest2::GetTaskByUid(unsigned int)const",
+  "name": "?GetTaskByUid@Quest2@GAME@@QEBAPEAVQuest2Task@2@I@Z",
+  "proto": "struct GAME::Quest2Task *__fastcall(GAME::Quest2 *__hidden this, unsigned int)",
+  "rva": 3574640
+ },
+ {
+  "demangled": "public: void GAME::Quest2::Describe(void)",
+  "name": "?Describe@Quest2@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Quest2 *__hidden this)",
+  "rva": 3574848
+ },
+ {
+  "demangled": "public: class GAME::Quest2Task * GAME::Quest2::BeginTask(unsigned int)",
+  "name": "?BeginTask@Quest2@GAME@@QEAAPEAVQuest2Task@2@I@Z",
+  "proto": "struct GAME::Quest2Task *__fastcall(GAME::Quest2 *__hidden this, unsigned int)",
+  "rva": 3575152
+ },
+ {
+  "demangled": "public: class GAME::Quest2Task * GAME::Quest2::CompleteTask(unsigned int)",
+  "name": "?CompleteTask@Quest2@GAME@@QEAAPEAVQuest2Task@2@I@Z",
+  "proto": "struct GAME::Quest2Task *__fastcall(GAME::Quest2 *__hidden this, unsigned int)",
+  "rva": 3575216
+ },
+ {
+  "demangled": "public: bool GAME::Quest2::InProgress(bool)const",
+  "name": "?InProgress@Quest2@GAME@@QEBA_N_N@Z",
+  "proto": "bool __fastcall(GAME::Quest2 *__hidden this, bool)",
+  "rva": 3575280
+ },
+ {
+  "demangled": "public: bool GAME::Quest2::IsStarted(void)const",
+  "name": "?IsStarted@Quest2@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Quest2 *__hidden this)",
+  "rva": 3575472
+ },
+ {
+  "demangled": "public: bool GAME::Quest2::IsComplete(bool)const",
+  "name": "?IsComplete@Quest2@GAME@@QEBA_N_N@Z",
+  "proto": "bool __fastcall(GAME::Quest2 *__hidden this, bool)",
+  "rva": 3575680
+ },
+ {
+  "demangled": "public: bool GAME::Quest2::IsBlocked(void)const",
+  "name": "?IsBlocked@Quest2@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Quest2 *__hidden this)",
+  "rva": 3575824
+ },
+ {
+  "demangled": "public: void GAME::Quest2::SetTracked(bool)",
+  "name": "?SetTracked@Quest2@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Quest2 *__hidden this, bool)",
+  "rva": 3575904
+ },
+ {
+  "demangled": "public: bool GAME::Quest2::IsTracked(void)const",
+  "name": "?IsTracked@Quest2@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Quest2 *__hidden this)",
+  "rva": 3575920
+ },
+ {
+  "demangled": "public: void GAME::Quest2::Complete(bool)",
+  "name": "?Complete@Quest2@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Quest2 *__hidden this, bool)",
+  "rva": 3575936
+ },
+ {
+  "demangled": "public: void GAME::Quest2::Reset(void)",
+  "name": "?Reset@Quest2@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Quest2 *__hidden this)",
+  "rva": 3576064
+ },
+ {
+  "demangled": "public: bool GAME::Quest2::IsDirty(void)const",
+  "name": "?IsDirty@Quest2@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Quest2 *__hidden this)",
+  "rva": 3576176
+ },
+ {
+  "demangled": "public: void GAME::Quest2::MpComplete(void)",
+  "name": "?MpComplete@Quest2@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Quest2 *__hidden this)",
+  "rva": 3576288
+ },
+ {
+  "demangled": "public: void GAME::Quest2::RegisterTaskRewards(unsigned int)",
+  "name": "?RegisterTaskRewards@Quest2@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::Quest2 *__hidden this, unsigned int)",
+  "rva": 3576368
+ },
+ {
+  "demangled": "public: GAME::Quest2Event::Quest2Event(class GAME::Quest2 const *)",
+  "name": "??0Quest2Event@GAME@@QEAA@PEBVQuest2@1@@Z",
+  "proto": "__int64 __fastcall(GAME::Quest2Event *__hidden this, const struct GAME::Quest2 *)",
+  "rva": 3576400
+ },
+ {
+  "demangled": "public: virtual GAME::Quest2Event::~Quest2Event(void)",
+  "name": "??1Quest2Event@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::Quest2Event *__hidden this)",
+  "rva": 3576432
+ },
+ {
+  "demangled": "public: void GAME::Quest2Event::Read(class GAME::BinaryReader &, int &)",
+  "name": "?Read@Quest2Event@GAME@@QEAAXAEAVBinaryReader@2@AEAH@Z",
+  "proto": "void(GAME::Quest2Event *__hidden this, struct GAME::BinaryReader *, int *)",
+  "rva": 3576544
+ },
+ {
+  "demangled": "public: bool GAME::Quest2Event::Evaluate(void)const",
+  "name": "?Evaluate@Quest2Event@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Quest2Event *__hidden this)",
+  "rva": 3576784
+ },
+ {
+  "demangled": "public: void GAME::Quest2Event::Execute(void)",
+  "name": "?Execute@Quest2Event@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Quest2Event *__hidden this)",
+  "rva": 3577072
+ },
+ {
+  "demangled": "public: void GAME::Quest2Event::GetText(class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> &)const",
+  "name": "?GetText@Quest2Event@GAME@@QEBAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 3577280
+ },
+ {
+  "demangled": "public: GAME::Quest2Objective::Quest2Objective(class GAME::Quest2 const *)",
+  "name": "??0Quest2Objective@GAME@@QEAA@PEBVQuest2@1@@Z",
+  "proto": "__int64 __fastcall(GAME::Quest2Objective *__hidden this, const struct GAME::Quest2 *)",
+  "rva": 3577424
+ },
+ {
+  "demangled": "public: virtual GAME::Quest2Objective::~Quest2Objective(void)",
+  "name": "??1Quest2Objective@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::Quest2Objective *__hidden this)",
+  "rva": 3577472
+ },
+ {
+  "demangled": "public: class GAME::Quest2Objective * GAME::Quest2Objective::Clone(void)const",
+  "name": "?Clone@Quest2Objective@GAME@@QEBAPEAV12@XZ",
+  "proto": "struct GAME::Quest2Objective *__fastcall(GAME::Quest2Objective *__hidden this)",
+  "rva": 3577584
+ },
+ {
+  "demangled": "public: void GAME::Quest2Objective::Read(class GAME::BinaryReader &, int &)",
+  "name": "?Read@Quest2Objective@GAME@@QEAAXAEAVBinaryReader@2@AEAH@Z",
+  "proto": "void(GAME::Quest2Objective *__hidden this, struct GAME::BinaryReader *, int *)",
+  "rva": 3577696
+ },
+ {
+  "demangled": "public: void GAME::Quest2Objective::ReadProperties(class GAME::CheckedReader &)",
+  "name": "?ReadProperties@Quest2Objective@GAME@@QEAAXAEAVCheckedReader@2@@Z",
+  "proto": "void __fastcall(GAME::Quest2Objective *__hidden this, struct GAME::CheckedReader *)",
+  "rva": 3578048
+ },
+ {
+  "demangled": "public: void GAME::Quest2Objective::WriteProperties(class GAME::CheckedWriter &)const",
+  "name": "?WriteProperties@Quest2Objective@GAME@@QEBAXAEAVCheckedWriter@2@@Z",
+  "proto": "void __fastcall(GAME::Quest2Objective *__hidden this, struct GAME::CheckedWriter *)",
+  "rva": 3578160
+ },
+ {
+  "demangled": "public: bool GAME::Quest2Objective::Evaluate(bool)const",
+  "name": "?Evaluate@Quest2Objective@GAME@@QEBA_N_N@Z",
+  "proto": "bool __fastcall(GAME::Quest2Objective *__hidden this, bool)",
+  "rva": 3578272
+ },
+ {
+  "demangled": "public: void GAME::Quest2Objective::Execute(void)",
+  "name": "?Execute@Quest2Objective@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Quest2Objective *__hidden this)",
+  "rva": 3578304
+ },
+ {
+  "demangled": "public: void GAME::Quest2Objective::GetText(class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> &)const",
+  "name": "?GetText@Quest2Objective@GAME@@QEBAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 3578336
+ },
+ {
+  "demangled": "public: bool GAME::Quest2Objective::IsDirty(void)const",
+  "name": "?IsDirty@Quest2Objective@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Quest2Objective *__hidden this)",
+  "rva": 3578480
+ },
+ {
+  "demangled": "public: bool GAME::Quest2Objective::HasChanged(void)",
+  "name": "?HasChanged@Quest2Objective@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::Quest2Objective *__hidden this)",
+  "rva": 3578544
+ },
+ {
+  "demangled": "public: void GAME::Quest2Objective::OnChanged(void)",
+  "name": "?OnChanged@Quest2Objective@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Quest2Objective *__hidden this)",
+  "rva": 3578640
+ },
+ {
+  "demangled": "private: void GAME::Quest2Repository::FreeQuests(void)",
+  "name": "?FreeQuests@Quest2Repository@GAME@@AEAAXXZ",
+  "proto": "void __fastcall(GAME::Quest2Repository *__hidden this)",
+  "rva": 3579376
+ },
+ {
+  "demangled": "private: void GAME::Quest2Repository::LoadQuests(void)",
+  "name": "?LoadQuests@Quest2Repository@GAME@@AEAAXXZ",
+  "proto": "void __fastcall(GAME::Quest2Repository *__hidden this)",
+  "rva": 3579648
+ },
+ {
+  "demangled": "private: GAME::Quest2Repository::Quest2Repository(void)",
+  "name": "??0Quest2Repository@GAME@@AEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::Quest2Repository *__hidden this)",
+  "rva": 3580928
+ },
+ {
+  "demangled": "public: GAME::Quest2Repository::~Quest2Repository(void)",
+  "name": "??1Quest2Repository@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::Quest2Repository *__hidden this)",
+  "rva": 3581168
+ },
+ {
+  "demangled": "public: void GAME::Quest2Repository::SetLanguage(enum GAME::Language)",
+  "name": "?SetLanguage@Quest2Repository@GAME@@QEAAXW4Language@2@@Z",
+  "rva": 3581488
+ },
+ {
+  "demangled": "public: bool GAME::Quest2Repository::GetDebug(void)const",
+  "name": "?GetDebug@Quest2Repository@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Quest2Repository *__hidden this)",
+  "rva": 3581504
+ },
+ {
+  "demangled": "public: void GAME::Quest2Repository::SetDebug(bool)",
+  "name": "?SetDebug@Quest2Repository@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Quest2Repository *__hidden this, bool)",
+  "rva": 3581520
+ },
+ {
+  "demangled": "public: void GAME::Quest2Repository::Load(void)",
+  "name": "?Load@Quest2Repository@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Quest2Repository *__hidden this)",
+  "rva": 3581536
+ },
+ {
+  "demangled": "public: void GAME::Quest2Repository::Reset(void)",
+  "name": "?Reset@Quest2Repository@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Quest2Repository *__hidden this)",
+  "rva": 3581552
+ },
+ {
+  "demangled": "public: class GAME::Quest2 * GAME::Quest2Repository::GetQuest(unsigned int)const",
+  "name": "?GetQuest@Quest2Repository@GAME@@QEBAPEAVQuest2@2@I@Z",
+  "proto": "struct GAME::Quest2 *__fastcall(GAME::Quest2Repository *__hidden this, unsigned int)",
+  "rva": 3581600
+ },
+ {
+  "demangled": "public: class GAME::Quest2 * GAME::Quest2Repository::GetQuest(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)const",
+  "name": "?GetQuest@Quest2Repository@GAME@@QEBAPEAVQuest2@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 3581776
+ },
+ {
+  "demangled": "public: bool GAME::Quest2Repository::GetDisplayName(unsigned int, unsigned int, class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> &)const",
+  "name": "?GetDisplayName@Quest2Repository@GAME@@QEBA_NIIAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z",
+  "rva": 3581840
+ },
+ {
+  "demangled": "public: void GAME::Quest2Repository::GetQuests(class mem::vector<class GAME::Quest2 *> &, enum GAME::Quest2Repository::Filter)",
+  "name": "?GetQuests@Quest2Repository@GAME@@QEAAXAEAV?$vector@PEAVQuest2@GAME@@@mem@@W4Filter@12@@Z",
+  "rva": 3581920
+ },
+ {
+  "demangled": "public: void GAME::Quest2Repository::Update(int)",
+  "name": "?Update@Quest2Repository@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::Quest2Repository *__hidden this, int)",
+  "rva": 3582464
+ },
+ {
+  "demangled": "public: void GAME::Quest2Repository::ReadProperties(class GAME::CheckedReader &, unsigned int, enum GAME::GameDifficulty)",
+  "name": "?ReadProperties@Quest2Repository@GAME@@QEAAXAEAVCheckedReader@2@IW4GameDifficulty@2@@Z",
+  "rva": 3582912
+ },
+ {
+  "demangled": "public: void GAME::Quest2Repository::WriteProperties(class GAME::CheckedWriter &, enum GAME::GameDifficulty)const",
+  "name": "?WriteProperties@Quest2Repository@GAME@@QEBAXAEAVCheckedWriter@2@W4GameDifficulty@2@@Z",
+  "rva": 3583824
+ },
+ {
+  "demangled": "public: void GAME::Quest2Repository::LogQuests(void)",
+  "name": "?LogQuests@Quest2Repository@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Quest2Repository *__hidden this)",
+  "rva": 3584704
+ },
+ {
+  "demangled": "public: void GAME::Quest2Repository::LogQuests(char const *)",
+  "name": "?LogQuests@Quest2Repository@GAME@@QEAAXPEBD@Z",
+  "proto": "void __fastcall(GAME::Quest2Repository *__hidden this, const char *)",
+  "rva": 3585552
+ },
+ {
+  "demangled": "public: void GAME::Quest2Repository::BeginQuestTask(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int, bool)",
+  "name": "?BeginQuestTask@Quest2Repository@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I_N@Z",
+  "rva": 3585776
+ },
+ {
+  "demangled": "public: void GAME::Quest2Repository::CompleteQuestTask(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int)",
+  "name": "?CompleteQuestTask@Quest2Repository@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 3586256
+ },
+ {
+  "demangled": "public: void GAME::Quest2Repository::ResetAllQuests(void)",
+  "name": "?ResetAllQuests@Quest2Repository@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Quest2Repository *__hidden this)",
+  "rva": 3586704
+ },
+ {
+  "demangled": "public: unsigned int GAME::Quest2Repository::GetQuestTaskIndexFromUid(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int)const",
+  "name": "?GetQuestTaskIndexFromUid@Quest2Repository@GAME@@QEBAIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 3586864
+ },
+ {
+  "demangled": "public: bool GAME::Quest2Repository::AnyoneHasToken(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?AnyoneHasToken@Quest2Repository@GAME@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 3587968
+ },
+ {
+  "demangled": "public: void GAME::Quest2Repository::SetPlayerTokens(unsigned int, class mem::vector<struct GAME::TriggerToken> const &)",
+  "name": "?SetPlayerTokens@Quest2Repository@GAME@@QEAAXIAEBV?$vector@UTriggerToken@GAME@@@mem@@@Z",
+  "rva": 3588272
+ },
+ {
+  "demangled": "public: void GAME::Quest2Repository::SetPlayerToken(unsigned int, struct GAME::TriggerToken const &)",
+  "name": "?SetPlayerToken@Quest2Repository@GAME@@QEAAXIAEBUTriggerToken@2@@Z",
+  "proto": "void __fastcall(GAME::Quest2Repository *__hidden this, unsigned int, const struct GAME::TriggerToken *)",
+  "rva": 3588400
+ },
+ {
+  "demangled": "public: void GAME::Quest2Repository::RemovePlayerToken(unsigned int, struct GAME::TriggerToken const &)",
+  "name": "?RemovePlayerToken@Quest2Repository@GAME@@QEAAXIAEBUTriggerToken@2@@Z",
+  "proto": "void __fastcall(GAME::Quest2Repository *__hidden this, unsigned int, const struct GAME::TriggerToken *)",
+  "rva": 3588576
+ },
+ {
+  "demangled": "public: void GAME::Quest2Repository::GetAllPlayerTokens(class mem::map<unsigned int, class mem::vector<struct GAME::TriggerToken>> &)const",
+  "name": "?GetAllPlayerTokens@Quest2Repository@GAME@@QEBAXAEAV?$map@IV?$vector@UTriggerToken@GAME@@@mem@@@mem@@@Z",
+  "rva": 3588768
+ },
+ {
+  "demangled": "public: void GAME::Quest2Repository::SetAllPlayerTokens(unsigned int, class mem::map<unsigned int, class mem::vector<struct GAME::TriggerToken>> const &)",
+  "name": "?SetAllPlayerTokens@Quest2Repository@GAME@@QEAAXIAEBV?$map@IV?$vector@UTriggerToken@GAME@@@mem@@@mem@@@Z",
+  "rva": 3588800
+ },
+ {
+  "demangled": "public: void GAME::Quest2Repository::DebugBeginQuest(char const *, unsigned int)",
+  "name": "?DebugBeginQuest@Quest2Repository@GAME@@QEAAXPEBDI@Z",
+  "proto": "void(GAME::Quest2Repository *__hidden this, const char *, unsigned int)",
+  "rva": 3588832
+ },
+ {
+  "demangled": "public: void GAME::Quest2Repository::DebugCompleteQuest(char const *, unsigned int)",
+  "name": "?DebugCompleteQuest@Quest2Repository@GAME@@QEAAXPEBDI@Z",
+  "proto": "void(GAME::Quest2Repository *__hidden this, const char *, unsigned int)",
+  "rva": 3589184
+ },
+ {
+  "demangled": "public: GAME::Quest2Task::Quest2Task(class GAME::Quest2 const *, unsigned int)",
+  "name": "??0Quest2Task@GAME@@QEAA@PEBVQuest2@1@I@Z",
+  "proto": "__int64 __fastcall(GAME::Quest2Task *__hidden this, const struct GAME::Quest2 *, unsigned int)",
+  "rva": 3590656
+ },
+ {
+  "demangled": "public: GAME::Quest2Task::~Quest2Task(void)",
+  "name": "??1Quest2Task@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::Quest2Task *__hidden this)",
+  "rva": 3590864
+ },
+ {
+  "demangled": "public: void GAME::Quest2Task::Read(class GAME::BinaryReader &, int &, int)",
+  "name": "?Read@Quest2Task@GAME@@QEAAXAEAVBinaryReader@2@AEAHH@Z",
+  "proto": "void(GAME::Quest2Task *__hidden this, struct GAME::BinaryReader *, int *, int)",
+  "rva": 3591520
+ },
+ {
+  "demangled": "public: void GAME::Quest2Task::ReadProperties(class GAME::CheckedReader &, unsigned int, bool, enum GAME::GameDifficulty)",
+  "name": "?ReadProperties@Quest2Task@GAME@@QEAAXAEAVCheckedReader@2@I_NW4GameDifficulty@2@@Z",
+  "rva": 3594160
+ },
+ {
+  "demangled": "public: void GAME::Quest2Task::WriteProperties(class GAME::CheckedWriter &, enum GAME::GameDifficulty)const",
+  "name": "?WriteProperties@Quest2Task@GAME@@QEBAXAEAVCheckedWriter@2@W4GameDifficulty@2@@Z",
+  "rva": 3594752
+ },
+ {
+  "demangled": "public: class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const & GAME::Quest2Task::GetName(void)const",
+  "name": "?GetName@Quest2Task@GAME@@QEBAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ",
+  "rva": 3595248
+ },
+ {
+  "demangled": "public: bool GAME::Quest2Task::HasName(void)const",
+  "name": "?HasName@Quest2Task@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Quest2Task *__hidden this)",
+  "rva": 3595280
+ },
+ {
+  "demangled": "public: class std::basic_string<unsigned short, struct std::char_traits<unsigned short>, class std::allocator<unsigned short>> const & GAME::Quest2Task::GetDescription(void)const",
+  "name": "?GetDescription@Quest2Task@GAME@@QEBAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ",
+  "rva": 3595328
+ },
+ {
+  "demangled": "public: bool GAME::Quest2Task::IsAvailable(void)const",
+  "name": "?IsAvailable@Quest2Task@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Quest2Task *__hidden this)",
+  "rva": 3595360
+ },
+ {
+  "demangled": "public: bool GAME::Quest2Task::InProgress(bool)const",
+  "name": "?InProgress@Quest2Task@GAME@@QEBA_N_N@Z",
+  "proto": "bool __fastcall(GAME::Quest2Task *__hidden this, bool)",
+  "rva": 3595376
+ },
+ {
+  "demangled": "public: bool GAME::Quest2Task::IsComplete(void)const",
+  "name": "?IsComplete@Quest2Task@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Quest2Task *__hidden this)",
+  "rva": 3595504
+ },
+ {
+  "demangled": "public: bool GAME::Quest2Task::IsComplete(enum GAME::GameDifficulty)const",
+  "name": "?IsComplete@Quest2Task@GAME@@QEBA_NW4GameDifficulty@2@@Z",
+  "rva": 3595520
+ },
+ {
+  "demangled": "public: bool GAME::Quest2Task::WasInProgress(void)const",
+  "name": "?WasInProgress@Quest2Task@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Quest2Task *__hidden this)",
+  "rva": 3595536
+ },
+ {
+  "demangled": "public: bool GAME::Quest2Task::IsPointRewardComplete(enum GAME::GameDifficulty)const",
+  "name": "?IsPointRewardComplete@Quest2Task@GAME@@QEBA_NW4GameDifficulty@2@@Z",
+  "rva": 3595600
+ },
+ {
+  "demangled": "public: bool GAME::Quest2Task::IsBlocked(void)const",
+  "name": "?IsBlocked@Quest2Task@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Quest2Task *__hidden this)",
+  "rva": 3595616
+ },
+ {
+  "demangled": "public: enum GAME::Quest2Task::State GAME::Quest2Task::GetState(void)const",
+  "name": "?GetState@Quest2Task@GAME@@QEBA?AW4State@12@XZ",
+  "rva": 3595648
+ },
+ {
+  "demangled": "public: bool GAME::Quest2Task::IsBlocker(void)const",
+  "name": "?IsBlocker@Quest2Task@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Quest2Task *__hidden this)",
+  "rva": 3595680
+ },
+ {
+  "demangled": "public: bool GAME::Quest2Task::DontPropagate(void)const",
+  "name": "?DontPropagate@Quest2Task@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Quest2Task *__hidden this)",
+  "rva": 3595696
+ },
+ {
+  "demangled": "public: unsigned int GAME::Quest2Task::GetUid(void)const",
+  "name": "?GetUid@Quest2Task@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Quest2Task *__hidden this)",
+  "rva": 3595712
+ },
+ {
+  "demangled": "public: enum GAME::Quest2Task::Flag GAME::Quest2Task::GetTaskFlag(void)const",
+  "name": "?GetTaskFlag@Quest2Task@GAME@@QEBA?AW4Flag@12@XZ",
+  "rva": 3595728
+ },
+ {
+  "demangled": "public: void GAME::Quest2Task::Start(void)",
+  "name": "?Start@Quest2Task@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Quest2Task *__hidden this)",
+  "rva": 3595744
+ },
+ {
+  "demangled": "public: void GAME::Quest2Task::Complete(bool)",
+  "name": "?Complete@Quest2Task@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Quest2Task *__hidden this, bool)",
+  "rva": 3596304
+ },
+ {
+  "demangled": "public: void GAME::Quest2Task::Reset(void)",
+  "name": "?Reset@Quest2Task@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Quest2Task *__hidden this)",
+  "rva": 3597072
+ },
+ {
+  "demangled": "public: bool GAME::Quest2Task::AreObjectivesMet(void)const",
+  "name": "?AreObjectivesMet@Quest2Task@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Quest2Task *__hidden this)",
+  "rva": 3597408
+ },
+ {
+  "demangled": "public: class GAME::Quest2Objective * GAME::Quest2Task::GetObjectiveByUid(unsigned int)const",
+  "name": "?GetObjectiveByUid@Quest2Task@GAME@@QEBAPEAVQuest2Objective@2@I@Z",
+  "proto": "struct GAME::Quest2Objective *__fastcall(GAME::Quest2Task *__hidden this, unsigned int)",
+  "rva": 3597840
+ },
+ {
+  "demangled": "public: void GAME::Quest2Task::Describe(void)",
+  "name": "?Describe@Quest2Task@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Quest2Task *__hidden this)",
+  "rva": 3598112
+ },
+ {
+  "demangled": "public: class mem::vector<class GAME::Quest2Objective *> const & GAME::Quest2Task::GetObjectives(void)const",
+  "name": "?GetObjectives@Quest2Task@GAME@@QEBAAEBV?$vector@PEAVQuest2Objective@GAME@@@mem@@XZ",
+  "rva": 3598192
+ },
+ {
+  "demangled": "public: class mem::vector<class GAME::Quest2Event *> const & GAME::Quest2Task::GetIncentives(void)const",
+  "name": "?GetIncentives@Quest2Task@GAME@@QEBAAEBV?$vector@PEAVQuest2Event@GAME@@@mem@@XZ",
+  "rva": 3598256
+ },
+ {
+  "demangled": "public: bool GAME::Quest2Task::Update(void)",
+  "name": "?Update@Quest2Task@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::Quest2Task *__hidden this)",
+  "rva": 3598272
+ },
+ {
+  "demangled": "public: bool GAME::Quest2Task::IsDirty(void)const",
+  "name": "?IsDirty@Quest2Task@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Quest2Task *__hidden this)",
+  "rva": 3599056
+ },
+ {
+  "demangled": "public: void GAME::Quest2Task::MpComplete(void)",
+  "name": "?MpComplete@Quest2Task@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Quest2Task *__hidden this)",
+  "rva": 3599344
+ },
+ {
+  "demangled": "private: bool GAME::Quest2Task::HasRewardActions(class mem::vector<class GAME::Quest2Objective *> const &)",
+  "name": "?HasRewardActions@Quest2Task@GAME@@AEAA_NAEBV?$vector@PEAVQuest2Objective@GAME@@@mem@@@Z",
+  "rva": 3599360
+ },
+ {
+  "demangled": "private: bool GAME::Quest2Task::HasRewardActions(class mem::vector<class GAME::Quest2Event *> const &)",
+  "name": "?HasRewardActions@Quest2Task@GAME@@AEAA_NAEBV?$vector@PEAVQuest2Event@GAME@@@mem@@@Z",
+  "rva": 3599696
+ },
+ {
+  "demangled": "public: void GAME::Quest2Task::AdjustRewards(void)",
+  "name": "?AdjustRewards@Quest2Task@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Quest2Task *__hidden this)",
+  "rva": 3599872
+ },
+ {
+  "demangled": "public: void GAME::StaticShrine::OnConversationEnd(unsigned int)",
+  "name": "?OnConversationEnd@StaticShrine@GAME@@QEAAXI@Z",
+  "proto": "void __fastcall(GAME::StaticShrine *__hidden this, unsigned int)",
+  "rva": 4655872
+ },
+ {
+  "demangled": "public: GAME::ConversationStep::ConversationStep(class GAME::ConversationStep const &)",
+  "name": "??0ConversationStep@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ConversationStep *__hidden this, const struct GAME::ConversationStep *)",
+  "rva": 4692016
+ },
+ {
+  "demangled": "public: class GAME::ConversationStep & GAME::ConversationStep::operator=(class GAME::ConversationStep const &)",
+  "name": "??4ConversationStep@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 4692176
+ },
+ {
+  "demangled": "public: GAME::Conversation::Conversation(class GAME::Conversation const &)",
+  "name": "??0Conversation@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::Conversation *__hidden this, const struct GAME::Conversation *)",
+  "rva": 4692304
+ },
+ {
+  "demangled": "public: class GAME::Conversation & GAME::Conversation::operator=(class GAME::Conversation const &)",
+  "name": "??4Conversation@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 4692400
+ },
+ {
+  "demangled": "public: GAME::DialogManager::DialogManager(class GAME::DialogManager const &)",
+  "name": "??0DialogManager@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::DialogManager *__hidden this, const struct GAME::DialogManager *)",
+  "rva": 4725840
+ },
+ {
+  "demangled": "public: class GAME::DialogManager & GAME::DialogManager::operator=(class GAME::DialogManager const &)",
+  "name": "??4DialogManager@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 4725920
+ }
+]

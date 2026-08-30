@@ -1,0 +1,143 @@
+[
+ {
+  "lvars": [],
+  "name": "s_tagDirectConnectMenuStatus2",
+  "rva": 612592,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "s_tagDirectConnectMenuConnecting",
+  "rva": 614672,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "s_tagMenuButton09",
+  "rva": 620112,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "s_tagMenuError17",
+  "rva": 624400,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "s_tagFullscreenWindowed",
+  "rva": 768864,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "s_tagMenuError21a",
+  "rva": 886352,
+  "stkvars": [
+   {
+    "name": "Buf2",
+    "off": 112
+   },
+   {
+    "name": "Buf1",
+    "off": 144
+   },
+   {
+    "name": "Size",
+    "off": 160
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "s_survivalMultiplierRollover",
+  "rva": 1763840,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 176
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "s_tagHUD_CooldownSecondsY",
+  "rva": 1797888,
+  "stkvars": [
+   {
+    "name": "lpTimeStr",
+    "off": 40
+   },
+   {
+    "name": "cchTime",
+    "off": 48
+   },
+   {
+    "name": "Time",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "s_windowScreenAlignmentY",
+  "rva": 2228640,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "s_windowScreenAlignmentY_2",
+  "rva": 2272656,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 88
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "s_equipSwapButtonRollover",
+  "rva": 2284848,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 144
+   },
+   {
+    "name": "Buffer",
+    "off": 232
+   }
+  ]
+ }
+]

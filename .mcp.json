@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "ida-pro-mcp": {
+      "type": "http",
+      "url": "http://127.0.0.1:13337/mcp"
+    },
+    "ida-engine": {
+      "type": "http",
+      "url": "http://127.0.0.1:13338/mcp"
+    },
+    "ida-game": {
+      "type": "http",
+      "url": "http://127.0.0.1:13339/mcp"
+    }
+  }
+}

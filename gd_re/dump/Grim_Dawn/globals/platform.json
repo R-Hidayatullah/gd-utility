@@ -1,0 +1,295 @@
+[
+ {
+  "name": "?AddFile@CrashReport@CRASHREPORT@@SAXPEBD@Z",
+  "rva": 2703408
+ },
+ {
+  "name": "?UnhookProcessAndThread@CrashReport@CRASHREPORT@@SAXXZ",
+  "rva": 2703416
+ },
+ {
+  "name": "?AddProperty@CrashReport@CRASHREPORT@@SAXPEBD0@Z",
+  "rva": 2703424
+ },
+ {
+  "name": "?AddOSVersion@CrashReport@CRASHREPORT@@SAXXZ",
+  "rva": 2703432
+ },
+ {
+  "name": "?HookProcessAndThread@CrashReport@CRASHREPORT@@SAXAEBUInitParams@12@@Z",
+  "rva": 2703440
+ },
+ {
+  "name": "?Enter@CriticalSection@GAME@@QEAAXPEBD@Z",
+  "rva": 2704096
+ },
+ {
+  "name": "?Exit@CriticalSection@GAME@@QEAAXXZ",
+  "rva": 2704112
+ },
+ {
+  "name": "??0CriticalSection@GAME@@QEAA@XZ",
+  "rva": 2704120
+ },
+ {
+  "name": "??1CriticalSection@GAME@@UEAA@XZ",
+  "rva": 2704128
+ },
+ {
+  "name": "??0CriticalSectionLock@GAME@@QEAA@PEBDAEAVCriticalSection@1@_N@Z",
+  "rva": 2704160
+ },
+ {
+  "name": "??1CriticalSectionLock@GAME@@QEAA@XZ",
+  "rva": 2704168
+ },
+ {
+  "name": "??0GameTimer@GAME@@QEAA@XZ",
+  "rva": 2704192
+ },
+ {
+  "name": "?Reset@Timer@GAME@@QEAAXXZ",
+  "rva": 2704200
+ },
+ {
+  "name": "?Update@Timer@GAME@@QEAAX_N@Z",
+  "rva": 2704208
+ },
+ {
+  "name": "?GetElapsedTime@Timer@GAME@@QEBAHXZ",
+  "rva": 2704256
+ },
+ {
+  "name": "?Get@Gog@GAME@@SAPEAV12@XZ",
+  "rva": 2705960
+ },
+ {
+  "name": "?GetTotalElapsedTime@Timer@GAME@@QEBAHXZ",
+  "rva": 2707048
+ },
+ {
+  "name": "??0SystemTimer@GAME@@QEAA@XZ",
+  "rva": 2707280
+ },
+ {
+  "name": "?SignIn@Gog@GAME@@QEAAXXZ",
+  "rva": 2707616
+ },
+ {
+  "name": "?Destroy@Gog@GAME@@SAXXZ",
+  "rva": 2707712
+ },
+ {
+  "name": "??0GogFriendList@GAME@@QEAA@XZ",
+  "rva": 2709272
+ },
+ {
+  "name": "??1GogFriendList@GAME@@UEAA@XZ",
+  "rva": 2709280
+ },
+ {
+  "name": "??0CPUCoreDetector@GAME@@QEAA@XZ",
+  "rva": 2710664
+ },
+ {
+  "name": "?GetCoreInfo@CPUCoreDetector@GAME@@QEAAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0AEAH1@Z",
+  "rva": 2710672
+ },
+ {
+  "name": "??1CPUCoreDetector@GAME@@QEAA@XZ",
+  "rva": 2710680
+ },
+ {
+  "name": "?GetAchievementManager@GameEngine@GAME@@QEAAAEAVAchievementManager@2@XZ",
+  "rva": 2713104
+ },
+ {
+  "name": "?GetSwingTimer@ControllerMonster@GAME@@QEAAHXZ",
+  "rva": 2713760
+ },
+ {
+  "name": "?SetSurvivalTimerOutbound@GameEngine@GAME@@QEAAXH_N0@Z",
+  "rva": 2714696
+ },
+ {
+  "name": "?GetGroups@AchievementManager@GAME@@QEBAAEBV?$vector@PEAUGroup@AchievementManager@GAME@@@mem@@XZ",
+  "rva": 2726848
+ },
+ {
+  "name": "?IsUnlocked@Achievement@GAME@@QEBA_NXZ",
+  "rva": 2726856
+ },
+ {
+  "name": "?GetHidden@Achievement@GAME@@QEBA_NXZ",
+  "rva": 2726864
+ },
+ {
+  "name": "?GetLockedIcon@Achievement@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2726872
+ },
+ {
+  "name": "?GetUnlockedIcon@Achievement@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2726880
+ },
+ {
+  "name": "?GetTitle@Achievement@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2726888
+ },
+ {
+  "name": "?GetDescription@Achievement@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2726896
+ },
+ {
+  "name": "__imp_GetCurrentThreadId",
+  "rva": 2732504,
+  "type": "DWORD (__stdcall *)()"
+ },
+ {
+  "name": "CreateThread",
+  "rva": 2732512,
+  "type": "HANDLE (__stdcall *)(LPSECURITY_ATTRIBUTES lpThreadAttributes, SIZE_T dwStackSize, LPTHREAD_START_ROUTINE lpStartAddress, LPVOID lpParameter, DWORD dwCreationFlags, LPDWORD lpThreadId)"
+ },
+ {
+  "name": "InitializeCriticalSection",
+  "rva": 2732520,
+  "type": "void (__stdcall *)(LPCRITICAL_SECTION lpCriticalSection)"
+ },
+ {
+  "name": "DeleteCriticalSection",
+  "rva": 2732528,
+  "type": "void (__stdcall *)(LPCRITICAL_SECTION lpCriticalSection)"
+ },
+ {
+  "name": "EnterCriticalSection",
+  "rva": 2732536,
+  "type": "void (__stdcall *)(LPCRITICAL_SECTION lpCriticalSection)"
+ },
+ {
+  "name": "LeaveCriticalSection",
+  "rva": 2732544,
+  "type": "void (__stdcall *)(LPCRITICAL_SECTION lpCriticalSection)"
+ },
+ {
+  "name": "CreateMutexA",
+  "rva": 2732840,
+  "type": "HANDLE (__stdcall *)(LPSECURITY_ATTRIBUTES lpMutexAttributes, BOOL bInitialOwner, LPCSTR lpName)"
+ },
+ {
+  "name": "?AddProperty@StatReporter@STATREPORT@@QEAAXPEBD0@Z",
+  "rva": 2733168
+ },
+ {
+  "name": "?Initialize@StatReporter@STATREPORT@@QEAAXAEBUInitParams@12@@Z",
+  "rva": 2733176
+ },
+ {
+  "name": "?AddDxdiag@StatReporter@STATREPORT@@QEAAXPEBD@Z",
+  "rva": 2733184
+ },
+ {
+  "name": "?Send@StatReporter@STATREPORT@@QEAA_NXZ",
+  "rva": 2733192
+ },
+ {
+  "name": "??1StatReporter@STATREPORT@@QEAA@XZ",
+  "rva": 2733200
+ },
+ {
+  "name": "?Send@StatReporter@STATREPORT@@QEAA_N_N@Z",
+  "rva": 2733208
+ },
+ {
+  "name": "??0StatReporter@STATREPORT@@QEAA@XZ",
+  "rva": 2733216
+ },
+ {
+  "name": "__imp___vcrt_InitializeCriticalSectionEx",
+  "rva": 2733392
+ },
+ {
+  "name": "aGog",
+  "rva": 2739620
+ },
+ {
+  "name": "aSwingTimerI",
+  "rva": 2742296,
+  "type": "const char[]"
+ },
+ {
+  "name": "aSteamauth",
+  "rva": 2767528
+ },
+ {
+  "name": "aHttpWwwGogComG",
+  "rva": 2774672,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aHttpWwwGogComG_0",
+  "rva": 2774728,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aHttpWwwGogComG_1",
+  "rva": 2774792,
+  "type": "const CHAR[]"
+ },
+ {
+  "name": "aAchievementlis",
+  "rva": 2784552
+ },
+ {
+  "name": "aTimertensecond",
+  "rva": 2831560
+ },
+ {
+  "name": "aTimerfailedsou",
+  "rva": 2831584
+ },
+ {
+  "name": "aAchievementswi",
+  "rva": 2837104
+ },
+ {
+  "name": "aTimertensecond_0",
+  "rva": 2840688
+ },
+ {
+  "name": "aTimerfailedsou_0",
+  "rva": 2840712
+ },
+ {
+  "name": "aAchievementwin",
+  "rva": 2846216
+ },
+ {
+  "name": "aThread",
+  "rva": 2971284
+ },
+ {
+  "name": "__IMPORT_DESCRIPTOR_StatReport",
+  "rva": 3358112
+ },
+ {
+  "name": "__IMPORT_DESCRIPTOR_CrashReport",
+  "rva": 3358132
+ },
+ {
+  "name": "__IMPORT_DESCRIPTOR_Galaxy64",
+  "rva": 3358192
+ },
+ {
+  "name": "aGalaxy64Dll",
+  "rva": 3390702
+ },
+ {
+  "name": "lpCriticalSection",
+  "rva": 3637488,
+  "type": "LPCRITICAL_SECTION"
+ },
+ {
+  "name": "CriticalSection",
+  "rva": 3639504,
+  "type": "struct _RTL_CRITICAL_SECTION"
+ }
+]

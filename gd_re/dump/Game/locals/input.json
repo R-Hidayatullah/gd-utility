@@ -1,0 +1,13 @@
+[
+ {
+  "lvars": [],
+  "name": "?UpdateSelf@BindingInteractable@GAME@@UEAAXH@Z",
+  "rva": 229216,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ }
+]

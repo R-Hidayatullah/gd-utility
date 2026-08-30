@@ -1,0 +1,521 @@
+[
+ {
+  "name": "?ListenerRegistrar@api@galaxy@@YAPEAVIListenerRegistrar@12@XZ",
+  "rva": 3133840
+ },
+ {
+  "name": "aAreaMusicS",
+  "rva": 3173408,
+  "type": "const char[]"
+ },
+ {
+  "name": "aAreaAmbianceS",
+  "rva": 3173424,
+  "type": "const char[]"
+ },
+ {
+  "name": "aEventMusicS",
+  "rva": 3173456,
+  "type": "const char[]"
+ },
+ {
+  "name": "aMusicsession",
+  "rva": 3178312,
+  "type": "const char[]"
+ },
+ {
+  "name": "aSoundpak",
+  "rva": 3178376,
+  "type": "const char[]"
+ },
+ {
+  "name": "aSoundentity",
+  "rva": 3178408,
+  "type": "const char[]"
+ },
+ {
+  "name": "aSoundInitializ",
+  "rva": 3186992
+ },
+ {
+  "name": "aJukeboxCommand_0",
+  "rva": 3222656
+ },
+ {
+  "name": "aJukeboxCommand_1",
+  "rva": 3222696
+ },
+ {
+  "name": "aJukeboxCouldnT_0",
+  "rva": 3222760
+ },
+ {
+  "name": "aJukeboxCommand_2",
+  "rva": 3222808
+ },
+ {
+  "name": "aJukeboxCommand",
+  "rva": 3222848
+ },
+ {
+  "name": "aJukeboxCouldnT",
+  "rva": 3222896
+ },
+ {
+  "name": "aJukeboxCommand_5",
+  "rva": 3222944
+ },
+ {
+  "name": "aJukeboxCommand_6",
+  "rva": 3222984
+ },
+ {
+  "name": "aJukeboxCouldnT_1",
+  "rva": 3223080
+ },
+ {
+  "name": "aJukeboxCommand_3",
+  "rva": 3223120
+ },
+ {
+  "name": "aJukeboxCommand_4",
+  "rva": 3223160
+ },
+ {
+  "name": "aJukeboxCouldnT_2",
+  "rva": 3223200
+ },
+ {
+  "name": "aMusicSI",
+  "rva": 3231664,
+  "type": "const char[]"
+ },
+ {
+  "name": "aMusicCountdown",
+  "rva": 3231688,
+  "type": "const char[]"
+ },
+ {
+  "name": "aVoicechatpacke",
+  "rva": 3254296
+ },
+ {
+  "name": "aSounddevice",
+  "rva": 3258512
+ },
+ {
+  "name": "aMusicvolume",
+  "rva": 3258544
+ },
+ {
+  "name": "aVoicechatpusht",
+  "rva": 3258608
+ },
+ {
+  "name": "aVoicechatenabl",
+  "rva": 3258696
+ },
+ {
+  "name": "aVoicevolume",
+  "rva": 3258736
+ },
+ {
+  "name": "aSounds",
+  "rva": 3266252,
+  "type": "const char[]"
+ },
+ {
+  "name": "aMusic",
+  "rva": 3268076
+ },
+ {
+  "name": "aSoundEnemiesVo",
+  "rva": 3269840,
+  "type": "const char[]"
+ },
+ {
+  "name": "aSoundresourcem",
+  "rva": 3269896
+ },
+ {
+  "name": "aCurrentSoundEf",
+  "rva": 3269952
+ },
+ {
+  "name": "aUISoundSlotsUs",
+  "rva": 3270176,
+  "type": "const char[]"
+ },
+ {
+  "name": "aJukebox",
+  "rva": 3270512,
+  "type": "const char[]"
+ },
+ {
+  "name": "aCurrentSoundEf_0",
+  "rva": 3271024
+ },
+ {
+  "name": "aUExternalSound",
+  "rva": 3271088,
+  "type": "const char[]"
+ },
+ {
+  "name": "aSoundmanagerAd",
+  "rva": 3271360
+ },
+ {
+  "name": "aOgg",
+  "rva": 3271436,
+  "type": "const char[]"
+ },
+ {
+  "name": "aSoundmanagerUp",
+  "rva": 3271464
+ },
+ {
+  "name": "aSoundmanagerSh",
+  "rva": 3271488
+ },
+ {
+  "name": "aSoundnameU",
+  "rva": 3271744,
+  "type": "const char[]"
+ },
+ {
+  "name": "aSoundpakSTried_0",
+  "rva": 3271880
+ },
+ {
+  "name": "aSoundpakSTried",
+  "rva": 3271936
+ },
+ {
+  "name": "aSound",
+  "rva": 3293008
+ },
+ {
+  "name": "??_7SoundPak@GAME@@6B@",
+  "rva": 3363840
+ },
+ {
+  "name": "?kMaxConcurrentSounds@SoundManager@GAME@@0HB",
+  "rva": 3363896
+ },
+ {
+  "name": "??_7SoundStream@GAME@@6B@",
+  "rva": 3363904
+ },
+ {
+  "name": "??_7SoundSample@GAME@@6B@",
+  "rva": 3364048
+ },
+ {
+  "name": "??_7Sound@GAME@@6B@",
+  "rva": 3364160
+ },
+ {
+  "name": "??_7SoundSystem@GAME@@6B@",
+  "rva": 3366720
+ },
+ {
+  "name": "??_7Jukebox@GAME@@6B@",
+  "rva": 3368848
+ },
+ {
+  "name": "?kDayNightChangeDelay@Jukebox@GAME@@0HB",
+  "rva": 3368856
+ },
+ {
+  "name": "?kMusicSwitchDelay@Jukebox@GAME@@0HB",
+  "rva": 3368860
+ },
+ {
+  "name": "?kAmbientSwitchDelay@Jukebox@GAME@@0HB",
+  "rva": 3368864
+ },
+ {
+  "name": "??_7VoiceChatPacket@GAME@@6B@",
+  "rva": 3392280
+ },
+ {
+  "name": "??_7SoundEntity@GAME@@6BObject@1@@",
+  "rva": 3402360
+ },
+ {
+  "name": "??_7SoundManager@GAME@@6B@",
+  "rva": 3403088
+ },
+ {
+  "name": "??_7TheoraAudioInterface@@6B@",
+  "rva": 3409304
+ },
+ {
+  "name": "??_R2TheoraAudioInterface@@8",
+  "rva": 3519712
+ },
+ {
+  "name": "??_R3TheoraAudioInterface@@8",
+  "rva": 3519728
+ },
+ {
+  "name": "??_R1A@?0A@EA@TheoraAudioInterface@@8",
+  "rva": 3519752
+ },
+ {
+  "name": "??_R4TheoraAudioInterface@@6B@",
+  "rva": 3519792
+ },
+ {
+  "name": "??_R1NA@?0A@EA@TheoraAudioPacketQueue@@8",
+  "rva": 3520640
+ },
+ {
+  "name": "??_R2TheoraAudioPacketQueue@@8",
+  "rva": 3520680
+ },
+ {
+  "name": "??_R1A@?0A@EA@TheoraAudioPacketQueue@@8",
+  "rva": 3520696
+ },
+ {
+  "name": "??_R3TheoraAudioPacketQueue@@8",
+  "rva": 3520760
+ },
+ {
+  "name": "aCleanJukeboxGa",
+  "rva": 3967096
+ },
+ {
+  "name": "aDestroySoundre",
+  "rva": 3985210
+ },
+ {
+  "name": "aDisable2dSound",
+  "rva": 3988476
+ },
+ {
+  "name": "aDisable3dSound",
+  "rva": 3988514
+ },
+ {
+  "name": "aDumpSoundmanag",
+  "rva": 3992394
+ },
+ {
+  "name": "aEnable2dSoundm",
+  "rva": 3994627
+ },
+ {
+  "name": "aEnable3dSoundm",
+  "rva": 3994732
+ },
+ {
+  "name": "aFadesoundSound",
+  "rva": 3999529
+ },
+ {
+  "name": "aFastpauseSound",
+  "rva": 3999634
+ },
+ {
+  "name": "aGetstateSoundm",
+  "rva": 4085022
+ },
+ {
+  "name": "aGettimeSoundGa",
+  "rva": 4092255
+ },
+ {
+  "name": "aGettypeSoundGa",
+  "rva": 4093252
+ },
+ {
+  "name": "aIs3dSoundGameQ",
+  "rva": 4110260
+ },
+ {
+  "name": "aIspausedSoundG",
+  "rva": 4114604
+ },
+ {
+  "name": "aIsplayingSound",
+  "rva": 4114635
+ },
+ {
+  "name": "aIsplayingSound_0",
+  "rva": 4114667
+ },
+ {
+  "name": "aIsplayingSound_1",
+  "rva": 4114728
+ },
+ {
+  "name": "aLoadSoundmanag",
+  "rva": 4120303
+ },
+ {
+  "name": "aLoadSoundpakGa",
+  "rva": 4120363
+ },
+ {
+  "name": "aOndestroySound",
+  "rva": 4131095
+ },
+ {
+  "name": "aPauseSoundmana",
+  "rva": 4133071
+ },
+ {
+  "name": "aPauseSoundstre",
+  "rva": 4133105
+ },
+ {
+  "name": "aPicksoundSound",
+  "rva": 4135977
+ },
+ {
+  "name": "aPlay2dSoundman",
+  "rva": 4136301
+ },
+ {
+  "name": "aPlay2dSoundpak",
+  "rva": 4136361
+ },
+ {
+  "name": "aPlay3dSoundman",
+  "rva": 4136395
+ },
+ {
+  "name": "aPlay3dSoundpak",
+  "rva": 4136455
+ },
+ {
+  "name": "aPlaySoundstrea",
+  "rva": 4136505
+ },
+ {
+  "name": "aPreloadSoundde",
+  "rva": 4139511
+ },
+ {
+  "name": "aPreloadSounden",
+  "rva": 4139571
+ },
+ {
+  "name": "aPreloadSoundpa",
+  "rva": 4139609
+ },
+ {
+  "name": "aRttiNewSounden",
+  "rva": 4144416
+ },
+ {
+  "name": "aRttiNewSoundpa",
+  "rva": 4144453
+ },
+ {
+  "name": "aResetAmbiancem",
+  "rva": 4167873
+ },
+ {
+  "name": "aResumeSoundstr",
+  "rva": 4169586
+ },
+ {
+  "name": "aSetvolumeSound",
+  "rva": 4205645
+ },
+ {
+  "name": "aShutdownSoundm",
+  "rva": 4208377
+ },
+ {
+  "name": "aStopJukeboxGam",
+  "rva": 4209787
+ },
+ {
+  "name": "aStopSoundpakGa",
+  "rva": 4209815
+ },
+ {
+  "name": "aStopSoundstrea",
+  "rva": 4209844
+ },
+ {
+  "name": "aStopallSoundma",
+  "rva": 4209978
+ },
+ {
+  "name": "aTrackSoundpakG",
+  "rva": 4217396
+ },
+ {
+  "name": "aUnpauseSoundma",
+  "rva": 4218176
+ },
+ {
+  "name": "aUnloadSoundman",
+  "rva": 4218526
+ },
+ {
+  "name": "aUpdateAmbiance",
+  "rva": 4220915
+ },
+ {
+  "name": "aUpdateJukeboxG",
+  "rva": 4221823
+ },
+ {
+  "name": "aUpdateSoundGam",
+  "rva": 4222440
+ },
+ {
+  "name": "aUpdateSoundman",
+  "rva": 4222468
+ },
+ {
+  "name": "aUpdateSoundstr",
+  "rva": 4222523
+ },
+ {
+  "name": "aPauseSoundmana_0",
+  "rva": 4232626
+ },
+ {
+  "name": "aUnpauseSoundma_0",
+  "rva": 4232661
+ },
+ {
+  "name": "aClassinfoSound",
+  "rva": 4233850
+ },
+ {
+  "name": "aClassinfoSound_0",
+  "rva": 4233900
+ },
+ {
+  "name": "?classInfo@SoundEntity@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 4279184
+ },
+ {
+  "name": "?classInfo@SoundPak@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 4279904
+ },
+ {
+  "name": "??_R0?AVTheoraAudioInterface@@@8",
+  "rva": 4290112
+ },
+ {
+  "name": "??_R0?AVTheoraAudioPacketQueue@@@8",
+  "rva": 4290504
+ },
+ {
+  "name": "?s_criticalSection@?$Singleton@VJukebox@GAME@@@GAME@@0PEAVCriticalSection@2@EA",
+  "rva": 4297416
+ },
+ {
+  "name": "?s_instance@?$Singleton@VJukebox@GAME@@@GAME@@0PEAVJukebox@2@EA",
+  "rva": 4297424
+ }
+]

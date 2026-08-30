@@ -1,0 +1,518 @@
+[
+ {
+  "name": "?SetBackgroundTexture@GraphicsMTRenderer@GAME@@QEAAXPEBVGraphicsTexture@2@@Z",
+  "rva": 2703704
+ },
+ {
+  "name": "?CreateTextureSurface@GraphicsCanvas@GAME@@QEAAPEAVRenderSurface@2@HHW4RenderTextureFormat@2@0@Z",
+  "rva": 2703720
+ },
+ {
+  "name": "?GetTextureData@GraphicsCursor@GAME@@QEBAPEBEXZ",
+  "rva": 2703928
+ },
+ {
+  "name": "?SetTexture@GraphicsShader2@GAME@@QEBA_NAEBVName@2@IPEBVRenderTexture@2@@Z",
+  "rva": 2703968
+ },
+ {
+  "name": "?PresentSurface@Engine@GAME@@QEAAXXZ",
+  "rva": 2704792
+ },
+ {
+  "name": "?SaveScreenShot@Engine@GAME@@QEBA_NPEBDW4FileFormat@Image@2@@Z",
+  "rva": 2705968
+ },
+ {
+  "name": "?LoadTexture@GraphicsEngine@GAME@@QEAAPEBVGraphicsTexture@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2706016
+ },
+ {
+  "name": "?UnloadTexture@GraphicsEngine@GAME@@QEAAXPEBVGraphicsTexture@2@@Z",
+  "rva": 2706048
+ },
+ {
+  "name": "?CreateTemporaryTextureSurface@GraphicsCanvas@GAME@@QEAAPEAVRenderSurface@2@HHW4RenderTextureFormat@2@0_N@Z",
+  "rva": 2706144
+ },
+ {
+  "name": "?SetTexture@GraphicsPrimitiveDrawer@GAME@@QEAAXIAEBVName@2@PEBVRenderTexture@2@@Z",
+  "rva": 2706224
+ },
+ {
+  "name": "?GetTexture@GraphicsTexture@GAME@@QEBAPEBVRenderTexture@2@XZ",
+  "rva": 2706232
+ },
+ {
+  "name": "?GetHeight@GraphicsTexture@GAME@@QEBAHXZ",
+  "rva": 2706256
+ },
+ {
+  "name": "?GetWidth@GraphicsTexture@GAME@@QEBAHXZ",
+  "rva": 2706264
+ },
+ {
+  "name": "?RenderStyledRect@GraphicsCanvas@GAME@@QEAAXAEBVRect@2@0PEBVRenderTexture@2@AEBVName@2@AEBVColor@2@M@Z",
+  "rva": 2706272
+ },
+ {
+  "name": "?GetIntersection@World@GAME@@QEBAXAEBVWorldRay@2@AEAVWorldIntersection@2@W4PhysicsSurface@2@_NM3@Z",
+  "rva": 2706320
+ },
+ {
+  "name": "?GetImagePoint@WorldCamera@GAME@@QEBA?AVWorldVec3@2@AEBVVec2@2@AEBVViewport@2@@Z",
+  "rva": 2706360
+ },
+ {
+  "name": "?RenderRect@GraphicsCanvas@GAME@@QEAAXAEBVRect@2@0PEBVRenderTexture@2@AEBVColor@2@@Z",
+  "rva": 2706472
+ },
+ {
+  "name": "?GetRect@GraphicsTexture@GAME@@QEBA?AVRect@2@XZ",
+  "rva": 2706480
+ },
+ {
+  "name": "?ResetDynamicTexture@GraphicsFont2@GAME@@AEBAXXZ",
+  "rva": 2707152
+ },
+ {
+  "name": "?GetRayThroughImagePoint@WorldCamera@GAME@@QEBA?AVWorldRay@2@AEBVVec2@2@AEBVViewport@2@@Z",
+  "rva": 2707224
+ },
+ {
+  "name": "?SetTexture0@GraphicsPrimitiveDrawer@GAME@@QEAAXPEBVRenderTexture@2@@Z",
+  "rva": 2708160
+ },
+ {
+  "name": "?ApplyAdjustment@GraphicsCanvas@GAME@@QEAAXPEBVGraphicsShader2@2@PEBVGraphicsTexture@2@M@Z",
+  "rva": 2709192
+ },
+ {
+  "name": "?GetFlagTextureName@LocalizationManager@GAME@@QEBAPEBGH@Z",
+  "rva": 2709400
+ },
+ {
+  "name": "?SetTargetSurface@GraphicsCanvas@GAME@@QEAAXPEAVRenderSurface@2@@Z",
+  "rva": 2710920
+ },
+ {
+  "name": "?SetRenderTarget@GraphicsCanvas@GAME@@QEAAXHPEAVRenderSurface@2@@Z",
+  "rva": 2710944
+ },
+ {
+  "name": "?SetDepthTarget@GraphicsCanvas@GAME@@QEAAXPEAVRenderSurface@2@@Z",
+  "rva": 2710952
+ },
+ {
+  "name": "?UpdateTexture@FogOfWar@GAME@@QEAAXXZ",
+  "rva": 2711032
+ },
+ {
+  "name": "?GetTexture@FogOfWar@GAME@@QEAAPEAVRenderTexture@2@XZ",
+  "rva": 2711040
+ },
+ {
+  "name": "?GetMinimapImage@Region@GAME@@QEAAPEAVRenderTexture@2@_N@Z",
+  "rva": 2711096
+ },
+ {
+  "name": "?SetTexture1@GraphicsPrimitiveDrawer@GAME@@QEAAXPEBVRenderTexture@2@@Z",
+  "rva": 2711104
+ },
+ {
+  "name": "?PickNewTexture@Player@GAME@@QEAAXI@Z",
+  "rva": 2712208
+ },
+ {
+  "name": "?SetTexture@AmbientShadow@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2715152
+ },
+ {
+  "name": "?SetPlayerTexture@Player@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2715168
+ },
+ {
+  "name": "??0GameTextString@GAME@@QEAA@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@3@_NHPEBVGraphicsTexture@1@M@Z",
+  "rva": 2727024
+ },
+ {
+  "name": "?GetUpBitmapName@SkillProfile@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2728808
+ },
+ {
+  "name": "?GetAffinityBitmap@GameEngine@GAME@@QEBAPEBVGraphicsTexture@2@W4AffinityType@2@@Z",
+  "rva": 2728880
+ },
+ {
+  "name": "?GetCrafterBitmapName@NpcCrafter@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2729416
+ },
+ {
+  "name": "__imp_?GetBitmapNameUp@HotSlotOptionSkill@GAME@@UEAAPEBDXZ",
+  "rva": 2730536
+ },
+ {
+  "name": "__imp_?GetBitmapNameDown@HotSlotOptionSkill@GAME@@UEAAPEBDXZ",
+  "rva": 2730544
+ },
+ {
+  "name": "__imp_?GetRoundBitmapNameUp@HotSlotOptionSkill@GAME@@UEAAPEBDXZ",
+  "rva": 2730552
+ },
+ {
+  "name": "__imp_?GetRoundBitmapNameDown@HotSlotOptionSkill@GAME@@UEAAPEBDXZ",
+  "rva": 2730560
+ },
+ {
+  "name": "?GetButtonUpBitmapName@PlayerInventoryCtrl@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV34@@Z",
+  "rva": 2730672
+ },
+ {
+  "name": "?GetButtonDownBitmapName@PlayerInventoryCtrl@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV34@@Z",
+  "rva": 2730680
+ },
+ {
+  "name": "__imp_?GetBitmapNameUp@HotSlotOptionScroll@GAME@@UEAAPEBDXZ",
+  "rva": 2730752
+ },
+ {
+  "name": "__imp_?GetBitmapNameDown@HotSlotOptionScroll@GAME@@UEAAPEBDXZ",
+  "rva": 2730760
+ },
+ {
+  "name": "__imp_?GetRoundBitmapNameDown@HotSlotOption@GAME@@UEAAPEBDXZ",
+  "rva": 2730840
+ },
+ {
+  "name": "__imp_?GetRoundBitmapNameUp@HotSlotOption@GAME@@UEAAPEBDXZ",
+  "rva": 2730848
+ },
+ {
+  "name": "?GetDownBitmapName@SkillProfile@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2732032
+ },
+ {
+  "name": "??0GameTextLine@GAME@@QEAA@W4GameTextClass@1@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_NPEBVGraphicsTexture@1@M@Z",
+  "rva": 2732248
+ },
+ {
+  "name": "?IsBitmapRound@SkillProfile@GAME@@QEBA?B_NXZ",
+  "rva": 2732280
+ },
+ {
+  "name": "aTextures",
+  "rva": 2740904
+ },
+ {
+  "name": "aSystemTextures",
+  "rva": 2741424
+ },
+ {
+  "name": "aTextureUiMainm_12",
+  "rva": 2748752
+ },
+ {
+  "name": "aTexture1",
+  "rva": 2750264
+ },
+ {
+  "name": "aTexture2",
+  "rva": 2750880
+ },
+ {
+  "name": "aTexture3",
+  "rva": 2751496
+ },
+ {
+  "name": "aTexture4",
+  "rva": 2752112
+ },
+ {
+  "name": "aTextureUiMainm",
+  "rva": 2754040
+ },
+ {
+  "name": "aTexture",
+  "rva": 2754248
+ },
+ {
+  "name": "aSystemTextures_0",
+  "rva": 2763688
+ },
+ {
+  "name": "aSystemTextures_1",
+  "rva": 2763792
+ },
+ {
+  "name": "aTexture_0",
+  "rva": 2765472
+ },
+ {
+  "name": "aSystemTextures_2",
+  "rva": 2765616
+ },
+ {
+  "name": "aFxTexturesAmbi",
+  "rva": 2767144
+ },
+ {
+  "name": "aSystemTextures_3",
+  "rva": 2773256
+ },
+ {
+  "name": "aSystemTextures_4",
+  "rva": 2773328
+ },
+ {
+  "name": "aSystemTextures_5",
+  "rva": 2774288
+ },
+ {
+  "name": "aTextureUiMainm_2",
+  "rva": 2776240
+ },
+ {
+  "name": "aTextureUiMainm_0",
+  "rva": 2776312
+ },
+ {
+  "name": "aTextureUiMainm_1",
+  "rva": 2776440
+ },
+ {
+  "name": "aTextureUiMainm_3",
+  "rva": 2776576
+ },
+ {
+  "name": "aTextureUiMainm_4",
+  "rva": 2776664
+ },
+ {
+  "name": "aTextureUiMainm_5",
+  "rva": 2776744
+ },
+ {
+  "name": "aTextureUiMainm_6",
+  "rva": 2776832
+ },
+ {
+  "name": "aTextureUiMainm_7",
+  "rva": 2777424
+ },
+ {
+  "name": "aTexture_1",
+  "rva": 2777584
+ },
+ {
+  "name": "aTextureUiMainm_8",
+  "rva": 2777696
+ },
+ {
+  "name": "aTextureUiMainm_10",
+  "rva": 2777840
+ },
+ {
+  "name": "aTextureUiMainm_9",
+  "rva": 2778016
+ },
+ {
+  "name": "aTextureUiMainm_11",
+  "rva": 2778144
+ },
+ {
+  "name": "aBitmapfullname",
+  "rva": 2785880
+ },
+ {
+  "name": "aBitmapemptynam",
+  "rva": 2785896
+ },
+ {
+  "name": "aBitmapposition",
+  "rva": 2785928
+ },
+ {
+  "name": "aBitmapcapname",
+  "rva": 2785944
+ },
+ {
+  "name": "aBitmapposition_0",
+  "rva": 2785976
+ },
+ {
+  "name": "aBitmapfullname_0",
+  "rva": 2786192
+ },
+ {
+  "name": "aBitmapemptynam_0",
+  "rva": 2786208
+ },
+ {
+  "name": "aBitmapposition_13",
+  "rva": 2786224
+ },
+ {
+  "name": "aBitmapposition_14",
+  "rva": 2786240
+ },
+ {
+  "name": "aBitmapcapname_0",
+  "rva": 2786256
+ },
+ {
+  "name": "aBitmapposition_1",
+  "rva": 2786272
+ },
+ {
+  "name": "aBitmapposition_2",
+  "rva": 2786288
+ },
+ {
+  "name": "aBitmapname",
+  "rva": 2786304
+ },
+ {
+  "name": "aBitmapposition_4",
+  "rva": 2786320
+ },
+ {
+  "name": "aBitmaps",
+  "rva": 2786336
+ },
+ {
+  "name": "aBitmapposition_3",
+  "rva": 2786344
+ },
+ {
+  "name": "aBitmapnamedown",
+  "rva": 2786424
+ },
+ {
+  "name": "aBitmapnameup",
+  "rva": 2786440
+ },
+ {
+  "name": "aBitmapnamedisa",
+  "rva": 2786456
+ },
+ {
+  "name": "aBitmapnameinfo",
+  "rva": 2786480
+ },
+ {
+  "name": "aBitmapposition_6",
+  "rva": 2786536
+ },
+ {
+  "name": "aBitmapposition_5",
+  "rva": 2786568
+ },
+ {
+  "name": "aBitmapstates",
+  "rva": 2786680
+ },
+ {
+  "name": "aBitmapnameup_2",
+  "rva": 2786696
+ },
+ {
+  "name": "aBitmapnameinfo_2",
+  "rva": 2786768
+ },
+ {
+  "name": "aBitmapnamedown_3",
+  "rva": 2786792
+ },
+ {
+  "name": "aBitmapnamedisa_2",
+  "rva": 2786824
+ },
+ {
+  "name": "aBitmapposition_15",
+  "rva": 2786848
+ },
+ {
+  "name": "aBitmapposition_16",
+  "rva": 2786864
+ },
+ {
+  "name": "aBitmapnamedown_0",
+  "rva": 2786912
+ },
+ {
+  "name": "aBitmapnameup_0",
+  "rva": 2786928
+ },
+ {
+  "name": "aBitmapnamedisa_0",
+  "rva": 2786944
+ },
+ {
+  "name": "aBitmapnameinfo_0",
+  "rva": 2786968
+ },
+ {
+  "name": "aBitmapposition_8",
+  "rva": 2787024
+ },
+ {
+  "name": "aBitmapposition_7",
+  "rva": 2787056
+ },
+ {
+  "name": "aBitmapnamedown_1",
+  "rva": 2787224
+ },
+ {
+  "name": "aBitmapposition_9",
+  "rva": 2787352
+ },
+ {
+  "name": "aBitmapposition_10",
+  "rva": 2787400
+ },
+ {
+  "name": "aSystemTextures_7",
+  "rva": 2814584
+ },
+ {
+  "name": "aSystemTextures_8",
+  "rva": 2814616
+ },
+ {
+  "name": "aSystemTextures_6",
+  "rva": 2814680
+ },
+ {
+  "name": "aBitmapposition_12",
+  "rva": 2819712
+ },
+ {
+  "name": "aBitmapposition_11",
+  "rva": 2819728
+ },
+ {
+  "name": "aBitmapnamedown_2",
+  "rva": 2819792
+ },
+ {
+  "name": "aBitmapnameup_1",
+  "rva": 2819808
+ },
+ {
+  "name": "aBitmapnamedisa_1",
+  "rva": 2819824
+ },
+ {
+  "name": "aBitmapnameinfo_1",
+  "rva": 2819848
+ },
+ {
+  "name": "aImage",
+  "rva": 2834336
+ },
+ {
+  "name": "aTexture_2",
+  "rva": 2882688
+ }
+]

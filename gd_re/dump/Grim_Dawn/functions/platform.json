@@ -1,0 +1,45 @@
+[
+ {
+  "name": "GetCurrentThreadId",
+  "proto": "DWORD __stdcall()",
+  "rva": 15296
+ },
+ {
+  "name": "j_w_Timer_Update",
+  "rva": 607536
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!??0GameTimer@GAME@@QEAA@XZ",
+  "name": "w_GameTimer_GameTimer",
+  "rva": 627872
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?Update@Timer@GAME@@QEAAX_N@Z",
+  "name": "w_Timer_Update",
+  "rva": 628256
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?Reset@Timer@GAME@@QEAAXXZ",
+  "name": "w_Timer_Reset",
+  "rva": 628896
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagAchievementsComplete'",
+  "name": "s_tagAchievementsComplete",
+  "rva": 1021248
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'tagAchievementsUnlocked'",
+  "name": "s_tagAchievementsUnlocked",
+  "rva": 1027952
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Engine!?Reset@Timer@GAME@@QEAAXXZ",
+  "name": "w_Timer_Reset_2",
+  "rva": 1471776
+ },
+ {
+  "name": "__vcrt_InitializeCriticalSectionEx",
+  "rva": 2574900
+ }
+]

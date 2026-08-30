@@ -1,0 +1,530 @@
+[
+ {
+  "name": "?StopExternalStream@SoundManager@GAME@@QEAAXW4ExtStreamSource@12@@Z",
+  "rva": 5283888
+ },
+ {
+  "name": "?GetNightLightScale@AmbianceManager@GAME@@QEBAMW4Environment@12@@Z",
+  "rva": 5284944
+ },
+ {
+  "name": "?PreLoad@SoundPak@GAME@@QEAAXW4ResourcePriority@2@@Z",
+  "rva": 5285256
+ },
+ {
+  "name": "?classInfo@SoundPak@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 5285264
+ },
+ {
+  "name": "?StopEventMusic@Jukebox@GAME@@QEAAXXZ",
+  "rva": 5286344
+ },
+ {
+  "name": "?Get@?$Singleton@VJukebox@GAME@@@GAME@@SAPEAVJukebox@2@XZ",
+  "rva": 5286352
+ },
+ {
+  "name": "?Track@SoundPak@GAME@@QEAAXH@Z",
+  "rva": 5286504
+ },
+ {
+  "name": "?IsPlaying@SoundPak@GAME@@QEAA_NXZ",
+  "rva": 5286616
+ },
+ {
+  "name": "?FadeLastPlayedSound@SoundPak@GAME@@QEAAXH_N@Z",
+  "rva": 5286624
+ },
+ {
+  "name": "?GetIsDay@AmbianceManager@GAME@@QEBA_NXZ",
+  "rva": 5286744
+ },
+ {
+  "name": "?GetSkyAmbientColor@AmbianceManager@GAME@@QEBA?AVColor@2@W4Environment@12@@Z",
+  "rva": 5286832
+ },
+ {
+  "name": "?SetVolume@SoundPak@GAME@@QEAAXM_N@Z",
+  "rva": 5287280
+ },
+ {
+  "name": "??0GMIEffectListener@GAME@@QEAA@AEBV01@@Z",
+  "rva": 5287424
+ },
+ {
+  "name": "?StopTracking@SoundPak@GAME@@QEAAXXZ",
+  "rva": 5287640
+ },
+ {
+  "name": "?Stop@SoundPak@GAME@@QEAAXXZ",
+  "rva": 5287648
+ },
+ {
+  "name": "??0SoundDescriptor@GAME@@QEAA@XZ",
+  "rva": 5288232
+ },
+ {
+  "name": "??1SoundDescriptor@GAME@@QEAA@XZ",
+  "rva": 5288240
+ },
+ {
+  "name": "?Unload@SoundManager@GAME@@QEAAXAEAVSoundDescriptor@2@@Z",
+  "rva": 5288248
+ },
+ {
+  "name": "?Load@SoundManager@GAME@@QEAA_NPEBDAEAVSoundDescriptor@2@@Z",
+  "rva": 5288256
+ },
+ {
+  "name": "?PreLoad@SoundDescriptor@GAME@@QEAAXW4ResourcePriority@2@@Z",
+  "rva": 5288264
+ },
+ {
+  "name": "?Play2D@SoundManager@GAME@@QEAA_NAEBVSoundDescriptor@2@_N@Z",
+  "rva": 5288272
+ },
+ {
+  "name": "?StopPlaying@SoundManager@GAME@@QEAAXAEBVSoundDescriptor@2@@Z",
+  "rva": 5288280
+ },
+ {
+  "name": "?AddToWorld@SoundEntity@GAME@@QEAAXAEBVWorldCoords@2@_N@Z",
+  "rva": 5288344
+ },
+ {
+  "name": "?SetSelfRemove@SoundEntity@GAME@@QEAAX_N@Z",
+  "rva": 5288352
+ },
+ {
+  "name": "?StartPlaying@SoundEntity@GAME@@QEAAX_N@Z",
+  "rva": 5288360
+ },
+ {
+  "name": "?Play3D@SoundManager@GAME@@QEAA_NAEBVSoundDescriptor@2@_N@Z",
+  "rva": 5288640
+ },
+ {
+  "name": "?IsPlaying@SoundManager@GAME@@QEAA_NAEBVSoundDescriptor@2@@Z",
+  "rva": 5288648
+ },
+ {
+  "name": "??0SoundDescriptor@GAME@@QEAA@$$QEAV01@@Z",
+  "rva": 5288656
+ },
+ {
+  "name": "?StopPlaying@SoundEntity@GAME@@QEAAXH@Z",
+  "rva": 5288848
+ },
+ {
+  "name": "?MakeSelfDeletingChild@SoundEntity@GAME@@QEAAXXZ",
+  "rva": 5288856
+ },
+ {
+  "name": "?SetSoundPak@SoundEntity@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5288864
+ },
+ {
+  "name": "??1VoiceChatPacket@GAME@@UEAA@XZ",
+  "rva": 5288968
+ },
+ {
+  "name": "??4VoiceChatPacket@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 5288976
+ },
+ {
+  "name": "??0VoiceChatPacket@GAME@@QEAA@AEBV01@@Z",
+  "rva": 5288992
+ },
+ {
+  "name": "?GetCapturedAudioData@SoundManager@GAME@@QEAAIPEAE@Z",
+  "rva": 5289368
+ },
+ {
+  "name": "?SetDepthFogClamp@AmbianceManager@GAME@@QEAAXM@Z",
+  "rva": 5289520
+ },
+ {
+  "name": "?Reset@AmbianceManager@GAME@@QEAAXXZ",
+  "rva": 5289584
+ },
+ {
+  "name": "?SetLightingTransformAngle@AmbianceManager@GAME@@QEAAXM@Z",
+  "rva": 5289688
+ },
+ {
+  "name": "?GetTrackedPlayer@Jukebox@GAME@@QEBAIXZ",
+  "rva": 5289752
+ },
+ {
+  "name": "?SetTrackedPlayerDead@Jukebox@GAME@@QEAAX_N@Z",
+  "rva": 5289760
+ },
+ {
+  "name": "?GetTrackedBosses@Jukebox@GAME@@QEBAAEBV?$vector@I@mem@@XZ",
+  "rva": 5289768
+ },
+ {
+  "name": "?TrackBossDeathSpawner@Jukebox@GAME@@QEBA_NXZ",
+  "rva": 5289776
+ },
+ {
+  "name": "?RemoveTrackedBoss@Jukebox@GAME@@QEAAXI@Z",
+  "rva": 5289784
+ },
+ {
+  "name": "?SetTrackedBossesDead@Jukebox@GAME@@QEAAX_N@Z",
+  "rva": 5289792
+ },
+ {
+  "name": "?SetTarget@AmbianceManager@GAME@@QEAAXAEBVWorldVec3@2@@Z",
+  "rva": 5289800
+ },
+ {
+  "name": "??0VoiceChatPacket@GAME@@QEAA@XZ",
+  "rva": 5290296
+ },
+ {
+  "name": "??0GMIEffectListener@GAME@@QEAA@XZ",
+  "rva": 5290472
+ },
+ {
+  "name": "?AddTrackedBoss@Jukebox@GAME@@QEAAXI@Z",
+  "rva": 5291824
+ },
+ {
+  "name": "?SetTrackedPlayer@Jukebox@GAME@@QEAAXI@Z",
+  "rva": 5291832
+ },
+ {
+  "name": "?IsTrackedBoss@Jukebox@GAME@@QEAA_NI@Z",
+  "rva": 5291840
+ },
+ {
+  "name": "?TargetIsInBossMusicZone@AmbianceManager@GAME@@QEBA_NXZ",
+  "rva": 5291888
+ },
+ {
+  "name": "?PlayBossMusic@Jukebox@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5291896
+ },
+ {
+  "name": "?IsPlayingBossMusic@Jukebox@GAME@@QEBA_NXZ",
+  "rva": 5291904
+ },
+ {
+  "name": "?StopBossMusic@Jukebox@GAME@@QEAAXXZ",
+  "rva": 5291912
+ },
+ {
+  "name": "?GetEarsPosition@SoundManager@GAME@@QEAA?AVWorldVec3@2@XZ",
+  "rva": 5292608
+ },
+ {
+  "name": "?GetPlayLocation@SoundPak@GAME@@QEBA?AVWorldVec3@2@AEBV32@@Z",
+  "rva": 5292616
+ },
+ {
+  "name": "?GetFalloff@SoundPak@GAME@@QEBAMXZ",
+  "rva": 5292624
+ },
+ {
+  "name": "??4SoundDescriptor@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 5292776
+ },
+ {
+  "name": "??0SoundDescriptor@GAME@@QEAA@AEBV01@@Z",
+  "rva": 5292784
+ },
+ {
+  "name": "?PlayExternalStream@SoundManager@GAME@@QEAAXW4ExtStreamSource@12@PEBEIHH@Z",
+  "rva": 5293056
+ },
+ {
+  "name": "?SetCaptureEnabled@SoundManager@GAME@@QEAAX_N@Z",
+  "rva": 5293064
+ },
+ {
+  "name": "aVoicesound1cha",
+  "rva": 5353040
+ },
+ {
+  "name": "aVoicesound1",
+  "rva": 5353064,
+  "type": "const char[]"
+ },
+ {
+  "name": "aVoicesound2cha",
+  "rva": 5353080
+ },
+ {
+  "name": "aVoicesound2",
+  "rva": 5353104,
+  "type": "const char[]"
+ },
+ {
+  "name": "aVoicesound3cha",
+  "rva": 5353120
+ },
+ {
+  "name": "aVoicesound3",
+  "rva": 5353144,
+  "type": "const char[]"
+ },
+ {
+  "name": "aSoundobject",
+  "rva": 5508992,
+  "type": "const char[]"
+ },
+ {
+  "name": "aSoundentity",
+  "rva": 5614912
+ },
+ {
+  "name": "aSoundentity_0",
+  "rva": 5650152
+ },
+ {
+  "name": "aSoundentity_1",
+  "rva": 5650264
+ },
+ {
+  "name": "aSound2",
+  "rva": 5657460
+ },
+ {
+  "name": "aSound1",
+  "rva": 5657468
+ },
+ {
+  "name": "aSound4",
+  "rva": 5657476
+ },
+ {
+  "name": "aSound3",
+  "rva": 5657484
+ },
+ {
+  "name": "aSound5",
+  "rva": 5657516
+ },
+ {
+  "name": "aSound1_0",
+  "rva": 5657524
+ },
+ {
+  "name": "aSound5_0",
+  "rva": 5657584
+ },
+ {
+  "name": "aSound4_0",
+  "rva": 5657592
+ },
+ {
+  "name": "aSound3_0",
+  "rva": 5657600
+ },
+ {
+  "name": "aSound2_0",
+  "rva": 5657608
+ },
+ {
+  "name": "aSound1_1",
+  "rva": 5663580
+ },
+ {
+  "name": "aSound4_1",
+  "rva": 5663588
+ },
+ {
+  "name": "aSound3_1",
+  "rva": 5663596
+ },
+ {
+  "name": "aSound2_1",
+  "rva": 5663604
+ },
+ {
+  "name": "aSound1_2",
+  "rva": 5663692
+ },
+ {
+  "name": "aSound3_2",
+  "rva": 5663732
+ },
+ {
+  "name": "aSound2_2",
+  "rva": 5663740
+ },
+ {
+  "name": "aSound4_2",
+  "rva": 5663776
+ },
+ {
+  "name": "aRecordsSoundsU",
+  "rva": 5701728
+ },
+ {
+  "name": "aRecordsSoundsU_0",
+  "rva": 5701936
+ },
+ {
+  "name": "aSoundentity_2",
+  "rva": 5748080
+ },
+ {
+  "name": "aSoundentity_3",
+  "rva": 5748096
+ },
+ {
+  "name": "aSoundentity_4",
+  "rva": 5748112
+ },
+ {
+  "name": "aSoundentity_5",
+  "rva": 5748128
+ },
+ {
+  "name": "aPlayHitSound",
+  "rva": 5750864
+ },
+ {
+  "name": "aDoSound",
+  "rva": 5752832
+ },
+ {
+  "name": "aSoundIndex",
+  "rva": 5754024
+ },
+ {
+  "name": "aDungeonSoundId",
+  "rva": 5761416
+ },
+ {
+  "name": "aDungeonSoundTy",
+  "rva": 5761584
+ },
+ {
+  "name": "aRecordsSoundsS",
+  "rva": 5764768
+ },
+ {
+  "name": "aSoundperiod",
+  "rva": 5890384
+ },
+ {
+  "name": "aSoundentity_8",
+  "rva": 5897888
+ },
+ {
+  "name": "aSoundentity_6",
+  "rva": 5897904
+ },
+ {
+  "name": "aSoundentity_7",
+  "rva": 5897920
+ },
+ {
+  "name": "aRecordsSoundsS_0",
+  "rva": 5900440
+ },
+ {
+  "name": "aVoicechatmanag",
+  "rva": 5901152
+ },
+ {
+  "name": "??_7SpecialCharHandler_IcyCharacter@GAME@@6BGMIEffectListener@1@@",
+  "rva": 5948952
+ },
+ {
+  "name": "??_7PlaySoundDeathHandler@GAME@@6B@",
+  "rva": 5961048
+ },
+ {
+  "name": "??_7PlaySoundConfigCmd@GAME@@6B@",
+  "rva": 5962472
+ },
+ {
+  "name": "??_7DungeonSoundPacket@GAME@@6B@",
+  "rva": 6428064
+ },
+ {
+  "name": "?kDefaultBufferSize@VoiceChatManager@GAME@@0IB",
+  "rva": 6450376
+ },
+ {
+  "name": "?kTransmitBitRate@VoiceChatManager@GAME@@0IB",
+  "rva": 6450384
+ },
+ {
+  "name": "?kSampleRate@VoiceChatManager@GAME@@0IB",
+  "rva": 6450392
+ },
+ {
+  "name": "??_7PlaySoundConfigCmdPacket@GAME@@6B@",
+  "rva": 6511208
+ },
+ {
+  "name": "??_7SoundObject@GAME@@6BObject@1@@",
+  "rva": 6641776
+ },
+ {
+  "name": "aLoadSoundambie",
+  "rva": 8828075
+ },
+ {
+  "name": "aLoadSoundambie_0",
+  "rva": 8828173
+ },
+ {
+  "name": "aLoadSoundobjec",
+  "rva": 8828222
+ },
+ {
+  "name": "aLoadSoundperio",
+  "rva": 8828270
+ },
+ {
+  "name": "aPreloadSoundam",
+  "rva": 8919729
+ },
+ {
+  "name": "aPreloadSoundob",
+  "rva": 8919765
+ },
+ {
+  "name": "aPreloadSoundpe",
+  "rva": 8919803
+ },
+ {
+  "name": "aRttiNewSoundob",
+  "rva": 8993006
+ },
+ {
+  "name": "aStopsoundSound",
+  "rva": 9164968
+ },
+ {
+  "name": "aStopsoundSound_0",
+  "rva": 9165006
+ },
+ {
+  "name": "aUpdateSoundamb",
+  "rva": 9204229
+ },
+ {
+  "name": "aUpdateSoundper",
+  "rva": 9204283
+ },
+ {
+  "name": "aUpdateVoicecha",
+  "rva": 9204612
+ },
+ {
+  "name": "aClassinfoSound",
+  "rva": 9248713
+ },
+ {
+  "name": "?classInfo@SoundObject@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9354400
+ }
+]

@@ -1,0 +1,324 @@
+[
+ {
+  "demangled": "public: GAME::Profile::Profile(char const *, unsigned int)",
+  "name": "??0Profile@GAME@@QEAA@PEBDI@Z",
+  "proto": "__int64 __fastcall(GAME::Profile *__hidden this, const char *, unsigned int)",
+  "rva": 47568
+ },
+ {
+  "demangled": "public: GAME::Profile::Profile(char const *)",
+  "name": "??0Profile@GAME@@QEAA@PEBD@Z",
+  "proto": "__int64 __fastcall(GAME::Profile *__hidden this, const char *)",
+  "rva": 47712
+ },
+ {
+  "demangled": "public: GAME::Profile::Profile(char const *, int, bool)",
+  "name": "??0Profile@GAME@@QEAA@PEBDH_N@Z",
+  "proto": "__int64 __fastcall(GAME::Profile *__hidden this, const char *, int, bool)",
+  "rva": 47840
+ },
+ {
+  "demangled": "public: GAME::Profile::~Profile(void)",
+  "name": "??1Profile@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::Profile *__hidden this)",
+  "rva": 47968
+ },
+ {
+  "demangled": "public: static void GAME::Profile::StartCycleCount(unsigned __int64 &)",
+  "name": "?StartCycleCount@Profile@GAME@@SAXAEA_K@Z",
+  "proto": "void __fastcall(unsigned __int64 *)",
+  "rva": 48048
+ },
+ {
+  "demangled": "public: static void GAME::Profile::EndCycleCount(unsigned __int64 &)",
+  "name": "?EndCycleCount@Profile@GAME@@SAXAEA_K@Z",
+  "proto": "void __fastcall(unsigned __int64 *)",
+  "rva": 48096
+ },
+ {
+  "demangled": "public: virtual bool GAME::Decal::IsSavedByEditor(void)const",
+  "name": "?IsSavedByEditor@Decal@GAME@@UEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Decal *__hidden this)",
+  "rva": 371568
+ },
+ {
+  "demangled": "public: void GAME::Engine::SetSavePath(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?SetSavePath@Engine@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 469392
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::Engine::GetSavePath(void)const",
+  "name": "?GetSavePath@Engine@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 469424
+ },
+ {
+  "demangled": "public: void GAME::Engine::ShowProfiler(bool)",
+  "name": "?ShowProfiler@Engine@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Engine *__hidden this, bool)",
+  "rva": 479760
+ },
+ {
+  "demangled": "public: bool GAME::Engine::IsProfilerShown(void)const",
+  "name": "?IsProfilerShown@Engine@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Engine *__hidden this)",
+  "rva": 479792
+ },
+ {
+  "demangled": "public: void GAME::Engine::DumpProfiler(void)",
+  "name": "?DumpProfiler@Engine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Engine *__hidden this)",
+  "rva": 479808
+ },
+ {
+  "demangled": "public: class GAME::SaveManager & GAME::Engine::GetSaveManager(void)",
+  "name": "?GetSaveManager@Engine@GAME@@QEAAAEAVSaveManager@2@XZ",
+  "proto": "struct GAME::SaveManager *__fastcall(GAME::Engine *__hidden this)",
+  "rva": 484992
+ },
+ {
+  "demangled": "public: void GAME::Engine::LogCloudSaveFiles(void)",
+  "name": "?LogCloudSaveFiles@Engine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Engine *__hidden this)",
+  "rva": 492048
+ },
+ {
+  "demangled": "public: void GAME::Engine::CloudSaveClear(void)",
+  "name": "?CloudSaveClear@Engine@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Engine *__hidden this)",
+  "rva": 492080
+ },
+ {
+  "demangled": "public: bool GAME::Serializer::IsReading(void)const",
+  "name": "?IsReading@Serializer@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Serializer *__hidden this)",
+  "rva": 506320
+ },
+ {
+  "demangled": "public: GAME::Serializer::Serializer(class GAME::Serializer const &)",
+  "name": "??0Serializer@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::Serializer *__hidden this, const struct GAME::Serializer *)",
+  "rva": 506336
+ },
+ {
+  "demangled": "public: class GAME::Serializer & GAME::Serializer::operator=(class GAME::Serializer const &)",
+  "name": "??4Serializer@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 506432
+ },
+ {
+  "demangled": "public: void GAME::SaveManager::SetEnabled(bool)",
+  "name": "?SetEnabled@SaveManager@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::SaveManager *__hidden this, bool)",
+  "rva": 1068176
+ },
+ {
+  "demangled": "public: void GAME::SaveManager::AddJob(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, void const *, unsigned int, bool, bool)",
+  "name": "?AddJob@SaveManager@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBXI_N2@Z",
+  "rva": 1068192
+ },
+ {
+  "demangled": "public: void GAME::SaveManager::WaitForCompletion(void)",
+  "name": "?WaitForCompletion@SaveManager@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::SaveManager *__hidden this)",
+  "rva": 1068688
+ },
+ {
+  "demangled": "public: bool GAME::SaveManager::DirectWrite(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, void const *, unsigned int, bool, bool, bool)",
+  "name": "?DirectWrite@SaveManager@GAME@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBXI_N22@Z",
+  "rva": 1068768
+ },
+ {
+  "demangled": "public: bool GAME::SaveManager::DirectRead(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, void * &, unsigned int &, bool, bool)",
+  "name": "?DirectRead@SaveManager@GAME@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAPEAXAEAI_N3@Z",
+  "rva": 1069008
+ },
+ {
+  "demangled": "public: void GAME::ImpassableData::Save(class GAME::BinaryWriter &)",
+  "name": "?Save@ImpassableData@GAME@@QEAAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::ImpassableData *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 1178320
+ },
+ {
+  "demangled": "public: void GAME::Options::Save(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?Save@Options@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1575600
+ },
+ {
+  "demangled": "public: static void GAME::Profile::BeginFrame(void)",
+  "name": "?BeginFrame@Profile@GAME@@SAXXZ",
+  "proto": "void(void)",
+  "rva": 1615952
+ },
+ {
+  "demangled": "public: static void GAME::Profile::EndFrame(void)",
+  "name": "?EndFrame@Profile@GAME@@SAXXZ",
+  "proto": "void(void)",
+  "rva": 1616064
+ },
+ {
+  "demangled": "public: static void GAME::Profile::GetTimeInfo(class mem::vector<struct GAME::Profile::TimeInfo> &)",
+  "name": "?GetTimeInfo@Profile@GAME@@SAXAEAV?$vector@UTimeInfo@Profile@GAME@@@mem@@@Z",
+  "rva": 1616096
+ },
+ {
+  "demangled": "public: static void GAME::Profile::Enable(bool)",
+  "name": "?Enable@Profile@GAME@@SAX_N@Z",
+  "proto": "void __fastcall(bool)",
+  "rva": 1616496
+ },
+ {
+  "demangled": "public: static void GAME::Profile::DumpToFile(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?DumpToFile@Profile@GAME@@SAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1616512
+ },
+ {
+  "demangled": "public: GAME::Serializer::Serializer(void)",
+  "name": "??0Serializer@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::Serializer *__hidden this)",
+  "rva": 1718752
+ },
+ {
+  "demangled": "public: GAME::Serializer::~Serializer(void)",
+  "name": "??1Serializer@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::Serializer *__hidden this)",
+  "rva": 1718848
+ },
+ {
+  "demangled": "public: void GAME::Serializer::Register(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &)",
+  "name": "?Register@Serializer@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV34@@Z",
+  "rva": 1718976
+ },
+ {
+  "demangled": "public: void GAME::Serializer::Register(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int &)",
+  "name": "?Register@Serializer@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAI@Z",
+  "rva": 1719232
+ },
+ {
+  "demangled": "public: void GAME::Serializer::Register(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, float &)",
+  "name": "?Register@Serializer@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAM@Z",
+  "rva": 1719488
+ },
+ {
+  "demangled": "public: void GAME::Serializer::Register(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, bool &)",
+  "name": "?Register@Serializer@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEA_N@Z",
+  "rva": 1719744
+ },
+ {
+  "demangled": "public: void GAME::Serializer::Deserialize(class GAME::BinaryReader *, bool)",
+  "name": "?Deserialize@Serializer@GAME@@QEAAXPEAVBinaryReader@2@_N@Z",
+  "proto": "void __fastcall(GAME::Serializer *__hidden this, struct GAME::BinaryReader *, bool)",
+  "rva": 1720432
+ },
+ {
+  "demangled": "public: void GAME::Serializer::operator<<(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> &)",
+  "name": "??6Serializer@GAME@@QEAAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1720704
+ },
+ {
+  "demangled": "public: void GAME::Serializer::operator<<(unsigned int &)",
+  "name": "??6Serializer@GAME@@QEAAXAEAI@Z",
+  "rva": 1720816
+ },
+ {
+  "demangled": "public: void GAME::Serializer::operator<<(float &)",
+  "name": "??6Serializer@GAME@@QEAAXAEAM@Z",
+  "rva": 1720960
+ },
+ {
+  "demangled": "public: void GAME::Serializer::operator<<(bool &)",
+  "name": "??6Serializer@GAME@@QEAAXAEA_N@Z",
+  "rva": 1721008
+ },
+ {
+  "demangled": "private: void GAME::Serializer::WritePropertyID(bool, unsigned int, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int)const",
+  "name": "?WritePropertyID@Serializer@GAME@@AEBAX_NIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 1721056
+ },
+ {
+  "demangled": "private: void GAME::Serializer::WriteTerminator(bool)const",
+  "name": "?WriteTerminator@Serializer@GAME@@AEBAX_N@Z",
+  "proto": "void __fastcall(GAME::Serializer *__hidden this, bool)",
+  "rva": 1721088
+ },
+ {
+  "demangled": "private: class GAME::Property * GAME::Serializer::GetProperty(bool, bool &)",
+  "name": "?GetProperty@Serializer@GAME@@AEAAPEAVProperty@2@_NAEA_N@Z",
+  "proto": "struct Property *(GAME::Serializer *__hidden this, bool, bool *)",
+  "rva": 1721104
+ },
+ {
+  "demangled": "private: void GAME::Serializer::FastWritePropertyID(unsigned int)const",
+  "name": "?FastWritePropertyID@Serializer@GAME@@AEBAXI@Z",
+  "proto": "void __fastcall(GAME::Serializer *__hidden this, unsigned int)",
+  "rva": 1721184
+ },
+ {
+  "demangled": "private: void GAME::Serializer::FastWriteTerminator(void)const",
+  "name": "?FastWriteTerminator@Serializer@GAME@@AEBAXXZ",
+  "proto": "void __fastcall(GAME::Serializer *__hidden this)",
+  "rva": 1721280
+ },
+ {
+  "demangled": "private: class GAME::Property * GAME::Serializer::FastGetProperty(bool &)",
+  "name": "?FastGetProperty@Serializer@GAME@@AEAAPEAVProperty@2@AEA_N@Z",
+  "proto": "struct Property *__fastcall(GAME::Serializer *__hidden this, bool *)",
+  "rva": 1721392
+ },
+ {
+  "demangled": "private: void GAME::Serializer::VerboseWritePropertyID(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, unsigned int)const",
+  "name": "?VerboseWritePropertyID@Serializer@GAME@@AEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z",
+  "rva": 1721472
+ },
+ {
+  "demangled": "private: void GAME::Serializer::VerboseWriteTerminator(void)const",
+  "name": "?VerboseWriteTerminator@Serializer@GAME@@AEBAXXZ",
+  "proto": "void __fastcall(GAME::Serializer *__hidden this)",
+  "rva": 1721824
+ },
+ {
+  "demangled": "private: class GAME::Property * GAME::Serializer::VerboseGetProperty(bool &)",
+  "name": "?VerboseGetProperty@Serializer@GAME@@AEAAPEAVProperty@2@AEA_N@Z",
+  "proto": "struct Property *__fastcall(GAME::Serializer *__hidden this, bool *)",
+  "rva": 1722048
+ },
+ {
+  "demangled": "public: bool GAME::Tracker::Save(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?Save@Tracker@GAME@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1960464
+ },
+ {
+  "demangled": "public: void GAME::Water::Save(class GAME::BinaryWriter &)",
+  "name": "?Save@Water@GAME@@QEAAXAEAVBinaryWriter@2@@Z",
+  "proto": "void(GAME::Water *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 2019328
+ },
+ {
+  "demangled": "public: virtual void GAME::WaterLayer::Save(class GAME::BinaryWriter &)const",
+  "name": "?Save@WaterLayer@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::WaterLayer *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 2041120
+ },
+ {
+  "demangled": "private: void GAME::WaterLayer::SaveToMap(unsigned char *)",
+  "name": "?SaveToMap@WaterLayer@GAME@@AEAAXPEAE@Z",
+  "proto": "void(GAME::WaterLayer *__hidden this, unsigned __int8 *)",
+  "rva": 2042608
+ },
+ {
+  "demangled": "public: virtual void GAME::WaterPath::Save(class GAME::BinaryWriter &)const",
+  "name": "?Save@WaterPath@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::WaterPath *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 2053456
+ },
+ {
+  "demangled": "public: void GAME::WaterType::Save(class GAME::BinaryWriter &)const",
+  "name": "?Save@WaterType@GAME@@QEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::WaterType *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 2080480
+ },
+ {
+  "demangled": "public: virtual void GAME::WaterWaveSet::Save(class GAME::BinaryWriter &)const",
+  "name": "?Save@WaterWaveSet@GAME@@UEBAXAEAVBinaryWriter@2@@Z",
+  "proto": "void __fastcall(GAME::WaterWaveSet *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 2101360
+ }
+]

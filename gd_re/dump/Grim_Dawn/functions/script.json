@@ -1,0 +1,217 @@
+[
+ {
+  "name": "Lua_Game_GetNumPlayers",
+  "rva": 485552
+ },
+ {
+  "name": "Lua_Game_UnlockNextDifficulty",
+  "rva": 485600
+ },
+ {
+  "name": "Lua_Game_UnlockTutorial",
+  "rva": 485648
+ },
+ {
+  "name": "Lua_Game_PlayersDead",
+  "rva": 485888
+ },
+ {
+  "name": "Lua_Game_DisableRespawn",
+  "rva": 486096
+ },
+ {
+  "name": "Lua_Game_EnableRespawn",
+  "rva": 486160
+ },
+ {
+  "name": "Lua_Game_GetGameChallenge",
+  "rva": 486560
+ },
+ {
+  "name": "Lua_Game_GetGameTime",
+  "rva": 486608
+ },
+ {
+  "name": "Lua_Game_IsHardcore",
+  "rva": 486816
+ },
+ {
+  "name": "Lua_Game_SetSurvivalTimer",
+  "rva": 486864
+ },
+ {
+  "name": "Lua_Game_ResetSurvivalTimer",
+  "rva": 486960
+ },
+ {
+  "name": "Lua_Game_SurvivalTimerAdd",
+  "rva": 487040
+ },
+ {
+  "name": "Lua_Game_IncrementSurvivalDifficulty",
+  "rva": 487136
+ },
+ {
+  "name": "Lua_Game_SetSurvivalDifficulty",
+  "rva": 487232
+ },
+ {
+  "name": "Lua_Game_IncrementSurvivalWaveTier",
+  "rva": 487312
+ },
+ {
+  "name": "Lua_Game_SetSurvivalWaveTier",
+  "rva": 487424
+ },
+ {
+  "name": "Lua_Game_GetSurvivalWaveTier",
+  "rva": 487504
+ },
+ {
+  "name": "Lua_Game_KillAllMonsters",
+  "rva": 487584
+ },
+ {
+  "name": "Lua_Game_KillAllMonstersOnNextRespawn",
+  "rva": 487648
+ },
+ {
+  "name": "Lua_Game_AllowNpcTalk",
+  "rva": 487824
+ },
+ {
+  "name": "Lua_Game_UnlockNextSurvivalDifficulty",
+  "rva": 487888
+ },
+ {
+  "name": "Lua_Game_PlayFullscreenGlow",
+  "rva": 487952
+ },
+ {
+  "name": "Lua_Game_AddMutator",
+  "rva": 487984
+ },
+ {
+  "name": "Lua_Game_ResetMutators",
+  "rva": 488096
+ },
+ {
+  "name": "Lua_Game_NotifyNewMutators",
+  "rva": 488176
+ },
+ {
+  "name": "Lua_Game_GetSurvivalMultiplier",
+  "rva": 488208
+ },
+ {
+  "name": "Lua_Game_AddObjective",
+  "rva": 488288
+ },
+ {
+  "name": "Lua_Game_AddObjective_0",
+  "rva": 488448
+ },
+ {
+  "name": "Lua_Game_RemoveObjective",
+  "rva": 488624
+ },
+ {
+  "name": "Lua_Game_RemoveObjective_0",
+  "rva": 488784
+ },
+ {
+  "name": "Lua_Game_ClearObjectives",
+  "rva": 488960
+ },
+ {
+  "name": "Lua_Game_ClearObjectives_0",
+  "rva": 489088
+ },
+ {
+  "name": "Lua_Game_SaveSurvivalScore",
+  "rva": 489232
+ },
+ {
+  "name": "Lua_Game_StartSurvivalEvent",
+  "rva": 489296
+ },
+ {
+  "name": "Lua_Game_EndSurvivalEvent",
+  "rva": 489360
+ },
+ {
+  "name": "Lua_Game_ResetSurvivalEvent",
+  "rva": 489424
+ },
+ {
+  "name": "Lua_Game_IncrementSurvivalRestarts",
+  "rva": 489664
+ },
+ {
+  "name": "Lua_Game_GetSurvivalRestarts",
+  "rva": 489776
+ },
+ {
+  "name": "Lua_Game_ResetSurvivalRestarts",
+  "rva": 489856
+ },
+ {
+  "name": "Lua_Game_IsEndlessDungeonBossDead",
+  "rva": 490624
+ },
+ {
+  "name": "Lua_Game_IsEndlessDungeonBonusComplete",
+  "rva": 490688
+ },
+ {
+  "name": "Lua_Game_ResetEndlessDungeon",
+  "rva": 490752
+ },
+ {
+  "name": "Lua_Game_GetEndlessDungeonsGenerated",
+  "rva": 490832
+ },
+ {
+  "name": "Lua_Game_RemoveEndlessShrineBuffs",
+  "rva": 490864
+ },
+ {
+  "name": "Lua_Game_RemoveEndlessSoulBuffs",
+  "rva": 490896
+ },
+ {
+  "name": "Lua_MpScript_QuestEvent",
+  "rva": 534480
+ },
+ {
+  "name": "Lua_MpScript_QuestGlobalEvent",
+  "rva": 534512
+ },
+ {
+  "name": "Lua_MpScript_LuaGlobalEvent",
+  "rva": 534544
+ },
+ {
+  "name": "Lua_UI_Notify",
+  "rva": 543536
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string \"LuaGlue::FunctionCall - '%s': failed\"",
+  "name": "s_LuaGlue_FunctionCall_s_failed",
+  "rva": 2510272
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'lua_pushlightuserdata'",
+  "name": "s_lua_pushlightuserdata",
+  "rva": 2513776
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'LuaJIT2'",
+  "name": "s_LuaJIT2",
+  "rva": 2517664
+ },
+ {
+  "name": "lua_newstate",
+  "rva": 2563686
+ }
+]

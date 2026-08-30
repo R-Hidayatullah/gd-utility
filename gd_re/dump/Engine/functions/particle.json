@@ -1,0 +1,802 @@
+[
+ {
+  "demangled": "public: GAME::EmitterData::~EmitterData(void)",
+  "name": "??1EmitterData@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::EmitterData *__hidden this)",
+  "rva": 153120
+ },
+ {
+  "demangled": "public: class GAME::EmitterData & GAME::EmitterData::operator=(class GAME::EmitterData const &)",
+  "name": "??4EmitterData@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 153200
+ },
+ {
+  "demangled": "public: GAME::Emitter::Emitter(class GAME::Emitter const &)",
+  "name": "??0Emitter@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::Emitter *__hidden this, const struct GAME::Emitter *)",
+  "rva": 153568
+ },
+ {
+  "demangled": "public: class GAME::Emitter & GAME::Emitter::operator=(class GAME::Emitter const &)",
+  "name": "??4Emitter@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 154784
+ },
+ {
+  "demangled": "public: void GAME::Emitter::`default constructor closure'(void)",
+  "name": "??_FEmitter@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this)",
+  "rva": 156016
+ },
+ {
+  "demangled": "public: static class GAME::RTTI_ClassInfo const & GAME::EffectEntity::GetStaticClassInfo(void)",
+  "name": "?GetStaticClassInfo@EffectEntity@GAME@@SAAEBVRTTI_ClassInfo@2@XZ",
+  "proto": "const struct GAME::RTTI_ClassInfo *(void)",
+  "rva": 156512
+ },
+ {
+  "demangled": "protected: static void * GAME::EffectEntity::RTTI_new(void)",
+  "name": "?RTTI_new@EffectEntity@GAME@@KAPEAXXZ",
+  "proto": "void *(void)",
+  "rva": 301488
+ },
+ {
+  "demangled": "public: void GAME::ColorPulse::Reset(void)",
+  "name": "?Reset@ColorPulse@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::ColorPulse *__hidden this)",
+  "rva": 309824
+ },
+ {
+  "demangled": "public: void GAME::ColorPulse::SetPulseTime(int)",
+  "name": "?SetPulseTime@ColorPulse@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::ColorPulse *__hidden this, int)",
+  "rva": 309840
+ },
+ {
+  "demangled": "public: GAME::ColorPulse::ColorPulse(class GAME::ColorPulse const &)",
+  "name": "??0ColorPulse@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::ColorPulse *__hidden this, const struct GAME::ColorPulse *)",
+  "rva": 309872
+ },
+ {
+  "demangled": "public: class GAME::ColorPulse & GAME::ColorPulse::operator=(class GAME::ColorPulse const &)",
+  "name": "??4ColorPulse@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 310032
+ },
+ {
+  "demangled": "public: GAME::ColorPulse::ColorPulse(void)",
+  "name": "??0ColorPulse@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::ColorPulse *__hidden this)",
+  "rva": 310256
+ },
+ {
+  "demangled": "public: GAME::ColorPulse::ColorPulse(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "??0ColorPulse@GAME@@QEAA@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 310320
+ },
+ {
+  "demangled": "public: GAME::ColorPulse::ColorPulse(int, class GAME::Color const &, class GAME::Color const &)",
+  "name": "??0ColorPulse@GAME@@QEAA@HAEBVColor@1@0@Z",
+  "proto": "__int64 __fastcall(GAME::ColorPulse *__hidden this, int, const struct GAME::Color *, const struct GAME::Color *)",
+  "rva": 310400
+ },
+ {
+  "demangled": "public: virtual GAME::ColorPulse::~ColorPulse(void)",
+  "name": "??1ColorPulse@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::ColorPulse *__hidden this)",
+  "rva": 310512
+ },
+ {
+  "demangled": "public: class GAME::Color const & GAME::ColorPulse::Update(int)",
+  "name": "?Update@ColorPulse@GAME@@QEAAAEBVColor@2@H@Z",
+  "proto": "const struct GAME::Color *__fastcall(GAME::ColorPulse *__hidden this, int)",
+  "rva": 310960
+ },
+ {
+  "demangled": "public: bool GAME::ColorPulse::IsPulsing(void)",
+  "name": "?IsPulsing@ColorPulse@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::ColorPulse *__hidden this)",
+  "rva": 311312
+ },
+ {
+  "demangled": "public: void GAME::ColorPulse::SyncToColorPulse(class GAME::ColorPulse const *)",
+  "name": "?SyncToColorPulse@ColorPulse@GAME@@QEAAXPEBV12@@Z",
+  "proto": "void __fastcall(GAME::ColorPulse *__hidden this, const struct GAME::ColorPulse *)",
+  "rva": 311344
+ },
+ {
+  "demangled": "public: void GAME::ColorPulse::SetColorA(class GAME::Color const &)",
+  "name": "?SetColorA@ColorPulse@GAME@@QEAAXAEBVColor@2@@Z",
+  "proto": "void __fastcall(GAME::ColorPulse *__hidden this, const struct GAME::Color *)",
+  "rva": 311408
+ },
+ {
+  "demangled": "public: void GAME::ColorPulse::SetColorB(class GAME::Color const &)",
+  "name": "?SetColorB@ColorPulse@GAME@@QEAAXAEBVColor@2@@Z",
+  "proto": "void __fastcall(GAME::ColorPulse *__hidden this, const struct GAME::Color *)",
+  "rva": 311440
+ },
+ {
+  "demangled": "public: void GAME::ColorPulse::SetDefaultColor(class GAME::Color const &)",
+  "name": "?SetDefaultColor@ColorPulse@GAME@@QEAAXAEBVColor@2@@Z",
+  "proto": "void __fastcall(GAME::ColorPulse *__hidden this, const struct GAME::Color *)",
+  "rva": 311472
+ },
+ {
+  "demangled": "public: void GAME::EffectData::AddEmitterData(class GAME::EmitterData *)",
+  "name": "?AddEmitterData@EffectData@GAME@@QEAAXPEAVEmitterData@2@@Z",
+  "proto": "void __fastcall(GAME::EffectData *__hidden this, struct GAME::EmitterData *)",
+  "rva": 400192
+ },
+ {
+  "demangled": "public: class GAME::EmitterData const * GAME::EffectData::GetEmitterData(int)const",
+  "name": "?GetEmitterData@EffectData@GAME@@QEBAPEBVEmitterData@2@H@Z",
+  "proto": "const struct GAME::EmitterData *__fastcall(GAME::EffectData *__hidden this, int)",
+  "rva": 400592
+ },
+ {
+  "demangled": "public: int GAME::EffectData::GetNumEmitters(void)const",
+  "name": "?GetNumEmitters@EffectData@GAME@@QEBAHXZ",
+  "proto": "__int64 __fastcall(GAME::EffectData *__hidden this)",
+  "rva": 400608
+ },
+ {
+  "demangled": "public: void GAME::EffectData::RemoveEmitterData(int)",
+  "name": "?RemoveEmitterData@EffectData@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::EffectData *__hidden this, int)",
+  "rva": 401152
+ },
+ {
+  "demangled": "public: void GAME::Effect::SetParentEntity(class GAME::EffectEntity *)",
+  "name": "?SetParentEntity@Effect@GAME@@QEAAXPEAVEffectEntity@2@@Z",
+  "proto": "void __fastcall(GAME::Effect *__hidden this, struct GAME::EffectEntity *)",
+  "rva": 402464
+ },
+ {
+  "demangled": "public: int GAME::Effect::GetNumEmitters(void)",
+  "name": "?GetNumEmitters@Effect@GAME@@QEAAHXZ",
+  "proto": "__int64 __fastcall(GAME::Effect *__hidden this)",
+  "rva": 403008
+ },
+ {
+  "demangled": "public: void GAME::Effect::AddEmitter(class GAME::EmitterData const *)",
+  "name": "?AddEmitter@Effect@GAME@@QEAAXPEBVEmitterData@2@@Z",
+  "proto": "void __fastcall(GAME::Effect *__hidden this, const struct GAME::EmitterData *)",
+  "rva": 403072
+ },
+ {
+  "demangled": "public: bool GAME::Effect::HasActiveParticles(void)",
+  "name": "?HasActiveParticles@Effect@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::Effect *__hidden this)",
+  "rva": 403488
+ },
+ {
+  "demangled": "public: void GAME::Effect::RemoveEmitter(int)",
+  "name": "?RemoveEmitter@Effect@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::Effect *__hidden this, int)",
+  "rva": 403536
+ },
+ {
+  "demangled": "public: int GAME::Effect::GetNumParticles(void)",
+  "name": "?GetNumParticles@Effect@GAME@@QEAAHXZ",
+  "proto": "__int64 __fastcall(GAME::Effect *__hidden this)",
+  "rva": 403664
+ },
+ {
+  "demangled": "public: GAME::EffectEntity::EffectEntity(void)",
+  "name": "??0EffectEntity@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::EffectEntity *__hidden this)",
+  "rva": 405248
+ },
+ {
+  "demangled": "public: virtual GAME::EffectEntity::~EffectEntity(void)",
+  "name": "??1EffectEntity@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::EffectEntity *__hidden this)",
+  "rva": 405568
+ },
+ {
+  "demangled": "public: void GAME::EffectEntity::MakeSelfDeletingChild(void)",
+  "name": "?MakeSelfDeletingChild@EffectEntity@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::EffectEntity *__hidden this)",
+  "rva": 405904
+ },
+ {
+  "demangled": "public: void GAME::EffectEntity::SetSavedByEditor(bool)",
+  "name": "?SetSavedByEditor@EffectEntity@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::EffectEntity *__hidden this, bool)",
+  "rva": 405920
+ },
+ {
+  "demangled": "public: virtual bool GAME::EffectEntity::IsSavedByEditor(void)const",
+  "name": "?IsSavedByEditor@EffectEntity@GAME@@UEBA_NXZ",
+  "proto": "bool __fastcall(GAME::EffectEntity *__hidden this)",
+  "rva": 405936
+ },
+ {
+  "demangled": "public: void GAME::EffectEntity::Reset(void)",
+  "name": "?Reset@EffectEntity@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::EffectEntity *__hidden this)",
+  "rva": 406176
+ },
+ {
+  "demangled": "public: virtual void GAME::EffectEntity::AddToWorld(class GAME::WorldCoords const &, bool)",
+  "name": "?AddToWorld@EffectEntity@GAME@@UEAAXAEBVWorldCoords@2@_N@Z",
+  "proto": "void __fastcall(GAME::EffectEntity *__hidden this, const struct GAME::WorldCoords *, bool)",
+  "rva": 406256
+ },
+ {
+  "demangled": "public: void GAME::EffectEntity::SetSelfRemove(bool)",
+  "name": "?SetSelfRemove@EffectEntity@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::EffectEntity *__hidden this, bool)",
+  "rva": 406320
+ },
+ {
+  "demangled": "public: bool GAME::EffectEntity::IsSelfDeleting(void)const",
+  "name": "?IsSelfDeleting@EffectEntity@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::EffectEntity *__hidden this)",
+  "rva": 406336
+ },
+ {
+  "demangled": "public: virtual bool GAME::EffectEntity::PreLoad(bool)",
+  "name": "?PreLoad@EffectEntity@GAME@@UEAA_N_N@Z",
+  "proto": "bool __fastcall(GAME::EffectEntity *__hidden this, bool)",
+  "rva": 406368
+ },
+ {
+  "demangled": "public: void GAME::EffectEntity::Load(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?Load@EffectEntity@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 407568
+ },
+ {
+  "demangled": "public: void GAME::EffectEntity::ReLoad(void)",
+  "name": "?ReLoad@EffectEntity@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::EffectEntity *__hidden this)",
+  "rva": 407616
+ },
+ {
+  "demangled": "public: void GAME::EffectEntity::SetDynamicLines(class mem::vector<struct GAME::SimpleSeg> const &, class mem::vector<bool> const &)",
+  "name": "?SetDynamicLines@EffectEntity@GAME@@QEAAXAEBV?$vector@USimpleSeg@GAME@@@mem@@AEBV?$vector@_N@4@@Z",
+  "rva": 408160
+ },
+ {
+  "demangled": "public: void GAME::EffectEntity::StartEmitting(void)",
+  "name": "?StartEmitting@EffectEntity@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::EffectEntity *__hidden this)",
+  "rva": 408736
+ },
+ {
+  "demangled": "public: void GAME::EffectEntity::StopEmitting(void)",
+  "name": "?StopEmitting@EffectEntity@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::EffectEntity *__hidden this)",
+  "rva": 408800
+ },
+ {
+  "demangled": "public: void GAME::EffectEntity::DisableLooping(void)",
+  "name": "?DisableLooping@EffectEntity@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::EffectEntity *__hidden this)",
+  "rva": 408864
+ },
+ {
+  "demangled": "public: void GAME::EffectEntity::DisableCameraShake(void)",
+  "name": "?DisableCameraShake@EffectEntity@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::EffectEntity *__hidden this)",
+  "rva": 408944
+ },
+ {
+  "demangled": "public: bool GAME::EffectEntity::HasActiveParticles(void)",
+  "name": "?HasActiveParticles@EffectEntity@GAME@@QEAA_NXZ",
+  "proto": "bool __fastcall(GAME::EffectEntity *__hidden this)",
+  "rva": 408960
+ },
+ {
+  "demangled": "public: virtual void GAME::EffectEntity::AddToScene(class GAME::GraphicsScene &, class GAME::Frustum const *)",
+  "name": "?AddToScene@EffectEntity@GAME@@UEAAXAEAVGraphicsScene@2@PEBVFrustum@2@@Z",
+  "proto": "void(GAME::EffectEntity *__hidden this, struct GAME::GraphicsScene *, const struct GAME::Frustum *)",
+  "rva": 409024
+ },
+ {
+  "demangled": "public: void GAME::EffectEntity::SetAnchored(bool)",
+  "name": "?SetAnchored@EffectEntity@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::EffectEntity *__hidden this, bool)",
+  "rva": 411184
+ },
+ {
+  "demangled": "public: void GAME::EffectEntity::SetAnchor1(class GAME::WorldVec3 const &)",
+  "name": "?SetAnchor1@EffectEntity@GAME@@QEAAXAEBVWorldVec3@2@@Z",
+  "proto": "void __fastcall(GAME::EffectEntity *__hidden this, const struct GAME::WorldVec3 *)",
+  "rva": 411248
+ },
+ {
+  "demangled": "public: void GAME::EffectEntity::SetAnchor2(class GAME::WorldVec3 const &)",
+  "name": "?SetAnchor2@EffectEntity@GAME@@QEAAXAEBVWorldVec3@2@@Z",
+  "proto": "void __fastcall(GAME::EffectEntity *__hidden this, const struct GAME::WorldVec3 *)",
+  "rva": 411280
+ },
+ {
+  "demangled": "public: void GAME::EffectEntity::SetScale(float)",
+  "name": "?SetScale@EffectEntity@GAME@@QEAAXM@Z",
+  "proto": "void __fastcall(GAME::EffectEntity *__hidden this, float)",
+  "rva": 411312
+ },
+ {
+  "demangled": "public: void GAME::EffectEntity::SetEffectScale(float)",
+  "name": "?SetEffectScale@EffectEntity@GAME@@QEAAXM@Z",
+  "proto": "void __fastcall(GAME::EffectEntity *__hidden this, float)",
+  "rva": 411328
+ },
+ {
+  "demangled": "public: float GAME::EffectEntity::GetScale(void)const",
+  "name": "?GetScale@EffectEntity@GAME@@QEBAMXZ",
+  "proto": "float __fastcall(GAME::EffectEntity *__hidden this)",
+  "rva": 411408
+ },
+ {
+  "demangled": "public: virtual void GAME::EffectEntity::InitialUpdate(void)",
+  "name": "?InitialUpdate@EffectEntity@GAME@@UEAAXXZ",
+  "proto": "void __fastcall(GAME::EffectEntity *__hidden this)",
+  "rva": 411424
+ },
+ {
+  "demangled": "public: virtual void GAME::EffectEntity::UpdateSelf(int)",
+  "name": "?UpdateSelf@EffectEntity@GAME@@UEAAXH@Z",
+  "proto": "void __fastcall(GAME::EffectEntity *__hidden this, int)",
+  "rva": 411536
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::EffectEntity::CalculateMemoryUsage(void)const",
+  "name": "?CalculateMemoryUsage@EffectEntity@GAME@@UEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::EffectEntity *__hidden this)",
+  "rva": 413088
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::EffectEntity::CalculateAllocatedMemory(void)const",
+  "name": "?CalculateAllocatedMemory@EffectEntity@GAME@@UEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::EffectEntity *__hidden this)",
+  "rva": 413120
+ },
+ {
+  "demangled": "public: GAME::EmitterData::EmitterData(void)",
+  "name": "??0EmitterData@GAME@@QEAA@XZ",
+  "proto": "__int64 __fastcall(GAME::EmitterData *__hidden this)",
+  "rva": 416560
+ },
+ {
+  "demangled": "public: GAME::EmitterData::EmitterData(class GAME::EmitterData *)",
+  "name": "??0EmitterData@GAME@@QEAA@PEAV01@@Z",
+  "proto": "__int64 __fastcall(GAME::EmitterData *__hidden this, struct GAME::EmitterData *)",
+  "rva": 419696
+ },
+ {
+  "demangled": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const & GAME::EmitterData::GetString(int)const",
+  "name": "?GetString@EmitterData@GAME@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H@Z",
+  "rva": 420272
+ },
+ {
+  "demangled": "public: bool GAME::EmitterData::GetBoolean(int)const",
+  "name": "?GetBoolean@EmitterData@GAME@@QEBA_NH@Z",
+  "proto": "bool __fastcall(GAME::EmitterData *__hidden this, int)",
+  "rva": 420288
+ },
+ {
+  "demangled": "public: int GAME::EmitterData::GetInteger(int)const",
+  "name": "?GetInteger@EmitterData@GAME@@QEBAHH@Z",
+  "proto": "__int64 __fastcall(GAME::EmitterData *__hidden this, int)",
+  "rva": 420304
+ },
+ {
+  "demangled": "public: float GAME::EmitterData::GetFloat(int)const",
+  "name": "?GetFloat@EmitterData@GAME@@QEBAMH@Z",
+  "proto": "float __fastcall(GAME::EmitterData *__hidden this, int)",
+  "rva": 420320
+ },
+ {
+  "demangled": "public: void GAME::EmitterData::SetString(int, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &)",
+  "name": "?SetString@EmitterData@GAME@@QEAAXHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 420336
+ },
+ {
+  "demangled": "public: void GAME::EmitterData::SetBoolean(int, bool)",
+  "name": "?SetBoolean@EmitterData@GAME@@QEAAXH_N@Z",
+  "proto": "void __fastcall(GAME::EmitterData *__hidden this, int, bool)",
+  "rva": 420384
+ },
+ {
+  "demangled": "public: void GAME::EmitterData::SetInteger(int, int)",
+  "name": "?SetInteger@EmitterData@GAME@@QEAAXHH@Z",
+  "proto": "void __fastcall(GAME::EmitterData *__hidden this, int, int)",
+  "rva": 420400
+ },
+ {
+  "demangled": "public: void GAME::EmitterData::SetFloat(int, float)",
+  "name": "?SetFloat@EmitterData@GAME@@QEAAXHM@Z",
+  "proto": "void __fastcall(GAME::EmitterData *__hidden this, int, float)",
+  "rva": 420416
+ },
+ {
+  "demangled": "public: void GAME::EmitterData::SetEnabled(bool)",
+  "name": "?SetEnabled@EmitterData@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::EmitterData *__hidden this, bool)",
+  "rva": 420432
+ },
+ {
+  "demangled": "public: bool GAME::EmitterData::GetEnabled(void)const",
+  "name": "?GetEnabled@EmitterData@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::EmitterData *__hidden this)",
+  "rva": 420448
+ },
+ {
+  "demangled": "public: bool GAME::EmitterData::GetLoop(void)const",
+  "name": "?GetLoop@EmitterData@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::EmitterData *__hidden this)",
+  "rva": 420464
+ },
+ {
+  "demangled": "public: void GAME::EmitterData::SetLoop(bool)",
+  "name": "?SetLoop@EmitterData@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::EmitterData *__hidden this, bool)",
+  "rva": 420480
+ },
+ {
+  "demangled": "public: void GAME::EmitterData::SetDebugLines(bool)",
+  "name": "?SetDebugLines@EmitterData@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::EmitterData *__hidden this, bool)",
+  "rva": 420576
+ },
+ {
+  "demangled": "public: bool GAME::EmitterData::GetDebugLines(void)const",
+  "name": "?GetDebugLines@EmitterData@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::EmitterData *__hidden this)",
+  "rva": 420592
+ },
+ {
+  "demangled": "public: void GAME::EmitterData::BinaryWrite(class GAME::BinaryWriter &)",
+  "name": "?BinaryWrite@EmitterData@GAME@@QEAAXAEAVBinaryWriter@2@@Z",
+  "proto": "void(GAME::EmitterData *__hidden this, struct GAME::BinaryWriter *)",
+  "rva": 420608
+ },
+ {
+  "demangled": "public: void GAME::EmitterData::BinaryRead(class GAME::BinaryReader &)",
+  "name": "?BinaryRead@EmitterData@GAME@@QEAAXAEAVBinaryReader@2@@Z",
+  "proto": "void __fastcall(GAME::EmitterData *__hidden this, struct GAME::BinaryReader *)",
+  "rva": 422272
+ },
+ {
+  "demangled": "private: void GAME::EmitterData::OldBinaryRead(class GAME::BinaryReader &)",
+  "name": "?OldBinaryRead@EmitterData@GAME@@AEAAXAEAVBinaryReader@2@@Z",
+  "proto": "void(GAME::EmitterData *__hidden this, struct GAME::BinaryReader *)",
+  "rva": 422368
+ },
+ {
+  "demangled": "private: bool GAME::EmitterData::InternalBinaryRead(class GAME::BinaryReader &)",
+  "name": "?InternalBinaryRead@EmitterData@GAME@@AEAA_NAEAVBinaryReader@2@@Z",
+  "proto": "bool(GAME::EmitterData *__hidden this, struct GAME::BinaryReader *)",
+  "rva": 422960
+ },
+ {
+  "demangled": "public: class GAME::CurveData const * GAME::EmitterData::GetCurve(int)const",
+  "name": "?GetCurve@EmitterData@GAME@@QEBAPEBVCurveData@2@H@Z",
+  "proto": "const struct GAME::CurveData *__fastcall(GAME::EmitterData *__hidden this, int)",
+  "rva": 423744
+ },
+ {
+  "demangled": "public: unsigned int GAME::EmitterData::GetAllocatedSize(void)const",
+  "name": "?GetAllocatedSize@EmitterData@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::EmitterData *__hidden this)",
+  "rva": 423872
+ },
+ {
+  "demangled": "public: GAME::Emitter::Emitter(class GAME::EmitterData const *)",
+  "name": "??0Emitter@GAME@@QEAA@PEBVEmitterData@1@@Z",
+  "proto": "__int64 __fastcall(GAME::Emitter *__hidden this, const struct GAME::EmitterData *)",
+  "rva": 423952
+ },
+ {
+  "demangled": "public: virtual GAME::Emitter::~Emitter(void)",
+  "name": "??1Emitter@GAME@@UEAA@XZ",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this)",
+  "rva": 424816
+ },
+ {
+  "demangled": "public: void GAME::Emitter::SetLocalOrientFix(bool)",
+  "name": "?SetLocalOrientFix@Emitter@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, bool)",
+  "rva": 425568
+ },
+ {
+  "demangled": "public: void GAME::Emitter::SetCanBeSoft(bool)",
+  "name": "?SetCanBeSoft@Emitter@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, bool)",
+  "rva": 425584
+ },
+ {
+  "demangled": "public: void GAME::Emitter::DisableLooping(void)",
+  "name": "?DisableLooping@Emitter@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this)",
+  "rva": 425600
+ },
+ {
+  "demangled": "public: void GAME::Emitter::SetScale(float)",
+  "name": "?SetScale@Emitter@GAME@@QEAAXM@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, float)",
+  "rva": 425616
+ },
+ {
+  "demangled": "public: void GAME::Emitter::SetParentEntity(class GAME::EffectEntity *)",
+  "name": "?SetParentEntity@Emitter@GAME@@QEAAXPEAVEffectEntity@2@@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, struct GAME::EffectEntity *)",
+  "rva": 425632
+ },
+ {
+  "demangled": "public: class GAME::Light * GAME::Emitter::GetLight(void)",
+  "name": "?GetLight@Emitter@GAME@@QEAAPEAVLight@2@XZ",
+  "proto": "struct GAME::Light *__fastcall(GAME::Emitter *__hidden this)",
+  "rva": 425648
+ },
+ {
+  "demangled": "public: void GAME::Emitter::SetPause(bool)",
+  "name": "?SetPause@Emitter@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, bool)",
+  "rva": 425664
+ },
+ {
+  "demangled": "public: void GAME::Emitter::StartEmitting(void)",
+  "name": "?StartEmitting@Emitter@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this)",
+  "rva": 425680
+ },
+ {
+  "demangled": "public: void GAME::Emitter::StopEmitting(void)",
+  "name": "?StopEmitting@Emitter@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this)",
+  "rva": 425696
+ },
+ {
+  "demangled": "private: void GAME::Emitter::IncrementXRot(float)",
+  "name": "?IncrementXRot@Emitter@GAME@@AEAAXM@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, float)",
+  "rva": 425712
+ },
+ {
+  "demangled": "private: void GAME::Emitter::IncrementYRot(float)",
+  "name": "?IncrementYRot@Emitter@GAME@@AEAAXM@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, float)",
+  "rva": 425824
+ },
+ {
+  "demangled": "private: void GAME::Emitter::IncrementZRot(float)",
+  "name": "?IncrementZRot@Emitter@GAME@@AEAAXM@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, float)",
+  "rva": 425936
+ },
+ {
+  "demangled": "public: bool GAME::Emitter::HasActiveParticles(void)const",
+  "name": "?HasActiveParticles@Emitter@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Emitter *__hidden this)",
+  "rva": 426048
+ },
+ {
+  "demangled": "public: void GAME::Emitter::SetEditorRegion(class GAME::Region *)",
+  "name": "?SetEditorRegion@Emitter@GAME@@QEAAXPEAVRegion@2@@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, struct GAME::Region *)",
+  "rva": 426064
+ },
+ {
+  "demangled": "public: void GAME::Emitter::AddToScene(class GAME::GraphicsScene &, class GAME::Frustum const *)",
+  "name": "?AddToScene@Emitter@GAME@@QEAAXAEAVGraphicsScene@2@PEBVFrustum@2@@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, struct GAME::GraphicsScene *, const struct GAME::Frustum *)",
+  "rva": 426080
+ },
+ {
+  "demangled": "public: void GAME::Emitter::SetAnchored(bool)",
+  "name": "?SetAnchored@Emitter@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, bool)",
+  "rva": 426400
+ },
+ {
+  "demangled": "public: void GAME::Emitter::SetAnchor1(class GAME::WorldVec3 const &)",
+  "name": "?SetAnchor1@Emitter@GAME@@QEAAXAEBVWorldVec3@2@@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, const struct GAME::WorldVec3 *)",
+  "rva": 426416
+ },
+ {
+  "demangled": "public: void GAME::Emitter::SetAnchor2(class GAME::WorldVec3 const &)",
+  "name": "?SetAnchor2@Emitter@GAME@@QEAAXAEBVWorldVec3@2@@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, const struct GAME::WorldVec3 *)",
+  "rva": 427648
+ },
+ {
+  "demangled": "private: void GAME::Emitter::EmitParticle(class GAME::Coords const &, class GAME::EmitterData const *, int)",
+  "name": "?EmitParticle@Emitter@GAME@@AEAAXAEBVCoords@2@PEBVEmitterData@2@H@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, const struct GAME::Coords *, const struct GAME::EmitterData *, int)",
+  "rva": 428912
+ },
+ {
+  "demangled": "public: void GAME::Emitter::Reset(class GAME::EmitterData const *)",
+  "name": "?Reset@Emitter@GAME@@QEAAXPEBVEmitterData@2@@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, const struct GAME::EmitterData *)",
+  "rva": 431744
+ },
+ {
+  "demangled": "public: void GAME::Emitter::PreLoad(bool)",
+  "name": "?PreLoad@Emitter@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, bool)",
+  "rva": 432000
+ },
+ {
+  "demangled": "public: void GAME::Emitter::UpdateDropDecal(class GAME::EmitterData const *)",
+  "name": "?UpdateDropDecal@Emitter@GAME@@QEAAXPEBVEmitterData@2@@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, const struct GAME::EmitterData *)",
+  "rva": 433536
+ },
+ {
+  "demangled": "public: float GAME::Emitter::GetProgress(class GAME::EmitterData const *)const",
+  "name": "?GetProgress@Emitter@GAME@@QEBAMPEBVEmitterData@2@@Z",
+  "proto": "float __fastcall(GAME::Emitter *__hidden this, const struct GAME::EmitterData *)",
+  "rva": 433728
+ },
+ {
+  "demangled": "private: void GAME::Emitter::EmitAnchoredParticle(class GAME::WorldVec3 const &, class GAME::WorldVec3 const &, class GAME::EmitterData const *)",
+  "name": "?EmitAnchoredParticle@Emitter@GAME@@AEAAXAEBVWorldVec3@2@0PEBVEmitterData@2@@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, const struct GAME::WorldVec3 *, const struct GAME::WorldVec3 *, const struct GAME::EmitterData *)",
+  "rva": 433760
+ },
+ {
+  "demangled": "private: void GAME::Emitter::UpdateLight(class GAME::EmitterData const *, float)",
+  "name": "?UpdateLight@Emitter@GAME@@AEAAXPEBVEmitterData@2@M@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, const struct GAME::EmitterData *, float)",
+  "rva": 436224
+ },
+ {
+  "demangled": "public: bool GAME::Emitter::HasEmittedParticles(void)const",
+  "name": "?HasEmittedParticles@Emitter@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Emitter *__hidden this)",
+  "rva": 438032
+ },
+ {
+  "demangled": "private: class GAME::WorldVec3 GAME::Emitter::PickAnchor(class GAME::Vec3 *, float)const",
+  "name": "?PickAnchor@Emitter@GAME@@AEBA?AVWorldVec3@2@PEAVVec3@2@M@Z",
+  "rva": 439968
+ },
+ {
+  "demangled": "private: void GAME::Emitter::UpdateForRegionChange(class GAME::EmitterData const *)",
+  "name": "?UpdateForRegionChange@Emitter@GAME@@AEAAXPEBVEmitterData@2@@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, const struct GAME::EmitterData *)",
+  "rva": 440240
+ },
+ {
+  "demangled": "private: void GAME::Emitter::UpdateParticles(class GAME::EmitterData const *)",
+  "name": "?UpdateParticles@Emitter@GAME@@AEAAXPEBVEmitterData@2@@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, const struct GAME::EmitterData *)",
+  "rva": 440400
+ },
+ {
+  "demangled": "public: bool GAME::Emitter::GetIsEmitLocally(void)const",
+  "name": "?GetIsEmitLocally@Emitter@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Emitter *__hidden this)",
+  "rva": 443760
+ },
+ {
+  "demangled": "private: bool GAME::Emitter::RebuildFaceGroup(void)const",
+  "name": "?RebuildFaceGroup@Emitter@GAME@@AEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Emitter *__hidden this)",
+  "rva": 445008
+ },
+ {
+  "demangled": "private: void GAME::Emitter::AllocateParticleArray(class GAME::EmitterData const *)",
+  "name": "?AllocateParticleArray@Emitter@GAME@@AEAAXPEBVEmitterData@2@@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, const struct GAME::EmitterData *)",
+  "rva": 445376
+ },
+ {
+  "demangled": "private: void GAME::Emitter::DrawDebugLines(class GAME::EmitterData const *)",
+  "name": "?DrawDebugLines@Emitter@GAME@@AEAAXPEBVEmitterData@2@@Z",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this, const struct GAME::EmitterData *)",
+  "rva": 445632
+ },
+ {
+  "demangled": "public: virtual int GAME::Emitter::GetNumRenderPasses(class GAME::Name const &, enum GAME::RenderGenerationId)const",
+  "name": "?GetNumRenderPasses@Emitter@GAME@@UEBAHAEBVName@2@W4RenderGenerationId@2@@Z",
+  "proto": "int __high(const struct GAME::Name *, enum GAME::RenderGenerationId)",
+  "rva": 451600
+ },
+ {
+  "demangled": "public: virtual int GAME::Emitter::GetRenderPassSortOrder(int, class GAME::Name const &, unsigned int, enum GAME::RenderGenerationId)const",
+  "name": "?GetRenderPassSortOrder@Emitter@GAME@@UEBAHHAEBVName@2@IW4RenderGenerationId@2@@Z",
+  "proto": "int __high(int, const struct GAME::Name *, unsigned int, enum GAME::RenderGenerationId)",
+  "rva": 451696
+ },
+ {
+  "demangled": "public: float GAME::Emitter::GetFrameScore(void)",
+  "name": "?GetFrameScore@Emitter@GAME@@QEAAMXZ",
+  "proto": "float __fastcall(GAME::Emitter *__hidden this)",
+  "rva": 451840
+ },
+ {
+  "demangled": "public: bool GAME::Emitter::IsComplete(void)const",
+  "name": "?IsComplete@Emitter@GAME@@QEBA_NXZ",
+  "proto": "bool __fastcall(GAME::Emitter *__hidden this)",
+  "rva": 451888
+ },
+ {
+  "demangled": "public: virtual void GAME::Emitter::RenderPass(struct GAME::RenderablePass const &, class GAME::Name const &, class GAME::GraphicsCanvas &, class GAME::GraphicsScene const &)const",
+  "name": "?RenderPass@Emitter@GAME@@UEBAXAEBURenderablePass@2@AEBVName@2@AEAVGraphicsCanvas@2@AEBVGraphicsScene@2@@Z",
+  "proto": "void __usercall(GAME::Emitter *__hidden this@<rcx>, const struct GAME::RenderablePass *@<rdx>, const struct GAME::Name *@<r8>, struct GAME::GraphicsCanvas *@<r9>, const struct GAME::GraphicsScene *)",
+  "rva": 451920
+ },
+ {
+  "demangled": "public: virtual void GAME::Emitter::LogInfo(void)const",
+  "name": "?LogInfo@Emitter@GAME@@UEBAXXZ",
+  "proto": "void __fastcall(GAME::Emitter *__hidden this)",
+  "rva": 456096
+ },
+ {
+  "demangled": "public: unsigned int GAME::Emitter::CalculateMemoryUsage(void)const",
+  "name": "?CalculateMemoryUsage@Emitter@GAME@@QEBAIXZ",
+  "proto": "unsigned int __fastcall(GAME::Emitter *__hidden this)",
+  "rva": 456816
+ },
+ {
+  "demangled": "public: GAME::PieOmatic::PieOmatic(class GAME::PieOmatic const &)",
+  "name": "??0PieOmatic@GAME@@QEAA@AEBV01@@Z",
+  "proto": "__int64 __fastcall(GAME::PieOmatic *__hidden this, const struct GAME::PieOmatic *)",
+  "rva": 1597840
+ },
+ {
+  "demangled": "public: class GAME::PieOmatic & GAME::PieOmatic::operator=(class GAME::PieOmatic const &)",
+  "name": "??4PieOmatic@GAME@@QEAAAEAV01@AEBV01@@Z",
+  "rva": 1597952
+ },
+ {
+  "demangled": "public: GAME::PieOmatic::PieOmatic(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>)",
+  "name": "??0PieOmatic@GAME@@QEAA@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0@Z",
+  "proto": "__int64 __fastcall(GAME::PieOmatic *this)",
+  "rva": 1598064
+ },
+ {
+  "demangled": "public: GAME::PieOmatic::~PieOmatic(void)",
+  "name": "??1PieOmatic@GAME@@QEAA@XZ",
+  "proto": "void __fastcall(GAME::PieOmatic *__hidden this)",
+  "rva": 1598480
+ },
+ {
+  "demangled": "public: void GAME::PieOmatic::SetWedgeMode(bool)",
+  "name": "?SetWedgeMode@PieOmatic@GAME@@QEAAX_N@Z",
+  "proto": "void __fastcall(GAME::PieOmatic *__hidden this, bool)",
+  "rva": 1598688
+ },
+ {
+  "demangled": "public: void GAME::PieOmatic::FadeIn(void)",
+  "name": "?FadeIn@PieOmatic@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::PieOmatic *__hidden this)",
+  "rva": 1599216
+ },
+ {
+  "demangled": "public: void GAME::PieOmatic::FadeOut(void)",
+  "name": "?FadeOut@PieOmatic@GAME@@QEAAXXZ",
+  "proto": "void __fastcall(GAME::PieOmatic *__hidden this)",
+  "rva": 1599232
+ },
+ {
+  "demangled": "public: void GAME::PieOmatic::Update(int)",
+  "name": "?Update@PieOmatic@GAME@@QEAAXH@Z",
+  "proto": "void __fastcall(GAME::PieOmatic *__hidden this, int)",
+  "rva": 1599248
+ },
+ {
+  "demangled": "private: void GAME::PieOmatic::FlipSegment(int)",
+  "name": "?FlipSegment@PieOmatic@GAME@@AEAAXH@Z",
+  "proto": "void __fastcall(GAME::PieOmatic *__hidden this, int)",
+  "rva": 1599712
+ },
+ {
+  "demangled": "public: void GAME::PieOmatic::Render(class GAME::GraphicsCanvas &, class GAME::Vec2 const &, float)const",
+  "name": "?Render@PieOmatic@GAME@@QEBAXAEAVGraphicsCanvas@2@AEBVVec2@2@M@Z",
+  "proto": "void(GAME::PieOmatic *__hidden this, struct GAME::GraphicsCanvas *, const struct GAME::Vec2 *, float)",
+  "rva": 1599760
+ },
+ {
+  "demangled": "public: void GAME::WeatherManager::RegisterParticleModifier(unsigned int, struct GAME::ParticleModifier const &)",
+  "name": "?RegisterParticleModifier@WeatherManager@GAME@@QEAAXIAEBUParticleModifier@2@@Z",
+  "proto": "void __fastcall(GAME::WeatherManager *__hidden this, unsigned int, const struct GAME::ParticleModifier *)",
+  "rva": 2120928
+ }
+]

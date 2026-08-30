@@ -1,0 +1,225 @@
+[
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'Current Anim: %s\\nAnim Speed: %.3f'",
+  "name": "s_Current_Anim_s_Anim_Speed_3f",
+  "rva": 156592
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1PlayAnimationAction@GAME@@UEAA@XZ",
+  "name": "w_PlayAnimationAction_PlayAnimationAction",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 920720
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1QuestAnimationCompletedConfigCmd@GAME@@UEAA@XZ",
+  "name": "w_QuestAnimationCompletedConfigCmd_QuestAnimationC",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 931664
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1QuestCommandPlayAnimationPacket@GAME@@UEAA@XZ",
+  "name": "w_QuestCommandPlayAnimationPacket_QuestCommandPlay",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 985008
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1PlayAnimationActionPacket@GAME@@UEAA@XZ",
+  "name": "w_PlayAnimationActionPacket_PlayAnimationActionPac",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 989872
+ },
+ {
+  "cmt": "[gd_autoname] sole import call -> Game!??1QuestAnimationCompletedConfigCmdPacket@GAME@@UEAA@XZ",
+  "name": "w_QuestAnimationCompletedConfigCmdPacket_QuestAnim",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 993840
+ },
+ {
+  "demangled": "public: virtual void GAME::IdleAction::AnimationCallback(class GAME::Name const &)",
+  "name": "?AnimationCallback@IdleAction@GAME@@UEAAXAEBVName@2@@Z",
+  "proto": "void(GAME::IdleAction *__hidden this, const struct GAME::Name *)",
+  "rva": 2564382
+ },
+ {
+  "demangled": "public: virtual void GAME::LongIdleAction::AnimationCallback(class GAME::Name const &)",
+  "name": "?AnimationCallback@LongIdleAction@GAME@@UEAAXAEBVName@2@@Z",
+  "proto": "void(GAME::LongIdleAction *__hidden this, const struct GAME::Name *)",
+  "rva": 2564472
+ },
+ {
+  "demangled": "public: virtual void GAME::CharacterActionBase::AnimationCallback(class GAME::Name const &)",
+  "name": "?AnimationCallback@CharacterActionBase@GAME@@UEAAXAEBVName@2@@Z",
+  "proto": "void(GAME::CharacterActionBase *__hidden this, const struct GAME::Name *)",
+  "rva": 2564496
+ },
+ {
+  "demangled": "public: virtual void GAME::PickUpAction::AnimationCallback(class GAME::Name const &)",
+  "name": "?AnimationCallback@PickUpAction@GAME@@UEAAXAEBVName@2@@Z",
+  "proto": "void(GAME::PickUpAction *__hidden this, const struct GAME::Name *)",
+  "rva": 2564550
+ },
+ {
+  "demangled": "public: virtual void GAME::AttackAction::AnimationCallback(class GAME::Name const &)",
+  "name": "?AnimationCallback@AttackAction@GAME@@UEAAXAEBVName@2@@Z",
+  "proto": "void(GAME::AttackAction *__hidden this, const struct GAME::Name *)",
+  "rva": 2564598
+ },
+ {
+  "demangled": "public: virtual void GAME::JumpAttackAction::AnimationCallback(class GAME::Name const &)",
+  "name": "?AnimationCallback@JumpAttackAction@GAME@@UEAAXAEBVName@2@@Z",
+  "proto": "void(GAME::JumpAttackAction *__hidden this, const struct GAME::Name *)",
+  "rva": 2564640
+ },
+ {
+  "demangled": "public: virtual void GAME::EvadeAction::AnimationCallback(class GAME::Name const &)",
+  "name": "?AnimationCallback@EvadeAction@GAME@@UEAAXAEBVName@2@@Z",
+  "proto": "void(GAME::EvadeAction *__hidden this, const struct GAME::Name *)",
+  "rva": 2564670
+ },
+ {
+  "demangled": "public: virtual void GAME::MoveAttackAction::AnimationCallback(class GAME::Name const &)",
+  "name": "?AnimationCallback@MoveAttackAction@GAME@@UEAAXAEBVName@2@@Z",
+  "proto": "void(GAME::MoveAttackAction *__hidden this, const struct GAME::Name *)",
+  "rva": 2564700
+ },
+ {
+  "demangled": "public: virtual void GAME::TakeStunAction::AnimationCallback(class GAME::Name const &)",
+  "name": "?AnimationCallback@TakeStunAction@GAME@@UEAAXAEBVName@2@@Z",
+  "proto": "void(GAME::TakeStunAction *__hidden this, const struct GAME::Name *)",
+  "rva": 2564730
+ },
+ {
+  "demangled": "public: virtual void GAME::TakeKnockdownAction::AnimationCallback(class GAME::Name const &)",
+  "name": "?AnimationCallback@TakeKnockdownAction@GAME@@UEAAXAEBVName@2@@Z",
+  "proto": "void(GAME::TakeKnockdownAction *__hidden this, const struct GAME::Name *)",
+  "rva": 2564754
+ },
+ {
+  "demangled": "public: virtual void GAME::TakeHitAction::AnimationCallback(class GAME::Name const &)",
+  "name": "?AnimationCallback@TakeHitAction@GAME@@UEAAXAEBVName@2@@Z",
+  "proto": "void(GAME::TakeHitAction *__hidden this, const struct GAME::Name *)",
+  "rva": 2564778
+ },
+ {
+  "demangled": "public: virtual void GAME::TakeSleepAction::AnimationCallback(class GAME::Name const &)",
+  "name": "?AnimationCallback@TakeSleepAction@GAME@@UEAAXAEBVName@2@@Z",
+  "proto": "void(GAME::TakeSleepAction *__hidden this, const struct GAME::Name *)",
+  "rva": 2564802
+ },
+ {
+  "demangled": "public: virtual void GAME::DieAction::AnimationCallback(class GAME::Name const &)",
+  "name": "?AnimationCallback@DieAction@GAME@@UEAAXAEBVName@2@@Z",
+  "proto": "void(GAME::DieAction *__hidden this, const struct GAME::Name *)",
+  "rva": 2564862
+ },
+ {
+  "demangled": "public: virtual void GAME::ChatAction::AnimationCallback(class GAME::Name const &)",
+  "name": "?AnimationCallback@ChatAction@GAME@@UEAAXAEBVName@2@@Z",
+  "proto": "void(GAME::ChatAction *__hidden this, const struct GAME::Name *)",
+  "rva": 2564910
+ },
+ {
+  "demangled": "public: virtual void GAME::PlayAnimationAction::Execute(void)",
+  "name": "?Execute@PlayAnimationAction@GAME@@UEAAXXZ",
+  "proto": "void(GAME::PlayAnimationAction *__hidden this)",
+  "rva": 2564970
+ },
+ {
+  "demangled": "public: virtual class GAME::NetPacket * GAME::PlayAnimationAction::GetNetPacket(void)",
+  "name": "?GetNetPacket@PlayAnimationAction@GAME@@UEAAPEAVNetPacket@2@XZ",
+  "proto": "struct GAME::NetPacket *(GAME::PlayAnimationAction *__hidden this)",
+  "rva": 2564976
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::PlayAnimationAction::ToString(void)const",
+  "name": "?ToString@PlayAnimationAction@GAME@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+  "rva": 2564982
+ },
+ {
+  "demangled": "public: virtual void GAME::SpawnAction::AnimationCallback(class GAME::Name const &)",
+  "name": "?AnimationCallback@SpawnAction@GAME@@UEAAXAEBVName@2@@Z",
+  "proto": "void(GAME::SpawnAction *__hidden this, const struct GAME::Name *)",
+  "rva": 2564994
+ },
+ {
+  "demangled": "public: virtual void GAME::RespawnAction::AnimationCallback(class GAME::Name const &)",
+  "name": "?AnimationCallback@RespawnAction@GAME@@UEAAXAEBVName@2@@Z",
+  "proto": "void(GAME::RespawnAction *__hidden this, const struct GAME::Name *)",
+  "rva": 2565018
+ },
+ {
+  "demangled": "public: virtual void GAME::WakeUpAction::AnimationCallback(class GAME::Name const &)",
+  "name": "?AnimationCallback@WakeUpAction@GAME@@UEAAXAEBVName@2@@Z",
+  "proto": "void(GAME::WakeUpAction *__hidden this, const struct GAME::Name *)",
+  "rva": 2565048
+ },
+ {
+  "demangled": "public: virtual void GAME::RotateAction::AnimationCallback(class GAME::Name const &)",
+  "name": "?AnimationCallback@RotateAction@GAME@@UEAAXAEBVName@2@@Z",
+  "proto": "void(GAME::RotateAction *__hidden this, const struct GAME::Name *)",
+  "rva": 2565072
+ },
+ {
+  "demangled": "public: virtual void GAME::QuestAnimationCompletedConfigCmd::Execute(void)",
+  "name": "?Execute@QuestAnimationCompletedConfigCmd@GAME@@UEAAXXZ",
+  "proto": "void(GAME::QuestAnimationCompletedConfigCmd *__hidden this)",
+  "rva": 2565642
+ },
+ {
+  "demangled": "public: virtual class GAME::NetPacket * GAME::QuestAnimationCompletedConfigCmd::GetNetPacket(void)",
+  "name": "?GetNetPacket@QuestAnimationCompletedConfigCmd@GAME@@UEAAPEAVNetPacket@2@XZ",
+  "proto": "struct GAME::NetPacket *(GAME::QuestAnimationCompletedConfigCmd *__hidden this)",
+  "rva": 2565648
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::QuestAnimationCompletedConfigCmdPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@QuestAnimationCompletedConfigCmdPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int(GAME::QuestAnimationCompletedConfigCmdPacket *__hidden this)",
+  "rva": 2566782
+ },
+ {
+  "demangled": "public: virtual void GAME::QuestAnimationCompletedConfigCmdPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@QuestAnimationCompletedConfigCmdPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void(GAME::QuestAnimationCompletedConfigCmdPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 2566788
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::QuestAnimationCompletedConfigCmdPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@QuestAnimationCompletedConfigCmdPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2566794
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::PlayAnimationActionPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@PlayAnimationActionPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2567412
+ },
+ {
+  "demangled": "public: virtual void GAME::PlayAnimationActionPacket::Serialize(class GAME::NetPacketOutBuffer &)",
+  "name": "?Serialize@PlayAnimationActionPacket@GAME@@UEAAXAEAVNetPacketOutBuffer@2@@Z",
+  "proto": "void(GAME::PlayAnimationActionPacket *__hidden this, struct GAME::NetPacketOutBuffer *)",
+  "rva": 2567418
+ },
+ {
+  "demangled": "public: virtual void GAME::PlayAnimationActionPacket::Deserialize(class GAME::NetPacketInBuffer &)",
+  "name": "?Deserialize@PlayAnimationActionPacket@GAME@@UEAAXAEAVNetPacketInBuffer@2@@Z",
+  "proto": "void(GAME::PlayAnimationActionPacket *__hidden this, struct GAME::NetPacketInBuffer *)",
+  "rva": 2567424
+ },
+ {
+  "demangled": "public: virtual unsigned int GAME::QuestCommandPlayAnimationPacket::PrepareOutBuffer(void)",
+  "name": "?PrepareOutBuffer@QuestCommandPlayAnimationPacket@GAME@@UEAAIXZ",
+  "proto": "unsigned int(GAME::QuestCommandPlayAnimationPacket *__hidden this)",
+  "rva": 2568852
+ },
+ {
+  "demangled": "public: virtual void GAME::QuestCommandPlayAnimationPacket::CopyInbound(unsigned char *, int)",
+  "name": "?CopyInbound@QuestCommandPlayAnimationPacket@GAME@@UEAAXPEAEH@Z",
+  "proto": "void(GAME::QuestCommandPlayAnimationPacket *__hidden this, unsigned __int8 *, int)",
+  "rva": 2568858
+ },
+ {
+  "demangled": "public: virtual class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> GAME::QuestCommandPlayAnimationPacket::GetPacketDescription(bool)",
+  "name": "?GetPacketDescription@QuestCommandPlayAnimationPacket@GAME@@UEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2568864
+ }
+]

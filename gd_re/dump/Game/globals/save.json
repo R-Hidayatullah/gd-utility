@@ -1,0 +1,258 @@
+[
+ {
+  "name": "?DirectWrite@SaveManager@GAME@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBXI_N22@Z",
+  "rva": 5289936
+ },
+ {
+  "name": "?GetSaveManager@Engine@GAME@@QEAAAEAVSaveManager@2@XZ",
+  "rva": 5289944
+ },
+ {
+  "name": "?DirectRead@SaveManager@GAME@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAPEAXAEAI_N3@Z",
+  "rva": 5290024
+ },
+ {
+  "name": "?AddJob@SaveManager@GAME@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBXI_N2@Z",
+  "rva": 5292040
+ },
+ {
+  "name": "aSave",
+  "rva": 5665160
+ },
+ {
+  "name": "aSave_0",
+  "rva": 5686548
+ },
+ {
+  "name": "aUnableToSaveQu",
+  "rva": 5689624
+ },
+ {
+  "name": "?kAutoSavePeriod@Player@GAME@@0HB",
+  "rva": 5905768
+ },
+ {
+  "name": "aSavefowPlayerG",
+  "rva": 9074261
+ },
+ {
+  "name": "aSaveformulasGa",
+  "rva": 9074291
+ },
+ {
+  "name": "aSavegameGameen",
+  "rva": 9074330
+ },
+ {
+  "name": "aSavegameGameen_0",
+  "rva": 9074385
+ },
+ {
+  "name": "aSavenewformatd",
+  "rva": 9074421
+ },
+ {
+  "name": "aSavequeststate",
+  "rva": 9074481
+ },
+ {
+  "name": "aSavequeststate_0",
+  "rva": 9074533
+ },
+ {
+  "name": "aSavestateBindi",
+  "rva": 9074581
+ },
+ {
+  "name": "aSavestateChara",
+  "rva": 9074645
+ },
+ {
+  "name": "aSavestateDestr",
+  "rva": 9074699
+ },
+ {
+  "name": "aSavestateDynam",
+  "rva": 9074756
+ },
+ {
+  "name": "aSavestateEndle",
+  "rva": 9074818
+ },
+ {
+  "name": "aSavestateFixed",
+  "rva": 9074880
+ },
+ {
+  "name": "aSavestateFixed_0",
+  "rva": 9074935
+ },
+ {
+  "name": "aSavestateFixed_1",
+  "rva": 9074989
+ },
+ {
+  "name": "aSavestateFixed_2",
+  "rva": 9075043
+ },
+ {
+  "name": "aSavestateFixed_3",
+  "rva": 9075105
+ },
+ {
+  "name": "aSavestateFixed_4",
+  "rva": 9075174
+ },
+ {
+  "name": "aSavestateFixed_5",
+  "rva": 9075238
+ },
+ {
+  "name": "aSavestateMonst",
+  "rva": 9075342
+ },
+ {
+  "name": "aSavestateNpcGa",
+  "rva": 9075394
+ },
+ {
+  "name": "aSavestateOrmen",
+  "rva": 9075442
+ },
+ {
+  "name": "aSavestateProxy",
+  "rva": 9075494
+ },
+ {
+  "name": "aSavestateProxy_0",
+  "rva": 9075544
+ },
+ {
+  "name": "aSavestateProxy_1",
+  "rva": 9075600
+ },
+ {
+  "name": "aSavestateSetpi",
+  "rva": 9075657
+ },
+ {
+  "name": "aSavestateStati",
+  "rva": 9075826
+ },
+ {
+  "name": "aSavestateStati_0",
+  "rva": 9075883
+ },
+ {
+  "name": "aSavesurvivalsc",
+  "rva": 9075944
+ },
+ {
+  "name": "aSavetransferst",
+  "rva": 9075988
+ },
+ {
+  "name": "aSavetransmutes",
+  "rva": 9076032
+ },
+ {
+  "name": "aSerializeAttac",
+  "rva": 9092457
+ },
+ {
+  "name": "aSerializeChata",
+  "rva": 9092520
+ },
+ {
+  "name": "aSerializeDiepa",
+  "rva": 9092587
+ },
+ {
+  "name": "aSerializeEngag",
+  "rva": 9092647
+ },
+ {
+  "name": "aSerializeEvade",
+  "rva": 9092713
+ },
+ {
+  "name": "aSerializeIdlea",
+  "rva": 9092781
+ },
+ {
+  "name": "aSerializeImmob",
+  "rva": 9092848
+ },
+ {
+  "name": "aSerializeJumpt",
+  "rva": 9092915
+ },
+ {
+  "name": "aSerializeLongi",
+  "rva": 9092984
+ },
+ {
+  "name": "aSerializeLooka",
+  "rva": 9093055
+ },
+ {
+  "name": "aSerializeMovea",
+  "rva": 9093124
+ },
+ {
+  "name": "aSerializeMovet",
+  "rva": 9093191
+ },
+ {
+  "name": "aSerializePicku",
+  "rva": 9093254
+ },
+ {
+  "name": "aSerializePlaya",
+  "rva": 9093321
+ },
+ {
+  "name": "aSerializeRespa",
+  "rva": 9093397
+ },
+ {
+  "name": "aSerializeRotat",
+  "rva": 9093461
+ },
+ {
+  "name": "aSerializeTakeh",
+  "rva": 9093598
+ },
+ {
+  "name": "aSerializeTakek",
+  "rva": 9093662
+ },
+ {
+  "name": "aSerializeTakes",
+  "rva": 9093732
+ },
+ {
+  "name": "aSerializeTakes_0",
+  "rva": 9093798
+ },
+ {
+  "name": "aSerializeTaket",
+  "rva": 9093863
+ },
+ {
+  "name": "aSerializeUseit",
+  "rva": 9093928
+ },
+ {
+  "name": "aSerializeWakeu",
+  "rva": 9093992
+ },
+ {
+  "name": "aSerializeWalkp",
+  "rva": 9094061
+ },
+ {
+  "name": "aSerializetostr",
+  "rva": 9094122
+ }
+]

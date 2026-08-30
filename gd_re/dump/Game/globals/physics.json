@@ -1,0 +1,383 @@
+[
+ {
+  "name": "__imp_?GetCollisionShape@Actor@GAME@@UEBA?AW4PhysicsShape@2@XZ",
+  "rva": 5284544
+ },
+ {
+  "name": "__imp_?GetCollisionType@Entity@GAME@@UEBA?AW4CollisionType@12@XZ",
+  "rva": 5284552
+ },
+ {
+  "name": "__imp_?GetPhysicsMass@Actor@GAME@@UEBAMXZ",
+  "rva": 5284560
+ },
+ {
+  "name": "__imp_?GetPhysicsFriction@Actor@GAME@@UEBAMXZ",
+  "rva": 5284568
+ },
+ {
+  "name": "__imp_?GetPhysicsRestitution@Actor@GAME@@UEBAMXZ",
+  "rva": 5284576
+ },
+ {
+  "name": "__imp_?PhysicsTest@Entity@GAME@@UEAA_NPEAVPhysicsSystem2@2@PEAVPhysicsObject2@2@@Z",
+  "rva": 5284848
+ },
+ {
+  "name": "__imp_?PhysicsCollision@Entity@GAME@@UEAAXPEAVPhysicsSystem2@2@AEBUPhysicsCollision2@2@@Z",
+  "rva": 5284856
+ },
+ {
+  "name": "__imp_?GetCollisionBox@Actor@GAME@@UEBA_NAEAVOBBox@2@@Z",
+  "rva": 5285344
+ },
+ {
+  "name": "__imp_?SetPhysicsSimulation@Entity@GAME@@UEAAXW4PhysicsSimulation@2@@Z",
+  "rva": 5285360
+ },
+ {
+  "name": "__imp_?CollisionCallback@Actor@GAME@@UEAAXAEBUCollisionData@2@@Z",
+  "rva": 5285368
+ },
+ {
+  "name": "__imp_?PhysicsSetup@Actor@GAME@@UEAA_NPEAVPhysicsSystem2@2@@Z",
+  "rva": 5285488
+ },
+ {
+  "name": "__imp_?PhysicsPost@Actor@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "rva": 5285496
+ },
+ {
+  "name": "__imp_?PhysicsSync@IPhysics2@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "rva": 5285504
+ },
+ {
+  "name": "__imp_?PhysicsUpdate@Actor@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "rva": 5285512
+ },
+ {
+  "name": "__imp_?PhysicsResponse@Entity@GAME@@UEAA_NPEAVPhysicsSystem2@2@PEAVPhysicsObject2@2@@Z",
+  "rva": 5285520
+ },
+ {
+  "name": "__imp_?GetCollisionBox@Entity@GAME@@UEBA_NAEAVOBBox@2@@Z",
+  "rva": 5285840
+ },
+ {
+  "name": "__imp_?CollisionCallback@Entity@GAME@@UEAAXAEBUCollisionData@2@@Z",
+  "rva": 5285880
+ },
+ {
+  "name": "__imp_?GetCollisionShape@Entity@GAME@@UEBA?AW4PhysicsShape@2@XZ",
+  "rva": 5286032
+ },
+ {
+  "name": "__imp_?GetPhysicsMass@Entity@GAME@@UEBAMXZ",
+  "rva": 5286040
+ },
+ {
+  "name": "__imp_?GetPhysicsFriction@Entity@GAME@@UEBAMXZ",
+  "rva": 5286048
+ },
+ {
+  "name": "__imp_?GetPhysicsRestitution@Entity@GAME@@UEBAMXZ",
+  "rva": 5286056
+ },
+ {
+  "name": "__imp_?PhysicsSetup@Entity@GAME@@UEAA_NPEAVPhysicsSystem2@2@@Z",
+  "rva": 5286088
+ },
+ {
+  "name": "__imp_?PhysicsPost@Entity@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "rva": 5286096
+ },
+ {
+  "name": "__imp_?PhysicsUpdate@Entity@GAME@@UEAAXPEAVPhysicsSystem2@2@@Z",
+  "rva": 5286104
+ },
+ {
+  "name": "?GetUserdata@PhysicsRigidBody2@GAME@@QEBAPEAXXZ",
+  "rva": 5286840
+ },
+ {
+  "name": "?GetPhysicsSimulation@Entity@GAME@@QEBA?AW4PhysicsSimulation@2@XZ",
+  "rva": 5286872
+ },
+ {
+  "name": "?SetUserData@PhysicsSystem2@GAME@@QEAAXPEAX@Z",
+  "rva": 5286880
+ },
+ {
+  "name": "?CalculateRigidBodyCoords@PhysicsUtil@GAME@@SAXAEAVCoords@2@AEBV32@1M@Z",
+  "rva": 5286912
+ },
+ {
+  "name": "?GetName@PhysicsRigidBody2@GAME@@QEBAAEBVName@2@XZ",
+  "rva": 5286968
+ },
+ {
+  "name": "?GetUserdata@PhysicsSystem2@GAME@@QEBAPEAXXZ",
+  "rva": 5286976
+ },
+ {
+  "name": "?IsActive@PhysicsSystem2@GAME@@QEBA_NXZ",
+  "rva": 5287048
+ },
+ {
+  "name": "?GetStepsCompleted@PhysicsSystem2@GAME@@QEBAIXZ",
+  "rva": 5287056
+ },
+ {
+  "name": "?GetOwner@PhysicsObject2@GAME@@QEBAPEAVIPhysics2@2@XZ",
+  "rva": 5287072
+ },
+ {
+  "name": "?GetEffectEnum@PhysicsUtil@GAME@@SA?AW4Type@PhysicsMotion@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5287224
+ },
+ {
+  "name": "?HasRigidBodyData@Actor@GAME@@QEBA_NXZ",
+  "rva": 5287240
+ },
+ {
+  "name": "?PhysicsIsSimulated@Entity@GAME@@QEBA_NXZ",
+  "rva": 5288008
+ },
+ {
+  "name": "?kGravity@PhysicsEngine2@GAME@@2MB",
+  "rva": 5292120
+ },
+ {
+  "name": "?GetElevationVec@PhysicsUtil@GAME@@SA?AVVec3@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 5292360
+ },
+ {
+  "name": "??0Intersection@GAME@@QEAA@XZ",
+  "rva": 5292400
+ },
+ {
+  "name": "aPhysicstimelim",
+  "rva": 5354032
+ },
+ {
+  "name": "aPhysicscomplet",
+  "rva": 5358712
+ },
+ {
+  "name": "aPhysicsdecorat",
+  "rva": 5502688,
+  "type": "const char[]"
+ },
+ {
+  "name": "aPhysicsstrengt",
+  "rva": 5511168
+ },
+ {
+  "name": "aPhysicsstrengt_0",
+  "rva": 5511192
+ },
+ {
+  "name": "aPhysicsstrengt_1",
+  "rva": 5511288
+ },
+ {
+  "name": "aPhysicscomplet_0",
+  "rva": 5614952
+ },
+ {
+  "name": "aPhysicscomplet_1",
+  "rva": 5615048
+ },
+ {
+  "name": "aPhysicscomplet_2",
+  "rva": 5769008
+ },
+ {
+  "name": "??_7WeaponMelee_Sword@GAME@@6BIPhysics2@1@@",
+  "rva": 5934776
+ },
+ {
+  "name": "??_7Turret@GAME@@6BIPhysics2@1@@",
+  "rva": 6273112
+ },
+ {
+  "name": "??_7Destructible@GAME@@6BIPhysics2@1@@",
+  "rva": 6410112
+ },
+ {
+  "name": "??_7GMIActor_Icy@GAME@@6BIPhysics2@1@@",
+  "rva": 6451680
+ },
+ {
+  "name": "??_7PhysicsDecoration@GAME@@6BIPhysics2@1@@",
+  "rva": 6562464
+ },
+ {
+  "name": "??_7PhysicsDecoration@GAME@@6BObject@1@@",
+  "rva": 6562528
+ },
+ {
+  "name": "??_7Player@GAME@@6BIPhysics2@1@@",
+  "rva": 6563528
+ },
+ {
+  "name": "??_7ProjectileFireballLike@GAME@@6BIPhysics2@1@@",
+  "rva": 6570792
+ },
+ {
+  "name": "??_7ProjectileGrenade@GAME@@6BIPhysics2@1@@",
+  "rva": 6576392
+ },
+ {
+  "name": "??_7ProjectileTelekinesis@GAME@@6BIPhysics2@1@@",
+  "rva": 6581000
+ },
+ {
+  "name": "aCollisioncallb",
+  "rva": 8209562
+ },
+ {
+  "name": "aCollisioncallb_0",
+  "rva": 8209625
+ },
+ {
+  "name": "aCollisioncallb_1",
+  "rva": 8209691
+ },
+ {
+  "name": "aCollisioncallb_2",
+  "rva": 8209753
+ },
+ {
+  "name": "aCollisioncallb_3",
+  "rva": 8209811
+ },
+ {
+  "name": "aCollisioncallb_4",
+  "rva": 8209882
+ },
+ {
+  "name": "aCollisioncallb_5",
+  "rva": 8209955
+ },
+ {
+  "name": "aCollisioncallb_6",
+  "rva": 8210023
+ },
+ {
+  "name": "aCollisioncallb_7",
+  "rva": 8210096
+ },
+ {
+  "name": "aCollisioncallb_8",
+  "rva": 8210172
+ },
+ {
+  "name": "aCollisioncallb_9",
+  "rva": 8210243
+ },
+ {
+  "name": "aPhysicspostCha",
+  "rva": 8901965
+ },
+ {
+  "name": "aPhysicspostDes",
+  "rva": 8902023
+ },
+ {
+  "name": "aPhysicspostIte",
+  "rva": 8902084
+ },
+ {
+  "name": "aPhysicspostPla",
+  "rva": 8902137
+ },
+ {
+  "name": "aPhysicspostPro",
+  "rva": 8902192
+ },
+ {
+  "name": "aPhysicsrespons",
+  "rva": 8902258
+ },
+ {
+  "name": "aPhysicssetupCh",
+  "rva": 8902342
+ },
+ {
+  "name": "aPhysicssetupDe",
+  "rva": 8902402
+ },
+ {
+  "name": "aPhysicssetupGm",
+  "rva": 8902465
+ },
+ {
+  "name": "aPhysicssetupIt",
+  "rva": 8902524
+ },
+ {
+  "name": "aPhysicssetupPh",
+  "rva": 8902579
+ },
+ {
+  "name": "aPhysicssetupPr",
+  "rva": 8902647
+ },
+ {
+  "name": "aPhysicssetupPr_0",
+  "rva": 8902712
+ },
+ {
+  "name": "aPhysicssyncCha",
+  "rva": 8902784
+ },
+ {
+  "name": "aPhysicssyncPhy",
+  "rva": 8902842
+ },
+ {
+  "name": "aPhysicssyncPro",
+  "rva": 8902908
+ },
+ {
+  "name": "aPhysicsupdateC",
+  "rva": 8902983
+ },
+ {
+  "name": "aPhysicsupdateD",
+  "rva": 8903043
+ },
+ {
+  "name": "aPhysicsupdateI",
+  "rva": 8903106
+ },
+ {
+  "name": "aPhysicsupdateP",
+  "rva": 8903161
+ },
+ {
+  "name": "aPhysicsupdateP_0",
+  "rva": 8903218
+ },
+ {
+  "name": "aPhysicsupdateP_1",
+  "rva": 8903283
+ },
+ {
+  "name": "aPhysicsupdateS",
+  "rva": 8903360
+ },
+ {
+  "name": "aPhysicsupdateS_0",
+  "rva": 8903429
+ },
+ {
+  "name": "aRttiNewPhysics",
+  "rva": 8984862
+ },
+ {
+  "name": "?classInfo@PhysicsDecoration@GAME@@1VRTTI_ClassInfo@2@B",
+  "rva": 9354832
+ }
+]

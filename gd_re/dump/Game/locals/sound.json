@@ -1,0 +1,13 @@
+[
+ {
+  "lvars": [],
+  "name": "?LoadSounds@Skill@GAME@@QEAAXXZ",
+  "rva": 3920240,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 40
+   }
+  ]
+ }
+]

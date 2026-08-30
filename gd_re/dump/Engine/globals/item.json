@@ -1,0 +1,95 @@
+[
+ {
+  "name": "GetDlgItem",
+  "rva": 3135112,
+  "type": "HWND (__stdcall *)(HWND hDlg, int nIDDlgItem)"
+ },
+ {
+  "name": "aArtifact",
+  "rva": 3194024
+ },
+ {
+  "name": "aArtifact_0",
+  "rva": 3194216
+ },
+ {
+  "name": "aInstancedLoot",
+  "rva": 3245472
+ },
+ {
+  "name": "a10PlayerItems",
+  "rva": 3280672
+ },
+ {
+  "name": "a20ItemsDropped",
+  "rva": 3280840
+ },
+ {
+  "name": "a21ItemsPickedU",
+  "rva": 3280864
+ },
+ {
+  "name": "a18ItemPrefixS",
+  "rva": 3280888
+ },
+ {
+  "name": "a19ItemSuffixS",
+  "rva": 3280912
+ },
+ {
+  "name": "a17ItemStats",
+  "rva": 3280952
+ },
+ {
+  "name": "a27ItemsCreated",
+  "rva": 3281048
+ },
+ {
+  "name": "a24RelicsUsed",
+  "rva": 3281072
+ },
+ {
+  "name": "a22ItemsUsed",
+  "rva": 3281104
+ },
+ {
+  "name": "a23Relics",
+  "rva": 3281120
+ },
+ {
+  "name": "aCreatedItem",
+  "rva": 3281272
+ },
+ {
+  "name": "?kHeadingItemsCreated@GAME@@3PEBDEB",
+  "rva": 4278152
+ },
+ {
+  "name": "?kHeadingPickedUpItemByType@GAME@@3PEBDEB",
+  "rva": 4278192
+ },
+ {
+  "name": "?kHeadingDroppedItemByType@GAME@@3PEBDEB",
+  "rva": 4278200
+ },
+ {
+  "name": "?kHeadingRelic@GAME@@3PEBDEB",
+  "rva": 4278208
+ },
+ {
+  "name": "?kHeadingUsedItemByType@GAME@@3PEBDEB",
+  "rva": 4278216
+ },
+ {
+  "name": "?kHeadingRelicUsedByType@GAME@@3PEBDEB",
+  "rva": 4278232
+ },
+ {
+  "name": "?kHeadingPlayerItems@GAME@@3PEBDEB",
+  "rva": 4278248
+ },
+ {
+  "name": "?kHeadingItem@GAME@@3PEBDEB",
+  "rva": 4278288
+ }
+]

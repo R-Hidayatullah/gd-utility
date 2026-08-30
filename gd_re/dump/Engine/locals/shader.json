@@ -1,0 +1,40 @@
+[
+ {
+  "lvars": [],
+  "name": "?ReloadShader@Emitter@GAME@@QEAAXXZ",
+  "rva": 432384,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Initialize@GraphicsShader2@GAME@@UEAA?AW4InitResult@Resource@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBXH@Z",
+  "rva": 943728,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   },
+   {
+    "name": "Buf1",
+    "off": 64
+   },
+   {
+    "name": "Size",
+    "off": 80
+   },
+   {
+    "name": "Buf2",
+    "off": 96
+   }
+  ]
+ }
+]

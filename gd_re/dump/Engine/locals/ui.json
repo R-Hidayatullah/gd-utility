@@ -1,0 +1,255 @@
+[
+ {
+  "lvars": [],
+  "name": "?SetSize@HwndWindow@GAME@@UEAAXHHW4Style@EWindow@2@@Z",
+  "rva": 968128,
+  "stkvars": [
+   {
+    "name": "cy",
+    "off": 40
+   },
+   {
+    "name": "uFlags",
+    "off": 48
+   },
+   {
+    "name": "Rect",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SetTopmost@WinWindow@GAME@@UEAAX_N@Z",
+  "rva": 968352,
+  "stkvars": [
+   {
+    "name": "cy",
+    "off": 40
+   },
+   {
+    "name": "uFlags",
+    "off": 48
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Center@HwndWindow@GAME@@UEAAXXZ",
+  "rva": 968496,
+  "stkvars": [
+   {
+    "name": "cy",
+    "off": 40
+   },
+   {
+    "name": "uFlags",
+    "off": 48
+   },
+   {
+    "name": "Rect",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetMonitorRect@WinWindow@GAME@@UEAAXAEAUtagRECT@@_N@Z",
+  "rva": 968848,
+  "stkvars": [
+   {
+    "name": "mi",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetX@WinWindow@GAME@@UEBAHXZ",
+  "rva": 968944,
+  "stkvars": [
+   {
+    "name": "Rect",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetY@WinWindow@GAME@@UEBAHXZ",
+  "rva": 968976,
+  "stkvars": [
+   {
+    "name": "Rect",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetWidth@HwndWindow@GAME@@UEBAHXZ",
+  "rva": 969008,
+  "stkvars": [
+   {
+    "name": "Rect",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetHeight@HwndWindow@GAME@@UEBAHXZ",
+  "rva": 969040,
+  "stkvars": [
+   {
+    "name": "Rect",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SetGammaRamp@WinWindow@GAME@@UEAAXPEBX@Z",
+  "rva": 969072,
+  "stkvars": [
+   {
+    "name": "Ramp",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?LoadUIS@InterfaceSkin@GAME@@AEAA_NPEBD@Z",
+  "rva": 1210208,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 48
+   },
+   {
+    "name": "Size",
+    "off": 64
+   },
+   {
+    "name": "Src",
+    "off": 120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Initialize@WinWindow@GAME@@UEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@HHHHPEBXW4Style@EWindow@2@PEAUHWND__@@@Z",
+  "rva": 2145456,
+  "stkvars": [
+   {
+    "name": "X",
+    "off": 32
+   },
+   {
+    "name": "Y",
+    "off": 40
+   },
+   {
+    "name": "nWidth",
+    "off": 48
+   },
+   {
+    "name": "nHeight",
+    "off": 56
+   },
+   {
+    "name": "hWndParent",
+    "off": 64
+   },
+   {
+    "name": "hMenu",
+    "off": 72
+   },
+   {
+    "name": "hInstance",
+    "off": 80
+   },
+   {
+    "name": "lpParam",
+    "off": 88
+   },
+   {
+    "name": "Rect",
+    "off": 112
+   },
+   {
+    "name": "WndClass",
+    "off": 128
+   },
+   {
+    "name": "hWnd",
+    "off": 304
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?UnregisterEventHandler@WinWindow@GAME@@UEAAXPEAVWindowEventHandler@2@@Z",
+  "rva": 2146288,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?SetSize@WinWindow@GAME@@UEAAXHHW4Style@EWindow@2@@Z",
+  "rva": 2146656,
+  "stkvars": [
+   {
+    "name": "cy",
+    "off": 40
+   },
+   {
+    "name": "uFlags",
+    "off": 48
+   },
+   {
+    "name": "Rect",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Center@WinWindow@GAME@@UEAAXXZ",
+  "rva": 2146880,
+  "stkvars": [
+   {
+    "name": "cy",
+    "off": 40
+   },
+   {
+    "name": "uFlags",
+    "off": 48
+   },
+   {
+    "name": "Rect",
+    "off": 64
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?ProcessMessages@WinWindow@GAME@@UEAA_NXZ",
+  "rva": 2147056,
+  "stkvars": [
+   {
+    "name": "wRemoveMsg",
+    "off": 32
+   },
+   {
+    "name": "Msg",
+    "off": 48
+   }
+  ]
+ }
+]

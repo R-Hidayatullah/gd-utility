@@ -1,0 +1,35 @@
+[
+ {
+  "lvars": [],
+  "name": "?BinaryWrite@EmitterData@GAME@@QEAAXAEAVBinaryWriter@2@@Z",
+  "rva": 420608,
+  "stkvars": [
+   {
+    "name": "Buffer",
+    "off": 1120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?InternalBinaryRead@EmitterData@GAME@@AEAA_NAEAVBinaryReader@2@@Z",
+  "rva": 422960,
+  "stkvars": [
+   {
+    "name": "Str1",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?RenderPass@Emitter@GAME@@UEBAXAEBURenderablePass@2@AEBVName@2@AEAVGraphicsCanvas@2@AEBVGraphicsScene@2@@Z",
+  "rva": 451920,
+  "stkvars": [
+   {
+    "name": "PerformanceCount",
+    "off": 368
+   }
+  ]
+ }
+]

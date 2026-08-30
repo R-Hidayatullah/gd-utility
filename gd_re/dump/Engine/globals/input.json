@@ -1,0 +1,118 @@
+[
+ {
+  "name": "aInputDeviceIni",
+  "rva": 3186936
+ },
+ {
+  "name": "aMiddleMouse",
+  "rva": 3220800
+ },
+ {
+  "name": "aMouse4",
+  "rva": 3220840
+ },
+ {
+  "name": "aMouse5",
+  "rva": 3220856
+ },
+ {
+  "name": "aGamepadDown",
+  "rva": 3220904
+ },
+ {
+  "name": "aGamepadLeft",
+  "rva": 3220944
+ },
+ {
+  "name": "aGamepadRight",
+  "rva": 3220984
+ },
+ {
+  "name": "aGamepadStart",
+  "rva": 3221016
+ },
+ {
+  "name": "aMouse6",
+  "rva": 3221048
+ },
+ {
+  "name": "aMouse7",
+  "rva": 3221064
+ },
+ {
+  "name": "aMouse8",
+  "rva": 3221080
+ },
+ {
+  "name": "aGamepadUp",
+  "rva": 3221096
+ },
+ {
+  "name": "aGamepadRbumper",
+  "rva": 3221120
+ },
+ {
+  "name": "aGamepadLtrigge",
+  "rva": 3221152
+ },
+ {
+  "name": "aGamepadRtrigge",
+  "rva": 3221200
+ },
+ {
+  "name": "aGamepadA",
+  "rva": 3221248
+ },
+ {
+  "name": "aGamepadBack",
+  "rva": 3221272
+ },
+ {
+  "name": "aGamepadLthumb",
+  "rva": 3221312
+ },
+ {
+  "name": "aGamepadRthumb",
+  "rva": 3221344
+ },
+ {
+  "name": "aGamepadLbumper",
+  "rva": 3221376
+ },
+ {
+  "name": "aGamepadB",
+  "rva": 3221424
+ },
+ {
+  "name": "aGamepadX",
+  "rva": 3221448
+ },
+ {
+  "name": "aGamepadY",
+  "rva": 3221472
+ },
+ {
+  "name": "aGamepadtargetl",
+  "rva": 3257072
+ },
+ {
+  "name": "aGamepadsupport",
+  "rva": 3257136
+ },
+ {
+  "name": "aCreateInputdev",
+  "rva": 3973684
+ },
+ {
+  "name": "aDestroyInputde",
+  "rva": 3985045
+ },
+ {
+  "name": "?createImpl@InputDevice@GAME@@0P6APEAV12@XZEA",
+  "rva": 4297528
+ },
+ {
+  "name": "?destroyImpl@InputDevice@GAME@@0P6AXAEAPEAV12@@ZEA",
+  "rva": 4297536
+ }
+]

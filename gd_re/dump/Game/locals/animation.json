@@ -1,0 +1,62 @@
+[
+ {
+  "lvars": [],
+  "name": "?FindAlliesInSight@?$ControllerAIStateT@VControllerNpcHerdAnimal@GAME@@VNpc@2@@GAME@@IEBAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@@Z",
+  "rva": 1162128,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindAlliesOfType@?$ControllerAIStateT@VControllerNpcHerdAnimal@GAME@@VNpc@2@@GAME@@IEAAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 1162928,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 40
+   },
+   {
+    "name": "Size",
+    "off": 56
+   },
+   {
+    "name": "Buf2",
+    "off": 72
+   },
+   {
+    "name": "Block",
+    "off": 120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?FindEnemiesInSight@?$ControllerAIStateT@VControllerNpcHerdAnimal@GAME@@VNpc@2@@GAME@@IEAAXAEAV?$vector@PEAVCharacter@GAME@@@mem@@@Z",
+  "rva": 1164016,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?UpdateAnimations@Paperdoll@GAME@@AEAAXXZ",
+  "rva": 3208208,
+  "stkvars": [
+   {
+    "name": "Buf1",
+    "off": 56
+   },
+   {
+    "name": "Size",
+    "off": 72
+   }
+  ]
+ }
+]

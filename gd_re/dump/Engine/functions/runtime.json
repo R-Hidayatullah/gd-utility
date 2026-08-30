@@ -1,0 +1,591 @@
+[
+ {
+  "demangled": "protected: virtual void * std::codecvt<wchar_t, char, struct _Mbstatet>::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G?$codecvt@_WDU_Mbstatet@@@std@@MEAAPEAXI@Z",
+  "rva": 338656
+ },
+ {
+  "demangled": "protected: virtual void * std::locale::_Locimp::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G_Locimp@locale@std@@MEAAPEAXI@Z",
+  "proto": "void *__fastcall(std::locale::_Locimp *__hidden this, unsigned int)",
+  "rva": 1034336
+ },
+ {
+  "demangled": "public: virtual void * std::_Ref_count_del_alloc<class __ExceptionPtr, void (*)(class __ExceptionPtr *), struct _DebugMallocator<int>>::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZU?$_DebugMallocator@H@@@std@@UEAAPEAXI@Z",
+  "rva": 1081136
+ },
+ {
+  "demangled": "enum __acrt_lock_id __acrt_select_exit_lock(void)",
+  "name": "?__acrt_select_exit_lock@@YA?AW4__acrt_lock_id@@XZ_0",
+  "rva": 1315056
+ },
+ {
+  "demangled": "unsigned __int64 std::size<char, 65>(char const (&)[65])",
+  "name": "??$size@D$0EB@@std@@YA_KAEAY0EB@$$CBD@Z",
+  "rva": 1315120
+ },
+ {
+  "demangled": "unsigned __int64 std::size<char, 5>(char const (&)[5])",
+  "name": "??$size@D$04@std@@YA_KAEAY04$$CBD@Z",
+  "rva": 1315152
+ },
+ {
+  "name": "j_j_j_free_0",
+  "proto": "void __cdecl(void *Block)",
+  "rva": 1370288
+ },
+ {
+  "demangled": "private: void std::basic_filebuf<char, struct std::char_traits<char>>::_Reset_back(void)",
+  "name": "?_Reset_back@?$basic_filebuf@DU?$char_traits@D@std@@@std@@AEAAXXZ",
+  "rva": 1620976
+ },
+ {
+  "demangled": "protected: virtual void * std::codecvt<wchar_t, char, struct _Mbstatet>::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G?$codecvt@_WDU_Mbstatet@@@std@@MEAAPEAXI@Z_0",
+  "rva": 1866256
+ },
+ {
+  "demangled": "public: virtual void * std::_Ref_count_del_alloc<class __ExceptionPtr, void (*)(class __ExceptionPtr *), struct _DebugMallocator<int>>::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZU?$_DebugMallocator@H@@@std@@UEAAPEAXI@Z_0",
+  "rva": 1935888
+ },
+ {
+  "demangled": "public: virtual void * std::basic_stringbuf<char, struct std::char_traits<char>, class std::allocator<char>>::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G?$basic_stringbuf@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@UEAAPEAXI@Z",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 2067728
+ },
+ {
+  "demangled": "public: virtual void * std::_Ref_count_del_alloc<class __ExceptionPtr, void (*)(class __ExceptionPtr *), struct _DebugMallocator<int>>::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZU?$_DebugMallocator@H@@@std@@UEAAPEAXI@Z_1",
+  "rva": 2128352
+ },
+ {
+  "demangled": "protected: virtual void * std::codecvt<wchar_t, char, struct _Mbstatet>::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G?$codecvt@_WDU_Mbstatet@@@std@@MEAAPEAXI@Z_1",
+  "rva": 2135344
+ },
+ {
+  "demangled": "public: void __crt_cached_ptd_host::cached<int>::guard::enable(void)",
+  "name": "?enable@guard@?$cached@H@__crt_cached_ptd_host@@QEAAXXZ",
+  "rva": 2253136
+ },
+ {
+  "demangled": "protected: virtual void * std::locale::_Locimp::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G_Locimp@locale@std@@MEAAPEAXI@Z_0",
+  "proto": "void *__fastcall(std::locale::_Locimp *__hidden this, unsigned int)",
+  "rva": 2600640
+ },
+ {
+  "demangled": "void _DeleteExceptionPtr(class __ExceptionPtr * const)",
+  "name": "?_DeleteExceptionPtr@@YAXQEAV__ExceptionPtr@@@Z",
+  "proto": "void __fastcall(struct __ExceptionPtr *const)",
+  "rva": 2621920
+ },
+ {
+  "demangled": "protected: virtual void * std::locale::_Locimp::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G_Locimp@locale@std@@MEAAPEAXI@Z_1",
+  "proto": "void *__fastcall(std::locale::_Locimp *__hidden this, unsigned int)",
+  "rva": 2624928
+ },
+ {
+  "demangled": "protected: virtual void * std::locale::_Locimp::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G_Locimp@locale@std@@MEAAPEAXI@Z_2",
+  "proto": "void *__fastcall(std::locale::_Locimp *__hidden this, unsigned int)",
+  "rva": 2627392
+ },
+ {
+  "demangled": "protected: virtual void * std::locale::_Locimp::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G_Locimp@locale@std@@MEAAPEAXI@Z_3",
+  "proto": "void *__fastcall(std::locale::_Locimp *__hidden this, unsigned int)",
+  "rva": 2627584
+ },
+ {
+  "demangled": "protected: virtual void * std::locale::_Locimp::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G_Locimp@locale@std@@MEAAPEAXI@Z_4",
+  "proto": "void *__fastcall(std::locale::_Locimp *__hidden this, unsigned int)",
+  "rva": 2630448
+ },
+ {
+  "demangled": "protected: virtual void * std::locale::_Locimp::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G_Locimp@locale@std@@MEAAPEAXI@Z_5",
+  "proto": "void *__fastcall(std::locale::_Locimp *__hidden this, unsigned int)",
+  "rva": 2635280
+ },
+ {
+  "demangled": "public: __int64 std::ios_base::precision(void)const",
+  "name": "?precision@ios_base@std@@QEBA_JXZ_0",
+  "proto": "__int64 __fastcall(std::ios_base *__hidden this)",
+  "rva": 2645376
+ },
+ {
+  "name": "__except_get_jumpbuf_sp",
+  "rva": 2645392
+ },
+ {
+  "demangled": "public: unsigned __int64 __crt_win32_buffer<char, struct __crt_win32_buffer_public_dynamic_resizing>::capacity(void)const",
+  "name": "?capacity@?$__crt_win32_buffer@DU__crt_win32_buffer_public_dynamic_resizing@@@@QEBA_KXZ",
+  "rva": 2645408
+ },
+ {
+  "name": "__CxxQueryExceptionSize",
+  "proto": "int __cdecl()",
+  "rva": 2654240
+ },
+ {
+  "demangled": "enum __acrt_lock_id __acrt_select_exit_lock(void)",
+  "name": "?__acrt_select_exit_lock@@YA?AW4__acrt_lock_id@@XZ_1",
+  "rva": 2687440
+ },
+ {
+  "demangled": "public: virtual void * std::basic_stringbuf<char, struct std::char_traits<char>, class std::allocator<char>>::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G?$basic_stringbuf@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@UEAAPEAXI@Z_0",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 2698352
+ },
+ {
+  "demangled": "protected: virtual void * std::codecvt<wchar_t, char, struct _Mbstatet>::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G?$codecvt@_WDU_Mbstatet@@@std@@MEAAPEAXI@Z_2",
+  "rva": 2714576
+ },
+ {
+  "demangled": "public: virtual void * std::_Ref_count_del_alloc<class __ExceptionPtr, void (*)(class __ExceptionPtr *), struct _DebugMallocator<int>>::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZU?$_DebugMallocator@H@@@std@@UEAAPEAXI@Z_2",
+  "rva": 2718176
+ },
+ {
+  "demangled": "public: struct __crt_locale_pointers * _LocaleUpdate::GetLocaleT(void)",
+  "name": "?GetLocaleT@_LocaleUpdate@@QEAAPEAU__crt_locale_pointers@@XZ",
+  "proto": "struct __crt_locale_pointers *__fastcall(_LocaleUpdate *__hidden this)",
+  "rva": 2718880
+ },
+ {
+  "demangled": "void std::swfun(class std::ios_base &, __int64)",
+  "name": "?swfun@std@@YAXAEAVios_base@1@_J@Z",
+  "proto": "void __fastcall(struct std::ios_base *, __int64)",
+  "rva": 2721152
+ },
+ {
+  "demangled": "protected: virtual void * std::locale::_Locimp::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G_Locimp@locale@std@@MEAAPEAXI@Z_6",
+  "proto": "void *__fastcall(std::locale::_Locimp *__hidden this, unsigned int)",
+  "rva": 2725264
+ },
+ {
+  "demangled": "protected: virtual void * std::locale::_Locimp::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G_Locimp@locale@std@@MEAAPEAXI@Z_7",
+  "proto": "void *__fastcall(std::locale::_Locimp *__hidden this, unsigned int)",
+  "rva": 2745632
+ },
+ {
+  "demangled": "public: virtual void * std::_Ref_count_del_alloc<class __ExceptionPtr, void (*)(class __ExceptionPtr *), struct _DebugMallocator<int>>::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZU?$_DebugMallocator@H@@@std@@UEAAPEAXI@Z_3",
+  "rva": 2777520
+ },
+ {
+  "demangled": "public: virtual void std::basic_streambuf<char, struct std::char_traits<char>>::_Unlock(void)",
+  "name": "?_Unlock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAAXXZ",
+  "rva": 2977742
+ },
+ {
+  "demangled": "protected: virtual int std::basic_streambuf<char, struct std::char_traits<char>>::uflow(void)",
+  "name": "?uflow@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAHXZ",
+  "rva": 2977748
+ },
+ {
+  "demangled": "public: virtual void std::basic_streambuf<char, struct std::char_traits<char>>::_Lock(void)",
+  "name": "?_Lock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAAXXZ",
+  "rva": 2977754
+ },
+ {
+  "demangled": "protected: virtual int std::basic_streambuf<char, struct std::char_traits<char>>::sync(void)",
+  "name": "?sync@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAHXZ",
+  "rva": 2977760
+ },
+ {
+  "demangled": "protected: virtual __int64 std::basic_streambuf<char, struct std::char_traits<char>>::xsputn(char const *, __int64)",
+  "name": "?xsputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JPEBD_J@Z",
+  "rva": 2977766
+ },
+ {
+  "demangled": "protected: virtual __int64 std::basic_streambuf<char, struct std::char_traits<char>>::showmanyc(void)",
+  "name": "?showmanyc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JXZ",
+  "rva": 2977772
+ },
+ {
+  "demangled": "protected: virtual __int64 std::basic_streambuf<char, struct std::char_traits<char>>::xsgetn(char *, __int64)",
+  "name": "?xsgetn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JPEAD_J@Z",
+  "rva": 2977778
+ },
+ {
+  "demangled": "protected: virtual class std::basic_streambuf<char, struct std::char_traits<char>> * std::basic_streambuf<char, struct std::char_traits<char>>::setbuf(char *, __int64)",
+  "name": "?setbuf@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAPEAV12@PEAD_J@Z",
+  "rva": 2977784
+ },
+ {
+  "demangled": "protected: virtual void std::basic_streambuf<char, struct std::char_traits<char>>::imbue(class std::locale const &)",
+  "name": "?imbue@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAXAEBVlocale@2@@Z",
+  "rva": 2977790
+ },
+ {
+  "demangled": "public: void * std::_Fac_node::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G_Fac_node@std@@QEAAPEAXI@Z",
+  "proto": "void *__fastcall(std::_Fac_node *__hidden this, unsigned int)",
+  "rva": 2977796
+ },
+ {
+  "demangled": "void std::_Facet_Register(class std::_Facet_base *)",
+  "name": "?_Facet_Register@std@@YAXPEAV_Facet_base@1@@Z",
+  "proto": "void __fastcall(struct std::_Facet_base *)",
+  "rva": 2977936
+ },
+ {
+  "name": "j_free_0",
+  "proto": "void __cdecl(void *Block)",
+  "rva": 2977992
+ },
+ {
+  "demangled": "void * operator new(unsigned __int64)",
+  "name": "??2@YAPEAX_K@Z",
+  "proto": "void *__fastcall(size_t Size)",
+  "rva": 2978000
+ },
+ {
+  "demangled": "void __ArrayUnwind(void *, unsigned __int64, unsigned __int64, void (*)(void *))",
+  "name": "?__ArrayUnwind@@YAXPEAX_K1P6AX0@Z@Z",
+  "proto": "void(void *, unsigned __int64, unsigned __int64, void (*)(void *))",
+  "rva": 2978168
+ },
+ {
+  "name": "__scrt_acquire_startup_lock",
+  "rva": 2978388
+ },
+ {
+  "name": "__scrt_dllmain_after_initialize_c",
+  "rva": 2978448
+ },
+ {
+  "name": "__scrt_dllmain_before_initialize_c",
+  "rva": 2978500
+ },
+ {
+  "name": "__scrt_dllmain_crt_thread_detach",
+  "rva": 2978564
+ },
+ {
+  "name": "__scrt_dllmain_exception_filter",
+  "rva": 2978588
+ },
+ {
+  "name": "__scrt_dllmain_uninitialize_c",
+  "rva": 2978688
+ },
+ {
+  "name": "__scrt_dllmain_uninitialize_critical",
+  "rva": 2978736
+ },
+ {
+  "name": "__scrt_initialize_crt",
+  "rva": 2978756
+ },
+ {
+  "name": "__scrt_initialize_onexit_tables",
+  "rva": 2978832
+ },
+ {
+  "name": "__scrt_is_nonwritable_in_current_image",
+  "rva": 2979036
+ },
+ {
+  "name": "__scrt_release_startup_lock",
+  "rva": 2979192
+ },
+ {
+  "name": "__scrt_uninitialize_crt",
+  "rva": 2979228
+ },
+ {
+  "name": "_onexit",
+  "proto": "_onexit_t __cdecl(_onexit_t Func)",
+  "rva": 2979272
+ },
+ {
+  "name": "j_j_free_0",
+  "proto": "void __cdecl(void *Block)",
+  "rva": 2979376
+ },
+ {
+  "demangled": "void * operator new(unsigned __int64)",
+  "name": "j_??2@YAPEAX_K@Z",
+  "proto": "void *__fastcall(size_t Size)",
+  "rva": 2979384
+ },
+ {
+  "demangled": "int __scrt_initialize_thread_safe_statics(void)",
+  "name": "?__scrt_initialize_thread_safe_statics@@YAHXZ",
+  "proto": "__int64(void)",
+  "rva": 2979392
+ },
+ {
+  "demangled": "void __scrt_uninitialize_thread_safe_statics(void)",
+  "name": "?__scrt_uninitialize_thread_safe_statics@@YAXXZ",
+  "proto": "void __cdecl()",
+  "rva": 2979680
+ },
+ {
+  "name": "_Init_thread_abort",
+  "rva": 2979720
+ },
+ {
+  "name": "_Init_thread_footer",
+  "rva": 2979768
+ },
+ {
+  "name": "_Init_thread_header",
+  "rva": 2979864
+ },
+ {
+  "name": "_Init_thread_notify",
+  "rva": 2979968
+ },
+ {
+  "name": "_Init_thread_wait",
+  "proto": "__int64 __fastcall(DWORD dwMilliseconds)",
+  "rva": 2980060
+ },
+ {
+  "demangled": "void * operator new(unsigned __int64, struct std::nothrow_t const &)",
+  "name": "??2@YAPEAX_KAEBUnothrow_t@std@@@Z",
+  "proto": "void *__fastcall(unsigned __int64, const struct std::nothrow_t *)",
+  "rva": 2980324
+ },
+ {
+  "name": "__GSHandlerCheck",
+  "rva": 2981308
+ },
+ {
+  "name": "__GSHandlerCheckCommon",
+  "rva": 2981340
+ },
+ {
+  "name": "__security_check_cookie",
+  "proto": "void __cdecl(uintptr_t StackCookie)",
+  "rva": 2981456
+ },
+ {
+  "name": "__GSHandlerCheck_EH",
+  "rva": 2981492
+ },
+ {
+  "name": "_alloca_probe",
+  "rva": 2981648
+ },
+ {
+  "name": "_RTC_CheckStackVars",
+  "proto": "void __fastcall(void *Esp, _RTC_framedesc *Fd)",
+  "rva": 2981732
+ },
+ {
+  "name": "__raise_securityfailure",
+  "proto": "__int64 __fastcall(struct _EXCEPTION_POINTERS *ExceptionInfo)",
+  "rva": 2981848
+ },
+ {
+  "name": "__report_gsfailure",
+  "proto": "void __cdecl __noreturn(uintptr_t StackCookie)",
+  "rva": 2981900
+ },
+ {
+  "name": "__report_rangecheckfailure",
+  "rva": 2982112
+ },
+ {
+  "name": "__report_securityfailure",
+  "rva": 2982132
+ },
+ {
+  "demangled": "bool __uncaught_exception(void)",
+  "name": "?__uncaught_exception@@YA_NXZ",
+  "proto": "bool(void)",
+  "rva": 2983324
+ },
+ {
+  "name": "__scrt_fastfail",
+  "rva": 2983336
+ },
+ {
+  "name": "__security_init_cookie",
+  "proto": "void __cdecl()",
+  "rva": 2983664
+ },
+ {
+  "name": "__scrt_initialize_default_local_stdio_options",
+  "rva": 2983900
+ },
+ {
+  "demangled": "void _RTC_StackFailure(void *, char const *)",
+  "name": "?_RTC_StackFailure@@YAXPEAXPEBD@Z",
+  "proto": "void __fastcall(void *, const char *)",
+  "rva": 2984228
+ },
+ {
+  "demangled": "int _RTC_GetSrcLine(unsigned char *, wchar_t *, unsigned long, int *, wchar_t *, unsigned long)",
+  "name": "?_RTC_GetSrcLine@@YAHPEAEPEA_WKPEAH1K@Z",
+  "proto": "__int64 __fastcall(unsigned __int8 *, wchar_t *, unsigned int, int *, wchar_t *, unsigned int)",
+  "rva": 2985736
+ },
+ {
+  "name": "__std_terminate",
+  "rva": 2986816
+ },
+ {
+  "name": "_purecall",
+  "rva": 2986822
+ },
+ {
+  "name": "__std_exception_copy",
+  "rva": 2986828
+ },
+ {
+  "name": "__std_exception_destroy",
+  "rva": 2986834
+ },
+ {
+  "name": "__CxxFrameHandler3",
+  "rva": 2986840
+ },
+ {
+  "name": "__C_specific_handler",
+  "proto": "EXCEPTION_DISPOSITION __cdecl(struct _EXCEPTION_RECORD *ExceptionRecord, void *EstablisherFrame, struct _CONTEXT *ContextRecord, struct _DISPATCHER_CONTEXT *DispatcherContext)",
+  "rva": 2986864
+ },
+ {
+  "name": "_CxxThrowException",
+  "proto": "void __stdcall __noreturn(void *pExceptionObject, _ThrowInfo *pThrowInfo)",
+  "rva": 2986876
+ },
+ {
+  "name": "__std_type_info_destroy_list",
+  "rva": 2986882
+ },
+ {
+  "name": "__vcrt_GetModuleFileNameW",
+  "rva": 2986888
+ },
+ {
+  "name": "__vcrt_LoadLibraryExW",
+  "rva": 2986894
+ },
+ {
+  "name": "_wcsdup",
+  "proto": "wchar_t *__cdecl(const wchar_t *String)",
+  "rva": 2986918
+ },
+ {
+  "name": "_strdup",
+  "proto": "char *__cdecl(const char *Source)",
+  "rva": 2986924
+ },
+ {
+  "name": "_callnewh",
+  "proto": "int __cdecl(size_t Size)",
+  "rva": 2986984
+ },
+ {
+  "name": "_seh_filter_dll",
+  "proto": "int __cdecl(unsigned int ExceptionNum, struct _EXCEPTION_POINTERS *ExceptionPtr)",
+  "rva": 2986990
+ },
+ {
+  "name": "_configure_narrow_argv",
+  "proto": "errno_t __cdecl(_crt_argv_mode mode)",
+  "rva": 2986996
+ },
+ {
+  "name": "_initialize_narrow_environment",
+  "proto": "int __cdecl()",
+  "rva": 2987002
+ },
+ {
+  "name": "_initialize_onexit_table",
+  "proto": "int __cdecl(_onexit_table_t *Table)",
+  "rva": 2987008
+ },
+ {
+  "name": "_register_onexit_function",
+  "proto": "int __cdecl(_onexit_table_t *Table, _onexit_t Function)",
+  "rva": 2987014
+ },
+ {
+  "name": "_execute_onexit_table",
+  "proto": "int __cdecl(_onexit_table_t *Table)",
+  "rva": 2987020
+ },
+ {
+  "name": "_crt_atexit",
+  "proto": "int __cdecl(_PVFV Function)",
+  "rva": 2987026
+ },
+ {
+  "name": "_cexit",
+  "proto": "void __cdecl()",
+  "rva": 2987032
+ },
+ {
+  "name": "_initterm",
+  "proto": "void __cdecl(_PVFV *First, _PVFV *Last)",
+  "rva": 2987038
+ },
+ {
+  "name": "_initterm_e",
+  "proto": "int __cdecl(_PIFV *First, _PIFV *Last)",
+  "rva": 2987044
+ },
+ {
+  "demangled": "public: void * __ExceptionPtr::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G__ExceptionPtr@@QEAAPEAXI@Z",
+  "proto": "void *__fastcall(__ExceptionPtr *__hidden this, unsigned int)",
+  "rva": 3022000
+ },
+ {
+  "demangled": "public: virtual void * std::_Ref_count_del_alloc<class __ExceptionPtr, void (*)(class __ExceptionPtr *), struct _DebugMallocator<int>>::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZU?$_DebugMallocator@H@@@std@@UEAAPEAXI@Z_4",
+  "rva": 3022176
+ },
+ {
+  "demangled": "public: virtual void * std::_Ref_count_del_alloc<class __ExceptionPtr, void (*)(class __ExceptionPtr *), struct _DebugMallocator<int>>::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZU?$_DebugMallocator@H@@@std@@UEAAPEAXI@Z_5",
+  "rva": 3022224
+ },
+ {
+  "demangled": "public: virtual void * std::basic_stringbuf<char, struct std::char_traits<char>, class std::allocator<char>>::`scalar deleting destructor'(unsigned int)",
+  "name": "??_G?$basic_stringbuf@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@UEAAPEAXI@Z_1",
+  "proto": "__int64 __fastcall(void *Block)",
+  "rva": 3022320
+ },
+ {
+  "name": "j___sse2_cos2",
+  "rva": 3051200
+ },
+ {
+  "name": "__static_scalar_cos",
+  "rva": 3051248
+ },
+ {
+  "name": "__sse2_cos2",
+  "rva": 3052528
+ },
+ {
+  "name": "__sse2_floorf4",
+  "rva": 3053712
+ },
+ {
+  "name": "_guard_dispatch_icall_nop",
+  "rva": 3053888
+ },
+ {
+  "name": "__std_tzdb_get_leap_seconds$catch$0",
+  "rva": 3117344
+ }
+]

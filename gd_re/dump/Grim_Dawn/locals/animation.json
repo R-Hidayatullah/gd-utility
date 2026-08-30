@@ -1,0 +1,17 @@
+[
+ {
+  "lvars": [],
+  "name": "s_Current_Anim_s_Anim_Speed_3f",
+  "rva": 156592,
+  "stkvars": [
+   {
+    "name": "Src",
+    "off": 128
+   },
+   {
+    "name": "Buffer",
+    "off": 312
+   }
+  ]
+ }
+]

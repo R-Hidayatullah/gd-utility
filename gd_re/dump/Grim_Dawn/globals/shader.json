@@ -1,0 +1,106 @@
+[
+ {
+  "name": "?End@GraphicsShader2@GAME@@QEBAXXZ",
+  "rva": 2703912
+ },
+ {
+  "name": "?Render@GraphicsShader2@GAME@@QEBAXPEBD@Z",
+  "rva": 2703960
+ },
+ {
+  "name": "?LoadShader2@GraphicsEngine@GAME@@QEAAPEBVGraphicsShader2@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2705992
+ },
+ {
+  "name": "?UnloadShader2@GraphicsEngine@GAME@@QEAAXPEBVGraphicsShader2@2@@Z",
+  "rva": 2706040
+ },
+ {
+  "name": "?SetShader@GraphicsPrimitiveDrawer@GAME@@QEAAXPEBVGraphicsShader2@2@AEBVName@2@@Z",
+  "rva": 2706216
+ },
+ {
+  "name": "?RenderThickLine@DebugRenderManager@GAME@@QEAAXPEAVRegion@2@AEBVVec3@2@1MAEBVColor@2@PEBVGraphicsShader2@2@@Z",
+  "rva": 2706328
+ },
+ {
+  "name": "?GetBasicShader@GraphicsEngine@GAME@@QEBAPEBVGraphicsShader2@2@XZ",
+  "rva": 2706336
+ },
+ {
+  "name": "?RenderLine@DebugRenderManager@GAME@@QEAAXPEAVRegion@2@AEBVVec3@2@1AEBVColor@2@PEBVGraphicsShader2@2@@Z",
+  "rva": 2706512
+ },
+ {
+  "name": "?SetShader@GraphicsPrimitiveDrawer@GAME@@QEAAXPEBVGraphicsShader2@2@@Z",
+  "rva": 2711016
+ },
+ {
+  "name": "?FindStyleByName@GraphicsShader2@GAME@@QEBAIAEBVName@2@@Z",
+  "rva": 2711112
+ },
+ {
+  "name": "?Begin@GraphicsShader2@GAME@@QEBA_NI@Z",
+  "rva": 2711120
+ },
+ {
+  "name": "aShaders",
+  "rva": 2740896
+ },
+ {
+  "name": "aShader",
+  "rva": 2741280
+ },
+ {
+  "name": "aShader1",
+  "rva": 2750280
+ },
+ {
+  "name": "aShader2",
+  "rva": 2750896
+ },
+ {
+  "name": "aShader3",
+  "rva": 2751512
+ },
+ {
+  "name": "aShader4",
+  "rva": 2752128
+ },
+ {
+  "name": "aShadersPostpro",
+  "rva": 2773944
+ },
+ {
+  "name": "aShadersBasicte",
+  "rva": 2786024
+ },
+ {
+  "name": "aShadersDetailm",
+  "rva": 2814504
+ },
+ {
+  "name": "aShadersBasicte_0",
+  "rva": 2814536
+ },
+ {
+  "name": "aShadersFowSsh",
+  "rva": 2814568
+ },
+ {
+  "name": "aShadersBasicte_1",
+  "rva": 2814648
+ },
+ {
+  "name": "aShadersBasicte_2",
+  "rva": 2821776
+ },
+ {
+  "name": "aShadersBasicte_3",
+  "rva": 2861304
+ },
+ {
+  "name": "aShadersComposi",
+  "rva": 2861336
+ }
+]

@@ -1,0 +1,1797 @@
+[
+ {
+  "name": "?GetStyle@StyleManager@GAME@@QEAAPEAUFontStyle@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2704288
+ },
+ {
+  "name": "?Get@?$Singleton@VStyleManager@GAME@@@GAME@@SAPEAVStyleManager@2@XZ",
+  "rva": 2704296
+ },
+ {
+  "name": "?RemoveWidget@Engine@GAME@@QEAAXPEAVDisplayWidget@2@@Z",
+  "rva": 2704976
+ },
+ {
+  "name": "?AddWidget@Engine@GAME@@QEAAXPEAVDisplayWidget@2@@Z",
+  "rva": 2705040
+ },
+ {
+  "name": "__imp_?Update@DisplayWidget@GAME@@UEAAXH@Z",
+  "rva": 2706080
+ },
+ {
+  "name": "__imp_?HandleMouseEvent@DisplayWidget@GAME@@UEAA_NAEBUMouseEvent@InputDevice@2@@Z",
+  "rva": 2706088
+ },
+ {
+  "name": "__imp_?HandleJoystickEvent@DisplayWidget@GAME@@UEAA_NAEBUJoystickEvent@InputDevice@2@@Z",
+  "rva": 2706096
+ },
+ {
+  "name": "__imp_?HandleControllerEvent@DisplayWidget@GAME@@UEAA_NAEBUControllerEvent@InputDevice@2@@Z",
+  "rva": 2706104
+ },
+ {
+  "name": "??0WindowEventHandler@GAME@@QEAA@XZ",
+  "rva": 2706120
+ },
+ {
+  "name": "??0DisplayWidget@GAME@@QEAA@XZ",
+  "rva": 2706128
+ },
+ {
+  "name": "??0ButtonEvent@InputDevice@GAME@@QEAA@XZ",
+  "rva": 2706280
+ },
+ {
+  "name": "??1ButtonEvent@InputDevice@GAME@@UEAA@XZ",
+  "rva": 2706288
+ },
+ {
+  "name": "?UnloadAll@StyleManager@GAME@@QEAAXXZ",
+  "rva": 2706352
+ },
+ {
+  "name": "?ConvertToButtonEvent@JoystickEvent@InputDevice@GAME@@QEBA_NAEAVButtonEvent@23@@Z",
+  "rva": 2706400
+ },
+ {
+  "name": "??0WinWindow@GAME@@QEAA@XZ",
+  "rva": 2707720
+ },
+ {
+  "name": "??1WinWindow@GAME@@UEAA@XZ",
+  "rva": 2707728
+ },
+ {
+  "name": "__imp_?Initialize@WinWindow@GAME@@UEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@HHHHPEBXW4Style@EWindow@2@PEAUHWND__@@@Z",
+  "rva": 2707760
+ },
+ {
+  "name": "__imp_?ProcessMessages@WinWindow@GAME@@UEAA_NXZ",
+  "rva": 2707768
+ },
+ {
+  "name": "__imp_?RegisterEventHandler@WinWindow@GAME@@UEAAXPEAVWindowEventHandler@2@@Z",
+  "rva": 2707776
+ },
+ {
+  "name": "__imp_?UnregisterEventHandler@WinWindow@GAME@@UEAAXPEAVWindowEventHandler@2@@Z",
+  "rva": 2707784
+ },
+ {
+  "name": "__imp_?SetCaption@WinWindow@GAME@@UEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2707792
+ },
+ {
+  "name": "__imp_?SetSize@WinWindow@GAME@@UEAAXHHW4Style@EWindow@2@@Z",
+  "rva": 2707800
+ },
+ {
+  "name": "__imp_?SetTopmost@WinWindow@GAME@@UEAAX_N@Z",
+  "rva": 2707808
+ },
+ {
+  "name": "__imp_?Maximize@WinWindow@GAME@@UEAAXXZ",
+  "rva": 2707816
+ },
+ {
+  "name": "__imp_?Minimize@WinWindow@GAME@@UEAAXXZ",
+  "rva": 2707824
+ },
+ {
+  "name": "__imp_?Show@WinWindow@GAME@@UEAAX_N@Z",
+  "rva": 2707832
+ },
+ {
+  "name": "__imp_?Center@WinWindow@GAME@@UEAAXXZ",
+  "rva": 2707840
+ },
+ {
+  "name": "__imp_?Close@WinWindow@GAME@@UEAAXXZ",
+  "rva": 2707848
+ },
+ {
+  "name": "__imp_?Activate@WinWindow@GAME@@UEAAXXZ",
+  "rva": 2707856
+ },
+ {
+  "name": "__imp_?IsActive@WinWindow@GAME@@UEAA_NXZ",
+  "rva": 2707864
+ },
+ {
+  "name": "__imp_?GetStyle@WinWindow@GAME@@UEBA?AW4Style@EWindow@2@XZ",
+  "rva": 2707888
+ },
+ {
+  "name": "__imp_?GetMonitorRect@WinWindow@GAME@@UEAAXAEAUtagRECT@@_N@Z",
+  "rva": 2707896
+ },
+ {
+  "name": "__imp_?GetX@WinWindow@GAME@@UEBAHXZ",
+  "rva": 2707904
+ },
+ {
+  "name": "__imp_?GetY@WinWindow@GAME@@UEBAHXZ",
+  "rva": 2707912
+ },
+ {
+  "name": "__imp_?GetWidth@WinWindow@GAME@@UEBAHXZ",
+  "rva": 2707920
+ },
+ {
+  "name": "__imp_?GetHeight@WinWindow@GAME@@UEBAHXZ",
+  "rva": 2707928
+ },
+ {
+  "name": "__imp_?SetGammaRamp@WinWindow@GAME@@UEAAXPEBX@Z",
+  "rva": 2707936
+ },
+ {
+  "name": "__imp_?GetSystemWindow@WinWindow@GAME@@UEBAPEAUHWND__@@XZ",
+  "rva": 2707944
+ },
+ {
+  "name": "?GetArea@InterfaceSkin@GAME@@QEBAPEBUArea@12@PEBD@Z",
+  "rva": 2708488
+ },
+ {
+  "name": "?ReloadAll@StyleManager@GAME@@QEAAXXZ",
+  "rva": 2709096
+ },
+ {
+  "name": "??0InterfaceSkin@GAME@@QEAA@PEBD@Z",
+  "rva": 2709256
+ },
+ {
+  "name": "??1InterfaceSkin@GAME@@UEAA@XZ",
+  "rva": 2709264
+ },
+ {
+  "name": "?GetText@ButtonEvent@InputDevice@GAME@@QEBAPEBGXZ",
+  "rva": 2709512
+ },
+ {
+  "name": "?GetUnscaledStyle@StyleManager@GAME@@QEAAPEAUFontStyle@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+  "rva": 2709528
+ },
+ {
+  "name": "__imp_?HandleKeyEvent@DisplayWidget@GAME@@UEAA_NAEBVButtonEvent@InputDevice@2@@Z",
+  "rva": 2710688
+ },
+ {
+  "name": "?GetRolloverDescription@Player@GAME@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ",
+  "rva": 2726912
+ },
+ {
+  "name": "__imp_?GetRolloverText@HotSlotOptionScroll@GAME@@UEBAXAEAV?$vector@UGameTextLine@GAME@@@mem@@@Z",
+  "rva": 2730776
+ },
+ {
+  "name": "GetForegroundWindow",
+  "rva": 2733280,
+  "type": "HWND (__stdcall *)()"
+ },
+ {
+  "name": "aSScreenshotsSc",
+  "rva": 2740776,
+  "type": "const wchar_t"
+ },
+ {
+  "name": "aSScreenshotsSc_0",
+  "rva": 2740984,
+  "type": "const wchar_t"
+ },
+ {
+  "name": "aScreentexture",
+  "rva": 2741336
+ },
+ {
+  "name": "aUiHudWavecompl",
+  "rva": 2741456
+ },
+ {
+  "name": "aUiHudHudStatus",
+  "rva": 2741496
+ },
+ {
+  "name": "aMenuborder",
+  "rva": 2755776
+ },
+ {
+  "name": "aMenufontcolora",
+  "rva": 2755856
+ },
+ {
+  "name": "aMenufontcolorg",
+  "rva": 2755912
+ },
+ {
+  "name": "aMenufontcolorb",
+  "rva": 2755928
+ },
+ {
+  "name": "aMenufontcolorr",
+  "rva": 2755944
+ },
+ {
+  "name": "aMenulistouterb",
+  "rva": 2757296
+ },
+ {
+  "name": "aMenulistpanelb",
+  "rva": 2757320
+ },
+ {
+  "name": "aMenulistsortnu",
+  "rva": 2757344
+ },
+ {
+  "name": "aMenulistsortnu_0",
+  "rva": 2757376
+ },
+ {
+  "name": "aMenulistselect_0",
+  "rva": 2757400
+ },
+ {
+  "name": "aMenulistselect",
+  "rva": 2757424
+ },
+ {
+  "name": "aMenulistselect_2",
+  "rva": 2757448
+ },
+ {
+  "name": "aMenulistselect_1",
+  "rva": 2757472
+ },
+ {
+  "name": "aMenulistselect_4",
+  "rva": 2757496
+ },
+ {
+  "name": "aMenulistselect_3",
+  "rva": 2757528
+ },
+ {
+  "name": "aMenulistselect_6",
+  "rva": 2757560
+ },
+ {
+  "name": "aMenulistselect_5",
+  "rva": 2757592
+ },
+ {
+  "name": "aMenulistdefaul_0",
+  "rva": 2757624
+ },
+ {
+  "name": "aMenulistdefaul",
+  "rva": 2757672
+ },
+ {
+  "name": "aMenulistdefaul_2",
+  "rva": 2757720
+ },
+ {
+  "name": "aMenulistdefaul_1",
+  "rva": 2757768
+ },
+ {
+  "name": "aMenulistselect_8",
+  "rva": 2757816
+ },
+ {
+  "name": "aMenulistselect_7",
+  "rva": 2757856
+ },
+ {
+  "name": "aMenulistselect_10",
+  "rva": 2757896
+ },
+ {
+  "name": "aMenulistselect_9",
+  "rva": 2757936
+ },
+ {
+  "name": "aMenurecord",
+  "rva": 2766232
+ },
+ {
+  "name": "aMenurecordexpa",
+  "rva": 2766248
+ },
+ {
+  "name": "aMenurecordexpa_0",
+  "rva": 2766272
+ },
+ {
+  "name": "aMenurecordexpa_1",
+  "rva": 2766328
+ },
+ {
+  "name": "aMenuserverbrow",
+  "rva": 2777120
+ },
+ {
+  "name": "aUiHudOnscreenk",
+  "rva": 2782280
+ },
+ {
+  "name": "aUiHudOnscreenk_0",
+  "rva": 2782488
+ },
+ {
+  "name": "aUiHudOnscreenk_1",
+  "rva": 2782600
+ },
+ {
+  "name": "aUiHudOnscreenk_2",
+  "rva": 2782656
+ },
+ {
+  "name": "aUiHudOnscreenk_3",
+  "rva": 2782776
+ },
+ {
+  "name": "aUiHudOnscreenk_4",
+  "rva": 2782832
+ },
+ {
+  "name": "aUiHudOnscreenk_5",
+  "rva": 2782952
+ },
+ {
+  "name": "aWindowsversion",
+  "rva": 2783320
+ },
+ {
+  "name": "aWindowbackgrou",
+  "rva": 2784464
+ },
+ {
+  "name": "aRolloverstylen_4",
+  "rva": 2785648
+ },
+ {
+  "name": "aRollovertagnot_0",
+  "rva": 2785672
+ },
+ {
+  "name": "aRollovertag_4",
+  "rva": 2785696
+ },
+ {
+  "name": "aRollovertagava",
+  "rva": 2785712
+ },
+ {
+  "name": "aRolloverstylen",
+  "rva": 2786600
+ },
+ {
+  "name": "aRollovertag",
+  "rva": 2786664
+ },
+ {
+  "name": "aRolloverstylen_0",
+  "rva": 2787088
+ },
+ {
+  "name": "aRollovertag_0",
+  "rva": 2787168
+ },
+ {
+  "name": "aButtonysize",
+  "rva": 2787384
+ },
+ {
+  "name": "aButtonxsize",
+  "rva": 2787416
+ },
+ {
+  "name": "aWindowlocation",
+  "rva": 2787760
+ },
+ {
+  "name": "aWindowlocation_0",
+  "rva": 2787776
+ },
+ {
+  "name": "aWindowlocation_2",
+  "rva": 2787856
+ },
+ {
+  "name": "aWindowlocation_1",
+  "rva": 2787896
+ },
+ {
+  "name": "aWindowtitle",
+  "rva": 2788256
+ },
+ {
+  "name": "aUiHudHudMenuhe",
+  "rva": 2810552
+ },
+ {
+  "name": "aUiHudHudMenuhe_0",
+  "rva": 2810656
+ },
+ {
+  "name": "aUiHudHudProgre",
+  "rva": 2810696
+ },
+ {
+  "name": "aUiHudHudProgre_0",
+  "rva": 2810736
+ },
+ {
+  "name": "aRecordsUiHudHu_13",
+  "rva": 2810808
+ },
+ {
+  "name": "aUiHudHudProgre_1",
+  "rva": 2810912
+ },
+ {
+  "name": "aRecordsUiHudHu",
+  "rva": 2811376
+ },
+ {
+  "name": "aRolloverstyle",
+  "rva": 2814288
+ },
+ {
+  "name": "aRollovertitles",
+  "rva": 2814336
+ },
+ {
+  "name": "aRollovertextst",
+  "rva": 2814360
+ },
+ {
+  "name": "aUiHudHudCompas_1",
+  "rva": 2814712
+ },
+ {
+  "name": "aUiHudHudCompas_2",
+  "rva": 2814744
+ },
+ {
+  "name": "aUiHudHudCompas",
+  "rva": 2814776
+ },
+ {
+  "name": "aUiHudHudCompas_0",
+  "rva": 2814808
+ },
+ {
+  "name": "aUiHudHudCompas_3",
+  "rva": 2814920
+ },
+ {
+  "name": "aWindowdefaultx",
+  "rva": 2817256
+ },
+ {
+  "name": "aWindowdefaulty",
+  "rva": 2817272
+ },
+ {
+  "name": "aWindowcentered",
+  "rva": 2817288
+ },
+ {
+  "name": "aWindowcentered_0",
+  "rva": 2817304
+ },
+ {
+  "name": "aWindowdefaulte",
+  "rva": 2817352
+ },
+ {
+  "name": "aWindowdefaulte_0",
+  "rva": 2817376
+ },
+ {
+  "name": "aWindowtitle_0",
+  "rva": 2819016
+ },
+ {
+  "name": "aButtoncolorpul",
+  "rva": 2822200
+ },
+ {
+  "name": "aRolloverstylen_1",
+  "rva": 2829352
+ },
+ {
+  "name": "aRollovertag_1",
+  "rva": 2829416
+ },
+ {
+  "name": "aRollovertagnot",
+  "rva": 2829544
+ },
+ {
+  "name": "aRollovertagnof",
+  "rva": 2829616
+ },
+ {
+  "name": "aRollovertagful",
+  "rva": 2829640
+ },
+ {
+  "name": "aButtonb",
+  "rva": 2836560
+ },
+ {
+  "name": "aButtona",
+  "rva": 2836568
+ },
+ {
+  "name": "aButtonx",
+  "rva": 2836576
+ },
+ {
+  "name": "aButtony",
+  "rva": 2836584
+ },
+ {
+  "name": "aButtonrightsti_0",
+  "rva": 2836592
+ },
+ {
+  "name": "aButtonrightsti",
+  "rva": 2836616
+ },
+ {
+  "name": "aButtondpadup",
+  "rva": 2836640
+ },
+ {
+  "name": "aUiHudHudLatenc",
+  "rva": 2837648
+ },
+ {
+  "name": "aUiHudHudNetwor",
+  "rva": 2837672
+ },
+ {
+  "name": "aWindowbottompi",
+  "rva": 2839096
+ },
+ {
+  "name": "aWindowleftpixe",
+  "rva": 2839120
+ },
+ {
+  "name": "aButtonypixelse",
+  "rva": 2839232
+ },
+ {
+  "name": "aButtonxpixelse",
+  "rva": 2839256
+ },
+ {
+  "name": "aButtonypixelse_0",
+  "rva": 2839488
+ },
+ {
+  "name": "aButtonxpixelse_0",
+  "rva": 2839512
+ },
+ {
+  "name": "aWindowbottompi_0",
+  "rva": 2839536
+ },
+ {
+  "name": "aWindowleftpixe_0",
+  "rva": 2839560
+ },
+ {
+  "name": "aRolloverstylen_2",
+  "rva": 2841320
+ },
+ {
+  "name": "aRollovertag_2",
+  "rva": 2841360
+ },
+ {
+  "name": "aWindowcentered_2",
+  "rva": 2841504
+ },
+ {
+  "name": "aWindowcentered_1",
+  "rva": 2841520
+ },
+ {
+  "name": "aWindowdefaulte_2",
+  "rva": 2841552
+ },
+ {
+  "name": "aWindowdefaulte_1",
+  "rva": 2841576
+ },
+ {
+  "name": "aWindowdefaulty_0",
+  "rva": 2841600
+ },
+ {
+  "name": "aWindowdefaultx_0",
+  "rva": 2841616
+ },
+ {
+  "name": "aButtondefaultr",
+  "rva": 2842648
+ },
+ {
+  "name": "aWindowtitle_1",
+  "rva": 2844832
+ },
+ {
+  "name": "aWindowdefaultx_1",
+  "rva": 2848992
+ },
+ {
+  "name": "aWindowdefaulty_1",
+  "rva": 2849008
+ },
+ {
+  "name": "aWindowscreenal_0",
+  "rva": 2849160
+ },
+ {
+  "name": "aWindowdefaulte_3",
+  "rva": 2849200
+ },
+ {
+  "name": "aWindowdefaulte_4",
+  "rva": 2849224
+ },
+ {
+  "name": "aWindowscreenal",
+  "rva": 2849248
+ },
+ {
+  "name": "aWindowtitle_2",
+  "rva": 2850184
+ },
+ {
+  "name": "aUiHudGamepadLa_0",
+  "rva": 2850432
+ },
+ {
+  "name": "aUiHudGamepadBu_0",
+  "rva": 2850472
+ },
+ {
+  "name": "aUiHudGamepadLa_1",
+  "rva": 2850504
+ },
+ {
+  "name": "aUiHudGamepadBu_1",
+  "rva": 2850544
+ },
+ {
+  "name": "aUiHudGamepadLa",
+  "rva": 2850592
+ },
+ {
+  "name": "aUiHudGamepadBu",
+  "rva": 2850632
+ },
+ {
+  "name": "aUiHudGamepadLa_4",
+  "rva": 2850664
+ },
+ {
+  "name": "aUiHudGamepadPa_0",
+  "rva": 2850704
+ },
+ {
+  "name": "aUiHudGamepadLa_5",
+  "rva": 2850736
+ },
+ {
+  "name": "aUiHudGamepadPa_1",
+  "rva": 2850776
+ },
+ {
+  "name": "aUiHudGamepadLa_2",
+  "rva": 2850808
+ },
+ {
+  "name": "aUiHudGamepadBu_2",
+  "rva": 2850848
+ },
+ {
+  "name": "aUiHudGamepadLa_3",
+  "rva": 2850880
+ },
+ {
+  "name": "aUiHudGamepadPa",
+  "rva": 2850920
+ },
+ {
+  "name": "aUiHudGamepadLa_8",
+  "rva": 2850952
+ },
+ {
+  "name": "aUiHudGamepadSt_0",
+  "rva": 2850992
+ },
+ {
+  "name": "aUiHudGamepadLa_9",
+  "rva": 2851032
+ },
+ {
+  "name": "aUiHudGamepadSh",
+  "rva": 2851072
+ },
+ {
+  "name": "aUiHudGamepadLa_6",
+  "rva": 2851104
+ },
+ {
+  "name": "aUiHudGamepadPa_2",
+  "rva": 2851144
+ },
+ {
+  "name": "aUiHudGamepadLa_7",
+  "rva": 2851176
+ },
+ {
+  "name": "aUiHudGamepadSt",
+  "rva": 2851216
+ },
+ {
+  "name": "aUiHudGamepadLa_12",
+  "rva": 2851256
+ },
+ {
+  "name": "aUiHudGamepadTr_0",
+  "rva": 2851304
+ },
+ {
+  "name": "aUiHudGamepadLa_13",
+  "rva": 2851344
+ },
+ {
+  "name": "aUiHudGamepadBu_3",
+  "rva": 2851384
+ },
+ {
+  "name": "aUiHudGamepadLa_10",
+  "rva": 2851416
+ },
+ {
+  "name": "aUiHudGamepadSh_0",
+  "rva": 2851456
+ },
+ {
+  "name": "aUiHudGamepadLa_11",
+  "rva": 2851488
+ },
+ {
+  "name": "aUiHudGamepadTr",
+  "rva": 2851536
+ },
+ {
+  "name": "aHudportraitand",
+  "rva": 2851576
+ },
+ {
+  "name": "aUiHudGamepadLa_14",
+  "rva": 2851608
+ },
+ {
+  "name": "aUiHudGamepadBu_4",
+  "rva": 2851648
+ },
+ {
+  "name": "aHudstatusareay",
+  "rva": 2851736
+ },
+ {
+  "name": "aHudstatusareax_0",
+  "rva": 2851752
+ },
+ {
+  "name": "aHudstatusareay_0",
+  "rva": 2851776
+ },
+ {
+  "name": "aHudregionareax",
+  "rva": 2851800
+ },
+ {
+  "name": "aHudtoolbar",
+  "rva": 2851816
+ },
+ {
+  "name": "aHudcompass",
+  "rva": 2851832
+ },
+ {
+  "name": "aHudstatusareax",
+  "rva": 2851848
+ },
+ {
+  "name": "aHudfacadeareay",
+  "rva": 2851864
+ },
+ {
+  "name": "aHudfacadeareax_0",
+  "rva": 2851880
+ },
+ {
+  "name": "aHudfacadeareay_0",
+  "rva": 2851904
+ },
+ {
+  "name": "aHudregionareay",
+  "rva": 2851968
+ },
+ {
+  "name": "aHudregionareax_0",
+  "rva": 2851984
+ },
+ {
+  "name": "aHudregionareay_0",
+  "rva": 2852008
+ },
+ {
+  "name": "aHudfacadeareax",
+  "rva": 2852032
+ },
+ {
+  "name": "aHudfont",
+  "rva": 2852048
+ },
+ {
+  "name": "aRecordsUiHudHu_1",
+  "rva": 2852056
+ },
+ {
+  "name": "aRecordsUiHudHu_2",
+  "rva": 2852104
+ },
+ {
+  "name": "aRecordsUiHudHu_3",
+  "rva": 2852160
+ },
+ {
+  "name": "aRecordsUiHudHu_0",
+  "rva": 2852248
+ },
+ {
+  "name": "aRecordsUiHudIt",
+  "rva": 2852288
+ },
+ {
+  "name": "aRecordsUiHudHu_4",
+  "rva": 2852464
+ },
+ {
+  "name": "aRecordsUiHudHu_5",
+  "rva": 2852520
+ },
+ {
+  "name": "aHudtopbitmap",
+  "rva": 2852592
+ },
+ {
+  "name": "aHudleftendcapb",
+  "rva": 2852608
+ },
+ {
+  "name": "aHudbasebitmap",
+  "rva": 2852632
+ },
+ {
+  "name": "aHudoverlaybitm",
+  "rva": 2852648
+ },
+ {
+  "name": "aHudrightendcap",
+  "rva": 2852752
+ },
+ {
+  "name": "aHudstatusmanag",
+  "rva": 2852816
+ },
+ {
+  "name": "aHudexperienceb",
+  "rva": 2852840
+ },
+ {
+  "name": "aHudplayerstatu",
+  "rva": 2852912
+ },
+ {
+  "name": "aHudmanabarover",
+  "rva": 2852936
+ },
+ {
+  "name": "aHudmanabarroll",
+  "rva": 2852960
+ },
+ {
+  "name": "aHudexperienceb_0",
+  "rva": 2852984
+ },
+ {
+  "name": "aHudmanabar",
+  "rva": 2853016
+ },
+ {
+  "name": "aHudhealthbar",
+  "rva": 2853032
+ },
+ {
+  "name": "aRecordsUiHudHu_6",
+  "rva": 2853048
+ },
+ {
+  "name": "aHudconstitutio",
+  "rva": 2853096
+ },
+ {
+  "name": "aHudmanareserve",
+  "rva": 2853120
+ },
+ {
+  "name": "aHudmanabarstar",
+  "rva": 2853144
+ },
+ {
+  "name": "aHudhealthbarro",
+  "rva": 2853176
+ },
+ {
+  "name": "aHudhealthbarst",
+  "rva": 2853200
+ },
+ {
+  "name": "aHudhealthgainb",
+  "rva": 2853304
+ },
+ {
+  "name": "aHudhealthbarov",
+  "rva": 2853328
+ },
+ {
+  "name": "aHudmanabarcolo",
+  "rva": 2853360
+ },
+ {
+  "name": "aHudhealthbarco",
+  "rva": 2853384
+ },
+ {
+  "name": "aHudcharlevelbo",
+  "rva": 2853408
+ },
+ {
+  "name": "aHudgametimetex",
+  "rva": 2853424
+ },
+ {
+  "name": "aHudwindowbutto_1",
+  "rva": 2853440
+ },
+ {
+  "name": "aHudwindowbutto_2",
+  "rva": 2853472
+ },
+ {
+  "name": "aHudwindowbutto",
+  "rva": 2853504
+ },
+ {
+  "name": "aHudwindowbutto_0",
+  "rva": 2853536
+ },
+ {
+  "name": "aHudslotstext",
+  "rva": 2853568
+ },
+ {
+  "name": "aHudpartywindow",
+  "rva": 2853584
+ },
+ {
+  "name": "aHudmenutext",
+  "rva": 2853600
+ },
+ {
+  "name": "aHudattacktext",
+  "rva": 2853616
+ },
+ {
+  "name": "aHudteleportbut",
+  "rva": 2853632
+ },
+ {
+  "name": "aHudactivetelep",
+  "rva": 2853656
+ },
+ {
+  "name": "aHudbuttonweapo",
+  "rva": 2853768
+ },
+ {
+  "name": "aHudpripotionbu",
+  "rva": 2853792
+ },
+ {
+  "name": "aHudsecpotionbu",
+  "rva": 2853816
+ },
+ {
+  "name": "aHudpriskillbut",
+  "rva": 2853840
+ },
+ {
+  "name": "aHudsecskillbut",
+  "rva": 2853864
+ },
+ {
+  "name": "aHudcontrollerc",
+  "rva": 2853888
+ },
+ {
+  "name": "aHudhotslot1",
+  "rva": 2853920
+ },
+ {
+  "name": "aHudevadebutton",
+  "rva": 2853936
+ },
+ {
+  "name": "aHudcontrollerh",
+  "rva": 2853952
+ },
+ {
+  "name": "aHudhotslot4",
+  "rva": 2853984
+ },
+ {
+  "name": "aHudhotslot5",
+  "rva": 2854000
+ },
+ {
+  "name": "aHudhotslot2",
+  "rva": 2854016
+ },
+ {
+  "name": "aHudhotslot3",
+  "rva": 2854032
+ },
+ {
+  "name": "aHudhotslot8",
+  "rva": 2854048
+ },
+ {
+  "name": "aHudhotslot9",
+  "rva": 2854064
+ },
+ {
+  "name": "aHudhotslot6",
+  "rva": 2854080
+ },
+ {
+  "name": "aHudhotslot7",
+  "rva": 2854096
+ },
+ {
+  "name": "aHudcharacterbu_0",
+  "rva": 2854112
+ },
+ {
+  "name": "aHudquestbutton",
+  "rva": 2854144
+ },
+ {
+  "name": "aHudhotslot10",
+  "rva": 2854160
+ },
+ {
+  "name": "aHudcharacterbu",
+  "rva": 2854176
+ },
+ {
+  "name": "aHudmenuoptions_0",
+  "rva": 2854200
+ },
+ {
+  "name": "aHudskillsbutto",
+  "rva": 2854232
+ },
+ {
+  "name": "aHudquestbutton_0",
+  "rva": 2854248
+ },
+ {
+  "name": "aHudmenuoptions",
+  "rva": 2854272
+ },
+ {
+  "name": "aHudminimapbutt_0",
+  "rva": 2854296
+ },
+ {
+  "name": "aHudachievement",
+  "rva": 2854328
+ },
+ {
+  "name": "aHudskillsbutto_0",
+  "rva": 2854352
+ },
+ {
+  "name": "aHudminimapbutt",
+  "rva": 2854376
+ },
+ {
+  "name": "aHudpartybutton_0",
+  "rva": 2854400
+ },
+ {
+  "name": "aHudfactionbutt",
+  "rva": 2854424
+ },
+ {
+  "name": "aHudachievement_0",
+  "rva": 2854448
+ },
+ {
+  "name": "aHudpartybutton",
+  "rva": 2854480
+ },
+ {
+  "name": "aHudteleportbut_0",
+  "rva": 2854496
+ },
+ {
+  "name": "aHudbuttonweapo_0",
+  "rva": 2854528
+ },
+ {
+  "name": "aHudfactionbutt_0",
+  "rva": 2854560
+ },
+ {
+  "name": "aHudtalkbutton",
+  "rva": 2854592
+ },
+ {
+  "name": "aHudbuttonweapo_1",
+  "rva": 2854664
+ },
+ {
+  "name": "aHudquestwindow",
+  "rva": 2854944
+ },
+ {
+  "name": "aHudmarketwindo",
+  "rva": 2854960
+ },
+ {
+  "name": "aHudcharacterwi",
+  "rva": 2854976
+ },
+ {
+  "name": "aHudcharacterwi_0",
+  "rva": 2855000
+ },
+ {
+  "name": "aHudenchanterwi_0",
+  "rva": 2855024
+ },
+ {
+  "name": "aHudcaravanwind",
+  "rva": 2855048
+ },
+ {
+  "name": "aHudfactionmark",
+  "rva": 2855072
+ },
+ {
+  "name": "aHudenchanterwi",
+  "rva": 2855096
+ },
+ {
+  "name": "aHudtradewindow",
+  "rva": 2855120
+ },
+ {
+  "name": "aHudslotselectw",
+  "rva": 2855136
+ },
+ {
+  "name": "aHudskillswindo",
+  "rva": 2855160
+ },
+ {
+  "name": "aHudminimapwind",
+  "rva": 2855176
+ },
+ {
+  "name": "aHudshrinewindo",
+  "rva": 2855200
+ },
+ {
+  "name": "aHudshrinewindo_0",
+  "rva": 2855216
+ },
+ {
+  "name": "aHudfactionswin",
+  "rva": 2855232
+ },
+ {
+  "name": "aHudachievement_1",
+  "rva": 2855256
+ },
+ {
+  "name": "aHudgamepadwind",
+  "rva": 2855280
+ },
+ {
+  "name": "aHudlootfilterw",
+  "rva": 2855304
+ },
+ {
+  "name": "aHuddevotionwin",
+  "rva": 2855328
+ },
+ {
+  "name": "aHudstackwindow",
+  "rva": 2855352
+ },
+ {
+  "name": "aHudsurvivalwin",
+  "rva": 2855368
+ },
+ {
+  "name": "aHudendlessdung",
+  "rva": 2855392
+ },
+ {
+  "name": "aHudinfoiconwin",
+  "rva": 2855416
+ },
+ {
+  "name": "aHudobjectivewi",
+  "rva": 2855440
+ },
+ {
+  "name": "aHudnpcdialogwi",
+  "rva": 2855464
+ },
+ {
+  "name": "aHudendgamedial",
+  "rva": 2855488
+ },
+ {
+  "name": "aHudchallengear",
+  "rva": 2855512
+ },
+ {
+  "name": "aHudtransmuterw",
+  "rva": 2855536
+ },
+ {
+  "name": "aHudnetworkaddr",
+  "rva": 2855560
+ },
+ {
+  "name": "aHudgamemodetex",
+  "rva": 2855584
+ },
+ {
+  "name": "aHudexitwindow",
+  "rva": 2855600
+ },
+ {
+  "name": "aHudquestreward",
+  "rva": 2855616
+ },
+ {
+  "name": "aHudclocktext",
+  "rva": 2855680
+ },
+ {
+  "name": "aHudvoicetransm",
+  "rva": 2855696
+ },
+ {
+  "name": "aRolloverstylen_3",
+  "rva": 2858176
+ },
+ {
+  "name": "aRollovertag_3",
+  "rva": 2858272
+ },
+ {
+  "name": "aRollovertag2",
+  "rva": 2858288
+ },
+ {
+  "name": "aWindowtitle_3",
+  "rva": 2859560
+ },
+ {
+  "name": "aRolloverstyle_0",
+  "rva": 2860080
+ },
+ {
+  "name": "aUiHudHudDurdam_11",
+  "rva": 2865248
+ },
+ {
+  "name": "aUiHudHudDurdam_12",
+  "rva": 2865288
+ },
+ {
+  "name": "aUiHudHudDurdam_13",
+  "rva": 2865328
+ },
+ {
+  "name": "aUiHudHudDurdmg_5",
+  "rva": 2865368
+ },
+ {
+  "name": "aUiHudHudDurdam_7",
+  "rva": 2865408
+ },
+ {
+  "name": "aUiHudHudDurdam_8",
+  "rva": 2865448
+ },
+ {
+  "name": "aUiHudHudDurdam_9",
+  "rva": 2865488
+ },
+ {
+  "name": "aUiHudHudDurdam_10",
+  "rva": 2865528
+ },
+ {
+  "name": "aUiHudHudDuratt_7",
+  "rva": 2865568
+ },
+ {
+  "name": "aUiHudHudDuratt_8",
+  "rva": 2865616
+ },
+ {
+  "name": "aUiHudHudDuratt_9",
+  "rva": 2865664
+ },
+ {
+  "name": "aUiHudHudDuratt_10",
+  "rva": 2865712
+ },
+ {
+  "name": "aUiHudHudDurdmg_6",
+  "rva": 2865760
+ },
+ {
+  "name": "aUiHudHudDurdmg_7",
+  "rva": 2865800
+ },
+ {
+  "name": "aUiHudHudDurdam_14",
+  "rva": 2865840
+ },
+ {
+  "name": "aUiHudHudDuratt_6",
+  "rva": 2865880
+ },
+ {
+  "name": "aUiHudHudDurdmg_10",
+  "rva": 2865928
+ },
+ {
+  "name": "aUiHudHudDurres_5",
+  "rva": 2865976
+ },
+ {
+  "name": "aUiHudHudDurres_6",
+  "rva": 2866024
+ },
+ {
+  "name": "aUiHudHudDurres_7",
+  "rva": 2866072
+ },
+ {
+  "name": "aUiHudHudDuratt_11",
+  "rva": 2866120
+ },
+ {
+  "name": "aUiHudHudDuratt_12",
+  "rva": 2866168
+ },
+ {
+  "name": "aUiHudHudDurdmg_8",
+  "rva": 2866224
+ },
+ {
+  "name": "aUiHudHudDurdmg_9",
+  "rva": 2866272
+ },
+ {
+  "name": "aUiHudHudDurent_5",
+  "rva": 2866320
+ },
+ {
+  "name": "aUiHudHudDurent_6",
+  "rva": 2866360
+ },
+ {
+  "name": "aUiHudHudDurent_7",
+  "rva": 2866400
+ },
+ {
+  "name": "aUiHudHudDurent_8",
+  "rva": 2866440
+ },
+ {
+  "name": "aUiHudHudDurres_8",
+  "rva": 2866488
+ },
+ {
+  "name": "aUiHudHudDurres_9",
+  "rva": 2866544
+ },
+ {
+  "name": "aUiHudHudDurres_10",
+  "rva": 2866592
+ },
+ {
+  "name": "aUiHudHudDurent_4",
+  "rva": 2866648
+ },
+ {
+  "name": "aUiHudHudDurfra_0",
+  "rva": 2866688
+ },
+ {
+  "name": "aUiHudHudDurdam_3",
+  "rva": 2867736
+ },
+ {
+  "name": "aUiHudHudDurdam_4",
+  "rva": 2867776
+ },
+ {
+  "name": "aUiHudHudDurdam_5",
+  "rva": 2867816
+ },
+ {
+  "name": "aUiHudHudDurdmg",
+  "rva": 2867856
+ },
+ {
+  "name": "aUiHudHudDurdam",
+  "rva": 2867896
+ },
+ {
+  "name": "aUiHudHudDurdam_0",
+  "rva": 2867936
+ },
+ {
+  "name": "aUiHudHudDurdam_1",
+  "rva": 2867976
+ },
+ {
+  "name": "aUiHudHudDurdam_2",
+  "rva": 2868016
+ },
+ {
+  "name": "aUiHudHudDuratt_1",
+  "rva": 2868056
+ },
+ {
+  "name": "aUiHudHudDurdmg_1",
+  "rva": 2868104
+ },
+ {
+  "name": "aUiHudHudDuratt_2",
+  "rva": 2868144
+ },
+ {
+  "name": "aUiHudHudDuratt_3",
+  "rva": 2868192
+ },
+ {
+  "name": "aUiHudHudDurdmg_0",
+  "rva": 2868240
+ },
+ {
+  "name": "aUiHudHudDurdam_6",
+  "rva": 2868280
+ },
+ {
+  "name": "aUiHudHudDuratt",
+  "rva": 2868320
+ },
+ {
+  "name": "aUiHudHudDuratt_0",
+  "rva": 2868368
+ },
+ {
+  "name": "aUiHudHudDurdmg_4",
+  "rva": 2868416
+ },
+ {
+  "name": "aUiHudHudDurres",
+  "rva": 2868464
+ },
+ {
+  "name": "aUiHudHudDurres_0",
+  "rva": 2868512
+ },
+ {
+  "name": "aUiHudHudDurres_1",
+  "rva": 2868560
+ },
+ {
+  "name": "aUiHudHudDuratt_4",
+  "rva": 2868616
+ },
+ {
+  "name": "aUiHudHudDuratt_5",
+  "rva": 2868664
+ },
+ {
+  "name": "aUiHudHudDurdmg_2",
+  "rva": 2868720
+ },
+ {
+  "name": "aUiHudHudDurdmg_3",
+  "rva": 2868768
+ },
+ {
+  "name": "aUiHudHudDurent_0",
+  "rva": 2868816
+ },
+ {
+  "name": "aUiHudHudDurent_1",
+  "rva": 2868856
+ },
+ {
+  "name": "aUiHudHudDurent_2",
+  "rva": 2868896
+ },
+ {
+  "name": "aUiHudHudDurent_3",
+  "rva": 2868936
+ },
+ {
+  "name": "aUiHudHudDurres_2",
+  "rva": 2868984
+ },
+ {
+  "name": "aUiHudHudDurres_3",
+  "rva": 2869032
+ },
+ {
+  "name": "aUiHudHudDurres_4",
+  "rva": 2869088
+ },
+ {
+  "name": "aUiHudHudDurent",
+  "rva": 2869136
+ },
+ {
+  "name": "aUiHudHudDurfra",
+  "rva": 2869272
+ },
+ {
+  "name": "aRecordsUiHudHu_7",
+  "rva": 2870648
+ },
+ {
+  "name": "aRecordsUiHudHu_8",
+  "rva": 2870688
+ },
+ {
+  "name": "aRecordsUiHudHu_9",
+  "rva": 2870936
+ },
+ {
+  "name": "aMenupaperdollr",
+  "rva": 2871096
+ },
+ {
+  "name": "aRecordsUiHudHu_10",
+  "rva": 2871120
+ },
+ {
+  "name": "aRecordsUiHudHu_11",
+  "rva": 2871168
+ },
+ {
+  "name": "aUiHudHudPartyp",
+  "rva": 2871360
+ },
+ {
+  "name": "aUiHudHudPartyp_0",
+  "rva": 2871392
+ },
+ {
+  "name": "aUiHudHudPartyp_1",
+  "rva": 2871432
+ },
+ {
+  "name": "aRecordsUiHudHu_12",
+  "rva": 2871992
+ },
+ {
+  "name": "aRecordsUiHudVo",
+  "rva": 2872048
+ },
+ {
+  "name": "aWindowscreenal_2",
+  "rva": 2872224
+ },
+ {
+  "name": "aPaneldistance",
+  "rva": 2872248
+ },
+ {
+  "name": "aWindowscreenal_1",
+  "rva": 2872288
+ },
+ {
+  "name": "aWindowdefaultx_2",
+  "rva": 2874656
+ },
+ {
+  "name": "aWindowdefaulty_2",
+  "rva": 2874672
+ },
+ {
+  "name": "aWindowscreenal_4",
+  "rva": 2874688
+ },
+ {
+  "name": "aWindowdefaulte_5",
+  "rva": 2874728
+ },
+ {
+  "name": "aWindowdefaulte_6",
+  "rva": 2874752
+ },
+ {
+  "name": "aWindowscreenal_3",
+  "rva": 2874776
+ },
+ {
+  "name": "aRolloverstyle_1",
+  "rva": 2875624
+ },
+ {
+  "name": "aWindowleftpixe_1",
+  "rva": 2877656
+ },
+ {
+  "name": "aWindowbottompi_1",
+  "rva": 2877744
+ },
+ {
+  "name": "aButtonxpixelse_1",
+  "rva": 2877768
+ },
+ {
+  "name": "aButtonypixelse_1",
+  "rva": 2877792
+ },
+ {
+  "name": "aWindowtitle_4",
+  "rva": 2881536
+ },
+ {
+  "name": "aWindowlocation_3",
+  "rva": 2882376
+ },
+ {
+  "name": "aWindowlocation_4",
+  "rva": 2882488
+ },
+ {
+  "name": "aWindowlocation_5",
+  "rva": 2882632
+ },
+ {
+  "name": "aWindowlocation_6",
+  "rva": 2882648
+ },
+ {
+  "name": "aTakesAScreenSh_0",
+  "rva": 2883704
+ },
+ {
+  "name": "aScreenshot_0",
+  "rva": 2883728
+ },
+ {
+  "name": "aTakesAScreenSh",
+  "rva": 2883744
+ },
+ {
+  "name": "aScreenshot",
+  "rva": 2883912
+ },
+ {
+  "name": "aGunknownButton",
+  "rva": 2890080
+ },
+ {
+  "name": "aGunknownButton_0",
+  "rva": 2890128
+ },
+ {
+  "name": "aGunknownButton_1",
+  "rva": 2890152
+ },
+ {
+  "name": "aWidgetconsoleA",
+  "rva": 2890520
+ },
+ {
+  "name": "aWidgetconsoleR",
+  "rva": 2890600
+ },
+ {
+  "name": "??_R0?AVLoadingScreen@GAME@@@8",
+  "rva": 3638960
+ },
+ {
+  "name": "??_R0?AVMenuManager@GAME@@@8",
+  "rva": 3639008
+ },
+ {
+  "name": "??_R0?AVUIAchievementWindow@GAME@@@8",
+  "rva": 3639048
+ },
+ {
+  "name": "??_R0?AVUIChatWindow@GAME@@@8",
+  "rva": 3639096
+ },
+ {
+  "name": "??_R0?AVUIEndlessHud@GAME@@@8",
+  "rva": 3639136
+ },
+ {
+  "name": "??_R0?AVUISurvivalHud@GAME@@@8",
+  "rva": 3639176
+ },
+ {
+  "name": "??_R0?AVUIPlayerHud@GAME@@@8",
+  "rva": 3639224
+ }
+]

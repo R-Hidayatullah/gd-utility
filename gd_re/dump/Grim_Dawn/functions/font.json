@@ -1,0 +1,17 @@
+[
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'objectiveFontStyle'",
+  "name": "s_objectiveFontStyle",
+  "rva": 1709024
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'itemOverlayFontName'",
+  "name": "s_itemOverlayFontName",
+  "rva": 2036352
+ },
+ {
+  "cmt": "[gd_autoname] sole referrer of string 'objectiveFontStyle'",
+  "name": "s_objectiveFontStyle_2",
+  "rva": 2060464
+ }
+]

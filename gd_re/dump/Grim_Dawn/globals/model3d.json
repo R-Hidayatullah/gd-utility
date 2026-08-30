@@ -1,0 +1,62 @@
+[
+ {
+  "name": "?GetBoundingBox@Region@GAME@@QEBAAEBVABBox@2@XZ",
+  "rva": 2705800
+ },
+ {
+  "name": "?GetAnimChannel@GraphicsMeshInstance@GAME@@QEAAPEAUAnimChannel@2@H@Z",
+  "rva": 2706536
+ },
+ {
+  "name": "?GetRegionsInBox@World@GAME@@QEBAXAEAV?$vector@PEAVRegion@GAME@@@mem@@PEAVRegion@2@AEBVABBox@2@@Z",
+  "rva": 2706864
+ },
+ {
+  "name": "?IsValid@GraphicsMeshInstance@GAME@@QEBA_NXZ",
+  "rva": 2707200
+ },
+ {
+  "name": "?GetObjectSpaceBoundingBox@GraphicsMeshInstance@GAME@@QEBAAEBVABBox@2@XZ",
+  "rva": 2707208
+ },
+ {
+  "name": "??0Region@GAME@@QEAA@AEBVABBox@1@@Z",
+  "rva": 2707976
+ },
+ {
+  "name": "?BeginUnDissolve@GraphicsMeshInstance@GAME@@QEAAXHHHMAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2708536
+ },
+ {
+  "name": "?BeginDissolve@GraphicsMeshInstance@GAME@@QEAAXHHHMAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z",
+  "rva": 2708544
+ },
+ {
+  "name": "?GetBoundingBox@GraphicsMesh@GAME@@QEBAAEBVABBox@2@XZ",
+  "rva": 2710720
+ },
+ {
+  "name": "?GetMesh@GraphicsMeshInstance@GAME@@QEBAPEBVGraphicsMesh@2@XZ",
+  "rva": 2710728
+ },
+ {
+  "name": "??0GPDTex2VertexBuilder@GAME@@QEAA@XZ",
+  "rva": 2710760
+ },
+ {
+  "name": "??1GPDTex2VertexBuilder@GAME@@QEAA@XZ",
+  "rva": 2710768
+ },
+ {
+  "name": "?SetVertexBuilder@GraphicsPrimitiveDrawer@GAME@@QEAAXPEBVIGPDVertexBuilder@2@@Z",
+  "rva": 2710784
+ },
+ {
+  "name": "?SetVertex@GraphicsPrimitiveDrawer@GAME@@QEAAXAEBVVec2@2@@Z",
+  "rva": 2710800
+ },
+ {
+  "name": "?SetVertex@GraphicsPrimitiveDrawer@GAME@@QEAAXAEBVVec3@2@@Z",
+  "rva": 2711056
+ }
+]

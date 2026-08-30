@@ -1,0 +1,101 @@
+[
+ {
+  "lvars": [],
+  "name": "?CreateGeometry@Decal@GAME@@AEAAXXZ",
+  "rva": 362896,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 120
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Update@Emitter@GAME@@QEAAXAEBVWorldCoords@2@AEAVABBox@2@PEBVEmitterData@2@PEBV?$vector@UEmitterBone@GAME@@@mem@@@Z",
+  "rva": 443776,
+  "stkvars": [
+   {
+    "name": "PerformanceCount",
+    "off": 136
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?Initialize@GraphicsMesh@GAME@@UEAA?AW4InitResult@Resource@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBXH@Z",
+  "rva": 743440,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GeometryBusStop@GraphicsMesh@GAME@@UEBAXAEBVWorldCoords@2@AEBVVec3@2@AEBVABBox@2@AEAV?$vector@UVertex@GeometryBusAdvanced@GAME@@@mem@@AEAV?$vector@UFace@GeometryBusAdvanced@GAME@@@7@M@Z",
+  "rva": 769008,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 32
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?CreateGeometry@TerrainPatch@GAME@@QEAA_NAEBVVec3@2@PEAVGraphicsMeshInstance@2@0_N@Z",
+  "rva": 1872336,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 96
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GeometryBusStop@World@GAME@@QEAAXAEBVABBox@2@AEAV?$vector@USimpleFace@GeometryBus@GAME@@@mem@@PEAVRegion@2@_N@Z",
+  "rva": 2151296,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GeometryBusStop@World@GAME@@QEAAXPEAVRegion@2@AEBVABBox@2@AEAV?$vector@UVertex@GeometryBusAdvanced@GAME@@@mem@@AEAV?$vector@UFace@GeometryBusAdvanced@GAME@@@6@_NM@Z",
+  "rva": 2151920,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 72
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetRegionsInBox@World@GAME@@QEBAXAEAV?$vector@PEAVRegion@GAME@@@mem@@PEAVRegion@2@AEBVABBox@2@@Z",
+  "rva": 2165264,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 40
+   }
+  ]
+ },
+ {
+  "lvars": [],
+  "name": "?GetEntitiesInBox@World@GAME@@QEBAXAEAV?$vector@PEAVEntity@GAME@@@mem@@AEBVABBox@2@PEAVRegion@2@_N3W4EntityListType@2@@Z",
+  "rva": 2176464,
+  "stkvars": [
+   {
+    "name": "Block",
+    "off": 56
+   }
+  ]
+ }
+]
